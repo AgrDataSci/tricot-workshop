@@ -283,3 +283,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside.dw.br .stat { font-size: .6em; padding: 10px 12px; }
 .reveal .figside.dw.br .stat .num { font-size: 2.6em; }
 .reveal .figside.dw.br img { max-height: 500px; }
+.reveal .figtab.eba { grid-template-columns: 640px 1fr; }
+.reveal .figtab.eba img { width: 640px; }
+.reveal .figtab.eba table { font-size: .5em; }
+.reveal .figtab.eba td, .reveal .figtab.eba th { padding: 6px 12px; }
+.reveal .figtab.eba td:not(:first-child), .reveal .figtab.eba th:not(:first-child) { text-align: center; }
