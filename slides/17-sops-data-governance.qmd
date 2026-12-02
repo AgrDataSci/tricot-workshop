@@ -56,10 +56,11 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit .left}
 
-## Feedback to farmers, in numbers
+## Feedback to farmers, in numbers {.split}
 
-::: {.numbers}
-:::
+![](../assets/img/photos/tanzania-farmer-26.jpg){.half fig-alt="Feedback to farmers, in numbers"}
+
+::: {.right}
 ::: {.stats}
 
 ::: {.stat}
@@ -82,35 +83,27 @@ trait icons described as intended
 
 :::
 
-[Farmers value results. Test the design before printing.]{.lead}
-
 [Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
+Farmers value results. Test the design before printing. Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
 :::
 
-## FAIR and CARE
+## FAIR and CARE {.split}
 
-::: {.cards}
+![](../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="FAIR and CARE"}
 
-::: {.card}
-[FAIR]{.ch}
-
-- Findable, Accessible
-- Interoperable, Reusable
-:::
-
-::: {.card .alt}
-[CARE]{.ch}
-
-- Who benefits from the data
-- Who has authority over it
-:::
-
-:::
+::: {.right}
+- **FAIR** Findable, accessible, interoperable, reusable
+- **CARE** Who benefits from the data, and who has authority over it
 
 [Carroll et al. (2020) Data Science Journal <https://doi.org/10.5334/dsj-2020-043>]{.cite}
+:::
+
+[Photo: Bioversity International]{.credit .left}
 
 ## Questions for each project {.big-list}
 
@@ -118,6 +111,90 @@ Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers
 - Who sees the data, and when?
 - How do results return to farmers?
 - Who publishes, and where?
+
+[Most answers are already in the project agreement.]{.lead}
+
+::: notes
+Read the agreement before the trial starts, and share the relevant clauses with every partner.
+:::
+
+## Public money, open data {.split}
+
+![](../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Public money, open data"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[Open]{.num}
+
+by default
+:::
+
+::: {.stat}
+[CC0 or CC BY]{.num}
+
+licence
+:::
+
+::: {.stat}
+[12 months]{.num}
+
+to publish a dataset after completion
+:::
+
+:::
+
+[Funded by an aid agency, directly or through CGIAR? Follow the CGIAR policy.]{.lead}
+
+[[CGIAR (2021) Open and FAIR Data Assets Policy](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+::: notes
+Rule of thumb. If a country aid agency funds the project, directly or through CGIAR by any donor, the CGIAR Open and FAIR Data Assets Policy applies. The same holds for projects funded by the Crop Trust. Datasets go open within 12 months of completion or 6 months after a related publication, whichever comes first. Assets can stay closed only under a restricted use or confidentiality agreement, and their metadata are still published.
+:::
+
+## The tricot team agreement {.split}
+
+![](../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="The tricot team agreement"}
+
+::: {.right}
+1. Everyone who contributes gets credit
+2. No publication without the data creators, who join as co-authors
+3. Farmers can co-author too
+4. Data go to Zenodo under CC0
+5. Data are a public good, paid for by taxpayers
+
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+::: notes
+Projects funded through CGIAR or the Crop Trust bind the implementers to these terms. In return they join a large network and are credited for what they did. Farmers often want something else, such as seed or results, but they can join as authors. In Mancini et al. (2017), the Melfa and Workaye farmer community is listed among the authors.
+:::
+
+## Like GBIF for biodiversity {.split}
+
+![](../assets/img/photos/tanzania-bean-mixture.jpg){.half fig-alt="Like GBIF for biodiversity"}
+
+::: {.right}
+- Ecologists share their records for a bigger cause
+- Each dataset keeps its DOI, and every use is cited
+- Pooled records answer questions no single study can
+
+[tricot-data does the same for on-farm trials. Everybody wins.]{.lead}
+
+[[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+::: notes
+Researchers publish occurrence records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
+:::
 
 ## Go deeper
 
