@@ -3,7 +3,7 @@ title: "Example agenda"
 subtitle: "Venue, from DD/MM to DD/MM YYYY, City, Country"
 ---
 
-This is the agenda of the first workshop run with these materials. Use it as an indicator of timing and order, not as a fixed programme. See [run a workshop](facilitate.qmd) to adapt it.
+A four-day agenda that uses all the sessions. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
 
 ::: {.day-head}
 ### Day 1, Tuesday. Understand

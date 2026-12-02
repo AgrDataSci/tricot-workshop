@@ -84,20 +84,6 @@ criteria
 
 [Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
 
-## Your turn {.quiz}
-
-[No farmer grew all 12 varieties. How do you still rank all of them?]{.question}
-
-::: {.options}
-- Compare only varieties on the same farm
-- Combine partial rankings with the Plackett-Luce model
-- Grow the rest next season
-:::
-
-::: notes
-Answer. Combine partial rankings. Combinations overlap across farms, like sports rankings built from partial matches.
-:::
-
 ## Go deeper
 
 ::: {.res .video}

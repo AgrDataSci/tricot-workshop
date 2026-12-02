@@ -17,7 +17,7 @@ Open materials for a workshop that treats on-farm testing as a design process. T
 | `index.qmd` | The sessions, grouped by phase |
 | `prepare.qmd` | Self-study before the workshop, handbook and video modules |
 | `facilitate.qmd` | How to adapt the programme and run the group sessions |
-| `agenda.qmd` | Example agenda from the first workshop, Arusha, December 2026 |
+| `agenda.qmd` | Example agenda to adapt, with timing and order of the sessions |
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
 | `assets/img/slides/` | Figures taken from earlier PowerPoint decks |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
