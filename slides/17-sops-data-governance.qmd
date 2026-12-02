@@ -215,28 +215,69 @@ Projects funded through CGIAR or the Crop Trust bind the implementers to these t
 
 ::: {.right}
 ::: {.stats}
-
 ::: {.stat}
 [34 of 43]{.num}
 
 peer-reviewed tricot papers led by partners
 :::
-
-::: {.stat}
-[9]{.num}
-
-led by van Etten or de Sousa, on methods and the way forward
+::: {.stat .msg}
+Data creators publish their own use cases.
 :::
-
 :::
-
-[Data creators publish their own use cases.]{.lead}
 :::
 
 [Photo: Neil Palmer]{.credit .left}
 
 ::: notes
-Count from the tricot knowledge base, team papers only, peer-reviewed. Partners means any first author other than Jacob van Etten and Kauê de Sousa, from national programmes, CGIAR centres, universities and students. The 9 are methods, software and perspectives. Counting all 61 team outputs, including reports and guides, partners lead 50.
+Count from the tricot knowledge base, team papers only, peer-reviewed. Partners means any first author other than Jacob van Etten and Kauê de Sousa, from national programmes, CGIAR centres, universities and students. The other 9 are methods, software and perspectives. Counting all 61 team outputs, including reports and guides, partners lead 50.
+:::
+
+## Built on a multi-institutional partnership
+
+::: {.figpair .net}
+![](../assets/img/figures/17/tricot-retrospective-authors.png){fig-alt="Authors of the tricot retrospective"}
+
+![](../assets/img/figures/17/partner-logos.png){fig-alt="Logos of partner institutions and funders"}
+:::
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+The retrospective of the tricot approach has 81 authors from national programmes, CGIAR centres, universities and NGOs. The logos show the partners and funders behind the trials. The network is the value, each team gains from the others.
+:::
+
+## One dataset, 200+ co-authors
+
+::: {.figside .paper}
+![](../assets/img/figures/17/tricot-data-paper-authors.png){fig-alt="Author list of the tricot-data paper"}
+
+::: {.stats}
+
+::: {.stat}
+[200+]{.num}
+
+co-authors
+:::
+
+::: {.stat}
+[56]{.num}
+
+institutions
+:::
+
+::: {.stat}
+[511]{.num}
+
+trials, 20 countries
+:::
+
+:::
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Author list of the data paper in preparation for Scientific Data. Everyone credited by a data producer joins, plus the people who helped with methods and the schema. Each release adds data and authors under the same concept DOI.
 :::
 
 ## Like GBIF for biodiversity {.split}
