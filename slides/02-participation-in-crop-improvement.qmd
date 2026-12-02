@@ -120,20 +120,6 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Kool et al. (2020) Exp. Agric. · Steinke et al. (2017) Agron. Sustain. Dev.]{.cite}
 
-## Your turn {.quiz}
-
-[Your first season shows no clear differences between varieties. What raises power most next season?]{.question}
-
-::: {.options}
-- Add more varieties
-- Add more farmers
-- Ask about more traits
-:::
-
-::: notes
-Answer. Add more farmers. Each farm is a replicate. More varieties would do the opposite.
-:::
-
 ## Go deeper
 
 ::: {.res .video}
