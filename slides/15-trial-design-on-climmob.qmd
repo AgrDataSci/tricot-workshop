@@ -1,18 +1,18 @@
 ---
 title: "Trial design on ClimMob"
-author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
 description: "Hands-on. Each team drafts its own ClimMob project"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-19.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
 
 [Each team leaves with a draft project.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## 1. Create the project {.inset}
 
@@ -87,7 +87,7 @@ Hands-on. Facilitators circulate between teams.
 ::: {.pic}
 ![](../assets/img/photos/benin-11.jpg){fig-alt="5. Randomize and pack"}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit-small}
+[Photo: Neil Palmer]{.credit-small}
 :::
 
 ::: {.right}

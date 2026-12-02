@@ -1,11 +1,11 @@
 ---
 title: "ClimMob advanced design and operations"
-author: "Kauê de Sousa"
 description: "Running a live trial, troubleshooting, documentation, sharing and the API"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-18.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## Troubleshooting
@@ -27,7 +27,7 @@ title-slide-attributes:
 - GPS and planting date present
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ## Document the trial
 
@@ -87,7 +87,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/16/s07.jpg" background-size="contain" background-color="white" aria-label="The R software suite for tricot data"}
 
-[[Quirós et al. (2024) Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2023.108539)]{.cite}
+[Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
 
 ## Did the cycle work?
 

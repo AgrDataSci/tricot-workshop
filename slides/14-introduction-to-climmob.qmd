@@ -1,11 +1,11 @@
 ---
 title: "Introduction to ClimMob"
-author: "Kauê de Sousa"
 description: "What ClimMob does across the trial, who does what, and the three phases of a project"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-06.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## ClimMob and tricot
@@ -26,7 +26,7 @@ Free online software to design, run and analyse a tricot trial
 
 :::
 
-[[van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739) · [de Sousa et al. (2024) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-023-00937-1)]{.cite}
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739> · de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ## Three phases, sixteen steps
 

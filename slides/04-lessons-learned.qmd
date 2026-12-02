@@ -1,16 +1,16 @@
 ---
 title: "Lessons learned from tricot"
-author: "Kauê de Sousa"
 description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-beans-harvest.jpg
   data-background-size: cover
+  data-background-position: "center"
   data-credit: "Photo: Berta Ortiz"
 ---
 
 ## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
 
-[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
+[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
 
 ::: notes
 Each point is a farm. The map comes from tricot-data and updates with each release.
@@ -18,7 +18,7 @@ Each point is a farm. The map comes from tricot-data and updates with each relea
 
 ## {background-image="../assets/img/maps/tricot-sites-cumulative.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Cumulative number of tricot sites by start year"}
 
-[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
+[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
 
 ## Example. Tanzania
 
@@ -52,7 +52,7 @@ groundnut releases
 
 [Market traits drive choice. Preferences differ by zone, gender and segment.]{.lead}
 
-[[Daudi et al. (2026) Food and Energy Security](https://doi.org/10.1002/fes3.70228) · [Kadege et al. (2026) Front. Sustain. Food Syst.](https://doi.org/10.3389/fsufs.2025.1639680) · [Voss et al. (2025) Plants People Planet](https://doi.org/10.1002/ppp3.70035)]{.cite}
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228> · Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680> · Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ::: notes
 Replace with the country of the workshop where data exist.
@@ -60,53 +60,53 @@ Replace with the country of the workshop where data exist.
 
 ## {background-image="../assets/img/slides/04/s04.jpg" background-size="contain" background-color="white" aria-label="Market segments"}
 
-[[Voss et al. (2025) Plants People Planet](https://doi.org/10.1002/ppp3.70035)]{.cite}
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s05.jpg" background-size="contain" background-color="white" aria-label="Market segments, results"}
 
-[[Voss et al. (2025) Plants People Planet](https://doi.org/10.1002/ppp3.70035)]{.cite}
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
-## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
 
 [What else tricot has taught us]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## {background-image="../assets/img/slides/04/s07.jpg" background-size="contain" background-color="white" aria-label="Motivation"}
 
-[[Beza et al. (2017) PlosOne](https://doi.org/10.1371/journal.pone.0175700)]{.cite}
+[Beza et al. (2017) PlosOne <https://doi.org/10.1371/journal.pone.0175700>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s08.jpg" background-size="contain" background-color="white" aria-label="Cost"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s09.jpg" background-size="contain" background-color="white" aria-label="Adoption"}
 
-[[Occelli et al. (2024) Agricultural Economics](https://doi.org/10.1111/agec.12819)]{.cite}
+[Occelli et al. (2024) Agricultural Economics <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s10.jpg" background-size="contain" background-color="white" aria-label="Climate risk"}
 
-[[van Etten et al. (2019) PNAS](https://doi.org/10.1073/pnas.1813720116)]{.cite}
+[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s11.jpg" background-size="contain" background-color="white" aria-label="Data synthesis"}
 
-[[Brown et al. (2022) Crop Science](https://doi.org/10.1002/csc2.20817)]{.cite}
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s12.jpg" background-size="contain" background-color="white" aria-label="Durum wheat in Ethiopia"}
 
-[[Mancini et al. (2017) Scientific Reports](https://doi.org/10.1038/s41598-017-07628-4) · [de Sousa et al. (2021) Comms Biology](https://doi.org/10.1038/s42003-021-02463-w)]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4> · de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s13.jpg" background-size="contain" background-color="white" aria-label="Durum wheat results"}
 
-[[de Sousa et al. (2021) Comms Biology](https://doi.org/10.1038/s42003-021-02463-w)]{.cite}
+[de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s14.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
 
-[[Moyo et al (2021) Front. Sustain. Food Syst](https://doi.org/10.3389/fsufs.2021.620363)]{.cite}
+[Moyo et al (2021) Front. Sustain. Food Syst <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s16.jpg" background-size="contain" background-color="white" aria-label="Gari and eba"}
 
-[[Alamu et al (2023) JSFA](https://doi.org/10.1002/jsfa.12518)]{.cite}
+[Alamu et al (2023) JSFA <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
 
@@ -114,7 +114,7 @@ Replace with the country of the workshop where data exist.
 
 ## {background-image="../assets/img/slides/04/s19.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
 
-[[Donovan et al (2025) Experimental Agriculture](https://doi.org/10.1017/S001447972500002X)]{.cite}
+[Donovan et al (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X>]{.cite}
 
 ## What tricot tells us, and what it does not
 

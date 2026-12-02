@@ -7,7 +7,7 @@ Open materials for a workshop that treats on-farm testing as a design process. T
 **Site and slides** [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)
 
 ![](assets/img/photos/tanzania-19.jpg)
-<sub>Photo: Neil Palmer for the Crop Trust BOLDER project</sub>
+<sub>Photo: Neil Palmer</sub>
 
 ## What is here
 

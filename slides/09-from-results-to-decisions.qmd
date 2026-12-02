@@ -1,18 +1,18 @@
 ---
 title: "From results to decisions"
-author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
 description: "Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover
+  data-background-position: "center 18%"
   data-credit: "Photo: Abolore Bello"
 ---
 
-## {background-image="../assets/img/photos/tanzania-10.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
 
 [From rankings to recommendations, for breeding, seed systems and scaling.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## One chain, from market demand to released varieties
 
@@ -44,7 +44,7 @@ TARIKA 1 and 2 released, seed by zone
 
 :::
 
-[[Rutsaert et al. (2023) CIMMYT](https://hdl.handle.net/10883/22773) · [Daudi et al. (2026) Food and Energy Security](https://doi.org/10.1002/fes3.70228)]{.cite}
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773> · Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228>]{.cite}
 
 ## Five checks between a ranking and a decision {.numbered-list}
 

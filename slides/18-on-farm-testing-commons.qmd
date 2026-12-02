@@ -1,11 +1,11 @@
 ---
 title: "The on-farm testing commons"
-author: "Kauê de Sousa, Rachel Chase"
 description: "maniva, open tricot data, analysis workflows, the knowledge base and the handbook"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-16.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## {background-image="../assets/img/slides/18/s02.jpg" background-size="contain" background-color="white" aria-label="Data is not in one place"}
@@ -75,11 +75,11 @@ countries
 
 [Open under CC0, one permanent DOI.]{.lead}
 
-[[doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491), numbers at the time of writing]{.cite}
+[doi:10.5281/zenodo.17112491 <https://doi.org/10.5281/zenodo.17112491>, numbers at the time of writing]{.cite}
 
 ## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
 
-[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
+[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
 
 ## The handbook {.split}
 
