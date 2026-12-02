@@ -44,6 +44,12 @@ Photos marked small are about 800 pixels wide. Use them only in the inset or tri
 | farmer-tablet.jpg | Manon Koningstein (CIAT) | small |
 | farmer-weeding.jpg | Miguel Mamon | small |
 | farmers-maize-group.jpg | Stephanie Malyon (CIAT) | small |
+| groundnut-agro-dealer.jpg | Rutsaert et al. (2023), CIMMYT | small |
+| groundnut-kernels-large-red.jpg | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only |
+| groundnut-kernels-large-tan.jpg | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only |
+| groundnut-kernels-small-tan.jpg | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only |
+| groundnut-processor.jpg | Rutsaert et al. (2023), CIMMYT | small |
+| groundnut-tricot-plots.jpg | Rutsaert et al. (2023), CIMMYT | small |
 | india-abc.jpg | Rashmi Yadav (ICAR) | small |
 | maize-farmer.jpg | Anne Wangalachi (CIMMYT) | small |
 | maize-harvest.jpg | Peter Lowe (CIMMYT) | small |
@@ -85,3 +91,5 @@ Photos marked small are about 800 pixels wide. Use them only in the inset or tri
 | tanzania-harvest-abc.jpg | Mabel Nabateregga | any |
 | tanzania-landscape.jpg | Georgina Smith (CIAT) | small |
 | women-maize.jpg | KALRO | small |
+
+The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

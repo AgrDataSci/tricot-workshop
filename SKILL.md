@@ -45,6 +45,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Numbers | `::: {.stats}` with `::: {.stat}` blocks, each starting with `[30+]{.num}` |
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
 | Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
+| Analysis figure and text | `## Title {.figtext}` then a `::: {.fig}` block with the figure from `assets/img/figures/`, a `::: {.right}` block and `[Step · Script. <link to tricot-analysis-workflows>]{.cite}`. Add `.wide` for wide figures |
 | Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
 
 Never start a block inside a div with a `####` heading. Pandoc turns it into a nested section and reveal.js shows it as a separate slide. Use a `[text]{.ch}` span instead.
@@ -53,6 +54,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 
 - **No quizzes.** Do not add question-and-answer slides.
 - **Less text.** One idea per slide, three short bullets at most. Move detail to speaker notes.
+- **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Do not paste a screenshot of a slide.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.
