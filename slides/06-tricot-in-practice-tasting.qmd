@@ -16,7 +16,11 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
 
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+
 ## {background-image="../assets/img/slides/06/s04.jpg" background-size="contain" background-color="white" aria-label="Options perform differently"}
+
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
 
 ## How it runs
 

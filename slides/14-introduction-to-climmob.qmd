@@ -26,7 +26,7 @@ Free online software to design, run and analyse a tricot trial
 
 :::
 
-[van Etten et al. (2016) Exp. Agric. · de Sousa et al. (2024) Agron. Sustain. Dev.]{.cite}
+[[van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739) · [de Sousa et al. (2024) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-023-00937-1)]{.cite}
 
 ## Three phases, sixteen steps
 

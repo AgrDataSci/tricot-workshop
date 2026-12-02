@@ -87,6 +87,8 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/16/s07.jpg" background-size="contain" background-color="white" aria-label="The R software suite for tricot data"}
 
+[[Quirós et al. (2024) Computers and Electronics in Agriculture](https://doi.org/10.1016/j.compag.2023.108539)]{.cite}
+
 ## Did the cycle work?
 
 ::: {.cards .two}

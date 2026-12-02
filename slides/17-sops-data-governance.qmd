@@ -18,6 +18,8 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/17/s05.jpg" background-size="contain" background-color="white" aria-label="From breeding requirements to standardized data"}
 
+[[Cremaschi et al (2026)](https://doi.org/10.5281/zenodo.18428279)]{.cite}
+
 ## One variety, three names
 
 ::: {.cards}
@@ -38,7 +40,7 @@ title-slide-attributes:
 
 :::
 
-[Module 7]{.cite}
+[[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)]{.cite}
 
 ## {background-image="../assets/img/slides/17/s09.jpg" background-size="contain" background-color="white" aria-label="Personal identifiable information"}
 
@@ -74,7 +76,7 @@ title-slide-attributes:
 
 :::
 
-[Carroll et al. (2020) Data Science Journal]{.cite}
+[[Carroll et al. (2020) Data Science Journal](https://doi.org/10.5334/dsj-2020-043)]{.cite}
 
 ## Questions for each project {.big-list}
 
