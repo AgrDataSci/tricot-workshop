@@ -56,7 +56,7 @@ per farmer
 
 :::
 
-[Example trial, 110 farmers. Source https://hdl.handle.net/10568/182411]{.cite}
+[[Example trial, 110 farmers](https://hdl.handle.net/10568/182411)]{.cite}
 
 ## Hands-on
 

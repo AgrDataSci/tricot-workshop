@@ -16,9 +16,15 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
 
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+
 ## {background-image="../assets/img/slides/03/s05.jpg" background-size="contain" background-color="white" aria-label="tricot design"}
 
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+
 ## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
+
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
 
 ## Three options, best and worst {.inset}
 
@@ -38,6 +44,8 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 
+[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+
 ## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" .photo}
 
 [Farmers manage, observe and rank. All season.]{.band .bottom}
@@ -51,6 +59,8 @@ title-slide-attributes:
 ## {background-image="../assets/img/slides/03/s18.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
 
 ## {background-image="../assets/img/slides/03/s20.jpg" background-size="contain" background-color="white" aria-label="Trial report to farmers"}
+
+[[Schumann et al. (2024)](https://hdl.handle.net/10568/169094)]{.cite}
 
 ## Planning defaults
 
@@ -82,7 +92,7 @@ criteria
 
 :::
 
-[Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+[[Chase et al. (2026) Product testing with users in agriculture and food](https://doi.org/10.5281/zenodo.20042955)]{.cite}
 
 ## Go deeper
 

@@ -60,7 +60,7 @@ title-slide-attributes:
 
 :::
 
-[Parolini (2015) J Hist Biol]{.cite}
+[[Parolini (2015) Journal of the History of Biology](https://doi.org/10.1007/s10739-014-9394-z)]{.cite}
 
 ::: notes
 The gosset R package is named after him. From Fisher we take fair comparisons, from Gosset the focus on users and many farms.
@@ -80,17 +80,31 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## {background-image="../assets/img/slides/02/s04.jpg" background-size="contain" background-color="white" aria-label="Challenge 1, variety turnover"}
 
+[[Thiele et al. (2020) Int. J. Food Sci](https://doi.org/10.1111/ijfs.14684)]{.cite}
+
 ## {background-image="../assets/img/slides/02/s05.jpg" background-size="contain" background-color="white" aria-label="Challenge 2, farmer participation"}
+
+[[Rhoades and Booth (1982) Agricultural Administration](https://doi.org/10.1016/0309-586X(82)90056-5) · [Misiko (2013) Agricultural Systems](https://doi.org/10.1016/j.agsy.2013.04.004)]{.cite}
 
 ## {background-image="../assets/img/slides/02/s06.jpg" background-size="contain" background-color="white" aria-label="Challenge 3, adaptation to climate change"}
 
+[[Challinor et al. (2016) Nat. Clim. Change](https://doi.org/10.1038/nclimate3061) · [Deutsch et al. (2018) Science](https://doi.org/10.1126/science.aat3466)]{.cite}
+
 ## {background-image="../assets/img/slides/02/s10.jpg" background-size="contain" background-color="white" aria-label="The origins of agricultural experimentation"}
+
+[[Fisher and Mackenzie (1923) Journal of Agricultural Science](https://doi.org/10.1017/S0021859600003592) · [Parolini (2015) Journal of History and Biology](https://doi.org/10.1007/s10739-014-9394-z)]{.cite}
 
 ## {background-image="../assets/img/slides/02/s12.jpg" background-size="contain" background-color="white" aria-label="Participatory research"}
 
+[[Rhoades and Booth (1982) Agricultural Administration](https://doi.org/10.1016/0309-586X(82)90056-5)]{.cite}
+
 ## {background-image="../assets/img/slides/02/s13.jpg" background-size="contain" background-color="white" aria-label="Decentralized testing"}
 
+[[Atlin et al. (2001) Euphytica](https://doi.org/10.1023/A:1017557307800) · [Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design](https://hdl.handle.net/10568/76948) · [Witcombe et al. (2005) Experimental Agriculture](https://doi.org/10.1017/S0014479705002656)]{.cite}
+
 ## {background-image="../assets/img/slides/02/s14.jpg" background-size="contain" background-color="white" aria-label="Decentralized on-farm trials"}
+
+[[Kool et al. (2020) Experimental Agriculture](https://doi.org/10.1017/S0014479720000174) · [de Sousa et al. (2021) Comms. Biol](https://doi.org/10.1038/s42003-021-02463-w)]{.cite}
 
 ## Variability is information {.split}
 
@@ -105,7 +119,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## {background-image="../assets/img/slides/02/s16.jpg" background-size="contain" background-color="white" aria-label="Reliability and validity"}
 
+[[van Etten et al. (2023) PNAS](https://doi.org/10.1073/pnas.2205771120) · [Steinke et al. (2017) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-017-0441-y) · [Nabateregga et al. (2025) European Journal of Agronomy](https://doi.org/10.1016/j.eja.2025.127730)]{.cite}
+
 ## {background-image="../assets/img/slides/02/s17.jpg" background-size="contain" background-color="white" aria-label="The wisdom of crowds"}
+
+[Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
 
 ## Each approach answers a different question
 
@@ -118,7 +136,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Low reliability per farm, high reliability in aggregate.]{.lead}
 
-[Kool et al. (2020) Exp. Agric. · Steinke et al. (2017) Agron. Sustain. Dev.]{.cite}
+[[Kool et al. (2020) Experimental Agriculture](https://doi.org/10.1017/S0014479720000174) · [Steinke et al. (2017) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-017-0441-y)]{.cite}
 
 ## Go deeper
 

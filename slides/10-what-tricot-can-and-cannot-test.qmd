@@ -42,7 +42,11 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/10/s03.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
 
+[[Moyo et al (2021) Front. Sustain. Food Syst](https://doi.org/10.3389/fsufs.2021.620363)]{.cite}
+
 ## {background-image="../assets/img/slides/10/s04.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
+
+[[Donovan et al (2025) Experimental Agriculture](https://doi.org/10.1017/S001447972500002X)]{.cite}
 
 ## The fit check {.numbered-list}
 
@@ -61,7 +65,7 @@ title-slide-attributes:
 - Effects that take years
 - Too few replicates
 
-[Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+[[Chase et al. (2026) Product testing with users in agriculture and food](https://doi.org/10.5281/zenodo.20042955)]{.cite}
 :::
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}

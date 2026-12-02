@@ -44,7 +44,7 @@ TARIKA 1 and 2 released, seed by zone
 
 :::
 
-[Rutsaert et al. (2023) CIMMYT, hdl.handle.net/10883/22773 · Daudi et al. (2026) Food Energy Secur., doi.org/10.1002/fes3.70228]{.cite}
+[[Rutsaert et al. (2023) CIMMYT](https://hdl.handle.net/10883/22773) · [Daudi et al. (2026) Food and Energy Security](https://doi.org/10.1002/fes3.70228)]{.cite}
 
 ## Five checks between a ranking and a decision {.numbered-list}
 
@@ -118,6 +118,8 @@ Rust tolerance and yield, tan seed, 110 to 115 days. Tested in 2021 and 2024-25.
 
 ## {background-image="../assets/img/slides/09/s13.jpg" background-size="contain" background-color="white" aria-label="Market intelligence points the same way"}
 
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT]{.cite}
+
 ## Profile and farmer priorities differ
 
 | Trait | Profile | Profile weight | Farmer weight |
@@ -162,6 +164,8 @@ Rust tolerance and yield, tan seed, 110 to 115 days. Tested in 2021 and 2024-25.
 [Decisions follow from rankings, not from adoption or market data]{.cite}
 
 ## {background-image="../assets/img/slides/09/s18.jpg" background-size="contain" background-color="white" aria-label="The same chain serves genebanks and seed systems"}
+
+[Seed access figures and photos from Rutsaert et al. (2023)]{.cite}
 
 ## Credits {.credits}
 
