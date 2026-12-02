@@ -1,6 +1,6 @@
 ---
-title: "tricot design workshop"
-subtitle: "Open materials to run on-farm testing as a design process"
+title: "From problem to experiment"
+subtitle: "Designing product testing with users in agriculture and food, with the tricot approach"
 toc: false
 ---
 

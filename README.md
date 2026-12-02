@@ -1,8 +1,10 @@
 <img src="assets/img/maniva/maniva-logo-horizontal.svg" alt="maniva" height="48">
 
-# tricot design workshop
+# From problem to experiment
 
-Open materials for a workshop that treats on-farm testing as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
+Designing product testing with users in agriculture and food, with the tricot approach.
+
+Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
 
 **Site and slides** [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)
 

@@ -1,9 +1,11 @@
 ---
 name: tricot-workshop
-description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, ClimMob, trial design or data governance, or wants to treat on-farm testing as a design process that starts from the farmers' problem.
+description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, ClimMob, trial design or data governance, or wants to treat product testing with users as a design process that starts from the farmers' problem.
 ---
 
-# tricot design workshop
+# From problem to experiment
+
+Designing product testing with users in agriculture and food, with the tricot approach.
 
 Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva). The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
 
