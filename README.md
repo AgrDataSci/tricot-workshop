@@ -64,7 +64,7 @@ quarto preview
 
 ## Acknowledgements
 
-These materials are developed by the Alliance of Bioversity International and CIAT, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1536 and CONT-1773).
+These materials are developed by the Alliance of Bioversity International and CIAT, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
 
 <img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 
@@ -72,6 +72,6 @@ These materials are developed by the Alliance of Bioversity International and CI
 
 Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
 
-## Part of maniva
+## An open commons for agricultural research
 
 This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. Colours and logo come from the [maniva site](https://agrdatasci.github.io/maniva/). Slides use Inter. The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.
