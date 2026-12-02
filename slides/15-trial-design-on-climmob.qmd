@@ -1,0 +1,104 @@
+---
+title: "Trial design on ClimMob"
+author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
+description: "Hands-on. Each team drafts its own ClimMob project"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/farmer-tablet.jpg
+  data-background-size: cover
+  data-credit: "Photo: Manon Koningstein (CIAT)"
+---
+
+## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" .photo}
+
+[Each team leaves with a draft project.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## 1. Create the project {.split}
+
+![](../assets/img/photos/smart-phone.jpg){.half fig-alt="1. Create the project"}
+
+::: {.right}
+- Name it crop, place, year
+- Training project, on-farm, SOP template
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 2. Add the options {.split}
+
+![](../assets/img/photos/bean-diversity.jpg){.half fig-alt="2. Add the options"}
+
+::: {.right}
+- From the technology library
+- Official name and identifier
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 3. Build the moments {.split}
+
+![](../assets/img/photos/cassava-farmer.jpg){.half fig-alt="3. Build the moments"}
+
+::: {.right}
+- Start from the SOP
+- Planting date and location first
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 4. Add field agents {.split}
+
+![](../assets/img/photos/extension-worker.jpg){.half fig-alt="4. Add field agents"}
+
+::: {.right}
+- Train them before registration
+- One agent for 10 to 25 farmers
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 5. Randomize and pack {.split}
+
+![](../assets/img/photos/benin-11.jpg){.half fig-alt="5. Randomize and pack"}
+
+::: {.right}
+- Finalize options first
+- Check labels against the list
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## Your turn {.quiz}
+
+[10 options, 3 per farm. How many farms for 30 tests per option?]{.question}
+
+::: {.options}
+- 30
+- 100
+- 300
+:::
+
+::: notes
+Answer. 100. 10 × 30 / 3. Recruit 120 to allow for drop-outs.
+:::

@@ -1,0 +1,81 @@
+---
+title: "tricot in practice II. Plant or food product evaluation"
+author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
+description: "A multi-trait evaluation where teams choose the traits and record context"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-29.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/tanzania-24.jpg" background-size="cover" .photo}
+
+[This time, you choose the traits.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## {background-image="../assets/img/slides/19/s03.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
+
+## {background-image="../assets/img/slides/19/s04.jpg" background-size="contain" background-color="white" aria-label="Observation card, filled"}
+
+## How it runs (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Agree traits
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Evaluate, trait by trait
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Submit with context
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Discuss
+:::
+
+:::
+
+## Rules for a good evaluation {.split}
+
+![](../assets/img/photos/tanzania-25.jpg){.half fig-alt="Rules for a good evaluation"}
+
+::: {.right}
+- One trait at a time
+- Best and worst, no ties
+- Overall last, then why
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## Trait choice shapes what we learn
+
+::: {.cards}
+
+::: {.card}
+[Ask about a trait]{.ch}
+
+- Learn if it drives choice
+- Recommend by zone
+:::
+
+::: {.card .alt}
+[Do not ask]{.ch}
+
+- Cannot tell why it won
+- Breeders get no direction
+:::
+
+:::

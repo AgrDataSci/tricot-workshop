@@ -1,0 +1,118 @@
+---
+title: "ClimMob advanced design and operations"
+author: "Kauê de Sousa"
+description: "Running a live trial, troubleshooting, documentation, sharing and the API"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-18.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| Form cancelled in ODK | Lost for good. Save, never cancel |
+| Farmer uploaded twice | Resolve before closing |
+| Unreadable QR code | Typed code in Enketo |
+| Options changed after design | Rebalance and confirm again |
+
+## Keep an eye on the data {.split}
+
+![](../assets/img/photos/tanzania-27.jpg){.half fig-alt="Keep an eye on the data"}
+
+::: {.right}
+- Submissions by moment and field agent
+- Follow up while farmers remember
+- GPS and planting date present
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## Document the trial
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Contributors]{.ch}
+
+
+:::
+
+::: {.card}
+[Funders]{.ch}
+
+
+:::
+
+::: {.card}
+[Design]{.ch}
+
+
+:::
+
+::: {.card}
+[Genotypes]{.ch}
+
+
+:::
+
+::: {.card}
+[Recruitment]{.ch}
+
+
+:::
+
+::: {.card}
+[Capacity building]{.ch}
+
+
+:::
+
+::: {.card}
+[Data collection]{.ch}
+
+
+:::
+
+::: {.card}
+[Results communication]{.ch}
+
+
+:::
+
+:::
+
+[Without documentation, the data cannot be reused.]{.lead}
+
+## {background-image="../assets/img/slides/16/s07.jpg" background-size="contain" background-color="white" aria-label="The R software suite for tricot data"}
+
+## Did the cycle work?
+
+::: {.cards .two}
+
+::: {.card}
+[Completion]{.ch}
+
+Farmers who answered all moments
+:::
+
+::: {.card}
+[Gender]{.ch}
+
+Shares match who grows the crop
+:::
+
+::: {.card}
+[Returning]{.ch}
+
+Farmers who join the next cycle
+:::
+
+::: {.card}
+[Keeping]{.ch}
+
+Farmers who keep an option
+:::
+
+:::

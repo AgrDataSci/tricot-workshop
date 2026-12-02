@@ -1,0 +1,119 @@
+---
+title: "Introduction to the tricot approach"
+author: "Kauê de Sousa"
+description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-09.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/benin-26.jpg" background-size="cover" .photo}
+
+[Many small trials, one big picture.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
+
+## {background-image="../assets/img/slides/03/s05.jpg" background-size="contain" background-color="white" aria-label="tricot design"}
+
+## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
+
+## Three options, best and worst {.split}
+
+![](../assets/img/photos/india-abc.jpg){.half fig-alt="Three options, best and worst"}
+
+::: {.right}
+- Each farmer gets three options, coded A, B and C
+- Ranks best and worst for each trait
+- Overall opinion, and why the best was best
+:::
+
+[Photo: Rashmi Yadav (ICAR)]{.credit .left}
+
+## {background-image="../assets/img/slides/03/s07.jpg" background-size="contain" background-color="white" aria-label="Incomplete blocks work like sports rankings"}
+
+## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
+
+## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" .photo}
+
+[Farmers manage, observe and rank. All season.]{.band .bottom}
+
+[Photo: Mabel Nabateregga]{.credit}
+
+## {background-image="../assets/img/slides/03/s14.jpg" background-size="contain" background-color="white" aria-label="Trial setting"}
+
+## {background-image="../assets/img/slides/03/s16.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
+
+## {background-image="../assets/img/slides/03/s18.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
+
+## {background-image="../assets/img/slides/03/s20.jpg" background-size="contain" background-color="white" aria-label="Trial report to farmers"}
+
+## Planning defaults
+
+::: {.stats}
+
+::: {.stat}
+[8 to 12]{.num}
+
+options
+:::
+
+::: {.stat}
+[3]{.num}
+
+per farmer
+:::
+
+::: {.stat}
+[30+]{.num}
+
+replicates per option
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+criteria
+:::
+
+:::
+
+[Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+
+## Your turn {.quiz}
+
+[No farmer grew all 12 varieties. How do you still rank all of them?]{.question}
+
+::: {.options}
+- Compare only varieties on the same farm
+- Combine partial rankings with the Plackett-Luce model
+- Grow the rest next season
+:::
+
+::: notes
+Answer. Combine partial rankings. Combinations overlap across farms, like sports rankings built from partial matches.
+:::
+
+## Go deeper
+
+::: {.res .video}
+[Video]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Triadic comparisons, incomplete blocks and ClimMob]{.muted}
+:::
+
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapters 1 to 7]{.muted}
+:::
+
+::: {.res .paper}
+[Paper]{.kind} **[de Sousa et al. (2024) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-023-00937-1)**<br>[The tricot approach, an agile framework]{.muted}
+:::
+
+## {background-image="../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" .photo}
+
+[Thank you]{.band .bottom}
+
+[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+
+[Photo: Abolore Bello]{.credit}

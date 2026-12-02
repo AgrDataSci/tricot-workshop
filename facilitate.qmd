@@ -1,0 +1,45 @@
+---
+title: "Run a workshop"
+---
+
+![](assets/img/photos/tanzania-04.jpg){.hero fig-alt="A group discussion in Tanzania"}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+
+## Principles
+
+- **The case is the work.** tricot is one of the tools. Teams work on their own crop and their own problem.
+- **Basics before, cases together.** Participants learn the tricot basics [before the workshop](prepare.qmd).
+- **Farmers in the room.** Group sessions mix farmers and technical staff, by crop and country. Farmers speak first.
+- **Less text, more doing.** Each session is short and ends with a task for the groups.
+
+## Adapt the programme
+
+| Length | Keep |
+|---|---|
+| Half a day | 01, 03, 05 and a crop room |
+| Two days | Understand and Frame, with one ClimMob session |
+| Four days | All sessions in three days, and a half day for the project teams to plan |
+
+The [example agenda](agenda.qmd) shows the four-day version.
+
+## Group sessions
+
+Teams work in crop rooms, grouped by crop and country. Each room fills a block of the case canvas from session 01.
+
+| Room | Question | Output |
+|---|---|---|
+| I | Is the reported problem the real problem? | Validated problem, evidence to collect |
+| II | Which options could solve it, and what do we ask? | Solution space, research question |
+| Planning | What do we do next? | Trial design, data plan, actions |
+
+## Prepare as a facilitator
+
+- Collect the case briefs one week before
+- Prepare 6 to 8 coded options for the tasting exercise
+- Create a ClimMob training project for the exercises
+- Check that each team has a phone with ODK Collect
+- Replace the example data with data from the host country, where they exist
+
+## Edit the slides
+
+Slides are Quarto files in [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Fork the repository, edit the markdown and push. GitHub Actions publishes the site. Speaker notes go in `::: notes` blocks. Credit every photo on the slide that shows it, see [photo credits](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

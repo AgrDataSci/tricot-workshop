@@ -1,0 +1,43 @@
+---
+title: "Before the workshop"
+---
+
+![](assets/img/photos/benin-08.jpg){.hero fig-alt="Farmers in Benin"}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+
+The workshop does not teach the tricot basics in the room. Participants go through these materials first.
+
+## The handbook
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Thirteen chapters follow the ten steps of a tricot trial, with calculators for sample size and seed, crop SOPs and costing templates.
+
+## The online course
+
+Seven short modules. All videos are in the [course folder](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD).
+
+| Module | What it covers | Before session |
+|---|---|---|
+| [Course overview](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | How the course is organized | 01 |
+| [1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Variability, validity, replication and randomization | 02 |
+| [2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Farmer experiments, PVS, mother and baby trials | 02 |
+| [3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Triadic comparisons, incomplete blocks, ClimMob | 03 |
+| [4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, target environments, farm typologies | 11 |
+| [5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Product profiles, trial types, sample size | 11 |
+| [6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Consent, just enough data, feedback to farmers | 17 |
+| [7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Metadata, ontologies, SOPs | 17 |
+
+## Your case
+
+Each crop and country team brings a one-page brief.
+
+- Crop and target area
+- Target users
+- The problem as farmers or partners reported it
+- What has been tried
+- Existing data and partners
+
+## Your tools
+
+- An account at [climmob.net](https://climmob.net)
+- ODK Collect on an Android phone, or a browser
+- A laptop for the ClimMob sessions

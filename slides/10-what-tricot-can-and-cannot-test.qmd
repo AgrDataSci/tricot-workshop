@@ -1,0 +1,105 @@
+---
+title: "What tricot can and cannot test"
+author: "Kauê de Sousa"
+description: "Varieties, practices, food products and concepts, the fit check, and the alternatives"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## Four kinds of options
+
+::: {.cards}
+
+::: {.card}
+[Varieties]{.ch}
+
+- Bean, groundnut, amaranth
+:::
+
+::: {.card}
+[Practices]{.ch}
+
+- Fertilizers, spacing, drying
+:::
+
+::: {.card}
+[Food]{.ch}
+
+- Boiled sweetpotato, gari, eba
+:::
+
+::: {.card}
+[Concepts]{.ch}
+
+- Products that do not exist yet
+:::
+
+:::
+
+[If users can apply it, observe it and rank it in one season, tricot can compare it.]{.lead}
+
+## {background-image="../assets/img/slides/10/s03.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
+
+## {background-image="../assets/img/slides/10/s04.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
+
+## The fit check {.numbered-list}
+
+1. Users can apply the options themselves
+2. They judge the difference in one season or one use
+3. At least three options worth comparing
+4. The answer depends on environment or user
+5. A ranking informs a real decision
+
+## Where tricot struggles {.split}
+
+![](../assets/img/photos/farmer-weeding.jpg){.half fig-alt="Where tricot struggles"}
+
+::: {.right}
+- Practices, harder than varieties
+- Effects that take years
+- Too few replicates
+
+[Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+:::
+
+[Photo: Miguel Mamon]{.credit .left}
+
+## Back to the three stories
+
+| Case | Lever | Fit |
+|---|---|---|
+| Finger millet | Drying on tarps | Yes |
+| Fonio | Windbreak trees | Not alone, takes years |
+| Peach palm | Fertility and density | Partly |
+
+## When it is not tricot
+
+::: {.cards}
+
+::: {.card}
+[Station trials]{.ch}
+
+- Precise measurements
+:::
+
+::: {.card}
+[Long-term on-farm]{.ch}
+
+- Trees, soils, rotations
+:::
+
+::: {.card}
+[Surveys]{.ch}
+
+- Who has the problem
+:::
+
+::: {.card}
+[Concept tests]{.ch}
+
+- Products not yet made
+:::
+
+:::

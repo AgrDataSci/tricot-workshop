@@ -1,0 +1,79 @@
+---
+title: "tricot design workshop"
+subtitle: "Open materials to run on-farm testing as a design process"
+toc: false
+---
+
+![](assets/img/photos/tanzania-19.jpg){.hero fig-alt="Farmers and researchers in a field in Tanzania"}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+
+Teams bring their own crop cases. They test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. The tricot basics are learned [before the workshop](prepare.qmd), so time together goes to the cases.
+
+::: {.phases}
+::: {}
+**Understand**
+Why tricot, and the problem behind the problem
+:::
+::: {}
+**Frame**
+From validated problems to research questions
+:::
+::: {}
+**Design**
+ClimMob, trial design, SOPs and governance
+:::
+::: {}
+**Plan**
+Actions, roles and support
+:::
+:::
+
+The sessions below are building blocks. Pick and order them to fit your workshop, see [run a workshop](facilitate.qmd) and the [example agenda](agenda.qmd).
+
+Slides open in the browser. Press `S` for speaker notes, `F` for full screen, and `E` then print to save a PDF.
+
+
+## Understand
+
+Why tricot, how it works, and the problem behind the problem.
+
+| Session | Min | Slides |
+|---|---|---|
+| **Workshop objectives and the design process**<br>[Why the workshop is a design process with tricot embedded, and what each team leaves with. Prepared by Kauê de Sousa.]{.muted} | 10 | [open](slides/01-workshop-objectives.qmd) |
+| **Participation in crop improvement**<br>[From Fisher and Gosset to farmer participation and decentralized testing. Prepared by Rachel Chase.]{.muted} | 30 | [open](slides/02-participation-in-crop-improvement.qmd) |
+| **Introduction to the tricot approach**<br>[Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/03-introduction-to-tricot.qmd) |
+| **Lessons learned from tricot**<br>[What a decade of tricot trials has shown, with examples from Tanzania and other countries. Prepared by Kauê de Sousa.]{.muted} | 40 | [open](slides/04-lessons-learned.qmd) |
+| **The problem behind the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Prepared by Kauê de Sousa.]{.muted} | 20 | [open](slides/05-problem-behind-the-problem.qmd) |
+| **tricot in practice I. Tasting exercise**<br>[A blind tasting with three options per participant, from packages to data in ClimMob. Prepared by Kauê de Sousa, Rachel Chase.]{.muted} | 50 | [open](slides/06-tricot-in-practice-tasting.qmd) |
+
+## Frame
+
+From results to decisions, trial objectives and research questions.
+
+| Session | Min | Slides |
+|---|---|---|
+| **Analytics behind the tricot data**<br>[How the Plackett-Luce model turns partial rankings into worth estimates. Prepared by Kauê de Sousa.]{.muted} | 15 | [open](slides/07-analytics-behind-tricot.qmd) |
+| **Reading the results**<br>[A recap and a guided reading of the ClimMob report from the tasting exercise. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/08-reading-the-results.qmd) |
+| **From results to decisions**<br>[Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions. Prepared by Kauê de Sousa, Rachel Chase, Stephen Angudubo.]{.muted} | 30 | [open](slides/09-from-results-to-decisions.qmd) |
+| **What tricot can and cannot test**<br>[Varieties, practices, food products and concepts, the fit check, and the alternatives. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **Define trial objectives. Selection of participants and varieties**<br>[What, for whom, where. Trial types, checks, traits, sample size and who takes part. Prepared by Rachel Chase.]{.muted} | 25 | [open](slides/11-define-trial-objectives.qmd) |
+| **Crop rooms II. Solution space and research questions**<br>[Map options across four levers, choose traits, and write the research question. Prepared by Kauê de Sousa, Rachel Chase, Stephen Angudubo.]{.muted} | 60 | [open](slides/12-crop-rooms-II.qmd) |
+| **Budgeting for tricot trials**<br>[Cost drivers of a tricot trial and the costing templates. Prepared by Stephen Angudubo, Grecia Benavente, Rachel Chase, Jacob van Etten.]{.muted} | 30 | [open](slides/13-budgeting-for-tricot-trials.qmd) |
+
+## Design
+
+ClimMob, trial design, data governance and the commons.
+
+| Session | Min | Slides |
+|---|---|---|
+| **Introduction to ClimMob**<br>[What ClimMob does across the trial, who does what, and the three phases of a project. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/14-introduction-to-climmob.qmd) |
+| **Trial design on ClimMob**<br>[Hands-on. Each team drafts its own ClimMob project. Prepared by Kauê de Sousa, Rachel Chase, Stephen Angudubo.]{.muted} | 45 | [open](slides/15-trial-design-on-climmob.qmd) |
+| **ClimMob advanced design and operations**<br>[Running a live trial, troubleshooting, documentation, sharing and the API. Prepared by Kauê de Sousa.]{.muted} | 35 | [open](slides/16-climmob-advanced.qmd) |
+| **SOPs, just enough data and data governance**<br>[Standard protocols, collecting only what is needed, consent, feedback and open data. Prepared by Kauê de Sousa.]{.muted} | 35 | [open](slides/17-sops-data-governance.qmd) |
+| **The on-farm testing commons**<br>[maniva, open tricot data, analysis workflows, the knowledge base and the handbook. Prepared by Kauê de Sousa, Rachel Chase.]{.muted} | 45 | [open](slides/18-on-farm-testing-commons.qmd) |
+| **tricot in practice II. Plant or food product evaluation**<br>[A multi-trait evaluation where teams choose the traits and record context. Prepared by Kauê de Sousa, Rachel Chase, Stephen Angudubo.]{.muted} | 60 | [open](slides/19-tricot-in-practice-evaluation.qmd) |
+
+## Plan
+
+Teams close the workshop with an action plan for their case. Who does what, by when, and with which support. There are no slides for this part. Use the case canvas from the first session.
+

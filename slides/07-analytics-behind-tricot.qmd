@@ -1,0 +1,53 @@
+---
+title: "Analytics behind the tricot data"
+author: "Kauê de Sousa"
+description: "How the Plackett-Luce model turns partial rankings into worth estimates"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-27.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## From partial rankings to one scale {.split}
+
+![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="From partial rankings to one scale"}
+
+::: {.right}
+- Each farm ranks three options
+- The Plackett-Luce model joins all rankings
+- Worth is the chance an option is preferred
+:::
+
+[Photo: Mabel Nabateregga]{.credit .left}
+
+## {background-image="../assets/img/slides/07/s04.jpg" background-size="contain" background-color="white" aria-label="The Plackett-Luce equation"}
+
+## {background-image="../assets/img/slides/07/s05.jpg" background-size="contain" background-color="white" aria-label="Network of varieties compared across farms"}
+
+## {background-image="../assets/img/slides/07/s07.jpg" background-size="contain" background-color="white" aria-label="Worth parameters"}
+
+## {background-image="../assets/img/slides/07/s08.jpg" background-size="contain" background-color="white" aria-label="Log-worth parameters"}
+
+## Read it in three steps
+
+::: {.flow}
+
+::: {.step}
+[Rank]{.chev}
+
+Which options are on top?
+:::
+
+::: {.step}
+[Overlap]{.chev}
+
+Do the intervals overlap?
+:::
+
+::: {.step}
+[Check]{.chev}
+
+Better than the check?
+:::
+
+:::

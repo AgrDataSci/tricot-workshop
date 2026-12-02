@@ -1,0 +1,105 @@
+---
+title: "Crop rooms II. Solution space and research questions"
+author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
+description: "Map options across four levers, choose traits, and write the research question"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-06.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## Four levers for one problem
+
+::: {.cards .two}
+
+::: {.card}
+[Varieties]{.ch}
+
+Breeding, seed
+:::
+
+::: {.card}
+[Management]{.ch}
+
+Spacing, fertility, trees
+:::
+
+::: {.card}
+[Post-harvest]{.ch}
+
+Drying, storage, cooking
+:::
+
+::: {.card}
+[Markets]{.ch}
+
+Buyers, prices, seed systems
+:::
+
+:::
+
+## The task (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Restate the problem
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Map and rank options
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Traits farmers can judge
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Research question
+:::
+
+:::
+
+## Traits and G×E
+
+::: {.cards}
+
+::: {.card}
+[Often shift]{.ch}
+
+- Drought and heat
+- Diseases
+- Maturity
+- Yield
+:::
+
+::: {.card .alt}
+[Often stable]{.ch}
+
+- Colour
+- Seed size
+- Taste
+- Marketability
+:::
+
+:::
+
+## Draft product profile
+
+| Trait | Essential or nice | Benchmark | Target |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Research question** which options do [users] prefer for [traits] in [zones]?
+:::

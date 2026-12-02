@@ -1,0 +1,98 @@
+---
+title: "SOPs, just enough data and data governance"
+author: "Kauê de Sousa"
+description: "Standard protocols, collecting only what is needed, consent, feedback and open data"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/benin-14.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/tanzania-15.jpg" background-size="cover" .photo}
+
+[Collect just enough data.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## {background-image="../assets/img/slides/17/s04.jpg" background-size="contain" background-color="white" aria-label="Data collection protocol"}
+
+## {background-image="../assets/img/slides/17/s05.jpg" background-size="contain" background-color="white" aria-label="From breeding requirements to standardized data"}
+
+## One variety, three names
+
+::: {.cards}
+
+::: {.card}
+[Bad practice]{.ch}
+
+- “Jesca”, “JESCA” and “Jesca 1” in one dataset
+- Pooled, the analysis sees three varieties
+:::
+
+::: {.card .alt}
+[Fix]{.ch}
+
+- One library entry, official name and identifier
+- Reused in every project
+:::
+
+:::
+
+[Module 7]{.cite}
+
+## {background-image="../assets/img/slides/17/s09.jpg" background-size="contain" background-color="white" aria-label="Personal identifiable information"}
+
+## Farmers are data contributors {.split}
+
+![](../assets/img/photos/tanzania-22.jpg){.half fig-alt="Farmers are data contributors"}
+
+::: {.right}
+- Informed consent, right to withdraw
+- Opt in to be named
+- Results back to every farmer
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## FAIR and CARE
+
+::: {.cards}
+
+::: {.card}
+[FAIR]{.ch}
+
+- Findable, Accessible
+- Interoperable, Reusable
+:::
+
+::: {.card .alt}
+[CARE]{.ch}
+
+- Who benefits from the data
+- Who has authority over it
+:::
+
+:::
+
+[Carroll et al. (2020) Data Science Journal]{.cite}
+
+## Questions for each project {.big-list}
+
+- Who signs consent?
+- Who sees the data, and when?
+- How do results return to farmers?
+- Who publishes, and where?
+
+## Go deeper
+
+::: {.res .video}
+[Video]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consent, just enough data, two-way data flow]{.muted}
+:::
+
+::: {.res .video}
+[Video]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontologies and SOPs]{.muted}
+:::
+
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 3]{.muted}
+:::
