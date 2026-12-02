@@ -1,59 +1,61 @@
 ---
 title: "Example agenda"
-subtitle: "World Vegetable Center, Arusha, Tanzania. 8 to 11 December 2026"
+subtitle: "Venue, from DD/MM to DD/MM YYYY, City, Country"
 ---
 
 This is the agenda of the first workshop run with these materials. Use it as an indicator of timing and order, not as a fixed programme. See [run a workshop](facilitate.qmd) to adapt it.
 
-The workshop was organized under the projects Biodiversity for Opportunities, Livelihoods and Development (BOLD WP3 and WP7) and the Power of Diversity Funding Facility (PDFF), coordinated by Kauê de Sousa and Rachel Chase, Alliance of Bioversity International and CIAT. Sessions without slides were led by partners.
-
 ::: {.day-head}
-### Day 1, Tuesday 8 December. Understand
+### Day 1, Tuesday. Understand
 :::
 
 | Time | Session | Lead | Slides |
 |---|---|---|---|
-| 09:15 | Opening and welcome | WorldVeg, NPGRC, Alliance | |
-| 10:05 | BOLD WP3. Project overview | Gloria Otieno | |
-| 10:20 | Workshop objectives and the design process | Kauê de Sousa | [open](slides/01-workshop-objectives.qmd) |
-| 10:30 | Participation in crop improvement | Rachel Chase | [open](slides/02-participation-in-crop-improvement.qmd) |
-| 11:20 | Introduction to the tricot approach | Kauê de Sousa | [open](slides/03-introduction-to-tricot.qmd) |
-| 11:50 | Lessons learned from tricot in Tanzania and other countries | Kauê de Sousa | [open](slides/04-lessons-learned.qmd) |
-| 13:30 | The problem behind the problem, and Crop rooms I | Kauê de Sousa, room facilitators | [open](slides/05-problem-behind-the-problem.qmd) |
-| 15:10 | tricot in practice I. Chocolate tasting | Kauê de Sousa, Rachel Chase | [open](slides/06-tricot-in-practice-tasting.qmd) |
+| 09:15 | Opening and welcome | HostingOrganization | |
+| 10:05 | Project overview | ProjectLead | |
+| 10:20 | Workshop objectives and the design process | WorkshopLead | [open](slides/01-workshop-objectives.qmd) |
+| 10:30 | Participation in crop improvement | WorkshopFacilitator | [open](slides/02-participation-in-crop-improvement.qmd) |
+| 11:20 | Introduction to the tricot approach | WorkshopFacilitator | [open](slides/03-introduction-to-tricot.qmd) |
+| 11:50 | Lessons learned from tricot in the host country and other countries | WorkshopFacilitator | [open](slides/04-lessons-learned.qmd) |
+| 13:30 | The problem behind the problem, and Crop rooms I | WorkshopFacilitator, room facilitators | [open](slides/05-problem-behind-the-problem.qmd) |
+| 15:10 | tricot in practice I. Chocolate tasting | WorkshopFacilitator | [open](slides/06-tricot-in-practice-tasting.qmd) |
+| 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 2, Wednesday 9 December. Frame
+### Day 2, Wednesday. Frame
 :::
 
 | Time | Session | Lead | Slides |
 |---|---|---|---|
-| 09:00 | Analytics behind the tricot data | Kauê de Sousa | [open](slides/07-analytics-behind-tricot.qmd) |
-| 09:15 | Recap and chocolate results | Kauê de Sousa | [open](slides/08-reading-the-results.qmd) |
-| 09:45 | From results to decisions | Kauê de Sousa, Rachel Chase, Stephen Angudubo | [open](slides/09-from-results-to-decisions.qmd) |
-| 10:35 | What tricot can and cannot test | Kauê de Sousa | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| 11:05 | Define trial objectives. Selection of participants and varieties | Rachel Chase | [open](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Crop rooms II. Solution space and research questions | Kauê de Sousa, Rachel Chase, Stephen Angudubo | [open](slides/12-crop-rooms-II.qmd) |
-| 13:30 | Budgeting for tricot trials | Stephen Angudubo | [open](slides/13-budgeting-for-tricot-trials.qmd) |
-| 14:00 | Lessons learned from tricot at WorldVeg Tanzania | Abdul Shango | |
-| 15:00 | Genebank visit | Abdul Shango | |
+| 09:00 | Analytics behind the tricot data | WorkshopFacilitator | [open](slides/07-analytics-behind-tricot.qmd) |
+| 09:15 | Recap and chocolate results | WorkshopFacilitator | [open](slides/08-reading-the-results.qmd) |
+| 09:45 | From results to decisions | WorkshopFacilitator | [open](slides/09-from-results-to-decisions.qmd) |
+| 10:35 | What tricot can and cannot test | WorkshopFacilitator | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| 11:05 | Define trial objectives. Selection of participants and varieties | WorkshopFacilitator | [open](slides/11-define-trial-objectives.qmd) |
+| 11:30 | Crop rooms II. Solution space and research questions | WorkshopFacilitator | [open](slides/12-crop-rooms-II.qmd) |
+| 13:30 | Budgeting for tricot trials | WorkshopFacilitator | [open](slides/13-budgeting-for-tricot-trials.qmd) |
+| 14:00 | Lessons learned from tricot at the hosting country | HostingOrganization | |
+| 15:00 | Genebank/Field visit | HostingOrganization | |
+| 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 3, Thursday 10 December. Choose and design
+### Day 3, Thursday. Choose and design
 :::
 
 | Time | Session | Lead | Slides |
 |---|---|---|---|
-| 09:00 | Introduction to ClimMob | Kauê de Sousa | [open](slides/14-introduction-to-climmob.qmd) |
-| 09:30 | Trial design on ClimMob | Kauê de Sousa, Rachel Chase, Stephen Angudubo | [open](slides/15-trial-design-on-climmob.qmd) |
-| 10:35 | ClimMob advanced design and operations | Kauê de Sousa | [open](slides/16-climmob-advanced.qmd) |
-| 11:10 | SOPs, just enough data and data governance | Kauê de Sousa, project leads | [open](slides/17-sops-data-governance.qmd) |
-| 11:45 | The on-farm testing commons | Kauê de Sousa, Rachel Chase | [open](slides/18-on-farm-testing-commons.qmd) |
-| 13:30 | tricot in practice II. Plant or food product evaluation | Kauê de Sousa, Rachel Chase, Stephen Angudubo | [open](slides/19-tricot-in-practice-evaluation.qmd) |
-| 14:50 | Sikia and its integration with ClimMob | Hana Gajdosova, Lennart Woltering | |
+| 09:00 | Introduction to ClimMob | WorkshopFacilitator | [open](slides/14-introduction-to-climmob.qmd) |
+| 09:30 | Trial design on ClimMob | WorkshopFacilitator | [open](slides/15-trial-design-on-climmob.qmd) |
+| 10:35 | ClimMob advanced design and operations | WorkshopFacilitator | [open](slides/16-climmob-advanced.qmd) |
+| 11:10 | SOPs, just enough data and data governance | WorkshopFacilitator, project leads | [open](slides/17-sops-data-governance.qmd) |
+| 11:45 | The on-farm testing commons | WorkshopFacilitator | [open](slides/18-on-farm-testing-commons.qmd) |
+| 13:30 | tricot in practice II. Plant or food product evaluation | WorkshopFacilitator | [open](slides/19-tricot-in-practice-evaluation.qmd) |
+| 14:50 | Other cases (integration tools) by hosting country | HostingOrganization | |
+| 15:30 | Certificates | HostingOrganization | |
+| 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 4, Friday 11 December. Internal project meeting
+### Day 4, Friday. Internal project meeting
 :::
 
 Project planning and evaluation of the workshop, for project teams only.
