@@ -40,7 +40,17 @@ title-slide-attributes:
 - Overall opinion, and why the best was best
 :::
 
-## {background-image="../assets/img/slides/03/s07.jpg" background-size="contain" background-color="white" aria-label="Incomplete blocks work like sports rankings"}
+## Balance the options, not the check {.gslide}
+
+![](../assets/img/figures/03/balanced-network.png){.gfig fig-alt="Balance the options, not the check"}
+
+[Every option on as many farms. All farms join one network.]{.lead}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+
+::: notes
+Like a league, no farm tests every option, yet all results join one table. Each line is a pair of options on the same farm. Left, every option is ranked on three farms, so the model compares them on equal terms. Right, a check on every farm is ranked nine times and the other options two or three, so the check dominates the network and its estimate is not comparable to the others. Put the check in as one option among the others, or as a fourth plot outside the triad.
+:::
 
 ## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 

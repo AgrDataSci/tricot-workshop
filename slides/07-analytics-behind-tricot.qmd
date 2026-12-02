@@ -27,7 +27,15 @@ title-slide-attributes:
 - $p_i$ is the worth of option $i$, a positive score
 - $i \succ j$ reads as option $i$ is preferred over option $j$
 
-## {background-image="../assets/img/slides/07/s05.jpg" background-size="contain" background-color="white" aria-label="Network of varieties compared across farms"}
+## All rankings join in one network {.gslide}
+
+![](../assets/img/figures/07/trial-network.png){.gfig fig-alt="All rankings join in one network"}
+
+[Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
+
+::: notes
+Each line is a pair of varieties that met on the same farm. Plackett-Luce needs this network to be connected. Because three trials are pooled here, some varieties meet often and others rarely.
+:::
 
 ## One question, one function
 
