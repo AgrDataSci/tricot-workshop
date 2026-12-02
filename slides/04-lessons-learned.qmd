@@ -237,22 +237,36 @@ Honduras, common bean, 35 farmers against an experienced agronomist. Agreement a
 Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
 :::
 
-## The station does not predict the farm {.split}
+## The station does not predict the farm
 
-![](../assets/img/photos/station-trial-groundnut.jpg){.half fig-alt="The station does not predict the farm"}
+::: {.figside .photo3 .tab}
+![](../assets/img/photos/station-trial-groundnut.jpg){fig-alt="On-station trial"}
 
-::: {.right}
+| Variety | Released | Estimate | quasiSE |  |
+|---|---|---|---|---|
+| *Kirundo* | 1989 | 0.000 | 0.173 | a |
+| *Cruza* | 1985 | −0.381 | 0.166 | ab |
+| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
+| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
+| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
+| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
+| *Seka* | 2020 | −0.710 | 0.175 | bcd |
+| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
+| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
+| *Ndeze* | 2019 | −1.064 | 0.175 | de |
+| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+
 - Potato in Rwanda, 460 farmers, 11 varieties
 - Two varieties from before 1990 ranked first
 - Station values did not predict farm ranks
-
-[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
 :::
 
-[Photo: Kauê de Sousa]{.credit .left}
+[Photo: Kauê de Sousa]{.credit}
+
+[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
-Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
+Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
 :::
 
 ## Data synthesis {.gslide}

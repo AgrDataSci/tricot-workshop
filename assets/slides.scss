@@ -252,3 +252,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside li { margin-bottom: .6em; }
 .reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; }
 .reveal .figside.photo3 p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }
+.reveal .figside.tab table { font-size: .46em; margin: 0; }
+.reveal .figside.tab td, .reveal .figside.tab th { padding: 5px 10px; }
+.reveal .figside.tab td:not(:first-child), .reveal .figside.tab th:not(:first-child) { text-align: center; }
+.reveal .figside.tab td:first-child { font-weight: 400; }
+.reveal .figside.tab ul { font-size: .7em; padding-left: .6em; }
