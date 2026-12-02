@@ -178,7 +178,7 @@ Randomized trial with 1,978 bean farmers in Central America. Group PVS did bette
 ::: {.step}
 [Identify scenarios]{.chev}
 
-Rankings change above 18.7 °C at night
+Variety performance changes above 18.7 °C at night
 :::
 
 ::: {.step}

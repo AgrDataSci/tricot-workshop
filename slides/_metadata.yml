@@ -6,7 +6,6 @@ format:
     margin: 0.06
     slide-number: c/t
     hash-type: number
-    footer: "From problem to trial"
     preview-links: false
     include-after-body: ../assets/new-tab.html
     menu: true
