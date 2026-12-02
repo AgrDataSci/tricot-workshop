@@ -59,10 +59,15 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small |
+| lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small |
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any |
+| rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small |
+| rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small |
+| rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small |
+| rice-panicles-hand.jpg | Rice panicles resting on an open hand | Kauê de Sousa | small |
 | smart-phone.jpg | Woman smiling, using a tablet | Georgina Smith (CIAT) | small |
 | soil-hand.jpg | Hand holding a seedling in soil, close | Georgina Smith (CIAT) | small |
 | station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any |
@@ -99,11 +104,14 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any |
 | tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any |
 | tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any |
-| tanzania-beans-harvest.jpg | Three bags of bean seed on the ground, from above | Berta Ortiz | any |
 | tanzania-farmer-26.jpg | Farmer seated by her bean harvest on a sheet, cup labelled Farmer 26 | Kauê de Sousa | any |
 | tanzania-farmer.jpg | Woman planting on a steep hillside | Georgina Smith (CIAT) | small |
 | tanzania-harvest-abc.jpg | Couple behind harvested beans on sheets A, B and C | Mabel Nabateregga | any |
 | tanzania-landscape.jpg | Hilly farmed landscape | Georgina Smith (CIAT) | small |
+| terraced-rice-01.jpg | Ripening terraced rice, forest and sky, portrait | Kauê de Sousa | small |
+| terraced-rice-02.jpg | Ripening terraced rice, forest and mountains, landscape | Kauê de Sousa | small |
+| terraced-rice-shrine-01.jpg | Terraced rice with a small pagoda shrine and trees, hills behind | Kauê de Sousa | small |
+| terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small |

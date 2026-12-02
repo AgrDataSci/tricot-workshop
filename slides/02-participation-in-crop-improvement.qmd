@@ -106,16 +106,18 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
-## Variability is information {.split}
+## Variability is information {.inset}
 
-![](../assets/img/photos/benin-03.jpg){.half fig-alt="Variability is information"}
+::: {.pic}
+![](../assets/img/photos/terraced-rice-02.jpg){fig-alt="Variability is information"}
+
+[Photo: Kauê de Sousa]{.credit-small}
+:::
 
 ::: {.right}
 - Not which option is best on average
 - But where, for whom, and under which conditions
 :::
-
-[Photo: Neil Palmer]{.credit .left}
 
 ## {background-image="../assets/img/slides/02/s16.jpg" background-size="contain" background-color="white" aria-label="Reliability and validity"}
 
