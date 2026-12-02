@@ -538,6 +538,8 @@ Fig. 3 of Donovan et al. (2025). Plackett-Luce tree split by country, gender and
 
 :::
 
+[With about 30 replicates per option.]{.lead}
+
 [Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
