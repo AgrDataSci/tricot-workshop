@@ -156,26 +156,49 @@ Seed costs are lower because tricot plots are smaller. In Central America, trico
 Randomized trial with 1,978 bean farmers in Central America. Group PVS did better on food security.
 :::
 
-## Climate risk {.gslide}
+## Climate risk
 
-![](../assets/img/figures/04/vanetten-pltree.png){.gfig fig-alt="Climate risk"}
+::: {.trio-fig}
+![](../assets/img/figures/04/vanetten-pltree.png){fig-alt="Plackett-Luce tree split by night temperature"}
 
-[Variety rankings change with night temperature.]{.lead}
+| Variety | Probability of winning | Worst regret |
+|---|---|---|
+| Local variety | **0.130** | 0.023 |
+| INTA Fuerte Sequía | 0.125 | **0.021** |
+| INTA Centro Sur | 0.098 | 0.057 |
+| BRT 103-182 | 0.092 | 0.068 |
+| INTA Rojo | 0.088 | 0.082 |
+| INTA Matagalpa | 0.087 | 0.057 |
 
-[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
-
-::: notes
-Common bean in Nicaragua. Above 18.7 °C maximum night temperature, heat-tolerant varieties beat the local variety.
+![](../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="Top two varieties by area, Nicaragua"}
 :::
 
-## Recommendations by area {.gslide}
+::: {.flow .mini}
 
-![](../assets/img/figures/04/vanetten-maps.png){.gfig fig-alt="Recommendations by area"}
+::: {.step}
+[Split]{.chev}
+
+Rankings change above 18.7 °C at night
+:::
+
+::: {.step}
+[Choose]{.chev}
+
+Lowest worst regret, INTA Fuerte Sequía
+:::
+
+::: {.step}
+[Map]{.chev}
+
+Top two varieties for each area
+:::
+
+:::
 
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Top two varieties per area for bean in Nicaragua, durum wheat in Ethiopia and bread wheat in India.
+Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season.
 :::
 
 ## Farmers can measure yield {.split}
