@@ -128,7 +128,7 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 
 ## Cost
 
-| Rwanda, maize | tricot | RCBD |
+| Rwanda | tricot | RCBD |
 |---|---|---|
 | Farms | 155 | 50 |
 | Varieties | 11 | 6 |

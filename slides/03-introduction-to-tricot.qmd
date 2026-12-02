@@ -76,6 +76,46 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
+## tricot in numbers
+
+::: {.numbers}
+:::
+::: {.stats}
+
+::: {.stat}
+[150k]{.num}
+
+plots tested with farmers
+:::
+
+::: {.stat}
+[27%]{.num}
+
+lower cost per unit than RCBD, Rwanda
+:::
+
+::: {.stat}
+[~30]{.num}
+
+replicates per option give reliable means
+:::
+
+::: {.stat}
+[511]{.num}
+
+trials open in tricot-data
+:::
+
+:::
+
+[Large, cheap and reliable, when designed well.]{.lead}
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Plots at the time of de Sousa et al. (2024). The 27% compares cost per equivalent experimental unit in a single case study in Rwanda, so treat it as an example, not a rule. Replicates from simulations and four datasets. Trial count at the time of writing.
+:::
+
 ## Planning defaults
 
 ::: {.stats}

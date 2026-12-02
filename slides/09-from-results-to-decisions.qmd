@@ -322,6 +322,37 @@ Fewer than 50 farmers on a trait means no call. Most entries have smaller grain 
 Genebanks. Farmers screen many accessions, each ranked at least 10 times, and the top quarter goes to breeders, as with durum wheat in Ethiopia (400 accessions on station, then 100 on-farm), bambara groundnut in Tanzania and fonio in Benin. Seed systems. Nine in ten groundnut farmers would buy seed if available, yet 61% get it from neighbours and 31% from local markets. Extension. Trait rankings give the message for each zone, such as disease resistance for TARIKA 1 or marketability for TARIKA 2. Share the results back with the farmers who ran the trials.
 :::
 
+## From decisions to use, in numbers
+
+::: {.numbers}
+:::
+
+::: {.stats}
+::: {.stat}
+[64%]{.num}
+
+of breeding programmes used tricot data for decisions
+:::
+::: {.stat}
+[42%]{.num}
+
+report tricot protocols in official breeding guidelines
+:::
+::: {.stat}
+[9 in 10]{.num}
+
+groundnut farmers would buy seed if available, Tanzania
+:::
+:::
+
+[Evidence that reaches decisions, and a market for the seed.]{.lead}
+
+[Howland et al. (2025) Report <https://hdl.handle.net/10568/181675><br>Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773>]{.cite}
+
+::: notes
+Howland et al. (2025), an independent evaluation of 1000FARMS with 195 survey respondents and 21 interviews in Ethiopia, Ghana, Haiti and Uganda. 64% is 91 of the 143 who answered that question. 42% is 82 of 195, with another 19% considering it. Rutsaert et al. (2023), 485 groundnut farmers in Dodoma and Shinyanga. Most get seed from neighbours (61%) and local markets (31%).
+:::
+
 ## Credits {.credits}
 
 |  |  |
