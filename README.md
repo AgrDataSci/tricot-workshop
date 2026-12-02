@@ -57,4 +57,4 @@ Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, ri
 
 ## Part of maniva
 
-This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. Colours and logo come from the [maniva site](https://agrdatasci.github.io/maniva/). Slides use Aptos. The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.
+This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. Colours and logo come from the [maniva site](https://agrdatasci.github.io/maniva/). Slides use Inter. The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.

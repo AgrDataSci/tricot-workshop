@@ -31,7 +31,7 @@ The tricot basics are self-study before the workshop, from the [handbook](https:
 
 ## Slide patterns
 
-Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniva design, with green `#34512f`, burgundy `#6b4044`, and Aptos for all text. Aptos shows where it is installed (Windows, Microsoft 365); other systems fall back to Segoe UI, Helvetica or Arial. The maniva seal sits in the corner of every slide.
+Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniva design, with green `#34512f`, burgundy `#6b4044`, and Inter for all text, an open font drawn for screens, with Arial as fallback. The maniva seal sits in the corner of every slide.
 
 | Pattern | Markdown |
 |---|---|
