@@ -163,7 +163,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .layers .lh { display: block; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-weight: 700; color: $dkg; font-size: 1.25em; }
 .reveal .layers em { color: $gry; }
 .reveal .figure-cap { position: absolute; left: -20px; top: -24px; font-size: 15px; color: $gry; }
-.reveal .footer, .reveal .footer.footer-default { text-align: right !important; padding-right: 110px !important; box-sizing: border-box; width: 100% !important; left: 0 !important; }
+.reveal .footer, .reveal .footer.footer-default { text-align: right !important; padding-right: 40px !important; box-sizing: border-box; width: 100% !important; left: 0 !important; }
 .reveal .footer p { text-align: right !important; }
 
 /* photo at natural shape, for smaller photos */
@@ -234,3 +234,21 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figpair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
 .reveal .figpair img { width: 100%; max-height: 640px; object-fit: contain; margin: 0; }
 .reveal .figpair p:nth-of-type(2) img { border: 2px solid #34512f; border-radius: 8px; }
+
+/* tree, table and map side by side */
+.reveal .trio-fig { display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 26px; align-items: center; }
+.reveal .trio-fig img { width: 100%; max-height: 470px; object-fit: contain; margin: 0; }
+.reveal .trio-fig table { font-size: .5em; margin: 0; }
+.reveal .trio-fig td, .reveal .trio-fig th { padding: 7px 10px; }
+.reveal .trio-fig td:not(:first-child), .reveal .trio-fig th:not(:first-child) { text-align: center; }
+.reveal .flow.mini { margin-top: .5em; }
+.reveal .flow.mini .step { font-size: .55em; }
+.reveal .flow.mini .step .chev { padding: 12px 20px; margin-bottom: 8px; }
+
+/* a figure with short text beside it */
+.reveal .figside { display: grid; grid-template-columns: 1fr 470px; gap: 40px; align-items: center; }
+.reveal .figside img { width: 100%; max-height: 600px; object-fit: contain; margin: 0; }
+.reveal .figside ul { font-size: .9em; margin: 0; }
+.reveal .figside li { margin-bottom: .6em; }
+.reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; }
+.reveal .figside.photo3 p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }

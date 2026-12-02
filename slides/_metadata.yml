@@ -6,8 +6,7 @@ format:
     margin: 0.06
     slide-number: c/t
     hash-type: number
-    footer: "From problem to trial · part of [maniva](https://agrdatasci.github.io/maniva/)"
-    logo: ../assets/img/maniva/maniva-mark.svg
+    footer: "From problem to trial"
     preview-links: false
     include-after-body: ../assets/new-tab.html
     menu: true

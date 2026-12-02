@@ -156,44 +156,85 @@ Seed costs are lower because tricot plots are smaller. In Central America, trico
 Randomized trial with 1,978 bean farmers in Central America. Group PVS did better on food security.
 :::
 
-## Climate risk {.gslide}
+## Climate risk
 
-![](../assets/img/figures/04/vanetten-pltree.png){.gfig fig-alt="Climate risk"}
+::: {.trio-fig}
+![](../assets/img/figures/04/vanetten-pltree.png){fig-alt="Plackett-Luce tree split by night temperature"}
 
-[Variety rankings change with night temperature.]{.lead}
+| Variety | Probability of winning | Worst regret |
+|---|---|---|
+| Local variety | **0.130** | 0.023 |
+| INTA Fuerte Sequía | 0.125 | **0.021** |
+| INTA Centro Sur | 0.098 | 0.057 |
+| BRT 103-182 | 0.092 | 0.068 |
+| INTA Rojo | 0.088 | 0.082 |
+| INTA Matagalpa | 0.087 | 0.057 |
+
+![](../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="Top two varieties by area, Nicaragua"}
+:::
+
+::: {.flow .mini}
+
+::: {.step}
+[Identify scenarios]{.chev}
+
+Rankings change above 18.7 °C at night
+:::
+
+::: {.step}
+[Assess risk]{.chev}
+
+Lowest worst regret, INTA Fuerte Sequía
+:::
+
+::: {.step}
+[Recommend]{.chev}
+
+Top two varieties for each area
+:::
+
+:::
 
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Common bean in Nicaragua. Above 18.7 °C maximum night temperature, heat-tolerant varieties beat the local variety.
+Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season.
 :::
 
-## Recommendations by area {.gslide}
+## Many farmers, accurate results
 
-![](../assets/img/figures/04/vanetten-maps.png){.gfig fig-alt="Recommendations by area"}
+::: {.figside .wide}
+![](../assets/img/figures/04/steinke-fig2.png){fig-alt="Varieties distinguishable from the best, by number of observers"}
 
-[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+- One farmer often errs
+- Together they match the agronomist
+- 150 to 200 farmers for 10 to 12 varieties
+:::
+
+[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
 
 ::: notes
-Top two varieties per area for bean in Nicaragua, durum wheat in Ethiopia and bread wheat in India.
+Honduras, common bean, 35 farmers against an experienced agronomist. Agreement among farmers was low, but pooled rankings recovered the agronomist order for all four traits. The simulation shows that more observers separate more varieties from the best one, in blue, and that a hard trait such as disease resistance needs about four times as many observers as plant vigor.
 :::
 
-## Farmers can measure yield {.split}
+## Farmers can measure yield
 
-![](../assets/img/photos/tanzania-farmer-26.jpg){.half fig-alt="Farmers can measure yield"}
+::: {.figside .photo3}
+![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Farmer with her harvest and a tin"}
 
-::: {.right}
+![](../assets/img/figures/04/nabateregga-fig3a.png){fig-alt="Farmer and technician tin counts against weighed yield"}
+
 - Count tins of known volume
-- Agrees with weighed yield, r = 0.95
+- Farmer tins track weighed yield, r = 0.95
 - More robust than scales
+:::
+
+[Photo: Kauê de Sousa]{.credit}
 
 [Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Tanzania, common bean. Farmer tin counts agreed with technician measures (r = 0.96) and predicted weighed yield (r = 0.954). In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
+Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
 :::
 
 ## The station does not predict the farm {.split}
