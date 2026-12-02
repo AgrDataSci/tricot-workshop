@@ -88,6 +88,42 @@ Replace with the country of the workshop where data exist.
 
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
+## Farmers can measure yield {.split}
+
+![](../assets/img/photos/tanzania-farmer-26.jpg){.half fig-alt="Farmers can measure yield"}
+
+::: {.right}
+- Count tins of known volume
+- Agrees with weighed yield, r = 0.95
+- More robust than scales
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+::: notes
+Tanzania, common bean. Farmer tin counts agreed with technician measures (r = 0.96) and predicted weighed yield (r = 0.954). In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
+:::
+
+## The station does not predict the farm {.split}
+
+![](../assets/img/photos/station-trial-groundnut.jpg){.half fig-alt="The station does not predict the farm"}
+
+::: {.right}
+- Potato in Rwanda, 460 farmers, 11 varieties
+- Two varieties from before 1990 ranked first
+- Station values did not predict farm ranks
+
+[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+::: notes
+Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
+:::
+
 ## {background-image="../assets/img/slides/04/s11.jpg" background-size="contain" background-color="white" aria-label="Data synthesis"}
 
 [Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817>]{.cite}
@@ -99,6 +135,38 @@ Replace with the country of the workshop where data exist.
 ## {background-image="../assets/img/slides/04/s13.jpg" background-size="contain" background-color="white" aria-label="Durum wheat results"}
 
 [de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+
+## Farmer rankings are breeding data
+
+::: {.stats}
+
+::: {.stat}
+[~30]{.num}
+
+replicates per genotype give reliable means
+:::
+
+::: {.stat}
+[0.96+]{.num}
+
+correlation of ranking and yield effects
+:::
+
+::: {.stat}
+[0.45]{.num}
+
+heritability of farmer appreciation, durum wheat
+:::
+
+:::
+
+[Breeders can select on rankings, as on yield.]{.lead}
+
+[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
+
+::: notes
+Rankings in a two-step mixed model give genotype means and heritability. Rankings need about 30% more replicates than measured yield for the same precision. In durum wheat, farmer appreciation predicted yield across panels better than yield itself in genomic selection.
+:::
 
 ## {background-image="../assets/img/slides/04/s14.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
 

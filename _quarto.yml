@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/img/logos/
   render:
     - index.qmd
     - prepare.qmd
@@ -33,11 +35,11 @@ website:
       - icon: github
         href: https://github.com/AgrDataSci/tricot-workshop
   page-footer:
-    left: "Text and slides CC BY 4.0. Photos keep the credit of their author, see [credits](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md)."
-    right: "Part of [maniva](https://agrdatasci.github.io/maniva/). Bioversity International"
+    center: "Part of [maniva](https://agrdatasci.github.io/maniva/)"
 
 format:
   html:
     theme: [cosmo, assets/site.scss]
     toc: true
     lang: en
+    include-after-body: assets/credits.html

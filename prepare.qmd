@@ -5,7 +5,7 @@ title: "Before the workshop"
 ![](assets/img/photos/benin-08.jpg){.hero fig-alt="Farmers in Benin"}
 [Photo: Neil Palmer]{.hero-credit}
 
-The workshop does not teach the tricot basics in the room. Participants go through these materials first.
+Four days cannot cover all there is to know about tricot. Participants read the handbook and watch the online course before the workshop. In the room we explain what is unclear and show results, and spend most of the time on designing the trials of each team.
 
 ## The handbook
 
@@ -39,5 +39,5 @@ Each crop and country team brings a one-page brief.
 ## Your tools
 
 - An account at [climmob.net](https://climmob.net)
-- ODK Collect on an Android phone, or a browser
+- A phone for data collection, with ODK Collect on Android or [FormShare](https://apps.apple.com/app/id6790811013) on iPhone, or a browser
 - A laptop for the ClimMob sessions
