@@ -301,3 +301,5 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figpair.moyo img { max-height: 600px; width: 100%; }
 .reveal .figpair.moyo p:nth-of-type(2) img { border: none; }
 .reveal .numbers { height: 120px; }
+.reveal .slides section.split .stats { grid-template-columns: 1fr 1fr; gap: 20px; margin-top: .8em; }
+.reveal .slides section.split .stat { padding: 20px 14px; }
