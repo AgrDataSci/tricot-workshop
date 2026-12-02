@@ -58,13 +58,28 @@ groundnut releases
 Replace with the country of the workshop where data exist.
 :::
 
-## {background-image="../assets/img/slides/04/s04.jpg" background-size="contain" background-color="white" aria-label="Market segments"}
+## Market segments in traditional vegetables {.wide-table}
+
+|  | Older women generalists | Young women specialists | Older men generalists | Young men specialists |
+|---|---|---|---|---|
+| Average age | 43 | 35 | 45 | 34 |
+| Controls sale and production | Women | Women | Men | Men |
+| Income share from amaranth | 22% | 35% | 14% | 29% |
+| Years growing amaranth | 1.2 | 6.2 | 5.5 | 9.0 |
+
+[Amaranth, Benin, Mali and Tanzania. 14 genebank varieties, 2,063 farmers.]{.lead}
 
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
-## {background-image="../assets/img/slides/04/s05.jpg" background-size="contain" background-color="white" aria-label="Market segments, results"}
+## Each segment prefers different varieties {.gslide}
+
+![](../assets/img/figures/04/voss-pca.png){.gfig fig-alt="Each segment prefers different varieties"}
 
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Principal components of Plackett-Luce estimates. Dots are varieties, arrows are traits. A2004 leads on marketability, and the segments split on yield, leaf size and survival.
+:::
 
 ## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
 
@@ -72,21 +87,69 @@ Replace with the country of the workshop where data exist.
 
 [Photo: Neil Palmer]{.credit}
 
-## {background-image="../assets/img/slides/04/s07.jpg" background-size="contain" background-color="white" aria-label="Motivation"}
+## Why farmers take part {.gslide}
 
-[Beza et al. (2017) PlosOne <https://doi.org/10.1371/journal.pone.0175700>]{.cite}
+![](../assets/img/figures/04/beza-motivation.png){.gfig fig-alt="Why farmers take part"}
 
-## {background-image="../assets/img/slides/04/s08.jpg" background-size="contain" background-color="white" aria-label="Cost"}
+[Contributing and sharing information motivate most.]{.lead}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[Beza et al. (2017) PLOS ONE <https://doi.org/10.1371/journal.pone.0175700>]{.cite}
 
-## {background-image="../assets/img/slides/04/s09.jpg" background-size="contain" background-color="white" aria-label="Adoption"}
+::: notes
+426 tricot farmers in India, Ethiopia and Honduras. Pastime motivated least. Farmers who wanted returns asked for advice, training or seed.
+:::
 
-[Occelli et al. (2024) Agricultural Economics <https://doi.org/10.1111/agec.12819>]{.cite}
+## Cost
 
-## {background-image="../assets/img/slides/04/s10.jpg" background-size="contain" background-color="white" aria-label="Climate risk"}
+| Rwanda, maize | tricot | RCBD |
+|---|---|---|
+| Farms | 155 | 50 |
+| Varieties | 11 | 6 |
+| Equivalent experimental units | 341 | 300 |
+| Total cost (USD) | 1,517 | 1,829 |
+| Cost per equivalent unit (USD) | 4.45 | 6.10 |
+
+[tricot cost 27% less than the RCBD trial.]{.lead}
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Seed costs are lower because tricot plots are smaller. In Central America, tricot was about 40% cheaper than RCBD (Occelli et al. 2024).
+:::
+
+## Variety adoption {.gslide}
+
+![](../assets/img/figures/04/occelli-mechanisms.png){.gfig fig-alt="Variety adoption"}
+
+[tricot and group PVS gave similar diversification and adoption, tricot at 28% lower cost.]{.lead}
+
+[Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+
+::: notes
+Randomized trial with 1,978 bean farmers in Central America. Group PVS did better on food security.
+:::
+
+## Climate risk {.gslide}
+
+![](../assets/img/figures/04/vanetten-pltree.png){.gfig fig-alt="Climate risk"}
+
+[Variety rankings change with night temperature.]{.lead}
 
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Common bean in Nicaragua. Above 18.7 °C maximum night temperature, heat-tolerant varieties beat the local variety.
+:::
+
+## Recommendations by area {.gslide}
+
+![](../assets/img/figures/04/vanetten-maps.png){.gfig fig-alt="Recommendations by area"}
+
+[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Top two varieties per area for bean in Nicaragua, durum wheat in Ethiopia and bread wheat in India.
+:::
 
 ## Farmers can measure yield {.split}
 
@@ -124,17 +187,57 @@ Tanzania, common bean. Farmer tin counts agreed with technician measures (r = 0.
 Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
 :::
 
-## {background-image="../assets/img/slides/04/s11.jpg" background-size="contain" background-color="white" aria-label="Data synthesis"}
+## Data synthesis {.gslide}
 
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817>]{.cite}
+![](../assets/img/figures/04/brown-network.png){.gfig fig-alt="Data synthesis"}
 
-## {background-image="../assets/img/slides/04/s12.jpg" background-size="contain" background-color="white" aria-label="Durum wheat in Ethiopia"}
+[Fourteen bean trials in four countries, one analysis.]{.lead}
 
-[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
 
-## {background-image="../assets/img/slides/04/s13.jpg" background-size="contain" background-color="white" aria-label="Durum wheat results"}
+::: notes
+Each arrow is a win between two genotypes on the same farm. Pooling trials joins them into one network. Heat was the main driver.
+:::
 
-[de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+## Locally adapted durum wheat
+
+::: {.stats}
+
+::: {.stat}
+[41]{.num}
+
+genotypes
+:::
+
+::: {.stat}
+[3]{.num}
+
+seasons
+:::
+
+::: {.stat}
+[~1,100]{.num}
+
+farmers
+:::
+
+:::
+
+[Ethiopia. Farmers and genomics together pick varieties for each area.]{.lead}
+
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+
+## Selection with 3D-breeding {.gslide}
+
+![](../assets/img/figures/04/desousa-3dbreeding.png){.gfig fig-alt="Selection with 3D-breeding"}
+
+[On-farm data roughly doubled the accuracy of genomic prediction.]{.lead}
+
+[de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+
+::: notes
+a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
+:::
 
 ## Farmer rankings are breeding data
 
@@ -168,13 +271,41 @@ heritability of farmer appreciation, durum wheat
 Rankings in a two-step mixed model give genotype means and heritability. Rankings need about 30% more replicates than measured yield for the same precision. In durum wheat, farmer appreciation predicted yield across panels better than yield itself in genomic selection.
 :::
 
-## {background-image="../assets/img/slides/04/s14.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
+## Rankings recover the true means {.gslide}
 
-[Moyo et al (2021) Front. Sustain. Food Syst <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+![](../assets/img/figures/04/dorado-means.png){.gfig fig-alt="Rankings recover the true means"}
 
-## {background-image="../assets/img/slides/04/s16.jpg" background-size="contain" background-color="white" aria-label="Gari and eba"}
+[With 30 replicates, estimates from rankings follow the true genotype means.]{.lead}
 
-[Alamu et al (2023) JSFA <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1>]{.cite}
+
+::: notes
+Simulated maize grain yield. Th, Thurstonian model. PL, Plackett-Luce. The black line is 1 to 1. Plackett-Luce estimates need a scaling factor of about 0.9 to match.
+:::
+
+## Consumer testing, sweetpotato {.gslide}
+
+![](../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Consumer testing, sweetpotato"}
+
+[Home and central tastings gave the same top genotype in each country.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+::: notes
+1,433 consumers of boiled sweetpotato in Ghana and Uganda. Taste drove preference in Uganda.
+:::
+
+## Consumer testing, gari and eba {.gslide}
+
+![](../assets/img/figures/04/alamu-pltree.png){.gfig fig-alt="Consumer testing, gari and eba"}
+
+[Preferences split by ethnic group.]{.lead}
+
+[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+600 consumers in Nigeria. Brighter, redder, less yellow gari gave the preferred cohesive eba.
+:::
 
 ## Diversity on farm
 
@@ -183,32 +314,42 @@ Rankings in a two-step mixed model give genotype means and heritability. Ranking
 ![](../assets/img/photos/tanzania-bean-mixture.jpg){fig-alt="Mixtures kept at home"}
 
 [Mixtures kept at home]{.cap}
-
-[Photo: Kauê de Sousa]{.credit-small}
 :::
 ::: {}
 ![](../assets/img/photos/tanzania-bean-mixture-close.jpg){fig-alt="Many varieties in one basin"}
 
 [Many varieties in one basin]{.cap}
-
-[Photo: Kauê de Sousa]{.credit-small}
 :::
 ::: {}
 ![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Each farm, its own harvest"}
 
 [Each farm, its own harvest]{.cap}
+:::
+:::
 
-[Photo: Kauê de Sousa]{.credit-small}
-:::
-:::
+[Photos: Kauê de Sousa]{.credit-small}
 
 ## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
 
 [Borman et al. (2024) under review]{.cite}
 
-## {background-image="../assets/img/slides/04/s19.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
+## Concept testing {.small-table}
 
-[Donovan et al (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X>]{.cite}
+| Concept | Main requirement |
+|---|---|
+| Resilience | Resists drought, diseases and low soil fertility |
+| Drought escape | Early harvest, lower production risk |
+| Food and fodder | Household food and cattle fodder |
+| Home use | Taste, flour conversion, storability |
+| Green maize | Sweet taste and large cobs for the fresh market |
+| Intercropping | Yield when rows alternate with beans |
+| Family nutrition | Provitamin A for young children |
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
+
+::: notes
+Video concept testing with 2,400 farmers in Kenya and Uganda. Resilience ranked highest, drought escape in Uganda and intercropping in Kenya.
+:::
 
 ## What tricot tells us, and what it does not
 
