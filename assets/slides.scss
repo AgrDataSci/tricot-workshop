@@ -257,3 +257,18 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside.tab td:not(:first-child), .reveal .figside.tab th:not(:first-child) { text-align: center; }
 .reveal .figside.tab td:first-child { font-weight: 400; }
 .reveal .figside.tab ul { font-size: .7em; padding-left: .6em; }
+
+/* text below the figure or table, so the figure gets the width */
+.reveal .figside { grid-template-columns: 1fr; gap: 18px; justify-items: center; }
+.reveal .figside > ul { display: flex; gap: 46px; list-style: none; padding: 0; margin: 0; font-size: .72em; justify-content: center; }
+.reveal .figside > ul li { margin: 0; padding-left: 26px; position: relative; max-width: 520px; }
+.reveal .figside > ul li::before { content: ""; position: absolute; left: 0; top: .5em; width: 12px; height: 12px; border-radius: 50%; background: $dkg; }
+.reveal .figside.wide img { max-height: 600px; }
+.reveal .figside.photo3 { grid-template-columns: 330px 1fr; grid-template-rows: auto auto; column-gap: 40px; row-gap: 22px; justify-items: stretch; }
+.reveal .figside.photo3 > p:first-child { grid-row: 1 / span 2; margin: 0; }
+.reveal .figside.photo3 > p:first-child img { height: 640px; }
+.reveal .figside.photo3 > p:nth-child(2), .reveal .figside.photo3 > table { grid-column: 2; margin: 0; }
+.reveal .figside.photo3 > p:nth-child(2) img { max-height: 470px; }
+.reveal .figside.photo3 > ul { grid-column: 2; justify-content: flex-start; }
+.reveal .figside.tab table { font-size: .5em; width: 100%; }
+.reveal .figside.tab > ul { font-size: .68em; }
