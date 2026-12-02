@@ -1,3 +1,5 @@
+<img src="assets/img/maniva/maniva-logo-horizontal.svg" alt="maniva" height="48">
+
 # tricot design workshop
 
 Open materials for a workshop that treats on-farm testing as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
@@ -18,6 +20,8 @@ Open materials for a workshop that treats on-farm testing as a design process. T
 | `agenda.qmd` | Example agenda from the first workshop, Arusha, December 2026 |
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
 | `assets/img/slides/` | Figures taken from earlier PowerPoint decks |
+| `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
+| `assets/img/maniva/` | The maniva logo, CC BY 4.0, rights held by IPGRI (Bioversity International) |
 | `decisions/` | Why the workshop is built the way it is |
 
 ## Use it for your workshop
@@ -26,6 +30,10 @@ Open materials for a workshop that treats on-farm testing as a design process. T
 2. Choose the sessions, see [run a workshop](https://agrdatasci.github.io/tricot-workshop/facilitate.html).
 3. Replace the example agenda with yours, and the example data with data from the host country.
 4. Push. The GitHub Action renders the site and publishes it to GitHub Pages. In the fork, set Settings, Pages, Source to GitHub Actions once.
+
+## Cite and archive
+
+Citation metadata are in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). A GitHub release archived on Zenodo gives the materials a DOI.
 
 ## Render locally
 
@@ -45,8 +53,8 @@ quarto preview
 
 ## Licence
 
-Text and slides are under [CC BY 4.0](LICENSE). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
+Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
 
 ## Part of maniva
 
-This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for on-farm testing. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.
+This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. Colours, type and logo come from the [maniva site](https://agrdatasci.github.io/maniva/). The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.

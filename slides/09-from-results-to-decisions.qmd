@@ -8,36 +8,177 @@ title-slide-attributes:
   data-credit: "Photo: Abolore Bello"
 ---
 
-## {background-image="../assets/img/slides/09/s02.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+## {background-image="../assets/img/photos/tanzania-10.jpg" background-size="cover" .photo}
 
-## {background-image="../assets/img/slides/09/s03.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+[From rankings to recommendations, for breeding, seed systems and scaling.]{.band .bottom}
 
-## {background-image="../assets/img/slides/09/s04.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
 
-## {background-image="../assets/img/slides/09/s05.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+## One chain, from market demand to released varieties
 
-## {background-image="../assets/img/slides/09/s06.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+::: {.flow}
 
-## {background-image="../assets/img/slides/09/s07.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+::: {.step}
+[Market]{.chev}
 
-## {background-image="../assets/img/slides/09/s08.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+Trader and farmer surveys, 2023
+:::
 
-## {background-image="../assets/img/slides/09/s09.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+::: {.step}
+[Profiles]{.chev}
 
-## {background-image="../assets/img/slides/09/s10.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+GloMIP early tan, medium red, medium tan
+:::
 
-## {background-image="../assets/img/slides/09/s11.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+::: {.step}
+[Testing]{.chev}
 
-## {background-image="../assets/img/slides/09/s13.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+tricot, 1,186 farmers, five seasons
+:::
 
-## {background-image="../assets/img/slides/09/s14.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+::: {.step}
+[Decisions]{.chev}
 
-## {background-image="../assets/img/slides/09/s15.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+TARIKA 1 and 2 released, seed by zone
+:::
 
-## {background-image="../assets/img/slides/09/s16.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+:::
 
-## {background-image="../assets/img/slides/09/s17.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+[Rutsaert et al. (2023) CIMMYT, hdl.handle.net/10883/22773 · Daudi et al. (2026) Food Energy Secur., doi.org/10.1002/fes3.70228]{.cite}
 
-## {background-image="../assets/img/slides/09/s18.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+## Five checks between a ranking and a decision {.numbered-list}
 
-## {background-image="../assets/img/slides/09/s19.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+1. **Design.** Which entries, which check, how many farmers?
+2. **Beat the check.** Do farmers prefer it to the variety they grow?
+3. **Drivers.** Which traits move the overall choice?
+4. **Does it hold.** Same ranking across seasons and zones?
+5. **Profile gate.** Does it meet the product profile?
+
+## {background-image="../assets/img/slides/09/s05.jpg" background-size="contain" background-color="white" aria-label="TARI groundnut trials, five seasons"}
+
+## Four recent releases are in the trials
+
+::: {.cards}
+
+::: {.card}
+[Naliendele 2016]{.ch}
+
+Pest and disease tolerance. Tested from 2022-23.
+:::
+
+::: {.card}
+[Tanzanut 2016]{.ch}
+
+Product quality. Tested from 2022-23.
+:::
+
+::: {.card}
+[TARIKA 1 and 2]{.ch}
+
+Rust tolerance and yield, tan seed, 110 to 115 days. Tested in 2021 and 2024-25.
+:::
+
+:::
+
+[Where, and for which traits, do farmers rank each one highest?]{.lead}
+
+## {background-image="../assets/img/slides/09/s07.jpg" background-size="contain" background-color="white" aria-label="Overall preference against Mnanje 2009, five seasons"}
+
+## {background-image="../assets/img/slides/09/s08.jpg" background-size="contain" background-color="white" aria-label="Farmers choose on colour, market and grain size"}
+
+## {background-image="../assets/img/slides/09/s09.jpg" background-size="contain" background-color="white" aria-label="Each variety has its zone"}
+
+## TARIKA 1 (ICGV-SM 16592)
+
+| Trait | Preferred over Mnanje 2009 | Farmers |
+|---|---|---|
+| Maturity | 0.64 | 82 |
+| Disease resistance | 0.60 | 88 |
+| Grain yield | 0.56 | 82 |
+| Overall | 0.49 | 85 |
+| Grain size | 0.39 | 80 |
+
+[Central zone 0.72 overall. Disease resistance leads in the West (0.88) and South (0.67).]{.lead}
+
+[Probability of being preferred over Mnanje 2009. Standard errors 0.05 to 0.06 pooled]{.cite}
+
+## TARIKA 2 (ICGV-SM 16593)
+
+| Trait | Preferred over Mnanje 2009 | Farmers |
+|---|---|---|
+| Overall | 0.62 | 58 |
+| Marketability | 0.62 | 59 |
+| Disease resistance | 0.61 | 74 |
+| Grain colour | 0.55 | 59 |
+| Grain size | 0.41 | 59 |
+
+[Central zone 0.88 overall, on colour (0.79) and marketability (0.74).]{.lead}
+
+[Probability of being preferred over Mnanje 2009. Standard errors 0.05 to 0.06 pooled]{.cite}
+
+## {background-image="../assets/img/slides/09/s13.jpg" background-size="contain" background-color="white" aria-label="Market intelligence points the same way"}
+
+## Profile and farmer priorities differ
+
+| Trait | Profile | Profile weight | Farmer weight |
+|---|---|---|---|
+| Yield and pod yield | Essential improve | 0.16 | 0.22 |
+| Disease resistance | Essential improve | 0.16 | 0.03 |
+| Grain colour | Essential maintain | 0.11 | 0.18 |
+| Grain size | Essential maintain | 0.11 | 0.16 |
+| Haulm, oil, vigour | Nice to have | 0.16 | 0.22 |
+
+[GloMIP profiles TPP00413, TPP00414, TPP00420 · farmer weights from Kendall tau, each set sums to 1]{.cite}
+
+## {background-image="../assets/img/slides/09/s16.jpg" background-size="contain" background-color="white" aria-label="Every entry shows trade-offs against the profile"}
+
+## From the evidence to three decisions
+
+::: {.cards}
+
+::: {.card}
+[Breeding]{.ch}
+
+- Keep grain size and colour in selection
+- Ask whether marketability belongs in the profile
+:::
+
+::: {.card}
+[Seed systems]{.ch}
+
+- Naliendele 2016 and TARIKA 2 have the broadest support
+- Match seed to the zones that rank it highest
+:::
+
+::: {.card}
+[Scaling]{.ch}
+
+- Central zone first for TARIKA 1 and 2
+- More farmers per zone next season
+:::
+
+:::
+
+[Decisions follow from rankings, not from adoption or market data]{.cite}
+
+## {background-image="../assets/img/slides/09/s18.jpg" background-size="contain" background-color="white" aria-label="The same chain serves genebanks and seed systems"}
+
+## Credits {.credits}
+
+|  |  |
+|---|---|
+| Authors | Kauê de Sousa (Bioversity International), Happy Daudi (CIMMYT) |
+| Trials | TARI groundnut programme, Naliendele (Happy Daudi, Joachim Madeni), farmers in 16 regions |
+| Projects | 1000FARMS and AVISA, continued under the Dryland Crops Program |
+| Data | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
+| Profiles | GloMIP TPP00413, TPP00414, TPP00420, ESA groundnut breeding team |
+| Analysis | maniva, tricot-analysis-workflows, gosset and PlackettLuce |
+| Varieties | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, from ICRISAT germplasm |
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

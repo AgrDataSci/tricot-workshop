@@ -1,0 +1,55 @@
+{
+  "title": "tricot design workshop. Open materials to run on-farm testing as a design process",
+  "upload_type": "lesson",
+  "description": "<p>Open materials for a workshop that treats on-farm testing as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. tricot stands for triadic comparison of technology options.</p><p>The release holds 19 session decks written in Quarto reveal.js, a self-study guide, a facilitation guide, an example agenda and photos with their credits. The slides render to a website at https://agrdatasci.github.io/tricot-workshop/.</p><p>Part of maniva, the AgrDataSci open commons for agricultural research.</p>",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "tricot",
+    "citizen science",
+    "on-farm testing",
+    "participatory plant breeding",
+    "training",
+    "design process",
+    "maniva"
+  ],
+  "creators": [
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International; University of Inland Norway",
+      "orcid": "0000-0002-7571-7845"
+    },
+    {
+      "name": "Chase, Rachel",
+      "affiliation": "Bioversity International"
+    },
+    {
+      "name": "Angudubo, Stephen",
+      "affiliation": "Bioversity International"
+    }
+  ],
+  "notes": "Photos keep the rights of their authors and are listed in assets/img/photos/CREDITS.md. They are not covered by the CC BY 4.0 licence of the text and slides.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-workshop",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24011051",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.20042955",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "10.5281/zenodo.17112491",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

@@ -77,3 +77,38 @@ ClimMob, trial design, data governance and the commons.
 
 Teams close the workshop with an action plan for their case. Who does what, by when, and with which support. There are no slides for this part. Use the case canvas from the first session.
 
+## Part of maniva
+
+![](assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
+
+The workshop draws on [maniva](https://agrdatasci.github.io/maniva/), the open commons for agricultural research. Each layer answers a question teams ask during the workshop.
+
+::: {.layers}
+::: {}
+**Knowledge base**
+*What does the published evidence say?*
+Sessions 04 and 10
+:::
+::: {}
+**Protocols**
+*How do I run a trial?*
+Sessions 11, 15 and 17
+:::
+::: {}
+**Data**
+*What did the trials find?*
+Sessions 04, 16 and 18
+:::
+::: {}
+**Analysis**
+*How do we reason with the data?*
+Sessions 07, 08 and 09
+:::
+:::
+
+Paste this into any AI assistant with web access, then ask your question.
+
+::: {.copylink}
+github.com/AgrDataSci/maniva [Open](https://github.com/AgrDataSci/maniva){.btn-copy}
+:::
+

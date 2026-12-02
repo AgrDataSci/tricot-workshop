@@ -20,17 +20,19 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
 
-## Three options, best and worst {.split}
+## Three options, best and worst {.inset}
 
-![](../assets/img/photos/india-abc.jpg){.half fig-alt="Three options, best and worst"}
+::: {.pic}
+![](../assets/img/photos/india-abc.jpg){fig-alt="Three options, best and worst"}
+
+[Photo: Rashmi Yadav (ICAR)]{.credit-small}
+:::
 
 ::: {.right}
 - Each farmer gets three options, coded A, B and C
 - Ranks best and worst for each trait
 - Overall opinion, and why the best was best
 :::
-
-[Photo: Rashmi Yadav (ICAR)]{.credit .left}
 
 ## {background-image="../assets/img/slides/03/s07.jpg" background-size="contain" background-color="white" aria-label="Incomplete blocks work like sports rankings"}
 
@@ -110,10 +112,10 @@ Answer. Combine partial rankings. Combinations overlap across farms, like sports
 [Paper]{.kind} **[de Sousa et al. (2024) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-023-00937-1)**<br>[The tricot approach, an agile framework]{.muted}
 :::
 
-## {background-image="../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Abolore Bello]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

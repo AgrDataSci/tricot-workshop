@@ -14,7 +14,10 @@ website:
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]
+  favicon: assets/img/maniva/maniva-mark.svg
   navbar:
+    logo: assets/img/maniva/maniva-mark.svg
+    logo-alt: "maniva"
     left:
       - href: index.qmd
         text: Sessions
@@ -25,11 +28,13 @@ website:
       - href: agenda.qmd
         text: Example agenda
     right:
+      - href: https://agrdatasci.github.io/maniva/
+        text: maniva
       - icon: github
         href: https://github.com/AgrDataSci/tricot-workshop
   page-footer:
     left: "Text and slides CC BY 4.0. Photos keep the credit of their author, see [credits](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md)."
-    right: "Alliance of Bioversity International and CIAT"
+    right: "Part of [maniva](https://agrdatasci.github.io/maniva/). Bioversity International"
 
 format:
   html:

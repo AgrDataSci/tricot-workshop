@@ -3,9 +3,9 @@ title: "Trial design on ClimMob"
 author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
 description: "Hands-on. Each team drafts its own ClimMob project"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/farmer-tablet.jpg
+  data-background-image: ../assets/img/photos/benin-19.jpg
   data-background-size: cover
-  data-credit: "Photo: Manon Koningstein (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
 ## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" .photo}
@@ -14,76 +14,86 @@ title-slide-attributes:
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
 
-## 1. Create the project {.split}
+## 1. Create the project {.inset}
 
-![](../assets/img/photos/smart-phone.jpg){.half fig-alt="1. Create the project"}
+::: {.pic}
+![](../assets/img/photos/smart-phone.jpg){fig-alt="1. Create the project"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
 
 ::: {.right}
 - Name it crop, place, year
 - Training project, on-farm, SOP template
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
-
 ::: notes
 Hands-on. Facilitators circulate between teams.
 :::
 
-## 2. Add the options {.split}
+## 2. Add the options {.inset}
 
-![](../assets/img/photos/bean-diversity.jpg){.half fig-alt="2. Add the options"}
+::: {.pic}
+![](../assets/img/photos/bean-diversity.jpg){fig-alt="2. Add the options"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
 
 ::: {.right}
 - From the technology library
 - Official name and identifier
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
-
 ::: notes
 Hands-on. Facilitators circulate between teams.
 :::
 
-## 3. Build the moments {.split}
+## 3. Build the moments {.inset}
 
-![](../assets/img/photos/cassava-farmer.jpg){.half fig-alt="3. Build the moments"}
+::: {.pic}
+![](../assets/img/photos/cassava-farmer.jpg){fig-alt="3. Build the moments"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
 
 ::: {.right}
 - Start from the SOP
 - Planting date and location first
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
-
 ::: notes
 Hands-on. Facilitators circulate between teams.
 :::
 
-## 4. Add field agents {.split}
+## 4. Add field agents {.inset}
 
-![](../assets/img/photos/extension-worker.jpg){.half fig-alt="4. Add field agents"}
+::: {.pic}
+![](../assets/img/photos/extension-worker.jpg){fig-alt="4. Add field agents"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
 
 ::: {.right}
 - Train them before registration
 - One agent for 10 to 25 farmers
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
-
 ::: notes
 Hands-on. Facilitators circulate between teams.
 :::
 
-## 5. Randomize and pack {.split}
+## 5. Randomize and pack {.inset}
 
-![](../assets/img/photos/benin-11.jpg){.half fig-alt="5. Randomize and pack"}
+::: {.pic}
+![](../assets/img/photos/benin-11.jpg){fig-alt="5. Randomize and pack"}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit-small}
+:::
 
 ::: {.right}
 - Finalize options first
 - Check labels against the list
 :::
-
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
 ::: notes
 Hands-on. Facilitators circulate between teams.
@@ -102,3 +112,11 @@ Hands-on. Facilitators circulate between teams.
 ::: notes
 Answer. 100. 10 × 30 / 3. Recruit 120 to allow for drop-outs.
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

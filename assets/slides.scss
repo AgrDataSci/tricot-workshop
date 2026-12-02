@@ -1,19 +1,22 @@
 /*-- scss:defaults --*/
-$body-bg: #ffffff;
-$body-color: #262626;
-$link-color: #0563C1;
-$presentation-heading-color: #262626;
-$presentation-heading-font: "Lato", "Helvetica Neue", Arial, sans-serif;
-$font-family-sans-serif: "Lato", "Helvetica Neue", Arial, sans-serif;
+// maniva palette and type, from AgrDataSci/maniva site/styles.css
+$body-bg: #f8f8f8;
+$body-color: #18231a;
+$link-color: #34512f;
+$presentation-heading-color: #18231a;
+$presentation-heading-font: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+$font-family-sans-serif: "Atkinson Hyperlegible", system-ui, sans-serif;
+$presentation-heading-letter-spacing: -0.015em;
 $presentation-font-size-root: 40px;
 $presentation-h2-font-size: 1.45em;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap');
 
-$dkg: #2E6B30; $mdg: #5E9B46; $ltg: #EAF3E6; $ltg2: #D5E8CD; $bur: #8E2C48; $ltb: #F6E7EC; $gry: #6B6B6B;
+// leaf, leaf-mid, sprout-wash, line, stalk, box, ink-soft
+$dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb: #ece5e5; $gry: #4b5a4e;
 
-.reveal h2 { text-align: center; font-weight: 900; margin-bottom: .6em; }
+.reveal h2 { text-align: center; font-weight: 700; margin-bottom: .6em; }
 .reveal .slides section { height: 100%; }
 .reveal .footer { font-size: 16px; color: $gry; }
 .reveal .slide-number { font-size: 16px; }
@@ -21,9 +24,9 @@ $dkg: #2E6B30; $mdg: #5E9B46; $ltg: #EAF3E6; $ltg2: #D5E8CD; $bur: #8E2C48; $ltb
 /* title slide over a photo */
 .reveal section.quarto-title-block { text-align: left; }
 .reveal section.quarto-title-block h1.title { position: absolute; bottom: 242px; left: -110px; right: -110px; margin: 0;
-  padding: 22px 110px 8px; background: rgba(255,255,255,.88); font-size: 64px; font-weight: 900; color: #1f1f1f; line-height: 1.1; }
+  padding: 22px 110px 8px; background: rgba(248,248,248,.92); font-size: 64px; font-weight: 800; color: #18231a; font-family: "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -0.015em; line-height: 1.1; }
 .reveal section.quarto-title-block .quarto-title-authors { position: absolute; top: 658px; left: -110px; right: -110px; margin: 0;
-  padding: 4px 110px 20px; background: rgba(255,255,255,.88); justify-content: flex-start; }
+  padding: 4px 110px 20px; background: rgba(248,248,248,.92); justify-content: flex-start; }
 .reveal section.quarto-title-block .quarto-title-author-name { font-size: 30px; font-weight: 700; }
 .reveal section.quarto-title-block p.subtitle { position: absolute; top: 730px; left: -110px; right: -110px; margin: 0;
   padding: 0 110px 18px; background: rgba(255,255,255,.88); font-size: 26px; color: #444; }
@@ -107,8 +110,8 @@ $dkg: #2E6B30; $mdg: #5E9B46; $ltg: #EAF3E6; $ltg2: #D5E8CD; $bur: #8E2C48; $ltb
 
 /* ---------- photo-led patterns ---------- */
 .reveal .slides section.photo { height: 100%; }
-.reveal .band { position: absolute; left: -100px; right: -100px; padding: 34px 140px; background: rgba(20, 45, 20, .72);
-  color: #fff; font-weight: 900; font-size: 1.5em; line-height: 1.2; text-align: left; }
+.reveal .band { position: absolute; left: -100px; right: -100px; padding: 34px 140px; background: rgba(24, 35, 26, .72);
+  color: #f6f3ea; font-weight: 800; font-size: 1.5em; font-family: "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -0.015em; line-height: 1.2; text-align: left; }
 .reveal .band.bottom { bottom: 70px; }
 .reveal .band.center { top: 330px; text-align: center; font-style: italic; }
 .reveal .credit { position: absolute; right: -20px; top: -34px; font-size: 15px; color: #fff;
@@ -155,3 +158,44 @@ $dkg: #2E6B30; $mdg: #5E9B46; $ltg: #EAF3E6; $ltg2: #D5E8CD; $bur: #8E2C48; $ltb
 /* less text, bigger type */
 .reveal .slides section > ul, .reveal .slides section > ol { font-size: 1.1em; }
 .reveal .slides section > ul li { margin-bottom: .5em; }
+
+/* maniva details: thin rules, burgundy numbers, seal in the corner */
+.reveal .slide-logo { max-height: 56px !important; bottom: 10px !important; right: 18px !important; }
+.reveal .slides section h2 { padding-bottom: .25em; }
+.stat .num, .card .ch, .chev, .trunk, .question { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.reveal .copylink { display: block; width: 78%; margin: .6em auto 0; background: #dcd5d5; border-radius: 14px; padding: 22px 30px;
+  font-size: .8em; text-align: left; }
+.reveal .copylink strong { float: right; background: $bur; color: #fff; border-radius: 10px; padding: 2px 20px; }
+.reveal .layers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 34px; text-align: left; border-top: 2px solid #111;
+  padding-top: .5em; }
+.reveal .layers p { margin: 0 0 .2em; font-size: .72em; }
+.reveal .layers .lh { display: block; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; color: $dkg; font-size: 1.25em; }
+.reveal .layers em { color: $gry; }
+.reveal .figure-cap { position: absolute; left: -20px; top: -24px; font-size: 15px; color: $gry; }
+.reveal .footer { text-align: right; padding-right: 110px; }
+
+/* photo at natural shape, for smaller photos */
+.reveal .slides section.inset h2 { text-align: left; }
+.reveal .slides section.inset .pic { float: left; width: 760px; margin: 10px 60px 0 0; }
+.reveal .slides section.inset .pic img { width: 760px; height: auto; max-height: 560px; object-fit: cover; border-radius: 16px; margin: 0; }
+.reveal .slides section.inset .right { overflow: hidden; font-size: 1.05em; }
+.reveal .slides section.inset .right li { margin-bottom: .6em; }
+.reveal .credit-small { display: block; font-size: 15px; color: $gry; margin-top: 6px; }
+
+/* three small photos */
+.reveal .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.reveal .trio img { width: 100%; height: 330px; object-fit: cover; border-radius: 16px; margin: 0; }
+.reveal .trio .cap { display: block; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; color: $dkg; margin-top: 10px; }
+.reveal .trio p { margin: 0; }
+
+/* thank you, with the Alliance and CGIAR logo and the link home */
+.reveal .slides section.thanks { text-align: center; }
+.reveal .slides section.thanks h2 { font-size: 2.4em; margin-top: 90px; }
+.reveal .slides section.thanks img.logo { width: 760px; margin: 10px auto 30px; }
+.reveal .slides section.thanks .muted-line { display: block; color: $gry; font-size: .8em; }
+.reveal .slides section.thanks .home { display: block; font-size: 1.1em; font-weight: 700; }
+
+/* misc */
+.reveal .eq { display: block; font-size: 1.3em; margin: .2em 0 .6em; }
+.reveal .slides section.credits thead { display: none; }
+.reveal .slides section.credits table { font-size: .66em; }

@@ -8,7 +8,17 @@ title-slide-attributes:
   data-credit: "Photo: Berta Ortiz"
 ---
 
-## {background-image="../assets/img/slides/04/s02.jpg" background-size="contain" background-color="white" aria-label="Map of tricot trials since 2013"}
+## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
+
+[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
+
+::: notes
+Each point is a farm. The map comes from tricot-data and updates with each release.
+:::
+
+## {background-image="../assets/img/maps/tricot-sites-cumulative.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Cumulative number of tricot sites by start year"}
+
+[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
 
 ## Example. Tanzania
 
@@ -102,10 +112,10 @@ Replace with the country of the workshop where data exist.
 
 :::
 
-## {background-image="../assets/img/photos/bean-diversity.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Georgina Smith (CIAT)]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

@@ -3,9 +3,9 @@ title: "The problem behind the problem"
 author: "Kauê de Sousa"
 description: "Three stories where the reported problem was not the real one, and tools to find the cause"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-farmer.jpg
+  data-background-image: ../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
 ## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" .photo}
@@ -54,7 +54,7 @@ The trait request was real. The cause sat after harvest. The photo sets the cont
 
 ## Story 2. Fonio, Nigeria and Benin {.split}
 
-![](../assets/img/photos/tanzania-landscape.jpg){.half fig-alt="Story 2. Fonio, Nigeria and Benin"}
+![](../assets/img/photos/benin-24.jpg){.half fig-alt="Story 2. Fonio, Nigeria and Benin"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -80,7 +80,7 @@ Trees as windbreaks, with other benefits.
 :::
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
 ::: notes
 The breeding answer is not wrong, just not the cheapest lever. The photo sets the context and does not show the crop of the story.
@@ -88,7 +88,7 @@ The breeding answer is not wrong, just not the cheapest lever. The photo sets th
 
 ## Story 3. Peach palm, Colombia {.split}
 
-![](../assets/img/photos/soil-hand.jpg){.half fig-alt="Story 3. Peach palm, Colombia"}
+![](../assets/img/photos/benin-28.jpg){.half fig-alt="Story 3. Peach palm, Colombia"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -114,7 +114,7 @@ Soil fertility and spacing.
 :::
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
 ::: notes
 Biopesticides treat the symptom. The photo sets the context and does not show the crop of the story.
@@ -221,3 +221,11 @@ What evidence tells them apart
 :::
 
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

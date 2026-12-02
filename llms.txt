@@ -19,5 +19,6 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 - [prepare.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/prepare.qmd): self-study before the workshop
 - [agenda.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/agenda.qmd): example agenda, Arusha, December 2026
 - [decisions/01-workshop-as-a-design-process.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/01-workshop-as-a-design-process.md): why the workshop is built this way
+- [CITATION.cff](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/CITATION.cff): how to cite the materials
 - [Handbook](https://learn.climmob.net): Product testing with users in agriculture and food
 - [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories

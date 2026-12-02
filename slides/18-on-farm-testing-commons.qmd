@@ -3,45 +3,44 @@ title: "The on-farm testing commons"
 author: "Kauê de Sousa, Rachel Chase"
 description: "maniva, open tricot data, analysis workflows, the knowledge base and the handbook"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/bean-diversity.jpg
+  data-background-image: ../assets/img/photos/benin-16.jpg
   data-background-size: cover
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
 ## {background-image="../assets/img/slides/18/s02.jpg" background-size="contain" background-color="white" aria-label="Data is not in one place"}
 
 ## maniva. An open commons for agricultural research
 
-::: {.cards}
+::: {.layers}
+::: {}
+[Knowledge base]{.lh}
 
-::: {.card}
-[Knowledge base]{.ch}
+*What does the published evidence say?*
+:::
+::: {}
+[Protocols]{.lh}
 
-what we know
+*How do I run a trial?*
+:::
+::: {}
+[Data]{.lh}
+
+*What did the trials find?*
+:::
+::: {}
+[Analysis]{.lh}
+
+*How do we reason with the data?*
+:::
 :::
 
-::: {.card}
-[Protocols]{.ch}
+[Paste this into any AI assistant with web access, then ask your question.]{.lead}
 
-how we do it
-:::
+[github.com/AgrDataSci/maniva **Copy link**]{.copylink}
 
-::: {.card}
-[Data]{.ch}
-
-what we found
-:::
-
-::: {.card}
-[Analysis]{.ch}
-
-how we reason
-:::
-
-:::
-
-::: {.callout}
-**One link** [github.com/AgrDataSci/maniva](https://github.com/AgrDataSci/maniva). Paste it into your AI assistant.
+::: notes
+Show the site agrdatasci.github.io/maniva live if there is a connection.
 :::
 
 ## tricot-data
@@ -77,6 +76,10 @@ countries
 [Open under CC0, one permanent DOI.]{.lead}
 
 [[doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491), numbers at the time of writing]{.cite}
+
+## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
+
+[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
 
 ## The handbook {.split}
 
@@ -146,10 +149,10 @@ tricot-data
 
 :::
 
-## {background-image="../assets/img/photos/beans-field.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Neil Palmer (CIAT)]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

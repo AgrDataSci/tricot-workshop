@@ -20,7 +20,12 @@ title-slide-attributes:
 
 [Photo: Mabel Nabateregga]{.credit .left}
 
-## {background-image="../assets/img/slides/07/s04.jpg" background-size="contain" background-color="white" aria-label="The Plackett-Luce equation"}
+## The Plackett-Luce model {.big-list}
+
+[$$P(i \succ j) = \frac{p_i}{p_i + p_j}$$]{.eq}
+
+- $p_i$ is the worth of option $i$, a positive score
+- $i \succ j$ reads as option $i$ is preferred over option $j$
 
 ## {background-image="../assets/img/slides/07/s05.jpg" background-size="contain" background-color="white" aria-label="Network of varieties compared across farms"}
 
@@ -51,3 +56,11 @@ Better than the check?
 :::
 
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

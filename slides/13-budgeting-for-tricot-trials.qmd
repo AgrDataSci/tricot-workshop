@@ -3,9 +3,9 @@ title: "Budgeting for tricot trials"
 author: "Stephen Angudubo, Grecia Benavente, Rachel Chase, Jacob van Etten"
 description: "Cost drivers of a tricot trial and the costing templates"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/extension-worker.jpg
+  data-background-image: ../assets/img/photos/benin-27.jpg
   data-background-size: cover
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
 ## Why costing matters {.split}
@@ -80,10 +80,10 @@ per farmer
 
 :::
 
-## {background-image="../assets/img/photos/tanzania-28.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
