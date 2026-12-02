@@ -40,3 +40,11 @@ table td, table th { vertical-align: top; }
 .manifoot { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
 .manifoot img { height: 54px; }
 @media (max-width: 700px) { .phases, .layers { grid-template-columns: 1fr 1fr; } }
+
+/* credit note, as on the maniva site */
+.credits-note { max-width: 1100px; margin: 3rem auto 0; padding: 1.5rem 1rem 0; border-top: 1px solid #cfdcca; font-size: .9rem; color: #4b5a4e; }
+.credits-note p { margin-bottom: .5rem; }
+.credits-note .partners { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin: 1rem 0; }
+.credits-note .partners img { display: block; width: auto; }
+.credits-note .logo-wide { height: 2.6rem; }
+.credits-note .logo-tall { height: 2.9rem; }

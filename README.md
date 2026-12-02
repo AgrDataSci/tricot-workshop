@@ -62,6 +62,12 @@ quarto preview
 - Speaker notes go in `::: notes` blocks.
 - Write tricot and maniva in lowercase, always.
 
+## Acknowledgements
+
+These materials are developed by the Alliance of Bioversity International and CIAT as part of maniva, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561).
+
+<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48">
+
 ## Licence
 
 Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
