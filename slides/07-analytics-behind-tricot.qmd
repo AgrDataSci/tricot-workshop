@@ -31,7 +31,7 @@ title-slide-attributes:
 
 ![](../assets/img/figures/07/trial-network.png){.gfig fig-alt="All rankings join in one network"}
 
-[Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
+[Data: World Vegetable Center (Sognigbé N’Danikou) and team<br>Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
 
 ::: notes
 Each line is a pair of varieties that met on the same farm. Plackett-Luce needs this network to be connected. Because three trials are pooled here, some varieties meet often and others rarely.
@@ -60,7 +60,7 @@ Each of the next slides answers one question with one function. The figures come
 
 [`PlackettLuce()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Data: IITA (Béla Teeken, Olamide Olaosebikan) and team<br>Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth with intervals. Options to the right are preferred. Overlapping intervals mean no clear difference.
@@ -72,7 +72,7 @@ Log-worth with intervals. Options to the right are preferred. Overlapping interv
 
 [`reliability()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Data: IITA (Béla Teeken, Olamide Olaosebikan) and team<br>Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Probability of being preferred over the check, Obasanjo-2. Above 0.5 beats the check, by market.
@@ -84,7 +84,7 @@ Probability of being preferred over the check, Obasanjo-2. Above 0.5 beats the c
 
 [`kendallTau()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Data: IITA (Béla Teeken, Olamide Olaosebikan) and team<br>Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Kendall correlation of each trait with overall acceptance. Taste leads in both markets.
@@ -96,7 +96,7 @@ Kendall correlation of each trait with overall acceptance. Taste leads in both m
 
 [`pltree()`]{.func}
 
-[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Data: CATIE and partner teams in Nicaragua<br>Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 A Plackett-Luce tree splits the farms by rainfall in the first 45 days. The ranking changes between the two groups.
@@ -108,7 +108,7 @@ A Plackett-Luce tree splits the farms by rainfall in the first 45 days. The rank
 
 [`worth_map()`]{.func}
 
-[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Data: CATIE and partner teams in Nicaragua<br>Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Worth of each variety for each trait. Look for varieties strong on overall and on the traits farmers weigh most.
@@ -120,7 +120,7 @@ Worth of each variety for each trait. Look for varieties strong on overall and o
 
 [`compare()`]{.func}
 
-[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Data: CATIE and partner teams in Nicaragua<br>Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Agreement between overall appreciation and yield. Points far from zero are varieties farmers value for more than yield.

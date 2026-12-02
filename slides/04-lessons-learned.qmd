@@ -54,7 +54,7 @@ groundnut releases
 
 [Market traits drive choice. Preferences differ by zone, gender and segment.]{.lead}
 
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+[Data: TARI (Happy Daudi, Joachim Madeni), CIAT and TARI (Clare M Mukankusi), World Vegetable Center (Sognigbé N’Danikou) and their teams<br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ::: notes
 Replace with the country of the workshop where data exist.
@@ -77,7 +77,7 @@ Replace with the country of the workshop where data exist.
 
 [14 genebank varieties, 2,063 farmers.]{.lead}
 
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+[Data: World Vegetable Center (Sognigbé N’Danikou) and team<br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ::: notes
 Figure 1 and Table 2 of Voss et al. (2025). Shares of amaranth sold and of income from amaranth are among households that sell.
@@ -91,7 +91,7 @@ Figure 1 and Table 2 of Voss et al. (2025). Shares of amaranth sold and of incom
 ![](../assets/img/figures/04/voss-fig4b.png){fig-alt="Young women specialists"}
 :::
 
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+[Data: World Vegetable Center (Sognigbé N’Danikou) and team<br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ::: notes
 Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists prefer Poli, AM-NKGN and AVAM1939, and their overall choice follows taste, yield and leaf size at the fourth harvest.
@@ -106,7 +106,7 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 | Income share from amaranth | 22% | 35% | 14% | 29% |
 | Years growing amaranth | 1.2 | 6.2 | 5.5 | 9.0 |
 
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+[Data: World Vegetable Center (Sognigbé N’Danikou) and team<br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
 
@@ -174,7 +174,7 @@ lower cost than group PVS, same adoption
 
 [Testing with farmers speeds varieties to adoption.]{.lead}
 
-[Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+[Data: Bioversity International (Carlo Fadda) and team<br>Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ::: notes
 Ethiopia, Seeds for Needs. Two farmer varieties characterized with farmers in 2011 and 2012 were released in 2017, which Fadda et al. (2020) call 4 years faster than average. The figure, from Occelli et al. (2024), shows how tricot and group PVS lead to adoption. In a randomized trial with 1,978 bean farmers in Central America, both gave similar diversification and adoption, tricot at 28% lower total cost.
@@ -210,7 +210,7 @@ recovery from shocks
 
 [Diversity raised perceived yields and the capacity to recover.]{.lead}
 
-[Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
+[Data: Bioversity International (Prem Mathur) and team<br>Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
 
 ::: notes
 Bihar, India, Seeds for Needs, 600 households. Fig. 3 of Gotor et al. (2021), Simpson diversity index by the number of introduced rice and wheat varieties a household adopted. Participants gained 5% in rice and 11% in wheat diversity, and about 7% in recovery capacity from shocks. No baseline or randomization, so the authors used a doubly robust estimator.
@@ -255,7 +255,7 @@ Top two varieties for each area
 
 :::
 
-[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Data: CATIE and partner teams in Nicaragua<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season.
@@ -291,7 +291,7 @@ Honduras, common bean, 35 farmers against an experienced agronomist. Agreement a
 
 [Photo: Kauê de Sousa]{.credit}
 
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+[Data: CIAT and TARI (Clare M Mukankusi) and team<br>Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
 
 ::: notes
 Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
@@ -323,7 +323,7 @@ Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (
 
 [Photo: Kauê de Sousa]{.credit}
 
-[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Data: One Acre Fund (Elysé Tuyishime) and team<br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
@@ -339,7 +339,7 @@ Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate.
 
 [Rankings share one scale, so trials join easily.]{.lead}
 
-[Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
+[Data: CATIE, FIPAH, PRR and Bioversity International teams<br>Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ::: notes
 Fourteen common bean trials in Costa Rica, El Salvador, Honduras and Nicaragua. Left, Fig. 2, each arrow is a win between two genotypes on the same farm, and pooled trials join in one network. Right, Fig. 5a, the top three genotypes for each area in the Postrera season. Rankings need no common plot size, unit or scale, and the standard traits and metadata make trials comparable. Heat was the main driver.
@@ -375,7 +375,7 @@ farmers
 
 [On-farm data roughly doubled the accuracy of genomic prediction.]{.lead}
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Data: Bioversity International (Carlo Fadda) and team<br>Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ::: notes
 Ethiopia. Fig. 2 of de Sousa et al. (2021). a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
@@ -411,7 +411,7 @@ heritability of farmer appreciation, durum wheat
 
 [Breeders can select on rankings, as on yield.]{.lead}
 
-[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
+[Data: TARI (Happy Daudi), CIP (Thiago Mendes), CIMMYT (Jill E. Cairns) and their teams<br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
 
 ::: notes
 Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 replicates, estimates from rankings follow the true genotype means (Th, Thurstonian model; PL, Plackett-Luce; the black line is 1 to 1). Rankings need about 30% more replicates than measured yield for the same precision. In durum wheat, farmer appreciation predicted yield across panels better than yield itself in genomic selection (Gesesse et al. 2023).
@@ -423,7 +423,7 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 
 [Home and central tastings gave the same top genotype in each country.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Data: CIP and partner teams in Ghana and Uganda<br>Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 1,433 consumers of boiled sweetpotato in Ghana and Uganda. Taste drove preference in Uganda.
@@ -439,7 +439,7 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 
 [PG17136-N1 leads in Ghana, in central and in home tasting.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Data: CIP and partner teams in Ghana and Uganda<br>Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 Ghana, boiled sweetpotato. Left, Fig. 3A of Moyo et al. (2021), favourability scores across both tastings. Right, Fig. 4A and B, Plackett-Luce estimates from central tasting (A) and home tasting (B). Home tasting has wider intervals, but the top genotype is the same.
@@ -465,7 +465,7 @@ Ghana, boiled sweetpotato. Left, Fig. 3A of Moyo et al. (2021), favourability sc
 
 [The tree shows who prefers what. The table shows why.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Data: IITA (Béla Teeken, Olamide Olaosebikan) and team<br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
 600 consumers in Nigeria. Fig. 6 and Table 6 of Alamu et al. (2023). Preferences split by ethnic group. In the Idoma, Igede and Yoruba group, overall liking rose with cohesive eba and with brighter, redder, less yellow gari. In the Hausa, Ibo, Igbira and Tiv group, only solubility and redness mattered. Estimates are effects on preference, with significance at 5% (*), 1% (**) and 0.1% (***).
