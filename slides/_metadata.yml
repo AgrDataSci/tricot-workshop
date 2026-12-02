@@ -6,7 +6,8 @@ format:
     margin: 0.06
     slide-number: c/t
     hash-type: number
-    footer: "tricot design workshop"
+    footer: "tricot design workshop · part of [maniva](https://agrdatasci.github.io/maniva/)"
+    logo: ../assets/img/maniva/maniva-mark.svg
     preview-links: auto
     menu: true
     transition: none

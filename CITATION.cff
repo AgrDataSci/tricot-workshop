@@ -5,11 +5,13 @@ authors:
   - family-names: de Sousa
     given-names: Kauê
     orcid: https://orcid.org/0000-0002-7571-7845
-    affiliation: "Bioversity International"
+    affiliation: "Bioversity International; University of Inland Norway"
   - family-names: Chase
     given-names: Rachel
+    affiliation: "Bioversity International"
   - family-names: Angudubo
     given-names: Stephen
+    affiliation: "Bioversity International"
 repository-code: https://github.com/AgrDataSci/tricot-workshop
 url: https://agrdatasci.github.io/tricot-workshop/
 license: CC-BY-4.0
@@ -20,3 +22,9 @@ keywords:
   - participatory plant breeding
   - training
   - design process
+  - maniva
+references:
+  - type: software
+    title: "maniva. An open commons for agricultural research"
+    doi: 10.5281/zenodo.24011051
+    url: https://agrdatasci.github.io/maniva/

@@ -12,36 +12,35 @@ title-slide-attributes:
 
 ## maniva. An open commons for agricultural research
 
-::: {.cards}
+::: {.layers}
+::: {}
+[Knowledge base]{.lh}
 
-::: {.card}
-[Knowledge base]{.ch}
+*What does the published evidence say?*
+:::
+::: {}
+[Protocols]{.lh}
 
-what we know
+*How do I run a trial?*
+:::
+::: {}
+[Data]{.lh}
+
+*What did the trials find?*
+:::
+::: {}
+[Analysis]{.lh}
+
+*How do we reason with the data?*
+:::
 :::
 
-::: {.card}
-[Protocols]{.ch}
+[Paste this into any AI assistant with web access, then ask your question.]{.lead}
 
-how we do it
-:::
+[github.com/AgrDataSci/maniva **Copy link**]{.copylink}
 
-::: {.card}
-[Data]{.ch}
-
-what we found
-:::
-
-::: {.card}
-[Analysis]{.ch}
-
-how we reason
-:::
-
-:::
-
-::: {.callout}
-**One link** [github.com/AgrDataSci/maniva](https://github.com/AgrDataSci/maniva). Paste it into your AI assistant.
+::: notes
+Show the site agrdatasci.github.io/maniva live if there is a connection.
 :::
 
 ## tricot-data
@@ -77,6 +76,10 @@ countries
 [Open under CC0, one permanent DOI.]{.lead}
 
 [[doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491), numbers at the time of writing]{.cite}
+
+## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
+
+[Source. tricot-data, CC0, [doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491)]{.figure-cap}
 
 ## The handbook {.split}
 

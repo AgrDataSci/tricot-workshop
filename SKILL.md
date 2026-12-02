@@ -31,7 +31,7 @@ The tricot basics are self-study before the workshop, from the [handbook](https:
 
 ## Slide patterns
 
-Slides are 1600 by 900. Styles live in `assets/slides.scss`.
+Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniva design, with green `#34512f`, burgundy `#6b4044`, Bricolage Grotesque for headings and Atkinson Hyperlegible for text. The maniva seal sits in the corner of every slide.
 
 | Pattern | Markdown |
 |---|---|
@@ -41,6 +41,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss`.
 | Numbers | `::: {.stats}` with `::: {.stat}` blocks, each starting with `[30+]{.num}` |
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
 | Your turn | `## Your turn {.quiz}`, a `[Question]{.question}` and a `::: {.options}` list of three |
+| Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
 | Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
 
 Never start a block inside a div with a `####` heading. Pandoc turns it into a nested section and reveal.js shows it as a separate slide. Use a `[text]{.ch}` span instead.
@@ -52,6 +53,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
 - **Keep unpublished data out.** Ask before adding results from trials that are not yet public.
 - **Stay generic.** Keep place and date in `agenda.qmd`.
+- **Keep the map current.** Replace `assets/img/maps/` with the files from the latest tricot-data release, and update the numbers on the tricot-data slide.
 - **Point to the other layers.** For evidence, use [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base). For protocols, [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols). For trial data, [tricot-data](https://github.com/AgrDataSci/tricot-data). For the team's analytical approaches, [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows).
 
 ## Index
@@ -66,3 +68,4 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo and its credit |
+| [.zenodo.json](.zenodo.json) and [CITATION.cff](CITATION.cff) | Citing or archiving a release |
