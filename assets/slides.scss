@@ -274,3 +274,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figpair.synth { grid-template-columns: 1.5fr 1fr; }
 .reveal .figpair.synth img { max-height: 600px; }
 .reveal .figpair.synth p:nth-of-type(2) img { border: none; }
+.reveal .figside.dw { grid-template-columns: 1fr 300px; gap: 40px; justify-items: stretch; }
+.reveal .figside.dw .stats { grid-template-columns: 1fr; gap: 16px; margin: 0; }
+.reveal .figside.dw .stat { padding: 14px 12px; }
+.reveal .figside.dw .stat .num { font-size: 2em; }
+.reveal .figside.dw img { max-height: 560px; }

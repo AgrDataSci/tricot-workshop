@@ -287,6 +287,9 @@ Fourteen common bean trials in Costa Rica, El Salvador, Honduras and Nicaragua. 
 
 ## Locally adapted durum wheat
 
+::: {.figside .dw}
+![](../assets/img/figures/04/desousa-3dbreeding.png){fig-alt="Selection of durum wheat genotypes with 3D-breeding"}
+
 ::: {.stats}
 
 ::: {.stat}
@@ -308,21 +311,14 @@ farmers
 :::
 
 :::
-
-[Ethiopia. Farmers and genomics together pick varieties for each area.]{.lead}
-
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
-
-## Selection with 3D-breeding {.gslide}
-
-![](../assets/img/figures/04/desousa-3dbreeding.png){.gfig fig-alt="Selection with 3D-breeding"}
+:::
 
 [On-farm data roughly doubled the accuracy of genomic prediction.]{.lead}
 
-[de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ::: notes
-a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
+Ethiopia. Fig. 2 of de Sousa et al. (2021). a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
 :::
 
 ## Farmer rankings are breeding data
