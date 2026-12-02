@@ -1,0 +1,15 @@
+<script>
+// Open links in a new tab. Exceptions: the link home on the last slide (.home), in-page anchors,
+// and menu links within the site, so moving around the workshop site stays in the same tab.
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) === '#' || href.indexOf('javascript:') === 0) return;
+    if (a.closest('.home')) return;
+    // in menus, only links that leave the site open a new tab
+    if (a.closest('.navbar, nav, #TOC, .sidebar, .slide-menu') && a.host === location.host) return;
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+});
+</script>
