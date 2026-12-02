@@ -1,6 +1,6 @@
 ---
-title: "From problem to experiment"
-subtitle: "Designing agricultural and food trials with users"
+title: "From problem to trial"
+subtitle: "Designing agricultural and food experiments with users"
 toc: false
 ---
 
