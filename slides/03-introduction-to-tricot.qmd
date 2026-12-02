@@ -234,6 +234,8 @@ Scale up to the full design in the second season, once the team and the farmers 
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
+[Slides by Kauê de Sousa]{.byline}
+
 [All sessions and materials]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

@@ -79,6 +79,8 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
+[Slides by Kauê de Sousa]{.byline}
+
 [All sessions and materials]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

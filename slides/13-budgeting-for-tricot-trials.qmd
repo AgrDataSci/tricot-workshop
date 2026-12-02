@@ -193,6 +193,8 @@ Walk through the template sheet by sheet. The overview sums the costs, and the l
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
+[Slides by Stephen Angudubo and Grecia Benavente]{.byline}
+
 [All sessions and materials]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
