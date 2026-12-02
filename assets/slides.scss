@@ -244,3 +244,11 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .flow.mini { margin-top: .5em; }
 .reveal .flow.mini .step { font-size: .55em; }
 .reveal .flow.mini .step .chev { padding: 12px 20px; margin-bottom: 8px; }
+
+/* a figure with short text beside it */
+.reveal .figside { display: grid; grid-template-columns: 1fr 470px; gap: 40px; align-items: center; }
+.reveal .figside img { width: 100%; max-height: 600px; object-fit: contain; margin: 0; }
+.reveal .figside ul { font-size: .9em; margin: 0; }
+.reveal .figside li { margin-bottom: .6em; }
+.reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; }
+.reveal .figside.photo3 p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }
