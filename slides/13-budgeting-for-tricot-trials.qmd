@@ -187,7 +187,7 @@ Walk through the template sheet by sheet. The overview sums the costs, and the l
 
 :::
 
-[Template for grain crops <https://hdl.handle.net/10568/182169> · Guidelines <https://hdl.handle.net/10568/181933>]{.cite}
+[Template for grain crops <https://hdl.handle.net/10568/182169><br>Guidelines <https://hdl.handle.net/10568/181933>]{.cite}
 
 ## Thank you {.thanks background-color="#ffffff"}
 
