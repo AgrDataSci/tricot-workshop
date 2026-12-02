@@ -435,26 +435,39 @@ Video-based product concept testing. Eight concepts for future hybrid maize, eac
 Fig. 3 of Donovan et al. (2025). Plackett-Luce tree split by country, gender and farm size. The grey line is the resilient benchmark, set to zero. Letters mark significant differences. Livestock feed and green maize rank lowest everywhere.
 :::
 
-## What tricot tells us, and what it does not
+## What tricot tells us
 
 ::: {.cards}
 
 ::: {.card}
-[Tells us]{.ch}
+[Which and where]{.ch}
 
 - Which options users prefer, for which traits
 - Where and for whom
-- What drives the choice
 :::
 
 ::: {.card .alt}
-[Does not tell us]{.ch}
+[How much better]{.ch}
 
-- How much better, unless measured
-- Why, unless asked
-- Much, with few replicates
+- Farmers measure yield with tins
+- Rankings give genotype means and heritability
 :::
 
+::: {.card}
+[Why]{.ch}
+
+- Trait rankings show what drives the choice
+- Lab and sensory traits explain preferences
+:::
+
+:::
+
+[With about 30 replicates per option.]{.lead}
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+A summary of the session. How much better comes from farmer yield measures (Nabateregga et al. 2025) and from rankings in mixed models (Dorado-Betancourt et al. 2026). Why comes from trait rankings and their link to lab and sensory traits (Alamu et al. 2023). All of it needs enough replicates, about 30 per option (Steinke et al. 2017, Dorado-Betancourt et al. 2026).
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}
