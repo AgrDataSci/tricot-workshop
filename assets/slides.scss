@@ -288,3 +288,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figtab.eba table { font-size: .5em; }
 .reveal .figtab.eba td, .reveal .figtab.eba th { padding: 6px 12px; }
 .reveal .figtab.eba td:not(:first-child), .reveal .figtab.eba th:not(:first-child) { text-align: center; }
+.reveal .figside.photo3.tab.concept > table td:first-child { font-weight: 700; }
+.reveal .figside.photo3.tab.concept > table { font-size: .52em; }
+.reveal .figside.photo3.tab.concept > table td:nth-child(2), .reveal .figside.photo3.tab.concept > table th:nth-child(2) { text-align: left; }
+.reveal .figside.photo3.tab.concept > table { font-size: .6em; }
+.reveal .figside.photo3.tab.concept td, .reveal .figside.photo3.tab.concept th { padding: 8px 14px; }
+.reveal .slides section.gslide img.gfig[src*="donovan-tree"] { max-height: 620px; }

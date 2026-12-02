@@ -395,33 +395,10 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 600 consumers in Nigeria. Fig. 6 and Table 6 of Alamu et al. (2023). Preferences split by ethnic group. In the Idoma, Igede and Yoruba group, overall liking rose with cohesive eba and with brighter, redder, less yellow gari. In the Hausa, Ibo, Igbira and Tiv group, only solubility and redness mattered. Estimates are effects on preference, with significance at 5% (*), 1% (**) and 0.1% (***).
 :::
 
-## Diversity on farm
+## Concept testing
 
-::: {.trio}
-::: {}
-![](../assets/img/photos/tanzania-bean-mixture.jpg){fig-alt="Mixtures kept at home"}
-
-[Mixtures kept at home]{.cap}
-:::
-::: {}
-![](../assets/img/photos/tanzania-bean-mixture-close.jpg){fig-alt="Many varieties in one basin"}
-
-[Many varieties in one basin]{.cap}
-:::
-::: {}
-![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Each farm, its own harvest"}
-
-[Each farm, its own harvest]{.cap}
-:::
-:::
-
-[Photos: Kauê de Sousa]{.credit-small}
-
-## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
-
-[Borman et al. (2024) under review]{.cite}
-
-## Concept testing {.small-table}
+::: {.figside .photo3 .tab .concept}
+![](../assets/img/photos/maize-seed-shop.jpg){fig-alt="Seed seller presenting a resilient maize variety in a video"}
 
 | Concept | Main requirement |
 |---|---|
@@ -430,13 +407,32 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 | Food and fodder | Household food and cattle fodder |
 | Home use | Taste, flour conversion, storability |
 | Green maize | Sweet taste and large cobs for the fresh market |
+| Livestock feed | Reliable feed for chickens, pigs and other animals |
 | Intercropping | Yield when rows alternate with beans |
 | Family nutrition | Provitamin A for young children |
+
+- Each farmer watches three videos and ranks them
+- 2,400 farmers in Kenya and Uganda
+:::
+
+[Photo: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Video-based product concept testing. Eight concepts for future hybrid maize, each presented in a short video, here by a seed seller. Products that do not exist yet can be tested before breeding starts.
+:::
+
+## Which concepts farmers prefer {.gslide}
+
+![](../assets/img/figures/04/donovan-tree.png){.gfig fig-alt="Which concepts farmers prefer"}
+
+[Intercropping leads in Kenya, drought escape in Uganda.]{.lead}
 
 [Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
 
 ::: notes
-Video concept testing with 2,400 farmers in Kenya and Uganda. Resilience ranked highest, drought escape in Uganda and intercropping in Kenya.
+Fig. 3 of Donovan et al. (2025). Plackett-Luce tree split by country, gender and farm size. The grey line is the resilient benchmark, set to zero. Letters mark significant differences. Livestock feed and green maize rank lowest everywhere.
 :::
 
 ## What tricot tells us, and what it does not
