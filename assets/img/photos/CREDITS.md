@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". The other photos come from CGIAR centres and partners, credited as below. Ask the photographer or the centre before using a photo outside these materials.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. Ask the photographer or the centre before using a photo outside these materials.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -40,6 +40,12 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-29.jpg | Hands holding a seedling, close | Neil Palmer | any |
 | benin-30.jpg | Three leaves in an open hand | Neil Palmer | any |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small |
+| colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any |
+| counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small |
+| ecuador-workshop-01.jpg | Workshop group seated in a circle, Ecuador | Kauê de Sousa | any |
+| ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any |
+| ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any |
+| ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small |
 | farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small |
@@ -59,6 +65,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any |
 | smart-phone.jpg | Woman smiling, using a tablet | Georgina Smith (CIAT) | small |
 | soil-hand.jpg | Hand holding a seedling in soil, close | Georgina Smith (CIAT) | small |
+| station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any |
 | tanzania-01.jpg | Woman pointing at amaranth, plot label A | Neil Palmer | any |
 | tanzania-02.jpg | Woman beside amaranth and plot label A, close | Neil Palmer | any |
 | tanzania-03.jpg | Woman showing amaranth plots to three visitors | Neil Palmer | any |
@@ -89,10 +96,19 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-28.jpg | Farmer in red working a garden plot, label B | Neil Palmer | any |
 | tanzania-29.jpg | Plot label B in amaranth, close | Neil Palmer | any |
 | tanzania-30.jpg | Hand holding a single diseased leaf | Neil Palmer | any |
+| tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any |
+| tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any |
+| tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any |
 | tanzania-beans-harvest.jpg | Three bags of bean seed on the ground, from above | Berta Ortiz | any |
+| tanzania-farmer-26.jpg | Farmer seated by her bean harvest on a sheet, cup labelled Farmer 26 | Kauê de Sousa | any |
 | tanzania-farmer.jpg | Woman planting on a steep hillside | Georgina Smith (CIAT) | small |
 | tanzania-harvest-abc.jpg | Couple behind harvested beans on sheets A, B and C | Mabel Nabateregga | any |
 | tanzania-landscape.jpg | Hilly farmed landscape | Georgina Smith (CIAT) | small |
+| training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any |
+| training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any |
+| woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small |
+| woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any |
+| woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small |
 
 The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

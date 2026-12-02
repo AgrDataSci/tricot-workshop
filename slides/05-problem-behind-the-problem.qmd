@@ -20,7 +20,7 @@ The first risk Erika Hall lists in Just Enough Research (2013). Ask the room for
 
 ## Story 1. Finger millet, Uganda {.split}
 
-![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Story 1. Finger millet, Uganda"}
+![](../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Story 1. Finger millet, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -46,7 +46,7 @@ A tarp for drying, not a breeding pipeline.
 :::
 :::
 
-[Photo: Mabel Nabateregga]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
 The trait request was real. The cause sat after harvest. The photo sets the context and does not show the crop of the story.
@@ -190,6 +190,16 @@ Biopesticides treat the symptom. The photo sets the context and does not show th
 
 ::: notes
 Farmers answer first, technical staff second.
+:::
+
+## {background-image="../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Farmers speak first.]{.band .bottom}
+
+[Photo: Kauê de Sousa]{.credit}
+
+::: notes
+Crop room in Ecuador. Group by crop and country, farmers and technical staff together.
 :::
 
 ## Crop rooms I (60 min)

@@ -19,7 +19,7 @@ title-slide-attributes:
 
 ## Keep an eye on the data {.split}
 
-![](../assets/img/photos/tanzania-27.jpg){.half fig-alt="Keep an eye on the data"}
+![](../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="Keep an eye on the data"}
 
 ::: {.right}
 - Submissions by moment and field agent
@@ -27,7 +27,7 @@ title-slide-attributes:
 - GPS and planting date present
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Bioversity International]{.credit .left}
 
 ## Document the trial
 

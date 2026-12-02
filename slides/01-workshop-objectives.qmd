@@ -130,7 +130,7 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 
 ## How we work {.split}
 
-![](../assets/img/photos/tanzania-04.jpg){.half fig-alt="How we work"}
+![](../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="How we work"}
 
 ::: {.right}
 - Groups by crop, farmers and technical staff together
@@ -138,7 +138,7 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 - Each morning starts with a recap
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

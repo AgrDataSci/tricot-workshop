@@ -125,6 +125,18 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
 
+## On station {.split}
+
+![](../assets/img/photos/station-trial-groundnut.jpg){.half fig-alt="On station"}
+
+::: {.right}
+- Few sites, managed by researchers
+- Blocks and replicates in one field
+- Precise, but far from farmers' conditions
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
 ## Each approach answers a different question
 
 | Approach | Where | Who decides | Strength | Limit |
