@@ -67,7 +67,7 @@ These materials are developed by the Alliance of Bioversity International and CI
 
 ## Licence
 
-Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
+Text and slides are under [CC BY 4.0](LICENSE). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
 
 ## Part of maniva
 
