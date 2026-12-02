@@ -42,7 +42,6 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Cards | `::: {.cards}` with `::: {.card}` blocks, each starting with `[Heading]{.ch}` |
 | Numbers | `::: {.stats}` with `::: {.stat}` blocks, each starting with `[30+]{.num}` |
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
-| Your turn | `## Your turn {.quiz}`, a `[Question]{.question}` and a `::: {.options}` list of three |
 | Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
 | Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
 
@@ -50,6 +49,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 
 ## Rules for the assistant
 
+- **No quizzes.** Do not add question-and-answer slides.
 - **Less text.** One idea per slide, three short bullets at most. Move detail to speaker notes.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.

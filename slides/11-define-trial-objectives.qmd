@@ -93,20 +93,6 @@ criteria
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
-## Your turn {.quiz}
-
-[Most farmers in your trial are well resourced, in good rainfall areas. What is the risk?]{.question}
-
-::: {.options}
-- None, the best variety is the best
-- The winner may not suit other farmers
-- Too many replicates
-:::
-
-::: notes
-Answer. The winner may not suit other farmers. Results only travel to the farms the sample represents.
-:::
-
 ## Go deeper
 
 ::: {.res .video}
