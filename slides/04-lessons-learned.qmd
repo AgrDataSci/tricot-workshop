@@ -269,16 +269,20 @@ Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (
 Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
 :::
 
-## Data synthesis {.gslide}
+## Data synthesis
 
-![](../assets/img/figures/04/brown-network.png){.gfig fig-alt="Data synthesis"}
+::: {.figpair .synth}
+![](../assets/img/figures/04/brown-network.png){fig-alt="Network of bean genotypes across 14 trials"}
 
-[Fourteen bean trials in four countries, one analysis.]{.lead}
+![](../assets/img/figures/04/brown-fig5a.png){fig-alt="Top three genotypes by area, Postrera season"}
+:::
+
+[Rankings share one scale, so trials join easily.]{.lead}
 
 [Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ::: notes
-Each arrow is a win between two genotypes on the same farm. Pooling trials joins them into one network. Heat was the main driver.
+Fourteen common bean trials in Costa Rica, El Salvador, Honduras and Nicaragua. Left, Fig. 2, each arrow is a win between two genotypes on the same farm, and pooled trials join in one network. Right, Fig. 5a, the top three genotypes for each area in the Postrera season. Rankings need no common plot size, unit or scale, and the standard traits and metadata make trials comparable. Heat was the main driver.
 :::
 
 ## Locally adapted durum wheat
