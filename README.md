@@ -66,7 +66,9 @@ quarto preview
 
 These materials are developed by the Alliance of Bioversity International and CIAT as part of maniva, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561).
 
-<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48">
+This work was supported by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1536 and CONT-1773).
+
+<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 
 ## Licence
 
