@@ -100,7 +100,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## {background-image="../assets/img/slides/02/s13.jpg" background-size="contain" background-color="white" aria-label="Decentralized testing"}
 
-[[Atlin et al. (2001) Euphytica](https://doi.org/10.1023/A:1017557307800) · Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design · [Witcombe et al. (2005) Experimental Agriculture](https://doi.org/10.1017/S0014479705002656)]{.cite}
+[[Atlin et al. (2001) Euphytica](https://doi.org/10.1023/A:1017557307800) · [Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design](https://hdl.handle.net/10568/76948) · [Witcombe et al. (2005) Experimental Agriculture](https://doi.org/10.1017/S0014479705002656)]{.cite}
 
 ## {background-image="../assets/img/slides/02/s14.jpg" background-size="contain" background-color="white" aria-label="Decentralized on-farm trials"}
 

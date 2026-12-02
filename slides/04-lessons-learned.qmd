@@ -52,7 +52,7 @@ groundnut releases
 
 [Market traits drive choice. Preferences differ by zone, gender and segment.]{.lead}
 
-[[Daudi et al. (2026) Food and Energy Security](https://doi.org/10.1002/fes3.70228) · Kadege et al. (2026) Front. Sustain. Food Syst. · [Voss et al. (2025) Plants People Planet](https://doi.org/10.1002/ppp3.70035)]{.cite}
+[[Daudi et al. (2026) Food and Energy Security](https://doi.org/10.1002/fes3.70228) · [Kadege et al. (2026) Front. Sustain. Food Syst.](https://doi.org/10.3389/fsufs.2025.1639680) · [Voss et al. (2025) Plants People Planet](https://doi.org/10.1002/ppp3.70035)]{.cite}
 
 ::: notes
 Replace with the country of the workshop where data exist.
