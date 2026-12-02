@@ -1,0 +1,110 @@
+---
+title: "Participation in crop improvement"
+author: "Rachel Chase"
+description: "From Fisher and Gosset to farmer participation and decentralized testing"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/farmers-maize-group.jpg
+  data-background-size: cover
+  data-credit: "Photo: Stephanie Malyon (CIAT)"
+---
+
+## {background-image="../assets/img/photos/maize-farmer.jpg" background-size="cover" .photo}
+
+[Farmers have always experimented.]{.band .bottom}
+
+[Photo: Anne Wangalachi (CIMMYT)]{.credit}
+
+## Two roots of experimental design
+
+::: {.cards}
+
+::: {.card}
+[Ronald Fisher, Rothamsted]{.ch}
+
+- Randomization, replication, analysis of variance
+- Rules that make comparisons fair
+:::
+
+::: {.card .alt}
+[William Gosset, Guinness]{.ch}
+
+- Barley trials across Irish farms
+- Answers that hold on real farms, for real users
+:::
+
+:::
+
+[Parolini (2015) J Hist Biol]{.cite}
+
+::: notes
+The gosset R package is named after him. From Fisher we take fair comparisons, from Gosset the focus on users and many farms.
+:::
+
+## {background-image="../assets/img/slides/02/s02.jpg" background-size="contain" background-color="white" aria-label="Experimental agriculture"}
+
+## {background-image="../assets/img/slides/02/s04.jpg" background-size="contain" background-color="white" aria-label="Challenge 1, variety turnover"}
+
+## {background-image="../assets/img/slides/02/s05.jpg" background-size="contain" background-color="white" aria-label="Challenge 2, farmer participation"}
+
+## {background-image="../assets/img/slides/02/s06.jpg" background-size="contain" background-color="white" aria-label="Challenge 3, adaptation to climate change"}
+
+## {background-image="../assets/img/slides/02/s10.jpg" background-size="contain" background-color="white" aria-label="The origins of agricultural experimentation"}
+
+## {background-image="../assets/img/slides/02/s12.jpg" background-size="contain" background-color="white" aria-label="Participatory research"}
+
+## {background-image="../assets/img/slides/02/s13.jpg" background-size="contain" background-color="white" aria-label="Decentralized testing"}
+
+## {background-image="../assets/img/slides/02/s14.jpg" background-size="contain" background-color="white" aria-label="Decentralized on-farm trials"}
+
+## Variability is information {.split}
+
+![](../assets/img/photos/tanzania-landscape.jpg){.half fig-alt="Variability is information"}
+
+::: {.right}
+- Not which option is best on average
+- But where, for whom, and under which conditions
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+## {background-image="../assets/img/slides/02/s16.jpg" background-size="contain" background-color="white" aria-label="Reliability and validity"}
+
+## {background-image="../assets/img/slides/02/s17.jpg" background-size="contain" background-color="white" aria-label="The wisdom of crowds"}
+
+## {background-image="../assets/img/slides/02/s18.jpg" background-size="contain" background-color="white" aria-label="Each approach answers a different question"}
+
+## Your turn {.quiz}
+
+[Your first season shows no clear differences between varieties. What raises power most next season?]{.question}
+
+::: {.options}
+- Add more varieties
+- Add more farmers
+- Ask about more traits
+:::
+
+::: notes
+Answer. Add more farmers. Each farm is a replicate. More varieties would do the opposite.
+:::
+
+## Go deeper
+
+::: {.res .video}
+[Video]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variability, validity, replication and randomization]{.muted}
+:::
+
+::: {.res .video}
+[Video]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Farmer experiments, PVS, mother and baby trials]{.muted}
+:::
+
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 1]{.muted}
+:::
+
+## {background-image="../assets/img/photos/farmer-weeding.jpg" background-size="cover" .photo}
+
+[Thank you]{.band .bottom}
+
+[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+
+[Photo: Miguel Mamon]{.credit}

@@ -1,0 +1,111 @@
+---
+title: "Lessons learned from tricot"
+author: "Kauê de Sousa"
+description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-beans-harvest.jpg
+  data-background-size: cover
+  data-credit: "Photo: Berta Ortiz"
+---
+
+## {background-image="../assets/img/slides/04/s02.jpg" background-size="contain" background-color="white" aria-label="Map of tricot trials since 2013"}
+
+## Example. Tanzania
+
+::: {.stats}
+
+::: {.stat}
+[1,203]{.num}
+
+groundnut farmers
+:::
+
+::: {.stat}
+[372]{.num}
+
+bean farmers
+:::
+
+::: {.stat}
+[300]{.num}
+
+amaranth farmers
+:::
+
+::: {.stat}
+[2]{.num}
+
+groundnut releases
+:::
+
+:::
+
+[Market traits drive choice. Preferences differ by zone, gender and segment.]{.lead}
+
+[Daudi et al. (2026) · Kadege et al. (2026) · Voss et al. (2025)]{.cite}
+
+::: notes
+Replace with the country of the workshop where data exist.
+:::
+
+## {background-image="../assets/img/slides/04/s04.jpg" background-size="contain" background-color="white" aria-label="Market segments"}
+
+## {background-image="../assets/img/slides/04/s05.jpg" background-size="contain" background-color="white" aria-label="Market segments, results"}
+
+## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" .photo}
+
+[What else tricot has taught us]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## {background-image="../assets/img/slides/04/s07.jpg" background-size="contain" background-color="white" aria-label="Motivation"}
+
+## {background-image="../assets/img/slides/04/s08.jpg" background-size="contain" background-color="white" aria-label="Cost"}
+
+## {background-image="../assets/img/slides/04/s09.jpg" background-size="contain" background-color="white" aria-label="Adoption"}
+
+## {background-image="../assets/img/slides/04/s10.jpg" background-size="contain" background-color="white" aria-label="Climate risk"}
+
+## {background-image="../assets/img/slides/04/s11.jpg" background-size="contain" background-color="white" aria-label="Data synthesis"}
+
+## {background-image="../assets/img/slides/04/s12.jpg" background-size="contain" background-color="white" aria-label="Durum wheat in Ethiopia"}
+
+## {background-image="../assets/img/slides/04/s13.jpg" background-size="contain" background-color="white" aria-label="Durum wheat results"}
+
+## {background-image="../assets/img/slides/04/s14.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
+
+## {background-image="../assets/img/slides/04/s16.jpg" background-size="contain" background-color="white" aria-label="Gari and eba"}
+
+## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
+
+## {background-image="../assets/img/slides/04/s19.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
+
+## What tricot tells us, and what it does not
+
+::: {.cards}
+
+::: {.card}
+[Tells us]{.ch}
+
+- Which options users prefer, for which traits
+- Where and for whom
+- What drives the choice
+:::
+
+::: {.card .alt}
+[Does not tell us]{.ch}
+
+- How much better, unless measured
+- Why, unless asked
+- Much, with few replicates
+:::
+
+:::
+
+## {background-image="../assets/img/photos/bean-diversity.jpg" background-size="cover" .photo}
+
+[Thank you]{.band .bottom}
+
+[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+
+[Photo: Georgina Smith (CIAT)]{.credit}

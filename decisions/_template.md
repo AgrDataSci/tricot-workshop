@@ -1,47 +1,29 @@
 # Title as a question
 
-**Status:** historical | reviewed-not-executed | tested-on-synthetic-data | validated-against-original-results
-**Script:** `script/NN-name.R`
-**Test:** `tests/test-NN-name.R`
-**Input data:** `data/file.csv`, described in `metadata/file.csv`
-**Outputs:** `output/file.csv`
+**Status:** proposed | tried | revised
+**Sessions:** `slides/NN-name.qmd`
+**Tried in:** workshop, place, month and year
 
-## Scientific question
+## Question
 
-What the analysis answers, in one or two sentences.
+What the decision answers, in one or two sentences.
 
-## Data and protocol
+## Choice and why
 
-Where the data come from, the protocol that produced them, the sample, and any metadata the analysis depends on (observer, instrument, scale, timing, units).
-
-## Method and why
-
-The method, and the reason it fits the question and the data.
-
-## Assumptions
-
-Design and statistical assumptions the results rely on, and how you checked them.
+What was chosen, and the reason it fits the participants and the goal.
 
 ## Alternatives
 
-Other defensible methods, and when to prefer them.
+Other defensible choices, and when to prefer them.
 
-## Diagnostics
+## What we saw
 
-Checks run before trusting the results, and what they showed.
+What happened when it was tried, and what participants said.
 
-## What the results support
+## When adapting
 
-Conclusions the results support, separated from interpretation and speculation.
-
-## What the results do not support
-
-Claims a reader might make that these results cannot back.
-
-## Limitations
-
-Known weaknesses and open questions.
+What to keep, and what to change for a different audience, length or crop.
 
 ## References
 
-Primary sources for the data, the method and any claim above, with DOIs.
+Sources behind the choice, with DOIs.

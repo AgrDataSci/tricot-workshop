@@ -1,33 +1,7 @@
-# History files
+/.quarto/
+/_site/
+*_files/
+.Rproj.user/
 .Rhistory
-.Rapp.history
-
-# Session Data files
 .RData
 .DS_Store
-
-# User-specific files
-.Ruserdata
-
-# Example code in package build process
-*-Ex.R
-
-# RStudio files
-.Rproj.user/
-
-
-# Temporary files created by R markdown
-*.utf8.md
-*.knit.md
-
-# R Environment Variables
-.Renviron
-
-
-# renv project library (renv.lock and renv/activate.R stay in the repository)
-renv/library/
-renv/local/
-renv/staging/
-renv/cellar/
-renv/python/
-

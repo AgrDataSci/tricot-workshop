@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - prepare.qmd
+    - agenda.qmd
+    - facilitate.qmd
+    - slides/*.qmd
+
+website:
+  title: "tricot design workshop"
+  description: "Open materials for a workshop that treats on-farm testing as a design process, with tricot as one of the tools"
+  site-url: https://agrdatasci.github.io/tricot-workshop/
+  repo-url: https://github.com/AgrDataSci/tricot-workshop
+  repo-actions: [edit, issue]
+  navbar:
+    left:
+      - href: index.qmd
+        text: Sessions
+      - href: prepare.qmd
+        text: Before the workshop
+      - href: facilitate.qmd
+        text: Run a workshop
+      - href: agenda.qmd
+        text: Example agenda
+    right:
+      - icon: github
+        href: https://github.com/AgrDataSci/tricot-workshop
+  page-footer:
+    left: "Text and slides CC BY 4.0. Photos keep the credit of their author, see [credits](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md)."
+    right: "Alliance of Bioversity International and CIAT"
+
+format:
+  html:
+    theme: [cosmo, assets/site.scss]
+    toc: true
+    lang: en

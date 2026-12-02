@@ -1,0 +1,122 @@
+---
+title: "Define trial objectives. Selection of participants and varieties"
+author: "Rachel Chase"
+description: "What, for whom, where. Trial types, checks, traits, sample size and who takes part"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/benin-08.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/benin-09.jpg" background-size="cover" .photo}
+
+[What are we testing, for whom, and where?]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## Four types of trials
+
+| Type | Options | Checks | Rule |
+|---|---|---|---|
+| Pre-breeding, genebank | Many | Few | 30 tests per option |
+| Late-stage, release | 8 to 14 | 30% | Two seasons, keep half |
+| Seed system, promotion | 5 to 10 | 30% | 30 tests per option |
+| Consumer, product | Few | A market product | More tests than a field trial |
+
+[Module 5 · Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+
+## Target product profile
+
+::: {.cards}
+
+::: {.card}
+[Essential]{.ch}
+
+- Threshold traits, at least as good as the benchmark
+- Improve traits, better than the benchmark
+:::
+
+::: {.card .alt}
+[Nice to have]{.ch}
+
+- Add value
+- A competitive edge, not required
+:::
+
+:::
+
+[The benchmark is the market leader of the segment. It goes in the trial as a check.]{.lead}
+
+## {background-image="../assets/img/slides/11/s04.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
+
+## How many
+
+::: {.stats}
+
+::: {.stat}
+[30+]{.num}
+
+tests per option
+:::
+
+::: {.stat}
+[3]{.num}
+
+options per farm
+:::
+
+::: {.stat}
+[100]{.num}
+
+farms for 10 options
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+criteria
+:::
+
+:::
+
+[Chase et al. (2026) Product testing with users in agriculture and food]{.cite}
+
+## Who takes part {.split}
+
+![](../assets/img/photos/tanzania-05.jpg){.half fig-alt="Who takes part"}
+
+::: {.right}
+- Plan the sample, do not draw it at random
+- Cover farm types, gender and environments
+- Then assign options at random
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## Your turn {.quiz}
+
+[Most farmers in your trial are well resourced, in good rainfall areas. What is the risk?]{.question}
+
+::: {.options}
+- None, the best variety is the best
+- The winner may not suit other farmers
+- Too many replicates
+:::
+
+::: notes
+Answer. The winner may not suit other farmers. Results only travel to the farms the sample represents.
+:::
+
+## Go deeper
+
+::: {.res .video}
+[Video]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, target environments and farm typologies]{.muted}
+:::
+
+::: {.res .video}
+[Video]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Product profiles, trial types and sample size]{.muted}
+:::
+
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapters 2 and 3, with the calculators]{.muted}
+:::

@@ -1,0 +1,141 @@
+---
+title: "Workshop objectives and the design process"
+author: "Kauê de Sousa"
+description: "Why the workshop is a design process with tricot embedded, and what each team leaves with"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-03.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" .photo}
+
+[tricot is a tool. Your case is the work.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## Before and during the workshop
+
+::: {.cards}
+
+::: {.card}
+[Before]{.ch}
+
+- The handbook at learn.climmob.net
+- Seven short video modules
+- Your one-page case brief
+:::
+
+::: {.card .alt}
+[Together]{.ch}
+
+- Find the real problem
+- Choose the right tool
+- Design the trial and the data plan
+:::
+
+:::
+
+## One design process
+
+::: {.flow}
+
+::: {.step}
+[Understand]{.chev}
+
+Why tricot, and the problem behind the problem
+:::
+
+::: {.step}
+[Frame]{.chev}
+
+From validated problems to research questions
+:::
+
+::: {.step}
+[Design]{.chev}
+
+ClimMob, trial design, SOPs and data governance
+:::
+
+::: {.step}
+[Plan]{.chev}
+
+Actions, roles and support
+:::
+
+:::
+
+::: notes
+Each day moves a case one step. The agenda adapts to the length of the workshop.
+:::
+
+## What each team leaves with
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Reported problem]{.ch}
+
+
+:::
+
+::: {.card}
+[Alternative explanations]{.ch}
+
+
+:::
+
+::: {.card}
+[Validated problem]{.ch}
+
+
+:::
+
+::: {.card}
+[Candidate pathways]{.ch}
+
+
+:::
+
+::: {.card}
+[Research question]{.ch}
+
+
+:::
+
+::: {.card}
+[Trial design]{.ch}
+
+
+:::
+
+::: {.card}
+[Data plan]{.ch}
+
+
+:::
+
+::: {.card}
+[Agreed actions]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+The case canvas is the thread of the workshop. Teams fill one block after each group session.
+:::
+
+## How we work {.split}
+
+![](../assets/img/photos/tanzania-04.jpg){.half fig-alt="How we work"}
+
+::: {.right}
+- Groups by crop, farmers and technical staff together
+- Learn by doing, with real data in ClimMob
+- Each morning starts with a recap
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}

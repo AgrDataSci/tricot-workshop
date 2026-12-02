@@ -1,0 +1,223 @@
+---
+title: "The problem behind the problem"
+author: "Kauê de Sousa"
+description: "Three stories where the reported problem was not the real one, and tools to find the cause"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-farmer.jpg
+  data-background-size: cover
+  data-credit: "Photo: Georgina Smith (CIAT)"
+---
+
+## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" .photo}
+
+[“We are solving the wrong problem.”]{.band .center}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+::: notes
+The first risk Erika Hall lists in Just Enough Research (2013). Ask the room for one example.
+:::
+
+## Story 1. Finger millet, Uganda {.split}
+
+![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Story 1. Finger millet, Uganda"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Reported]{.chev}
+
+Grain falls. Farmers ask for compact fingers.
+:::
+
+::: {.step}
+[Found]{.chev}
+
+Heads are dried on bare soil.
+:::
+
+::: {.step}
+[Lever]{.chev}
+
+A tarp for drying, not a breeding pipeline.
+:::
+
+:::
+:::
+
+[Photo: Mabel Nabateregga]{.credit .left}
+
+::: notes
+The trait request was real. The cause sat after harvest. The photo sets the context and does not show the crop of the story.
+:::
+
+## Story 2. Fonio, Nigeria and Benin {.split}
+
+![](../assets/img/photos/tanzania-landscape.jpg){.half fig-alt="Story 2. Fonio, Nigeria and Benin"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Reported]{.chev}
+
+Plants lodge. Farmers ask for resistant materials.
+:::
+
+::: {.step}
+[Found]{.chev}
+
+Strong winds.
+:::
+
+::: {.step}
+[Lever]{.chev}
+
+Trees as windbreaks, with other benefits.
+:::
+
+:::
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+The breeding answer is not wrong, just not the cheapest lever. The photo sets the context and does not show the crop of the story.
+:::
+
+## Story 3. Peach palm, Colombia {.split}
+
+![](../assets/img/photos/soil-hand.jpg){.half fig-alt="Story 3. Peach palm, Colombia"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Reported]{.chev}
+
+Pests and diseases.
+:::
+
+::: {.step}
+[Found]{.chev}
+
+Malnourished plants on poor soils, high density.
+:::
+
+::: {.step}
+[Lever]{.chev}
+
+Soil fertility and spacing.
+:::
+
+:::
+:::
+
+[Photo: Georgina Smith (CIAT)]{.credit .left}
+
+::: notes
+Biopesticides treat the symptom. The photo sets the context and does not show the crop of the story.
+:::
+
+## Ask why, five times
+
+| Why | Answer |
+|---|---|
+| Why do farmers lose grain? | Grain falls before the store |
+| Why does it fall? | It drops from the heads while they dry |
+| Why is it lost? | Heads dry on the soil |
+| Why on the soil? | No tarp at hand |
+| Why not? | Nobody tested drying options with farmers |
+
+[Illustrative chain built on the finger millet story]{.cite}
+
+## Draw the problem tree
+
+::: {.tree}
+::: {.row}
+[Lower income]{.leaf} [Less food]{.leaf} [Fewer growers]{.leaf}
+:::
+
+[▲ effects]{.muted}
+
+[The problem as farmers state it]{.trunk}
+
+[▲ causes]{.muted}
+
+::: {.row}
+[Genetics]{.root} [Management]{.root} [Post-harvest]{.root} [Markets]{.root}
+:::
+:::
+
+## A verb you can finish
+
+::: {.cards}
+
+::: {.card}
+[Use]{.ch}
+
+- describe
+- evaluate
+- identify
+- compare
+:::
+
+::: {.card .alt}
+[Avoid]{.ch}
+
+- understand
+- explore
+- improve
+:::
+
+:::
+
+[Hall (2013) Just Enough Research]{.cite}
+
+## Challenge the reported problem {.split}
+
+![](../assets/img/photos/tanzania-19.jpg){.half fig-alt="Challenge the reported problem"}
+
+::: {.right}
+- Whose problem is it?
+- When and where does it happen?
+- How much is lost?
+- What have farmers tried?
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+::: notes
+Farmers answer first, technical staff second.
+:::
+
+## Crop rooms I (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+State the reported problem
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Farmers explain when, where, how
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Three alternative explanations
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+What evidence tells them apart
+:::
+
+:::

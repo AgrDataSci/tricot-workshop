@@ -1,0 +1,89 @@
+---
+title: "Budgeting for tricot trials"
+author: "Stephen Angudubo, Grecia Benavente, Rachel Chase, Jacob van Etten"
+description: "Cost drivers of a tricot trial and the costing templates"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/extension-worker.jpg
+  data-background-size: cover
+  data-credit: "Photo: Georgina Smith (CIAT)"
+---
+
+## Why costing matters {.split}
+
+![](../assets/img/photos/tanzania-18.jpg){.half fig-alt="Why costing matters"}
+
+::: {.right}
+- Realistic budgets
+- Fair cost-sharing between partners
+- Efficiency without losing quality
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## Costing templates {.big-list}
+
+- [Template for grain crops](https://hdl.handle.net/10568/182169)
+- [Template for roots, tubers and bananas](https://hdl.handle.net/10568/182170)
+- [Guidelines](https://hdl.handle.net/10568/181933)
+
+## Main cost drivers
+
+::: {.stats}
+
+::: {.stat}
+[37%]{.num}
+
+per diem
+:::
+
+::: {.stat}
+[29%]{.num}
+
+materials
+:::
+
+::: {.stat}
+[14%]{.num}
+
+field labour
+:::
+
+::: {.stat}
+[USD 142]{.num}
+
+per farmer
+:::
+
+:::
+
+[Example trial, 110 farmers. Source https://hdl.handle.net/10568/182411]{.cite}
+
+## Hands-on
+
+::: {.cards}
+
+::: {.card}
+[Task]{.ch}
+
+- Two groups
+- Fill the grain crop template
+- Use your institution's salaries and local prices
+:::
+
+::: {.card .alt}
+[Assumptions]{.ch}
+
+- 110 farmers, 10 varieties
+- 84 planting units per variety per plot
+- 2 research and 4 extension visits
+:::
+
+:::
+
+## {background-image="../assets/img/photos/tanzania-28.jpg" background-size="cover" .photo}
+
+[Thank you]{.band .bottom}
+
+[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}

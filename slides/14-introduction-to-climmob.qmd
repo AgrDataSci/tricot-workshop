@@ -1,0 +1,81 @@
+---
+title: "Introduction to ClimMob"
+author: "Kauê de Sousa"
+description: "What ClimMob does across the trial, who does what, and the three phases of a project"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/smart-phone.jpg
+  data-background-size: cover
+  data-credit: "Photo: Georgina Smith (CIAT)"
+---
+
+## {background-image="../assets/img/slides/14/s02.jpg" background-size="contain" background-color="white" aria-label="ClimMob and tricot"}
+
+## Three phases, sixteen steps
+
+::: {.flow}
+
+::: {.step}
+[Before]{.chev}
+
+Project, field agents, options<br>Registration, randomization, packages
+:::
+
+::: {.step}
+[During]{.chev}
+
+Data collection moments<br>Monitoring
+:::
+
+::: {.step}
+[After]{.chev}
+
+Documentation, report<br>Feedback, sharing
+:::
+
+:::
+
+## Who does what {.split}
+
+![](../assets/img/photos/farmer-tablet.jpg){.half fig-alt="Who does what"}
+
+::: {.right}
+- Implementers design and check
+- Field agents register and collect
+- Farmers grow, rank and get results
+:::
+
+[Photo: Manon Koningstein (CIAT)]{.credit .left}
+
+## {background-image="../assets/img/slides/14/s06.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
+
+## Common mistakes {.big-list}
+
+- Fewer than 30 tests per option
+- Packages after land preparation
+- Long registration forms
+- Option names typed by hand
+- No planting date or location
+
+## Before the next session
+
+::: {.cards}
+
+::: {.card}
+[Account]{.ch}
+
+climmob.net
+:::
+
+::: {.card}
+[Phone]{.ch}
+
+ODK Collect
+:::
+
+::: {.card}
+[Your case]{.ch}
+
+Options and traits
+:::
+
+:::

@@ -1,0 +1,68 @@
+---
+title: "tricot in practice I. Tasting exercise"
+author: "Kauê de Sousa, Rachel Chase"
+description: "A blind tasting with three options per participant, from packages to data in ClimMob"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/benin-17.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## {background-image="../assets/img/photos/beans-bowls.jpg" background-size="cover" .photo}
+
+[Everyone is a user. Let us test.]{.band .bottom}
+
+[Photo: Stephanie Malyon (CIAT)]{.credit}
+
+## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
+
+## {background-image="../assets/img/slides/06/s04.jpg" background-size="contain" background-color="white" aria-label="Options perform differently"}
+
+## How it runs
+
+::: {.flow}
+
+::: {.step}
+[Package]{.chev}
+
+Note your code
+:::
+
+::: {.step}
+[Taste]{.chev}
+
+A, then B, then C
+:::
+
+::: {.step}
+[Rank]{.chev}
+
+Best and worst, trait by trait
+:::
+
+::: {.step}
+[Submit]{.chev}
+
+In ClimMob
+:::
+
+:::
+
+::: notes
+Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, coded, one package of three per person.
+:::
+
+## What you judge
+
+| Trait | Question |
+|---|---|
+| Overall | Which did you like most, and least? |
+| Taste | Which is the sweetest, and the least sweet? |
+| Texture | Which has the best texture, and the worst? |
+| Why | Why did you choose your best option? |
+
+## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" .photo}
+
+[Results come back in the next session.]{.band .bottom}
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}

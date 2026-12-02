@@ -1,0 +1,155 @@
+---
+title: "The on-farm testing commons"
+author: "Kauê de Sousa, Rachel Chase"
+description: "maniva, open tricot data, analysis workflows, the knowledge base and the handbook"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/bean-diversity.jpg
+  data-background-size: cover
+  data-credit: "Photo: Georgina Smith (CIAT)"
+---
+
+## {background-image="../assets/img/slides/18/s02.jpg" background-size="contain" background-color="white" aria-label="Data is not in one place"}
+
+## maniva. An open commons for agricultural research
+
+::: {.cards}
+
+::: {.card}
+[Knowledge base]{.ch}
+
+what we know
+:::
+
+::: {.card}
+[Protocols]{.ch}
+
+how we do it
+:::
+
+::: {.card}
+[Data]{.ch}
+
+what we found
+:::
+
+::: {.card}
+[Analysis]{.ch}
+
+how we reason
+:::
+
+:::
+
+::: {.callout}
+**One link** [github.com/AgrDataSci/maniva](https://github.com/AgrDataSci/maniva). Paste it into your AI assistant.
+:::
+
+## tricot-data
+
+::: {.stats}
+
+::: {.stat}
+[511]{.num}
+
+trials
+:::
+
+::: {.stat}
+[84,636]{.num}
+
+sites
+:::
+
+::: {.stat}
+[41]{.num}
+
+crops
+:::
+
+::: {.stat}
+[20]{.num}
+
+countries
+:::
+
+:::
+
+[Open under CC0, one permanent DOI.]{.lead}
+
+[[doi:10.5281/zenodo.17112491](https://doi.org/10.5281/zenodo.17112491), numbers at the time of writing]{.cite}
+
+## The handbook {.split}
+
+![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="The handbook"}
+
+::: {.right}
+- Thirteen chapters, ten steps
+- Calculators and SOPs
+- [learn.climmob.net](https://learn.climmob.net)
+:::
+
+[Photo: Mabel Nabateregga]{.credit .left}
+
+## Try it with your case
+
+::: {.cards}
+
+::: {.card}
+[Design]{.ch}
+
+How many farms for 10 sorghum options?
+:::
+
+::: {.card}
+[Evidence]{.ch}
+
+What do we know about amaranth segments?
+:::
+
+::: {.card}
+[Data]{.ch}
+
+Which bambara groundnut trials are open?
+:::
+
+:::
+
+[Check every answer against its source.]{.lead}
+
+## How your trials join
+
+::: {.flow}
+
+::: {.step}
+[SOP]{.chev}
+
+Standard traits
+:::
+
+::: {.step}
+[ClimMob]{.chev}
+
+Design and collect
+:::
+
+::: {.step}
+[Document]{.chev}
+
+Eight forms
+:::
+
+::: {.step}
+[Publish]{.chev}
+
+tricot-data
+:::
+
+:::
+
+## {background-image="../assets/img/photos/beans-field.jpg" background-size="cover" .photo}
+
+[Thank you]{.band .bottom}
+
+[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+
+[Photo: Neil Palmer (CIAT)]{.credit}

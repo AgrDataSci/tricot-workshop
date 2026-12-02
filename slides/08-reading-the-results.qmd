@@ -1,0 +1,51 @@
+---
+title: "Reading the results"
+author: "Kauê de Sousa"
+description: "A recap and a guided reading of the ClimMob report from the tasting exercise"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-21.jpg
+  data-background-size: cover
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+---
+
+## Reading the ClimMob report
+
+| Section | Tells you |
+|---|---|
+| Participation | Who answered what |
+| Favourability | How often best or worst |
+| Log-worth | Probability of being preferred |
+| Trait correlation | What drives the overall choice |
+| Against a check | How often an option beats it |
+
+## Our results
+
+::: {.placeholder}
+Paste the log-worth plot from the report
+:::
+
+::: notes
+Which option won? Does overall follow taste or texture? Where do intervals overlap?
+:::
+
+## A ranking tells us, and does not
+
+::: {.cards}
+
+::: {.card}
+[Tells]{.ch}
+
+- Preference, with a probability
+- Which traits drive it
+- Differences between groups
+:::
+
+::: {.card .alt}
+[Does not tell]{.ch}
+
+- How much better
+- Why, unless asked
+- Much, with few replicates
+:::
+
+:::

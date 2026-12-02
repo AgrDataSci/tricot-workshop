@@ -1,0 +1,43 @@
+---
+title: "From results to decisions"
+author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
+description: "Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/nigeria-cassava-abc.jpg
+  data-background-size: cover
+  data-credit: "Photo: Abolore Bello"
+---
+
+## {background-image="../assets/img/slides/09/s02.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s03.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s04.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s05.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s06.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s07.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s08.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s09.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s10.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s11.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s13.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s14.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s15.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s16.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s17.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s18.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
+
+## {background-image="../assets/img/slides/09/s19.jpg" background-size="contain" background-color="white" aria-label="Slide from the groundnut results to decisions deck"}
