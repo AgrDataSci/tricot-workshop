@@ -8,17 +8,19 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
+## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
 
-[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ::: notes
 Each point is a farm. The map comes from tricot-data and updates with each release.
 :::
 
-## {background-image="../assets/img/maps/tricot-sites-cumulative.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Cumulative number of tricot sites by start year"}
+## {background-image="../assets/img/maps/tricot-sites-cumulative.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Cumulative number of tricot sites by start year"}
 
-[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ## Example. Tanzania
 
@@ -58,7 +60,44 @@ groundnut releases
 Replace with the country of the workshop where data exist.
 :::
 
-## Market segments in traditional vegetables {.wide-table}
+## Amaranth in Benin, Mali and Tanzania
+
+::: {.figtab}
+![](../assets/img/figures/04/voss-map.png){fig-alt="Map of trial sites"}
+
+|  | Benin | Mali | Tanzania |
+|---|---|---|---|
+| Farmers | 794 | 969 | 300 |
+| Women | 33% | 83% | 30% |
+| Household size | 16.7 | 18.4 | 3.9 |
+| Amaranth sold | 81% | 40% | 55% |
+| Income from amaranth | 22% | 24% | 34% |
+| Extension contact | 86% | 45% | 80% |
+:::
+
+[14 genebank varieties, 2,063 farmers.]{.lead}
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figure 1 and Table 2 of Voss et al. (2025). Shares of amaranth sold and of income from amaranth are among households that sell.
+:::
+
+## Each segment prefers different varieties
+
+::: {.figpair}
+![](../assets/img/figures/04/voss-fig4.png){fig-alt="Plackett-Luce estimates by farmer segment"}
+
+![](../assets/img/figures/04/voss-fig4b.png){fig-alt="Young women specialists"}
+:::
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists prefer Poli, AM-NKGN and AVAM1939, and their overall choice follows taste, yield and leaf size at the fourth harvest.
+:::
+
+## Four farmer segments {.wide-table}
 
 |  | Older women generalists | Young women specialists | Older men generalists | Young men specialists |
 |---|---|---|---|---|
@@ -67,19 +106,7 @@ Replace with the country of the workshop where data exist.
 | Income share from amaranth | 22% | 35% | 14% | 29% |
 | Years growing amaranth | 1.2 | 6.2 | 5.5 | 9.0 |
 
-[Amaranth, Benin, Mali and Tanzania. 14 genebank varieties, 2,063 farmers.]{.lead}
-
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-## Each segment prefers different varieties {.gslide}
-
-![](../assets/img/figures/04/voss-pca.png){.gfig fig-alt="Each segment prefers different varieties"}
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Principal components of Plackett-Luce estimates. Dots are varieties, arrows are traits. A2004 leads on marketability, and the segments split on yield, leaf size and survival.
-:::
 
 ## {background-image="../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
 

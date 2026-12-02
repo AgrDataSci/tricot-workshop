@@ -225,3 +225,12 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.small-table table td, .reveal .slides section.small-table table th { padding: 10px 16px; }
 .reveal .slides section.gslide img.gfig { max-height: 560px; max-width: 1400px; }
 .reveal .trio img { object-position: center 20%; }
+
+/* a figure beside a table, and a figure beside its zoom */
+.reveal .figtab { display: grid; grid-template-columns: 560px 1fr; gap: 40px; align-items: center; }
+.reveal .figtab img { width: 560px; margin: 0; }
+.reveal .figtab table { font-size: .62em; margin: 0; }
+.reveal .figtab td, .reveal .figtab th { padding: 9px 16px; }
+.reveal .figpair { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+.reveal .figpair img { width: 100%; max-height: 640px; object-fit: contain; margin: 0; }
+.reveal .figpair p:nth-of-type(2) img { border: 2px solid #34512f; border-radius: 8px; }

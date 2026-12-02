@@ -8,7 +8,8 @@ format:
     hash-type: number
     footer: "From problem to trial · part of [maniva](https://agrdatasci.github.io/maniva/)"
     logo: ../assets/img/maniva/maniva-mark.svg
-    preview-links: auto
+    preview-links: false
+    include-after-body: ../assets/new-tab.html
     menu: true
     transition: none
     center: false

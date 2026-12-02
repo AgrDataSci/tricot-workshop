@@ -42,4 +42,4 @@ format:
     theme: [cosmo, assets/site.scss]
     toc: true
     lang: en
-    include-after-body: assets/credits.html
+    include-after-body: [assets/credits.html, assets/new-tab.html]

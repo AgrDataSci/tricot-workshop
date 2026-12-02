@@ -77,9 +77,10 @@ countries
 
 [doi:10.5281/zenodo.17112491 <https://doi.org/10.5281/zenodo.17112491>, numbers at the time of writing]{.cite}
 
-## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 90%" background-position="center 30%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
+## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
 
-[Source. tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.figure-cap}
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ## The handbook {.split}
 
