@@ -10,7 +10,7 @@ project:
 
 website:
   title: "From problem to experiment"
-  description: "Designing product testing with users in agriculture and food, with the tricot approach. Open workshop materials, part of maniva"
+  description: "Designing agricultural and food trials with users. Open workshop materials, part of maniva"
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]

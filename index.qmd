@@ -1,6 +1,6 @@
 ---
 title: "From problem to experiment"
-subtitle: "Designing product testing with users in agriculture and food, with the tricot approach"
+subtitle: "Designing agricultural and food trials with users"
 toc: false
 ---
 

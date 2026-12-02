@@ -1,6 +1,6 @@
 # From problem to experiment
 
-Designing product testing with users in agriculture and food, with the tricot approach.
+Designing agricultural and food trials with users.
 
 > Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. Slides are Quarto reveal.js files published on GitHub Pages. Part of maniva, the AgrDataSci open commons for on-farm testing.
 
