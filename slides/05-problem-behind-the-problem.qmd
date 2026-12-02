@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" .photo}
 
-[“We are solving the wrong problem.”]{.band .center}
+[“Are we solving the right problem?”]{.band .center}
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
 
