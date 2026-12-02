@@ -20,6 +20,22 @@ title-slide-attributes:
 
 [Cremaschi et al (2026) <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
+## Protocols published on Zenodo
+
+::: {.figside .wide .shot}
+![](../assets/img/figures/17/zenodo-sop-sweetpotato.png){fig-alt="Zenodo record of the sweet potato tricot protocol"}
+
+- A DOI for each crop protocol
+- Every author credited by role
+- Generated from the ClimMob template
+:::
+
+[Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+The protocol is not just a document. Breeding networks first agree on what to measure on-farm, that is encoded as a ClimMob template, variables are linked through the Crop Ontology, and the PDF is generated from the template. The PDF is one view of a standardized data model. Researchers, data curator, data manager and editor each appear with their role.
+:::
+
 ## One variety, three names
 
 ::: {.cards}
@@ -41,6 +57,23 @@ title-slide-attributes:
 :::
 
 [[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)]{.cite}
+
+## One trait, many ways to measure it {.onto}
+
+[Variable = Trait + Method + Scale]{.lead}
+
+| Trait | Method | Scale |
+|---|---|---|
+| Storage root shape | Comparative ranking by users | Rank of 3 |
+| Storage root shape | Visual rating | 6-point scale |
+
+[Same trait identifier, so on-farm and station data line up.]{.lead}
+
+[Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
+
+::: notes
+Cassava example. The Crop Ontology gives each breeders variable a unique identifier. ClimMob and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
+:::
 
 ## {background-image="../assets/img/slides/17/s09.jpg" background-size="contain" background-color="white" aria-label="Personal identifiable information"}
 
@@ -174,6 +207,36 @@ Rule of thumb. If a country aid agency funds the project, directly or through CG
 
 ::: notes
 Projects funded through CGIAR or the Crop Trust bind the implementers to these terms. In return they join a large network and are credited for what they did. Farmers often want something else, such as seed or results, but they can join as authors. In Mancini et al. (2017), the Melfa and Workaye farmer community is listed among the authors.
+:::
+
+## Partners lead the papers {.split}
+
+![](../assets/img/photos/tanzania-18.jpg){.half fig-alt="Partners lead the papers"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[34 of 43]{.num}
+
+peer-reviewed tricot papers led by partners
+:::
+
+::: {.stat}
+[9]{.num}
+
+led by van Etten or de Sousa, on methods and the way forward
+:::
+
+:::
+
+[Data creators publish their own use cases.]{.lead}
+:::
+
+[Photo: Neil Palmer]{.credit .left}
+
+::: notes
+Count from the tricot knowledge base, team papers only, peer-reviewed. Partners means any first author other than Jacob van Etten and Kauê de Sousa, from national programmes, CGIAR centres, universities and students. The 9 are methods, software and perspectives. Counting all 61 team outputs, including reports and guides, partners lead 50.
 :::
 
 ## Like GBIF for biodiversity {.split}

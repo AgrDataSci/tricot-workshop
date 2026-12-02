@@ -308,3 +308,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.split .stats:has(> .stat:nth-child(3):last-child) .stat .num { font-size: 1.9em; }
 .reveal .slides section.split .right .lead { text-align: left; font-size: .85em; }
 .reveal .slides section.split .right ol li { margin-bottom: .5em; }
+.reveal .figside.shot img { border: 1px solid #d0d0d0; border-radius: 8px; }
+.reveal .slides section.split .stats:has(> .stat:nth-child(2):last-child) { grid-template-columns: 1fr; }
+.reveal .figside.shot { grid-template-columns: 1fr 420px; margin-top: 60px; }
+.reveal .slides section.onto table { font-size: .8em; margin-top: 30px; }
+.reveal .slides section.onto table td, .reveal .slides section.onto table th { padding: 16px 22px; }
+.reveal .slides section.onto .lead { margin-top: 1.2em; }
