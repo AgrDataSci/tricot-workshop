@@ -108,6 +108,32 @@ Replace with the country of the workshop where data exist.
 
 [Alamu et al (2023) JSFA <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
+## Diversity on farm
+
+::: {.trio}
+::: {}
+![](../assets/img/photos/tanzania-bean-mixture.jpg){fig-alt="Mixtures kept at home"}
+
+[Mixtures kept at home]{.cap}
+
+[Photo: Kauê de Sousa]{.credit-small}
+:::
+::: {}
+![](../assets/img/photos/tanzania-bean-mixture-close.jpg){fig-alt="Many varieties in one basin"}
+
+[Many varieties in one basin]{.cap}
+
+[Photo: Kauê de Sousa]{.credit-small}
+:::
+::: {}
+![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Each farm, its own harvest"}
+
+[Each farm, its own harvest]{.cap}
+
+[Photo: Kauê de Sousa]{.credit-small}
+:::
+:::
+
 ## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
 
 [Borman et al. (2024) under review]{.cite}

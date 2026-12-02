@@ -1,11 +1,11 @@
 /*-- scss:defaults --*/
-// maniva palette and type, from AgrDataSci/maniva site/styles.css
+// maniva palette, from AgrDataSci/maniva site/styles.css. Type is Inter, as on the slides
 $body-bg: #f8f8f8;
 $body-color: #18231a;
 $primary: #34512f;
 $link-color: #34512f;
-$font-family-sans-serif: "Atkinson Hyperlegible", system-ui, sans-serif;
-$headings-font-family: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+$font-family-sans-serif: Inter, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: Inter, "Helvetica Neue", Arial, sans-serif;
 $headings-font-weight: 700;
 $navbar-bg: #f8f8f8;
 $navbar-fg: #18231a;
@@ -13,7 +13,7 @@ $navbar-hl: #34512f;
 $footer-bg: #f8f8f8;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap');
 
 h1, h2, h3 { letter-spacing: -0.015em; }
 h2 { border-bottom: none !important; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #111; }
@@ -30,9 +30,9 @@ table td, table th { vertical-align: top; }
 .hero-credit { display: block; font-size: .8rem; color: #4b5a4e; text-align: right; margin-bottom: 1.5rem; }
 .phases { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 1rem 0 2rem; }
 .phases > div { background: #e6ede3; border-radius: 10px; padding: .8rem 1rem; }
-.phases strong { color: #34512f; display: block; font-size: 1.1rem; font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.phases strong { color: #34512f; display: block; font-size: 1.1rem; font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
 .layers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem 1.5rem; margin: 1rem 0; }
-.layers strong { display: block; color: #34512f; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-size: 1.15rem; }
+.layers strong { display: block; color: #34512f; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 1.15rem; }
 .layers em { color: #4b5a4e; display: block; }
 .copylink { display: flex; justify-content: space-between; align-items: center; background: #dcd5d5; border-radius: 10px;
   padding: .6rem .6rem .6rem 1.1rem; max-width: 36rem; margin: .5rem 0 1rem; font-size: 1.05rem; }

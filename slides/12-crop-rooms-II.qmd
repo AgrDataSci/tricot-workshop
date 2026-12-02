@@ -8,6 +8,12 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
+## {background-image="../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Map the options together.]{.band .bottom}
+
+[Photo: Kauê de Sousa]{.credit}
+
 ## Four levers for one problem
 
 ::: {.cards .two}

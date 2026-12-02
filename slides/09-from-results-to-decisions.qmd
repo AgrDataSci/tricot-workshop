@@ -2,10 +2,10 @@
 title: "From results to decisions"
 description: "Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-farmer.jpg
+  data-background-image: ../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
-  data-background-position: "center 18%"
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## {background-image="../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}

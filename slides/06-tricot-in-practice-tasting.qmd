@@ -8,11 +8,15 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/benin-22.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/colombia-chontaduro-tasting.jpg" background-size="cover" background-position="center 68%" .photo}
 
 [Everyone is a user. Let us test.]{.band .bottom}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: Kauê de Sousa]{.credit}
+
+::: notes
+Peach palm (chontaduro) tasting in Colombia, 2026. Cups coded A, B and C, one ClimMob package per taster.
+:::
 
 ## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
 

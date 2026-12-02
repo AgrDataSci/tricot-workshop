@@ -2,8 +2,8 @@
 title: "Run a workshop"
 ---
 
-![](assets/img/photos/tanzania-04.jpg){.hero fig-alt="A group discussion in Tanzania"}
-[Photo: Neil Palmer]{.hero-credit}
+![](assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="A workshop group in a circle, Ecuador"}
+[Photo: Kauê de Sousa]{.hero-credit}
 
 ## Principles
 
