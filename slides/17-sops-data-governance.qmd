@@ -216,9 +216,9 @@ Metadata of one trial file, data/cowpea/cowpea-GHA-057fab8893c4.json, shortened.
 ::: {.right}
 ::: {.stats}
 ::: {.stat}
-[34 of 43]{.num}
+[18 of 21]{.num}
 
-peer-reviewed tricot papers led by partners
+tricot research papers led by partners
 :::
 ::: {.stat .msg}
 Data creators publish their own use cases.
@@ -229,7 +229,7 @@ Data creators publish their own use cases.
 [Photo: Neil Palmer]{.credit .left}
 
 ::: notes
-Count from the tricot knowledge base, team papers only, peer-reviewed. Partners means any first author other than Jacob van Etten and Kauê de Sousa, from national programmes, CGIAR centres, universities and students. The other 9 are methods, software and perspectives. Counting all 61 team outputs, including reports and guides, partners lead 50.
+Count from the tricot knowledge base, peer-reviewed research articles that analyse tricot data. Partners means any first author other than Jacob van Etten and Kauê de Sousa, from national programmes, CGIAR centres, universities and students. The knowledge base is curated, so the full literature is larger. Reviews, software papers and perspectives are left out.
 :::
 
 ## Built on a multi-institutional partnership
