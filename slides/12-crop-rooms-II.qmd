@@ -1,11 +1,11 @@
 ---
 title: "Crop rooms II. Solution space and research questions"
-author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
 description: "Map options across four levers, choose traits, and write the research question"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## Four levers for one problem

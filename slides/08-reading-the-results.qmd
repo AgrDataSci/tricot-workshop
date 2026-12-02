@@ -1,11 +1,11 @@
 ---
 title: "Reading the results"
-author: "Kauê de Sousa"
 description: "A recap and a guided reading of the ClimMob report from the tasting exercise"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-21.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## Reading the ClimMob report

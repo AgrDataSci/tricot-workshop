@@ -1,26 +1,26 @@
 ---
 title: "tricot in practice I. Tasting exercise"
-author: "Kauê de Sousa, Rachel Chase"
 description: "A blind tasting with three options per participant, from packages to data in ClimMob"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-17.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/benin-22.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/benin-22.jpg" background-size="cover" background-position="center" .photo}
 
 [Everyone is a user. Let us test.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/slides/06/s04.jpg" background-size="contain" background-color="white" aria-label="Options perform differently"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## How it runs
 
@@ -65,11 +65,11 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 | Texture | Which has the best texture, and the worst? |
 | Why | Why did you choose your best option? |
 
-## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
 
 [Results come back in the next session.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

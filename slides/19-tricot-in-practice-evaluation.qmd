@@ -1,18 +1,18 @@
 ---
 title: "tricot in practice II. Plant or food product evaluation"
-author: "Kauê de Sousa, Rachel Chase, Stephen Angudubo"
 description: "A multi-trait evaluation where teams choose the traits and record context"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-29.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-24.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-24.jpg" background-size="cover" background-position="center" .photo}
 
 [This time, you choose the traits.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## {background-image="../assets/img/slides/19/s03.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
 
@@ -58,7 +58,7 @@ Discuss
 - Overall last, then why
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ## Trait choice shapes what we learn
 

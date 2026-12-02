@@ -1,11 +1,11 @@
 ---
 title: "Analytics behind the tricot data"
-author: "Kauê de Sousa"
-description: "How the Plackett-Luce model turns partial rankings into worth estimates"
+description: "How the Plackett-Luce model turns partial rankings into answers, with the gosset R package"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-27.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## From partial rankings to one scale {.split}
@@ -29,9 +29,94 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/07/s05.jpg" background-size="contain" background-color="white" aria-label="Network of varieties compared across farms"}
 
-## {background-image="../assets/img/slides/07/s07.jpg" background-size="contain" background-color="white" aria-label="Worth parameters"}
+## One question, one function
 
-## {background-image="../assets/img/slides/07/s08.jpg" background-size="contain" background-color="white" aria-label="Log-worth parameters"}
+| Question | gosset |
+|---|---|
+| Which options do people prefer? | `PlackettLuce()`, `plot()` |
+| Better than the check? | `reliability()` |
+| Which traits drive the choice? | `kendallTau()` |
+| Who prefers what? | `pltree()` |
+| Same winner on every trait? | `worth_map()` |
+| Does overall agree with yield? | `compare()` |
+
+[[gosset, R package](https://agrdatasci.github.io/gosset/)]{.cite}
+
+::: notes
+Each of the next slides answers one question with one function. The figures come from the two gosset vignettes, with real tricot data.
+:::
+
+## Which options do people prefer? {.gslide}
+
+![](../assets/img/gosset/plfit-1.png){.gfig fig-alt="Which options do people prefer?"}
+
+[`PlackettLuce()`]{.func}
+
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2 · Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Log-worth with intervals. Options to the right are preferred. Overlapping intervals mean no clear difference.
+:::
+
+## Better than the check? {.gslide}
+
+![](../assets/img/gosset/reliability-1.png){.gfig fig-alt="Better than the check?"}
+
+[`reliability()`]{.func}
+
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2 · Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Probability of being preferred over the check, Obasanjo-2. Above 0.5 beats the check, by market.
+:::
+
+## Which traits drive the choice? {.gslide}
+
+![](../assets/img/gosset/kendall-1.png){.gfig fig-alt="Which traits drive the choice?"}
+
+[`kendallTau()`]{.func}
+
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2 · Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Kendall correlation of each trait with overall acceptance. Taste leads in both markets.
+:::
+
+## Who prefers what? {.gslide}
+
+![](../assets/img/gosset/node_info2-1.png){.gfig fig-alt="Who prefers what?"}
+
+[`pltree()`]{.func}
+
+[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1 · van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+A Plackett-Luce tree splits the farms by rainfall in the first 45 days. The ranking changes between the two groups.
+:::
+
+## Same winner on every trait? {.gslide}
+
+![](../assets/img/gosset/worthmap-1.png){.gfig fig-alt="Same winner on every trait?"}
+
+[`worth_map()`]{.func}
+
+[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1 · van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Worth of each variety for each trait. Look for varieties strong on overall and on the traits farmers weigh most.
+:::
+
+## Does overall agree with yield? {.gslide}
+
+![](../assets/img/gosset/compare-1.png){.gfig fig-alt="Does overall agree with yield?"}
+
+[`compare()`]{.func}
+
+[Common bean, 10 varieties, five seasons in Nicaragua, gosset vignette 1 · van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Agreement between overall appreciation and yield. Points far from zero are varieties farmers value for more than yield.
+:::
 
 ## Read it in three steps
 
@@ -55,6 +140,20 @@ Do the intervals overlap?
 Better than the check?
 :::
 
+:::
+
+## Go deeper
+
+::: {.res .code}
+[Code]{.kind} **[Trait prioritization and crop performance](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[gosset vignette 1, common bean in Nicaragua]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Consumer testing of gari and eba](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[gosset vignette 2, cassava in Nigeria and Cameroon]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Use cases with decision records, part of maniva]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

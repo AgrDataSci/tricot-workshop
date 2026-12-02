@@ -1,30 +1,30 @@
 ---
 title: "Introduction to the tricot approach"
-author: "Kauê de Sousa"
 description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-09.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/benin-26.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
 
 [Many small trials, one big picture.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/slides/03/s05.jpg" background-size="contain" background-color="white" aria-label="tricot design"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## Three options, best and worst {.inset}
 
@@ -44,9 +44,9 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 22%" .photo}
 
 [Farmers manage, observe and rank. All season.]{.band .bottom}
 
@@ -60,7 +60,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s20.jpg" background-size="contain" background-color="white" aria-label="Trial report to farmers"}
 
-[[Schumann et al. (2024)](https://hdl.handle.net/10568/169094)]{.cite}
+[Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
 ## Planning defaults
 
@@ -92,7 +92,27 @@ criteria
 
 :::
 
-[[Chase et al. (2026) Product testing with users in agriculture and food](https://doi.org/10.5281/zenodo.20042955)]{.cite}
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+::: notes
+The defaults describe a full trial. The next slide is for teams that have never run tricot or any on-farm trial.
+:::
+
+## First time? Start with a pilot {.split}
+
+![](../assets/img/photos/tanzania-01.jpg){.half fig-alt="First time? Start with a pilot"}
+
+::: {.right}
+- About 50 farmers, even with 10 to 15 varieties
+- The pilot year tests the approach and the logistics
+- Easier to take in, also for sceptics
+:::
+
+[Photo: Neil Palmer]{.credit .left}
+
+::: notes
+Scale up to the full design in the second season, once the team and the farmers know the routine.
+:::
 
 ## Go deeper
 
@@ -105,7 +125,7 @@ criteria
 :::
 
 ::: {.res .paper}
-[Paper]{.kind} **[de Sousa et al. (2024) Agron. Sustain. Dev.](https://doi.org/10.1007/s13593-023-00937-1)**<br>[The tricot approach, an agile framework]{.muted}
+[Paper]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[The tricot approach, an agile framework]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

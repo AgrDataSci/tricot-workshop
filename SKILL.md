@@ -1,9 +1,11 @@
 ---
 name: tricot-workshop
-description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, ClimMob, trial design or data governance, or wants to treat on-farm testing as a design process that starts from the farmers' problem.
+description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, ClimMob, trial design or data governance, or wants to treat product testing with users as a design process that starts from the farmers' problem.
 ---
 
-# tricot design workshop
+# From problem to trial
+
+Designing agricultural and food experiments with users.
 
 Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva). The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
 
@@ -53,6 +55,8 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Less text.** One idea per slide, three short bullets at most. Move detail to speaker notes.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
+- **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.
+- **Show full DOIs.** Cite a paper as its short reference followed by the full DOI or handle as a link, not hidden behind the text.
 - **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit.
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
 - **Keep unpublished data out.** Ask before adding results from trials that are not yet public.

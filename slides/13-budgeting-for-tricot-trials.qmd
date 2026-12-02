@@ -1,11 +1,11 @@
 ---
 title: "Budgeting for tricot trials"
-author: "Stephen Angudubo, Grecia Benavente, Rachel Chase, Jacob van Etten"
 description: "Cost drivers of a tricot trial and the costing templates"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-27.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## Why costing matters {.split}
@@ -13,50 +13,156 @@ title-slide-attributes:
 ![](../assets/img/photos/tanzania-18.jpg){.half fig-alt="Why costing matters"}
 
 ::: {.right}
-- Realistic budgets
-- Fair cost-sharing between partners
-- Efficiency without losing quality
+- Realistic budgets and resource mobilization
+- Cost drivers and efficiency, without losing data quality
+- Fair cost-sharing between research, extension and seed systems
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
-## Costing templates {.big-list}
+## Costing supports scaling
 
-- [Template for grain crops](https://hdl.handle.net/10568/182169)
-- [Template for roots, tubers and bananas](https://hdl.handle.net/10568/182170)
-- [Guidelines](https://hdl.handle.net/10568/181933)
+::: {.flow}
+
+::: {.step}
+[Plan]{.chev}
+
+Standard planning and budgets
+:::
+
+::: {.step}
+[Negotiate]{.chev}
+
+Shared costs between partners
+:::
+
+::: {.step}
+[Report]{.chev}
+
+Accountability for the costs
+:::
+
+::: {.step}
+[Scale]{.chev}
+
+tricot in more breeding programmes
+:::
+
+:::
+
+::: notes
+Plans exist to scale tricot across most breeding programmes. Cost estimation is what makes that credible.
+:::
+
+## Costing templates
+
+| Resource | Link |
+|---|---|
+| Template for grain crops | <https://hdl.handle.net/10568/182169> |
+| Template for roots, tubers and bananas | <https://hdl.handle.net/10568/182170> |
+| Guidelines | <https://hdl.handle.net/10568/181933> |
+
+## Thirteen sheets, one trial budget
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Introduction]{.ch}
+
+
+:::
+
+::: {.card}
+[Trial dimension]{.ch}
+
+
+:::
+
+::: {.card}
+[Seed required]{.ch}
+
+
+:::
+
+::: {.card}
+[Seed multiplication]{.ch}
+
+
+:::
+
+::: {.card}
+[Unit prices]{.ch}
+
+
+:::
+
+::: {.card}
+[Material costs]{.ch}
+
+
+:::
+
+::: {.card}
+[Labour time]{.ch}
+
+
+:::
+
+::: {.card}
+[Labour costs]{.ch}
+
+
+:::
+
+::: {.card}
+[Travel expenses]{.ch}
+
+
+:::
+
+::: {.card}
+[Transport costs]{.ch}
+
+
+:::
+
+::: {.card}
+[Communication]{.ch}
+
+
+:::
+
+::: {.card}
+[Overview]{.ch}
+
+
+:::
+
+::: {.card}
+[Sensitivity and scenarios]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Walk through the template sheet by sheet. The overview sums the costs, and the last sheet tests scenarios.
+:::
 
 ## Main cost drivers
 
-::: {.stats}
+| Component | Trial cost (USD) | Share | Per farmer (USD) |
+|---|---|---|---|
+| Per diem | 5,752 | 36.8% | 52.29 |
+| Material | 4,474 | 28.6% | 40.67 |
+| Field labour | 2,236 | 14.3% | 20.33 |
+| Fuel and maintenance | 1,445 | 9.2% | 13.13 |
+| Communication | 973 | 6.2% | 8.84 |
+| Travel allowance | 764 | 4.9% | 6.95 |
+| Total | 15,644 |  | 142.22 |
 
-::: {.stat}
-[37%]{.num}
-
-per diem
-:::
-
-::: {.stat}
-[29%]{.num}
-
-materials
-:::
-
-::: {.stat}
-[14%]{.num}
-
-field labour
-:::
-
-::: {.stat}
-[USD 142]{.num}
-
-per farmer
-:::
-
-:::
-
-[[Example trial, 110 farmers](https://hdl.handle.net/10568/182411)]{.cite}
+[Example trial, 110 farmers <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Hands-on
 
@@ -65,9 +171,9 @@ per farmer
 ::: {.card}
 [Task]{.ch}
 
-- Two groups
+- Form two groups
 - Fill the grain crop template
-- Use your institution's salaries and local prices
+- Wages from your institution, prices from the local market
 :::
 
 ::: {.card .alt}
@@ -76,9 +182,12 @@ per farmer
 - 110 farmers, 10 varieties
 - 84 planting units per variety per plot
 - 2 research and 4 extension visits
+- 21 working days a month, 8 hours a day
 :::
 
 :::
+
+[Template for grain crops <https://hdl.handle.net/10568/182169> · Guidelines <https://hdl.handle.net/10568/181933>]{.cite}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

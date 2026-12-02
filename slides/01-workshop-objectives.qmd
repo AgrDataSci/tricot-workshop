@@ -1,18 +1,18 @@
 ---
 title: "Workshop objectives and the design process"
-author: "Kauê de Sousa"
 description: "Why the workshop is a design process with tricot embedded, and what each team leaves with"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-03.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
 
 [tricot is a tool. Your case is the work.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## Before and during the workshop
 
@@ -138,7 +138,7 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 - Each morning starts with a recap
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

@@ -1,18 +1,18 @@
 ---
 title: "Define trial objectives. Selection of participants and varieties"
-author: "Rachel Chase"
 description: "What, for whom, where. Trial types, checks, traits, sample size and who takes part"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-08.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/benin-09.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
 
 [What are we testing, for whom, and where?]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## Four types of trials
 
@@ -23,7 +23,7 @@ title-slide-attributes:
 | Seed system, promotion | 5 to 10 | 30% | 30 tests per option |
 | Consumer, product | Few | A market product | More tests than a field trial |
 
-[[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) · [Chase et al. (2026) Product testing with users in agriculture and food](https://doi.org/10.5281/zenodo.20042955)]{.cite}
+[[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) · Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Target product profile
 
@@ -49,7 +49,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/11/s04.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 
-[[de Sousa et al. (2024) Agronomy for Sustainable Development](https://doi.org/10.1007/s13593-023-00937-1) · [van Etten et al. (2016) Experimental Agriculture](https://doi.org/10.1017/S0014479716000739)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## How many
 
@@ -81,7 +81,9 @@ criteria
 
 :::
 
-[[Chase et al. (2026) Product testing with users in agriculture and food](https://doi.org/10.5281/zenodo.20042955)]{.cite}
+[First time with tricot? Pilot with about 50 farmers to test the approach and logistics.]{.lead}
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Who takes part {.split}
 
@@ -93,7 +95,81 @@ criteria
 - Then assign options at random
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
+
+## Sample by role, not by label
+
+::: {.cards .two}
+
+::: {.card}
+[Frame]{.ch}
+
+Communities where the crop is widely grown
+:::
+
+::: {.card}
+[Roles]{.ch}
+
+Growing, processing, marketing, across ages
+:::
+
+::: {.card}
+[Proportion]{.ch}
+
+Social groups roughly as present in the community
+:::
+
+::: {.card}
+[Dropouts]{.ch}
+
+Replace with someone of the same group and role
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Example from cassava in Nigeria. Ten participants per community, under a lead farmer the participants chose themselves. Start one to two months before planting material goes out.
+:::
+
+## Where to find participants
+
+::: {.cards}
+
+::: {.card}
+[Field agents]{.ch}
+
+Recruit in their own communities
+:::
+
+::: {.card}
+[Posters]{.ch}
+
+Shops, village halls
+:::
+
+::: {.card}
+[Groups]{.ch}
+
+Committees, cooperatives, with one host farm
+:::
+
+::: {.card}
+[Extension]{.ch}
+
+Trusted networks build ownership
+:::
+
+:::
+
+[Women and men at an even ratio. Invite farmers back every season.]{.lead}
+
+[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)]{.cite}
+
+::: notes
+Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle.
+:::
 
 ## Go deeper
 

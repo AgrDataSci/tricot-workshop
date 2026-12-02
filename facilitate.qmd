@@ -3,7 +3,7 @@ title: "Run a workshop"
 ---
 
 ![](assets/img/photos/tanzania-04.jpg){.hero fig-alt="A group discussion in Tanzania"}
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+[Photo: Neil Palmer]{.hero-credit}
 
 ## Principles
 

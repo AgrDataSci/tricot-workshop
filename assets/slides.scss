@@ -23,9 +23,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 /* title slide over a photo */
 .reveal section.quarto-title-block { text-align: left; }
-.reveal section.quarto-title-block h1.title { position: absolute; bottom: 242px; left: -110px; right: -110px; margin: 0;
-  padding: 22px 110px 8px; background: rgba(248,248,248,.92); font-size: 64px; font-weight: 800; color: #18231a; font-family: Inter, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.015em; line-height: 1.1; }
-.reveal section.quarto-title-block .quarto-title-authors { position: absolute; top: 658px; left: -110px; right: -110px; margin: 0;
+.reveal section.quarto-title-block h1.title { position: absolute; bottom: 160px; left: -110px; right: -110px; margin: 0;
+  padding: 26px 110px 26px; background: rgba(248,248,248,.92); font-size: 64px; font-weight: 800; color: #18231a; font-family: Inter, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.015em; line-height: 1.1; }
+.reveal section.quarto-title-block .quarto-title-authors { display: none; position: absolute; top: 658px; left: -110px; right: -110px; margin: 0;
   padding: 4px 110px 20px; background: rgba(248,248,248,.92); justify-content: flex-start; }
 .reveal section.quarto-title-block .quarto-title-author-name { font-size: 30px; font-weight: 700; }
 .reveal section.quarto-title-block p.subtitle { position: absolute; top: 730px; left: -110px; right: -110px; margin: 0;
@@ -114,11 +114,11 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
   color: #f6f3ea; font-weight: 800; font-size: 1.5em; font-family: Inter, "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.015em; line-height: 1.2; text-align: left; }
 .reveal .band.bottom { bottom: 70px; }
 .reveal .band.center { top: 330px; text-align: center; font-style: italic; }
-.reveal .credit { position: absolute; right: -20px; top: -34px; font-size: 15px; color: #fff;
-  text-shadow: 0 0 6px rgba(0,0,0,.9); }
-.reveal .credit.left { right: auto; left: -40px; }
-.reveal section.quarto-title-block[data-credit]::after { content: attr(data-credit); position: absolute; right: -20px;
-  top: -34px; font-size: 15px; color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.9); }
+.reveal .credit { position: absolute; left: -20px; top: -32px; font-size: 12px; color: rgba(255,255,255,.6);
+  letter-spacing: .02em; text-shadow: 0 0 2px rgba(0,0,0,.35); }
+.reveal .credit.left { left: -40px; }
+.reveal section.quarto-title-block[data-credit]::after { content: attr(data-credit); position: absolute; left: -20px;
+  top: -32px; font-size: 12px; color: rgba(255,255,255,.6); letter-spacing: .02em; text-shadow: 0 0 2px rgba(0,0,0,.35); }
 .reveal .links { position: absolute; left: 40px; bottom: 10px; font-size: .62em; }
 .reveal .links a { color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.9); }
 
@@ -172,7 +172,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.inset .pic img { width: 760px; height: auto; max-height: 560px; object-fit: cover; border-radius: 16px; margin: 0; }
 .reveal .slides section.inset .right { overflow: hidden; font-size: 1.05em; }
 .reveal .slides section.inset .right li { margin-bottom: .6em; }
-.reveal .credit-small { display: block; font-size: 15px; color: $gry; margin-top: 6px; }
+.reveal .credit-small { display: block; font-size: 12px; color: rgba(75,90,78,.6); margin-top: 4px; }
 
 /* three small photos */
 .reveal .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
@@ -192,3 +192,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.credits thead { display: none; }
 .reveal .slides section.credits table { font-size: .66em; }
 .reveal .cite a { text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* figures from the gosset vignettes */
+.reveal .slides section.gslide { text-align: center; }
+.reveal .slides section.gslide img.gfig { max-height: 590px; width: auto; margin: 0 auto; display: block; }
+.reveal .func { display: block; margin-top: 8px; font-size: .7em; color: $dkg; }
+.reveal .func code { background: $ltg; border-radius: 8px; padding: 4px 14px; color: $dkg; }

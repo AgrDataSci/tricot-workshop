@@ -3,7 +3,7 @@ title: "Before the workshop"
 ---
 
 ![](assets/img/photos/benin-08.jpg){.hero fig-alt="Farmers in Benin"}
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+[Photo: Neil Palmer]{.hero-credit}
 
 The workshop does not teach the tricot basics in the room. Participants go through these materials first.
 

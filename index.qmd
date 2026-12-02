@@ -1,11 +1,11 @@
 ---
-title: "tricot design workshop"
-subtitle: "Open materials to run on-farm testing as a design process"
+title: "From problem to trial"
+subtitle: "Designing agricultural and food experiments with users"
 toc: false
 ---
 
 ![](assets/img/photos/tanzania-19.jpg){.hero fig-alt="Farmers and researchers in a field in Tanzania"}
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.hero-credit}
+[Photo: Neil Palmer]{.hero-credit}
 
 Teams bring their own crop cases. They test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. The tricot basics are learned [before the workshop](prepare.qmd), so time together goes to the cases.
 
@@ -52,7 +52,7 @@ From results to decisions, trial objectives and research questions.
 
 | Session | Min | Slides |
 |---|---|---|
-| **Analytics behind the tricot data**<br>[How the Plackett-Luce model turns partial rankings into worth estimates. Prepared by Kauê de Sousa.]{.muted} | 15 | [open](slides/07-analytics-behind-tricot.qmd) |
+| **Analytics behind the tricot data**<br>[How the Plackett-Luce model turns partial rankings into answers, with the gosset R package. Prepared by Kauê de Sousa.]{.muted} | 15 | [open](slides/07-analytics-behind-tricot.qmd) |
 | **Reading the results**<br>[A recap and a guided reading of the ClimMob report from the tasting exercise. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/08-reading-the-results.qmd) |
 | **From results to decisions**<br>[Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions. Prepared by Kauê de Sousa, Rachel Chase, Stephen Angudubo.]{.muted} | 30 | [open](slides/09-from-results-to-decisions.qmd) |
 | **What tricot can and cannot test**<br>[Varieties, practices, food products and concepts, the fit check, and the alternatives. Prepared by Kauê de Sousa.]{.muted} | 30 | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |

@@ -9,8 +9,8 @@ project:
     - slides/*.qmd
 
 website:
-  title: "tricot design workshop"
-  description: "Open materials for a workshop that treats on-farm testing as a design process, with tricot as one of the tools"
+  title: "From problem to trial"
+  description: "Designing agricultural and food experiments with users. Open workshop materials, part of maniva"
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]

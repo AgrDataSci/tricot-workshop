@@ -1,24 +1,24 @@
 ---
 title: "SOPs, just enough data and data governance"
-author: "Kauê de Sousa"
 description: "Standard protocols, collecting only what is needed, consent, feedback and open data"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-14.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-15.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-15.jpg" background-size="cover" background-position="center" .photo}
 
 [Collect just enough data.]{.band .bottom}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ## {background-image="../assets/img/slides/17/s04.jpg" background-size="contain" background-color="white" aria-label="Data collection protocol"}
 
 ## {background-image="../assets/img/slides/17/s05.jpg" background-size="contain" background-color="white" aria-label="From breeding requirements to standardized data"}
 
-[[Cremaschi et al (2026)](https://doi.org/10.5281/zenodo.18428279)]{.cite}
+[Cremaschi et al (2026) <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ## One variety, three names
 
@@ -54,7 +54,7 @@ title-slide-attributes:
 - Results back to every farmer
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ## FAIR and CARE
 
@@ -76,7 +76,7 @@ title-slide-attributes:
 
 :::
 
-[[Carroll et al. (2020) Data Science Journal](https://doi.org/10.5334/dsj-2020-043)]{.cite}
+[Carroll et al. (2020) Data Science Journal <https://doi.org/10.5334/dsj-2020-043>]{.cite}
 
 ## Questions for each project {.big-list}
 

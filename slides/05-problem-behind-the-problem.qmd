@@ -1,18 +1,18 @@
 ---
 title: "The problem behind the problem"
-author: "Kauê de Sousa"
 description: "Three stories where the reported problem was not the real one, and tools to find the cause"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
-  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
 
 [“Are we working on the right problem?”]{.band .center}
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+[Photo: Neil Palmer]{.credit}
 
 ::: notes
 The first risk Erika Hall lists in Just Enough Research (2013). Ask the room for one example.
@@ -80,7 +80,7 @@ Trees as windbreaks, with other benefits.
 :::
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ::: notes
 The breeding answer is not wrong, just not the cheapest lever. The photo sets the context and does not show the crop of the story.
@@ -114,7 +114,7 @@ Soil fertility and spacing.
 :::
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ::: notes
 Biopesticides treat the symptom. The photo sets the context and does not show the crop of the story.
@@ -186,7 +186,7 @@ Biopesticides treat the symptom. The photo sets the context and does not show th
 - What have farmers tried?
 :::
 
-[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ::: notes
 Farmers answer first, technical staff second.
