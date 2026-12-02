@@ -16,10 +16,7 @@ website:
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]
-  favicon: assets/img/maniva/maniva-mark.svg
   navbar:
-    logo: assets/img/maniva/maniva-mark.svg
-    logo-alt: "maniva"
     left:
       - href: index.qmd
         text: Sessions
@@ -34,8 +31,6 @@ website:
         text: maniva
       - icon: github
         href: https://github.com/AgrDataSci/tricot-workshop
-  page-footer:
-    center: "Part of [maniva](https://agrdatasci.github.io/maniva/)"
 
 format:
   html:
