@@ -328,3 +328,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside.paper p:has(img) { text-align: center; margin: 0; }
 .reveal .figpair.net { grid-template-columns: auto 1fr; }
 .reveal .figpair.net p:first-child img { height: 620px; max-height: none; width: auto; max-width: none; object-fit: fill; }
+.reveal .figside.meta { grid-template-columns: 1fr 380px; gap: 30px; margin-top: 10px; }
+.reveal .figside.meta pre { font-size: .38em; line-height: 1.45; margin: 0; width: 100%; box-shadow: none; }
+.reveal .figside.meta pre code { max-height: 660px; padding: 18px 22px; border-radius: 10px; }
+.reveal .figside.meta { grid-template-columns: 1fr 360px; margin-top: 30px; }
+.reveal .figside.meta pre { font-size: .47em; }
+.reveal .figside.meta ul { font-size: .78em; }
