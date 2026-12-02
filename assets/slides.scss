@@ -156,7 +156,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .stat .num, .card .ch, .chev, .trunk { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
 .reveal .copylink { display: block; width: 78%; margin: .6em auto 0; background: #dcd5d5; border-radius: 14px; padding: 22px 30px;
   font-size: .8em; text-align: left; }
-.reveal .copylink strong { float: right; background: $bur; color: #fff; border-radius: 10px; padding: 2px 20px; }
+.reveal .copylink { display: flex; justify-content: space-between; align-items: center; }
+.reveal .copylink code { background: none; color: #18231a; font-size: 1em; }
+.reveal .copylink .btn-copy { background: $bur; color: #fff; border: 0; border-radius: 10px; padding: 6px 26px; font: inherit; font-weight: 700; cursor: pointer; }
 .reveal .layers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 34px; text-align: left; border-top: 2px solid #111;
   padding-top: .5em; }
 .reveal .layers p { margin: 0 0 .2em; font-size: .72em; }

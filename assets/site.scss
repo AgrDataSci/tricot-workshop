@@ -36,7 +36,8 @@ table td, table th { vertical-align: top; }
 .layers em { color: #4b5a4e; display: block; }
 .copylink { display: flex; justify-content: space-between; align-items: center; background: #dcd5d5; border-radius: 10px;
   padding: .6rem .6rem .6rem 1.1rem; max-width: 36rem; margin: .5rem 0 1rem; font-size: 1.05rem; }
-.copylink a.btn-copy { background: #6b4044; color: #fff; border-radius: 8px; padding: .35rem 1rem; text-decoration: none; font-weight: 700; }
+.copylink code { background: none; color: #18231a; font-size: 1rem; padding: 0; }
+.copylink .btn-copy { background: #6b4044; color: #fff; border: 0; border-radius: 8px; padding: .35rem 1.1rem; font-weight: 700; cursor: pointer; }
 .manifoot { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
 .manifoot img { height: 54px; }
 @media (max-width: 700px) { .phases, .layers { grid-template-columns: 1fr 1fr; } }

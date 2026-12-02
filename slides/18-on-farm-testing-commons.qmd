@@ -37,7 +37,9 @@ title-slide-attributes:
 
 [Paste this into any AI assistant with web access, then ask your question.]{.lead}
 
-[github.com/AgrDataSci/maniva **Copy link**]{.copylink}
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
 
 ::: notes
 Show the site agrdatasci.github.io/maniva live if there is a connection.

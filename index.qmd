@@ -108,7 +108,9 @@ Sessions 07, 08 and 09
 
 Paste this into any AI assistant with web access, then ask your question.
 
-::: {.copylink}
-github.com/AgrDataSci/maniva [Open](https://github.com/AgrDataSci/maniva){.btn-copy}
-:::
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
+
+Or visit the [maniva website](https://agrdatasci.github.io/maniva/).
 
