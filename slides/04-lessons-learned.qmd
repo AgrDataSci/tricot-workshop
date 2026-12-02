@@ -128,7 +128,7 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 
 ## Cost
 
-| Rwanda, maize | tricot | RCBD |
+| Rwanda | tricot | RCBD |
 |---|---|---|
 | Farms | 155 | 50 |
 | Varieties | 11 | 6 |
@@ -144,16 +144,76 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 Seed costs are lower because tricot plots are smaller. In Central America, tricot was about 40% cheaper than RCBD (Occelli et al. 2024).
 :::
 
-## Variety adoption {.gslide}
+## Faster to farmers
 
-![](../assets/img/figures/04/occelli-mechanisms.png){.gfig fig-alt="Variety adoption"}
+::: {.figside .dw .br}
+![](../assets/img/figures/04/occelli-mechanisms.png){fig-alt="How tricot and group PVS lead to adoption"}
 
-[tricot and group PVS gave similar diversification and adoption, tricot at 28% lower cost.]{.lead}
+::: {.stats}
 
-[Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+::: {.stat}
+[5 years]{.num}
+
+from farmer testing to release, durum wheat
+:::
+
+::: {.stat}
+[~4 years]{.num}
+
+faster than the average release
+:::
+
+::: {.stat}
+[28%]{.num}
+
+lower cost than group PVS, same adoption
+:::
+
+:::
+:::
+
+[Testing with farmers speeds varieties to adoption.]{.lead}
+
+[Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ::: notes
-Randomized trial with 1,978 bean farmers in Central America. Group PVS did better on food security.
+Ethiopia, Seeds for Needs. Two farmer varieties characterized with farmers in 2011 and 2012 were released in 2017, which Fadda et al. (2020) call 4 years faster than average. The figure, from Occelli et al. (2024), shows how tricot and group PVS lead to adoption. In a randomized trial with 1,978 bean farmers in Central America, both gave similar diversification and adoption, tricot at 28% lower total cost.
+:::
+
+## More varieties, more diverse farms
+
+::: {.figside .dw .br}
+![](../assets/img/figures/04/gotor-fig3.png){fig-alt="Varietal diversity by number of introduced varieties adopted"}
+
+::: {.stats}
+
+::: {.stat}
+[+11%]{.num}
+
+wheat varietal diversity
+:::
+
+::: {.stat}
+[+5%]{.num}
+
+rice varietal diversity
+:::
+
+::: {.stat}
+[+7%]{.num}
+
+recovery from shocks
+:::
+
+:::
+:::
+
+[Diversity raised perceived yields and the capacity to recover.]{.lead}
+
+[Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
+
+::: notes
+Bihar, India, Seeds for Needs, 600 households. Fig. 3 of Gotor et al. (2021), Simpson diversity index by the number of introduced rice and wheat varieties a household adopted. Participants gained 5% in rice and 11% in wheat diversity, and about 7% in recovery capacity from shocks. No baseline or randomization, so the authors used a doubly robust estimator.
 :::
 
 ## Climate risk
@@ -206,7 +266,7 @@ Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al
 ::: {.figside .wide}
 ![](../assets/img/figures/04/steinke-fig2.png){fig-alt="Varieties distinguishable from the best, by number of observers"}
 
-- One farmer often errs
+- One farmer's ranking is noisy
 - Together they match the agronomist
 - 150 to 200 farmers for 10 to 12 varieties
 :::
@@ -367,6 +427,22 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 
 ::: notes
 1,433 consumers of boiled sweetpotato in Ghana and Uganda. Taste drove preference in Uganda.
+:::
+
+## Home and central tasting agree
+
+::: {.figpair .moyo}
+![](../assets/img/figures/04/moyo-fig3a.png){fig-alt="Favourability scores, Ghana"}
+
+![](../assets/img/figures/04/moyo-fig4ab.png){fig-alt="Log-worth, central and home tasting, Ghana"}
+:::
+
+[PG17136-N1 leads in Ghana, in central and in home tasting.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+::: notes
+Ghana, boiled sweetpotato. Left, Fig. 3A of Moyo et al. (2021), favourability scores across both tastings. Right, Fig. 4A and B, Plackett-Luce estimates from central tasting (A) and home tasting (B). Home tasting has wider intervals, but the top genotype is the same.
 :::
 
 ## Consumer testing, gari and eba
