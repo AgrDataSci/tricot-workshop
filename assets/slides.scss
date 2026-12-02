@@ -258,14 +258,16 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside.tab td:first-child { font-weight: 400; }
 .reveal .figside.tab ul { font-size: .7em; padding-left: .6em; }
 
-/* text below the figure or table, one point under the other, so the figure gets the width */
-.reveal .figside.photo3 { grid-template-columns: 330px 1fr; grid-template-rows: auto auto; column-gap: 40px; row-gap: 10px; align-items: start; }
-.reveal .figside.photo3 > p:first-child { grid-row: 1 / span 2; margin: 0; }
-.reveal .figside.photo3 > p:first-child img { height: 640px; }
-.reveal .figside.photo3 > p:nth-child(2), .reveal .figside.photo3 > table { grid-column: 2; margin: 0; }
-.reveal .figside.photo3 > p:nth-child(2) img { max-height: 470px; width: auto; }
-.reveal .figside.photo3 > ul { grid-column: 2; font-size: .74em; margin: 0; }
-.reveal .figside.photo3 > ul li { margin-bottom: .2em; }
-.reveal .figside.tab table { font-size: .5em; width: 100%; }
-.reveal .figside.tab td, .reveal .figside.tab th { padding: 4px 10px; }
-.reveal .figside.tab > ul { font-size: .7em; }
+/* photo, figure and text side by side */
+.reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; align-items: center; }
+.reveal .figside.photo3 > p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }
+.reveal .figside.photo3 > ul { font-size: .9em; margin: 0; }
+
+/* photo and table, with the text below the table, one point under the other */
+.reveal .figside.photo3.tab { grid-template-columns: 330px 1fr; grid-template-rows: auto auto; column-gap: 40px; row-gap: 10px; align-items: start; }
+.reveal .figside.photo3.tab > p:first-child { grid-row: 1 / span 2; margin: 0; }
+.reveal .figside.photo3.tab > p:first-child img { height: 640px; }
+.reveal .figside.photo3.tab > table { grid-column: 2; margin: 0; font-size: .5em; width: 100%; }
+.reveal .figside.photo3.tab td, .reveal .figside.photo3.tab th { padding: 4px 10px; }
+.reveal .figside.photo3.tab > ul { grid-column: 2; font-size: .7em; margin: 0; }
+.reveal .figside.photo3.tab > ul li { margin-bottom: .2em; }
