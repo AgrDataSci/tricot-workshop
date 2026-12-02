@@ -3,12 +3,30 @@ title: "Introduction to ClimMob"
 author: "Kauê de Sousa"
 description: "What ClimMob does across the trial, who does what, and the three phases of a project"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/smart-phone.jpg
+  data-background-image: ../assets/img/photos/benin-06.jpg
   data-background-size: cover
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
-## {background-image="../assets/img/slides/14/s02.jpg" background-size="contain" background-color="white" aria-label="ClimMob and tricot"}
+## ClimMob and tricot
+
+::: {.cards}
+
+::: {.card}
+[tricot]{.ch}
+
+The approach for decentralized on-farm testing
+:::
+
+::: {.card}
+[ClimMob]{.ch}
+
+Free online software to design, run and analyse a tricot trial
+:::
+
+:::
+
+[van Etten et al. (2016) Exp. Agric. · de Sousa et al. (2024) Agron. Sustain. Dev.]{.cite}
 
 ## Three phases, sixteen steps
 
@@ -34,17 +52,19 @@ Documentation, report<br>Feedback, sharing
 
 :::
 
-## Who does what {.split}
+## Who does what {.inset}
 
-![](../assets/img/photos/farmer-tablet.jpg){.half fig-alt="Who does what"}
+::: {.pic}
+![](../assets/img/photos/farmer-tablet.jpg){fig-alt="Who does what"}
+
+[Photo: Manon Koningstein (CIAT)]{.credit-small}
+:::
 
 ::: {.right}
 - Implementers design and check
 - Field agents register and collect
 - Farmers grow, rank and get results
 :::
-
-[Photo: Manon Koningstein (CIAT)]{.credit .left}
 
 ## {background-image="../assets/img/slides/14/s06.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
 
@@ -79,3 +99,11 @@ Options and traits
 :::
 
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

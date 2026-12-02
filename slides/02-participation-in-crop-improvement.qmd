@@ -3,16 +3,42 @@ title: "Participation in crop improvement"
 author: "Rachel Chase"
 description: "From Fisher and Gosset to farmer participation and decentralized testing"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/farmers-maize-group.jpg
+  data-background-image: ../assets/img/photos/tanzania-05.jpg
   data-background-size: cover
-  data-credit: "Photo: Stephanie Malyon (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
-## {background-image="../assets/img/photos/maize-farmer.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/benin-23.jpg" background-size="cover" .photo}
 
 [Farmers have always experimented.]{.band .bottom}
 
-[Photo: Anne Wangalachi (CIMMYT)]{.credit}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## Farmers in research
+
+::: {.trio}
+::: {}
+![](../assets/img/photos/maize-farmer.jpg){fig-alt="Showing a trial"}
+
+[Showing a trial]{.cap}
+
+[Photo: Anne Wangalachi (CIMMYT)]{.credit-small}
+:::
+::: {}
+![](../assets/img/photos/farmers-maize-group.jpg){fig-alt="Judging together"}
+
+[Judging together]{.cap}
+
+[Photo: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+::: {}
+![](../assets/img/photos/farmer-weeding.jpg){fig-alt="Managing the plot"}
+
+[Managing the plot]{.cap}
+
+[Photo: Miguel Mamon]{.credit-small}
+:::
+:::
 
 ## Two roots of experimental design
 
@@ -40,7 +66,17 @@ title-slide-attributes:
 The gosset R package is named after him. From Fisher we take fair comparisons, from Gosset the focus on users and many farms.
 :::
 
-## {background-image="../assets/img/slides/02/s02.jpg" background-size="contain" background-color="white" aria-label="Experimental agriculture"}
+## Experimental agriculture {.split}
+
+![](../assets/img/photos/benin-25.jpg){.half fig-alt="Experimental agriculture"}
+
+::: {.right}
+- Knowledge that improves farming practice
+- Products such as a new variety or a new management approach
+- Farmers and consumers are the users
+:::
+
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
 ## {background-image="../assets/img/slides/02/s04.jpg" background-size="contain" background-color="white" aria-label="Challenge 1, variety turnover"}
 
@@ -58,20 +94,31 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## Variability is information {.split}
 
-![](../assets/img/photos/tanzania-landscape.jpg){.half fig-alt="Variability is information"}
+![](../assets/img/photos/benin-03.jpg){.half fig-alt="Variability is information"}
 
 ::: {.right}
 - Not which option is best on average
 - But where, for whom, and under which conditions
 :::
 
-[Photo: Georgina Smith (CIAT)]{.credit .left}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
 
 ## {background-image="../assets/img/slides/02/s16.jpg" background-size="contain" background-color="white" aria-label="Reliability and validity"}
 
 ## {background-image="../assets/img/slides/02/s17.jpg" background-size="contain" background-color="white" aria-label="The wisdom of crowds"}
 
-## {background-image="../assets/img/slides/02/s18.jpg" background-size="contain" background-color="white" aria-label="Each approach answers a different question"}
+## Each approach answers a different question
+
+| Approach | Where | Who decides | Strength | Limit |
+|---|---|---|---|---|
+| On-station (RCBD) | Few stations | Researchers | Internal validity | Low external validity |
+| Farmer back to farmer, PVS | Few sites | Farmers at a visit | Farmers in design | A snapshot of the season |
+| Mother and baby | Many farms | Farmers and researchers | Real conditions | Hard to scale and analyse |
+| Decentralized (tricot) | Hundreds of farms | Farmers all season | External validity at scale | Many small, noisy plots |
+
+[Low reliability per farm, high reliability in aggregate.]{.lead}
+
+[Kool et al. (2020) Exp. Agric. · Steinke et al. (2017) Agron. Sustain. Dev.]{.cite}
 
 ## Your turn {.quiz}
 
@@ -101,10 +148,10 @@ Answer. Add more farmers. Each farm is a replicate. More varieties would do the 
 [Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 1]{.muted}
 :::
 
-## {background-image="../assets/img/photos/farmer-weeding.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Miguel Mamon]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

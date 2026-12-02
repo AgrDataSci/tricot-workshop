@@ -96,3 +96,11 @@ title-slide-attributes:
 ::: {.res .book}
 [Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 3]{.muted}
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

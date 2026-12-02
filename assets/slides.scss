@@ -173,3 +173,29 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .layers em { color: $gry; }
 .reveal .figure-cap { position: absolute; left: -20px; top: -24px; font-size: 15px; color: $gry; }
 .reveal .footer { text-align: right; padding-right: 110px; }
+
+/* photo at natural shape, for smaller photos */
+.reveal .slides section.inset h2 { text-align: left; }
+.reveal .slides section.inset .pic { float: left; width: 760px; margin: 10px 60px 0 0; }
+.reveal .slides section.inset .pic img { width: 760px; height: auto; max-height: 560px; object-fit: cover; border-radius: 16px; margin: 0; }
+.reveal .slides section.inset .right { overflow: hidden; font-size: 1.05em; }
+.reveal .slides section.inset .right li { margin-bottom: .6em; }
+.reveal .credit-small { display: block; font-size: 15px; color: $gry; margin-top: 6px; }
+
+/* three small photos */
+.reveal .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.reveal .trio img { width: 100%; height: 330px; object-fit: cover; border-radius: 16px; margin: 0; }
+.reveal .trio .cap { display: block; font-family: "Bricolage Grotesque", system-ui, sans-serif; font-weight: 700; color: $dkg; margin-top: 10px; }
+.reveal .trio p { margin: 0; }
+
+/* thank you, with the Alliance and CGIAR logo and the link home */
+.reveal .slides section.thanks { text-align: center; }
+.reveal .slides section.thanks h2 { font-size: 2.4em; margin-top: 90px; }
+.reveal .slides section.thanks img.logo { width: 760px; margin: 10px auto 30px; }
+.reveal .slides section.thanks .muted-line { display: block; color: $gry; font-size: .8em; }
+.reveal .slides section.thanks .home { display: block; font-size: 1.1em; font-weight: 700; }
+
+/* misc */
+.reveal .eq { display: block; font-size: 1.3em; margin: .2em 0 .6em; }
+.reveal .slides section.credits thead { display: none; }
+.reveal .slides section.credits table { font-size: .66em; }

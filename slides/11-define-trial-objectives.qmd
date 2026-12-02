@@ -120,3 +120,11 @@ Answer. The winner may not suit other farmers. Results only travel to the farms 
 ::: {.res .book}
 [Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapters 2 and 3, with the calculators]{.muted}
 :::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

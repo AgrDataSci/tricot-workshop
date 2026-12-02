@@ -139,3 +139,11 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 :::
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit .left}
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

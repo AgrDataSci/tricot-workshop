@@ -112,10 +112,10 @@ Replace with the country of the workshop where data exist.
 
 :::
 
-## {background-image="../assets/img/photos/bean-diversity.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Georgina Smith (CIAT)]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

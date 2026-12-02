@@ -3,9 +3,9 @@ title: "The on-farm testing commons"
 author: "Kauê de Sousa, Rachel Chase"
 description: "maniva, open tricot data, analysis workflows, the knowledge base and the handbook"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/bean-diversity.jpg
+  data-background-image: ../assets/img/photos/benin-16.jpg
   data-background-size: cover
-  data-credit: "Photo: Georgina Smith (CIAT)"
+  data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
 ## {background-image="../assets/img/slides/18/s02.jpg" background-size="contain" background-color="white" aria-label="Data is not in one place"}
@@ -149,10 +149,10 @@ tricot-data
 
 :::
 
-## {background-image="../assets/img/photos/beans-field.jpg" background-size="cover" .photo}
+## Thank you {.thanks background-color="#ffffff"}
 
-[Thank you]{.band .bottom}
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[[climmob.net](https://climmob.net) · [learn.climmob.net](https://learn.climmob.net) · [maniva](https://agrdatasci.github.io/maniva/)]{.links}
+[All sessions and materials]{.muted-line}
 
-[Photo: Neil Palmer (CIAT)]{.credit}
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

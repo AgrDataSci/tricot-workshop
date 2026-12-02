@@ -8,11 +8,11 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer for the Crop Trust BOLDER project"
 ---
 
-## {background-image="../assets/img/photos/beans-bowls.jpg" background-size="cover" .photo}
+## {background-image="../assets/img/photos/benin-22.jpg" background-size="cover" .photo}
 
 [Everyone is a user. Let us test.]{.band .bottom}
 
-[Photo: Stephanie Malyon (CIAT)]{.credit}
+[Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
 
 ## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
 
@@ -66,3 +66,11 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 [Results come back in the next session.]{.band .bottom}
 
 [Photo: Neil Palmer for the Crop Trust BOLDER project]{.credit}
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
