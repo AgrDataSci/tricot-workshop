@@ -89,42 +89,6 @@ Cassava example. The Crop Ontology gives each breeders variable a unique identif
 
 [Photo: Neil Palmer]{.credit .left}
 
-## Feedback to farmers, in numbers {.split}
-
-![](../assets/img/photos/tanzania-farmer-26.jpg){.half fig-alt="Feedback to farmers, in numbers"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[77%]{.num}
-
-of 44 farmers rated the feedback sheet useful
-:::
-
-::: {.stat}
-[70]{.num}
-
-net promoter score among farmers
-:::
-
-::: {.stat}
-[~1 in 2]{.num}
-
-trait icons described as intended
-:::
-
-:::
-
-[Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
-
-::: notes
-Farmers value results. Test the design before printing. Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
-:::
-
 ## FAIR and CARE {.split}
 
 ![](../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="FAIR and CARE"}
@@ -195,7 +159,7 @@ Rule of thumb. If a country aid agency funds the project, directly or through CG
 
 ::: {.right}
 1. Everyone who contributes gets credit
-2. No publication without the data creators, who join as co-authors
+2. Data creators lead their papers, the tricot team helps with the analysis
 3. Farmers can co-author too
 4. Data go to Zenodo under CC0
 5. Data are a public good, paid for by taxpayers
@@ -206,7 +170,43 @@ Rule of thumb. If a country aid agency funds the project, directly or through CG
 [Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Projects funded through CGIAR or the Crop Trust bind the implementers to these terms. In return they join a large network and are credited for what they did. Farmers often want something else, such as seed or results, but they can join as authors. In Mancini et al. (2017), the Melfa and Workaye farmer community is listed among the authors.
+maniva helps with the overload of tasks, from data checks to analysis. Projects funded through CGIAR or the Crop Trust bind the implementers to these terms. In return they join a large network and are credited for what they did. Farmers often want something else, such as seed or results, but they can join as authors. In Mancini et al. (2017), the Melfa and Workaye farmer community is listed among the authors.
+:::
+
+## Credit travels with the data
+
+::: {.figside .meta}
+```json
+"license": "CC0-1.0",
+"study": { "title": "Ghana Cowpea Tricot Trial-2021",
+           "country_name": "Ghana" },
+"data_producer": {
+  "name": "CSIR-Savanna Agricultural Research Institute (CSIR-SARI)",
+  "identifier": "https://ror.org/037mfwg75",
+  "principal_investigator": "Theophilus Tengey" },
+"contributors": [
+  { "name": "Theophilus Kwabla Tengey", "orcid": "0000-0003-2822-878X",
+    "contributorType": "ProjectLeader" },
+  { "name": "Peter Quandahor",  "contributorType": "DataCollector" },
+  { "name": "Patrick Attamah",  "contributorType": "DataCollector" },
+  { "name": "Ophelia Asirifi",  "contributorType": "DataCollector" },
+  { "name": "Agawini Jonathan", "contributorType": "DataCollector" }, ... ],
+"crop": { "name": "cowpea", "taxon": "Vigna unguiculata (L.) Walp." },
+"participants": { "total": 96, "women": 10, "men": 86 },
+"funder": [ { "funderName": "Gates Foundation",
+              "awardNumber": "INV-009649" } ]
+```
+
+- The data producer, with its ROR
+- Every contributor, by role
+- The funder and the grant
+- CC0, one DOI for all trials
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Metadata of one trial file, data/cowpea/cowpea-GHA-057fab8893c4.json, shortened. Each of the 511 trial files carries this block, so whoever uses the data sees who produced it, who collected it and who paid for it.
 :::
 
 ## Partners lead the papers {.split}
@@ -280,60 +280,26 @@ trials, 20 countries
 Author list of the data paper in preparation for Scientific Data. Everyone credited by a data producer joins, plus the people who helped with methods and the schema. Each release adds data and authors under the same concept DOI.
 :::
 
-## Credit travels with the data
+## Like GBIF for biodiversity
 
-::: {.figside .meta}
-```json
-"license": "CC0-1.0",
-"study": { "title": "Ghana Cowpea Tricot Trial-2021",
-           "country_name": "Ghana" },
-"data_producer": {
-  "name": "CSIR-Savanna Agricultural Research Institute (CSIR-SARI)",
-  "identifier": "https://ror.org/037mfwg75",
-  "principal_investigator": "Theophilus Tengey" },
-"contributors": [
-  { "name": "Theophilus Kwabla Tengey", "orcid": "0000-0003-2822-878X",
-    "contributorType": "ProjectLeader" },
-  { "name": "Peter Quandahor",  "contributorType": "DataCollector" },
-  { "name": "Patrick Attamah",  "contributorType": "DataCollector" },
-  { "name": "Ophelia Asirifi",  "contributorType": "DataCollector" },
-  { "name": "Agawini Jonathan", "contributorType": "DataCollector" }, ... ],
-"crop": { "name": "cowpea", "taxon": "Vigna unguiculata (L.) Walp." },
-"participants": { "total": 96, "women": 10, "men": 86 },
-"funder": [ { "funderName": "Gates Foundation",
-              "awardNumber": "INV-009649" } ]
-```
+::: {.figside .gbif}
+::: {}
+![](../assets/img/figures/17/gbif-occurrence-map.png){fig-alt="Density of occurrence records shared through GBIF"}
 
-- The data producer, with its ROR
-- Every contributor, by role
-- The funder and the grant
-- CC0, one DOI for all trials
+[Map: GBIF.org]{.credit-small}
 :::
 
-[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
-
-::: notes
-Metadata of one trial file, data/cowpea/cowpea-GHA-057fab8893c4.json, shortened. Each of the 511 trial files carries this block, so whoever uses the data sees who produced it, who collected it and who paid for it.
-:::
-
-## Like GBIF for biodiversity {.split}
-
-![](../assets/img/photos/tanzania-bean-mixture.jpg){.half fig-alt="Like GBIF for biodiversity"}
-
-::: {.right}
 - Ecologists share their records for a bigger cause
 - Each dataset keeps its DOI, and every use is cited
 - Pooled records answer questions no single study can
+:::
 
 [tricot-data does the same for on-farm trials. Everybody wins.]{.lead}
 
 [[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Researchers publish occurrence records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
+The map shows the density of occurrence records published through GBIF, from the GBIF website. Researchers publish records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
 :::
 
 ## Go deeper
