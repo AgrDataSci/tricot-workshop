@@ -280,24 +280,26 @@ trials, 20 countries
 Author list of the data paper in preparation for Scientific Data. Everyone credited by a data producer joins, plus the people who helped with methods and the schema. Each release adds data and authors under the same concept DOI.
 :::
 
-## Like GBIF for biodiversity {.split}
+## Like GBIF for biodiversity
 
-![](../assets/img/photos/tanzania-bean-mixture.jpg){.half fig-alt="Like GBIF for biodiversity"}
+::: {.figside .gbif}
+::: {}
+![](../assets/img/figures/17/gbif-occurrence-map.png){fig-alt="Density of occurrence records shared through GBIF"}
 
-::: {.right}
+[Map: GBIF.org]{.credit-small}
+:::
+
 - Ecologists share their records for a bigger cause
 - Each dataset keeps its DOI, and every use is cited
 - Pooled records answer questions no single study can
+:::
 
 [tricot-data does the same for on-farm trials. Everybody wins.]{.lead}
 
 [[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Researchers publish occurrence records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
+The map shows the density of occurrence records published through GBIF, from the GBIF website. Researchers publish records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
 :::
 
 ## Go deeper
