@@ -60,6 +60,8 @@ The tasting gives a small sample, so intervals overlap. Session 04 shows the evi
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
+[Slides by Kauê de Sousa]{.byline}
+
 [All sessions and materials]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
