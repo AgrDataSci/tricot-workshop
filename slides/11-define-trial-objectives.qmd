@@ -23,7 +23,7 @@ title-slide-attributes:
 | Seed system, promotion | 5 to 10 | 30% | 30 tests per option |
 | Consumer, product | Few | A market product | More tests than a field trial |
 
-[[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) · Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+[[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Target product profile
 
@@ -49,7 +49,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/11/s04.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## How many
 

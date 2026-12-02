@@ -16,15 +16,15 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/slides/03/s05.jpg" background-size="contain" background-color="white" aria-label="tricot design"}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## Three options, best and worst {.inset}
 
@@ -40,11 +40,21 @@ title-slide-attributes:
 - Overall opinion, and why the best was best
 :::
 
-## {background-image="../assets/img/slides/03/s07.jpg" background-size="contain" background-color="white" aria-label="Incomplete blocks work like sports rankings"}
+## Balance the options, not the check {.gslide}
+
+![](../assets/img/figures/03/balanced-network.png){.gfig fig-alt="Balance the options, not the check"}
+
+[Every option on as many farms. All farms join one network.]{.lead}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+
+::: notes
+Like a league, no farm tests every option, yet all results join one table. Each line is a pair of options on the same farm. Left, every option is ranked on three farms, so the model compares them on equal terms. Right, a check on every farm is ranked nine times and the other options two or three, so the check dominates the network and its estimate is not comparable to the others. Put the check in as one option among the others, or as a fourth plot outside the triad.
+:::
 
 ## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1> · van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
 ## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 22%" .photo}
 

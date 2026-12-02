@@ -2,9 +2,9 @@
 title: "Lessons learned from tricot"
 description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-12.jpg
+  data-background-image: ../assets/img/photos/benin-30.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 80%"
   data-credit: "Photo: Neil Palmer"
 ---
 
@@ -52,7 +52,7 @@ groundnut releases
 
 [Market traits drive choice. Preferences differ by zone, gender and segment.]{.lead}
 
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228> · Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680> · Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ::: notes
 Replace with the country of the workshop where data exist.
@@ -94,7 +94,7 @@ Replace with the country of the workshop where data exist.
 
 ## {background-image="../assets/img/slides/04/s12.jpg" background-size="contain" background-color="white" aria-label="Durum wheat in Ethiopia"}
 
-[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4> · de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Comms Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ## {background-image="../assets/img/slides/04/s13.jpg" background-size="contain" background-color="white" aria-label="Durum wheat results"}
 
