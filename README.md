@@ -1,3 +1,12 @@
+<!-- badges: start -->
+[![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Publish site](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml/badge.svg)](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml)
+[![Site](https://img.shields.io/badge/site-slides%20and%20materials-34512f.svg)](https://agrdatasci.github.io/tricot-workshop/)
+[![Part of maniva](https://img.shields.io/badge/part%20of-maniva-6b4044.svg)](https://agrdatasci.github.io/maniva/)
+<!-- badges: end -->
+
 <img src="assets/img/maniva/maniva-logo-horizontal.svg" alt="maniva" height="48">
 
 # From problem to trial
