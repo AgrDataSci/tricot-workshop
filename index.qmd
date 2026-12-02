@@ -79,6 +79,8 @@ Teams close the workshop with an action plan for their case. Who does what, by w
 
 ## Part of maniva
 
+![](assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
+
 The workshop draws on [maniva](https://agrdatasci.github.io/maniva/), the open commons for agricultural research. Each layer answers a question teams ask during the workshop.
 
 ::: {.layers}

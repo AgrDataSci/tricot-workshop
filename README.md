@@ -7,6 +7,8 @@
 [![Part of maniva](https://img.shields.io/badge/part%20of-maniva-6b4044.svg)](https://agrdatasci.github.io/maniva/)
 <!-- badges: end -->
 
+<img src="assets/img/maniva/maniva-logo-horizontal.svg" alt="maniva" height="48">
+
 # From problem to trial
 
 Designing agricultural and food experiments with users.
@@ -30,6 +32,7 @@ Open materials for a workshop that treats product testing with users as a design
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
 | `assets/img/slides/` | Figures taken from earlier PowerPoint decks |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
+| `assets/img/maniva/` | The maniva logo, CC BY 4.0, rights held by IPGRI (Bioversity International) |
 | `decisions/` | Why the workshop is built the way it is |
 
 ## Use it for your workshop
@@ -67,7 +70,7 @@ These materials are developed by the Alliance of Bioversity International and CI
 
 ## Licence
 
-Text and slides are under [CC BY 4.0](LICENSE). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
+Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
 
 ## Part of maniva
 
