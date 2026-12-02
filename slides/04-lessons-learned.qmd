@@ -178,7 +178,7 @@ Randomized trial with 1,978 bean farmers in Central America. Group PVS did bette
 ::: {.step}
 [Identify scenarios]{.chev}
 
-Rankings change above 18.7 °C at night
+Variety performance changes above 18.7 °C at night
 :::
 
 ::: {.step}
@@ -237,37 +237,58 @@ Honduras, common bean, 35 farmers against an experienced agronomist. Agreement a
 Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
 :::
 
-## The station does not predict the farm {.split}
+## The station does not predict the farm
 
-![](../assets/img/photos/station-trial-groundnut.jpg){.half fig-alt="The station does not predict the farm"}
+::: {.figside .photo3 .tab}
+![](../assets/img/photos/station-trial-groundnut.jpg){fig-alt="On-station trial"}
 
-::: {.right}
+| Variety | Released | Estimate | quasiSE |  |
+|---|---|---|---|---|
+| *Kirundo* | 1989 | 0.000 | 0.173 | a |
+| *Cruza* | 1985 | −0.381 | 0.166 | ab |
+| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
+| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
+| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
+| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
+| *Seka* | 2020 | −0.710 | 0.175 | bcd |
+| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
+| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
+| *Ndeze* | 2019 | −1.064 | 0.175 | de |
+| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+
 - Potato in Rwanda, 460 farmers, 11 varieties
 - Two varieties from before 1990 ranked first
 - Station values did not predict farm ranks
+:::
+
+[Photo: Kauê de Sousa]{.credit}
 
 [Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
+Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
 :::
 
-## Data synthesis {.gslide}
+## Data synthesis
 
-![](../assets/img/figures/04/brown-network.png){.gfig fig-alt="Data synthesis"}
+::: {.figpair .synth}
+![](../assets/img/figures/04/brown-network.png){fig-alt="Network of bean genotypes across 14 trials"}
 
-[Fourteen bean trials in four countries, one analysis.]{.lead}
+![](../assets/img/figures/04/brown-fig5a.png){fig-alt="Top three genotypes by area, Postrera season"}
+:::
+
+[Rankings share one scale, so trials join easily.]{.lead}
 
 [Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ::: notes
-Each arrow is a win between two genotypes on the same farm. Pooling trials joins them into one network. Heat was the main driver.
+Fourteen common bean trials in Costa Rica, El Salvador, Honduras and Nicaragua. Left, Fig. 2, each arrow is a win between two genotypes on the same farm, and pooled trials join in one network. Right, Fig. 5a, the top three genotypes for each area in the Postrera season. Rankings need no common plot size, unit or scale, and the standard traits and metadata make trials comparable. Heat was the main driver.
 :::
 
 ## Locally adapted durum wheat
+
+::: {.figside .dw}
+![](../assets/img/figures/04/desousa-3dbreeding.png){fig-alt="Selection of durum wheat genotypes with 3D-breeding"}
 
 ::: {.stats}
 
@@ -290,24 +311,20 @@ farmers
 :::
 
 :::
-
-[Ethiopia. Farmers and genomics together pick varieties for each area.]{.lead}
-
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
-
-## Selection with 3D-breeding {.gslide}
-
-![](../assets/img/figures/04/desousa-3dbreeding.png){.gfig fig-alt="Selection with 3D-breeding"}
+:::
 
 [On-farm data roughly doubled the accuracy of genomic prediction.]{.lead}
 
-[de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ::: notes
-a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
+Ethiopia. Fig. 2 of de Sousa et al. (2021). a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
 :::
 
 ## Farmer rankings are breeding data
+
+::: {.figside .dw .br}
+![](../assets/img/figures/04/dorado-means.png){fig-alt="True versus estimated genotypic means"}
 
 ::: {.stats}
 
@@ -330,25 +347,14 @@ heritability of farmer appreciation, durum wheat
 :::
 
 :::
+:::
 
 [Breeders can select on rankings, as on yield.]{.lead}
 
 [Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
 
 ::: notes
-Rankings in a two-step mixed model give genotype means and heritability. Rankings need about 30% more replicates than measured yield for the same precision. In durum wheat, farmer appreciation predicted yield across panels better than yield itself in genomic selection.
-:::
-
-## Rankings recover the true means {.gslide}
-
-![](../assets/img/figures/04/dorado-means.png){.gfig fig-alt="Rankings recover the true means"}
-
-[With 30 replicates, estimates from rankings follow the true genotype means.]{.lead}
-
-[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1>]{.cite}
-
-::: notes
-Simulated maize grain yield. Th, Thurstonian model. PL, Plackett-Luce. The black line is 1 to 1. Plackett-Luce estimates need a scaling factor of about 0.9 to match.
+Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 replicates, estimates from rankings follow the true genotype means (Th, Thurstonian model; PL, Plackett-Luce; the black line is 1 to 1). Rankings need about 30% more replicates than measured yield for the same precision. In durum wheat, farmer appreciation predicted yield across panels better than yield itself in genomic selection (Gesesse et al. 2023).
 :::
 
 ## Consumer testing, sweetpotato {.gslide}
@@ -363,45 +369,36 @@ Simulated maize grain yield. Th, Thurstonian model. PL, Plackett-Luce. The black
 1,433 consumers of boiled sweetpotato in Ghana and Uganda. Taste drove preference in Uganda.
 :::
 
-## Consumer testing, gari and eba {.gslide}
+## Consumer testing, gari and eba
 
-![](../assets/img/figures/04/alamu-pltree.png){.gfig fig-alt="Consumer testing, gari and eba"}
+::: {.figtab .eba}
+![](../assets/img/figures/04/alamu-pltree.png){fig-alt="Plackett-Luce tree of eba preference by ethnic group"}
 
-[Preferences split by ethnic group.]{.lead}
+| Feature | Hausa, Ibo, Igbira, Tiv | Idoma, Igede, Yoruba |
+|---|---|---|
+| Solubility | −16.16 &ast;&ast; | −3.61 &ast; |
+| L&ast; gari | 0.34 | 1.04 &ast;&ast;&ast; |
+| a&ast; gari | 1.48 &ast; | 1.70 &ast;&ast;&ast; |
+| b&ast; gari | 0.08 | −0.10 &ast;&ast;&ast; |
+| Cohesiveness | −43.12 | 31.82 &ast;&ast;&ast; |
+| Gumminess | 0.10 | −0.07 |
+| Chewiness | 0.13 | −0.09 |
+| Hardness | −0.08 | 0.03 &ast; |
+| Adhesiveness | −0.02 | −0.03 |
+:::
+
+[The tree shows who prefers what. The table shows why.]{.lead}
 
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-600 consumers in Nigeria. Brighter, redder, less yellow gari gave the preferred cohesive eba.
+600 consumers in Nigeria. Fig. 6 and Table 6 of Alamu et al. (2023). Preferences split by ethnic group. In the Idoma, Igede and Yoruba group, overall liking rose with cohesive eba and with brighter, redder, less yellow gari. In the Hausa, Ibo, Igbira and Tiv group, only solubility and redness mattered. Estimates are effects on preference, with significance at 5% (*), 1% (**) and 0.1% (***).
 :::
 
-## Diversity on farm
+## Concept testing
 
-::: {.trio}
-::: {}
-![](../assets/img/photos/tanzania-bean-mixture.jpg){fig-alt="Mixtures kept at home"}
-
-[Mixtures kept at home]{.cap}
-:::
-::: {}
-![](../assets/img/photos/tanzania-bean-mixture-close.jpg){fig-alt="Many varieties in one basin"}
-
-[Many varieties in one basin]{.cap}
-:::
-::: {}
-![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Each farm, its own harvest"}
-
-[Each farm, its own harvest]{.cap}
-:::
-:::
-
-[Photos: Kauê de Sousa]{.credit-small}
-
-## {background-image="../assets/img/slides/04/s17.jpg" background-size="contain" background-color="white" aria-label="Diversity in seed systems"}
-
-[Borman et al. (2024) under review]{.cite}
-
-## Concept testing {.small-table}
+::: {.figside .photo3 .tab .concept}
+![](../assets/img/photos/maize-seed-shop.jpg){fig-alt="Seed seller presenting a resilient maize variety in a video"}
 
 | Concept | Main requirement |
 |---|---|
@@ -410,35 +407,67 @@ Simulated maize grain yield. Th, Thurstonian model. PL, Plackett-Luce. The black
 | Food and fodder | Household food and cattle fodder |
 | Home use | Taste, flour conversion, storability |
 | Green maize | Sweet taste and large cobs for the fresh market |
+| Livestock feed | Reliable feed for chickens, pigs and other animals |
 | Intercropping | Yield when rows alternate with beans |
 | Family nutrition | Provitamin A for young children |
+
+- Each farmer watches three videos and ranks them
+- 2,400 farmers in Kenya and Uganda
+:::
+
+[Photo: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Video-based product concept testing. Eight concepts for future hybrid maize, each presented in a short video, here by a seed seller. Products that do not exist yet can be tested before breeding starts.
+:::
+
+## Which concepts farmers prefer {.gslide}
+
+![](../assets/img/figures/04/donovan-tree.png){.gfig fig-alt="Which concepts farmers prefer"}
+
+[Intercropping leads in Kenya, drought escape in Uganda.]{.lead}
 
 [Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
 
 ::: notes
-Video concept testing with 2,400 farmers in Kenya and Uganda. Resilience ranked highest, drought escape in Uganda and intercropping in Kenya.
+Fig. 3 of Donovan et al. (2025). Plackett-Luce tree split by country, gender and farm size. The grey line is the resilient benchmark, set to zero. Letters mark significant differences. Livestock feed and green maize rank lowest everywhere.
 :::
 
-## What tricot tells us, and what it does not
+## What tricot tells us
 
 ::: {.cards}
 
 ::: {.card}
-[Tells us]{.ch}
+[Which and where]{.ch}
 
 - Which options users prefer, for which traits
 - Where and for whom
-- What drives the choice
 :::
 
 ::: {.card .alt}
-[Does not tell us]{.ch}
+[How much better]{.ch}
 
-- How much better, unless measured
-- Why, unless asked
-- Much, with few replicates
+- Farmers measure yield with tins
+- Rankings give genotype means and heritability
 :::
 
+::: {.card}
+[Why]{.ch}
+
+- Trait rankings show what drives the choice
+- Lab and sensory traits explain preferences
+:::
+
+:::
+
+[With about 30 replicates per option.]{.lead}
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+A summary of the session. How much better comes from farmer yield measures (Nabateregga et al. 2025) and from rankings in mixed models (Dorado-Betancourt et al. 2026). Why comes from trait rankings and their link to lab and sensory traits (Alamu et al. 2023). All of it needs enough replicates, about 30 per option (Steinke et al. 2017, Dorado-Betancourt et al. 2026).
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

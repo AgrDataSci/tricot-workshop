@@ -28,12 +28,12 @@ Paste the log-worth plot from the report
 Which option won? Does overall follow taste or texture? Where do intervals overlap?
 :::
 
-## A ranking tells us, and does not
+## What the report tells us
 
 ::: {.cards}
 
 ::: {.card}
-[Tells]{.ch}
+[From this exercise]{.ch}
 
 - Preference, with a probability
 - Which traits drive it
@@ -41,13 +41,19 @@ Which option won? Does overall follow taste or texture? Where do intervals overl
 :::
 
 ::: {.card .alt}
-[Does not tell]{.ch}
+[In a full trial, also]{.ch}
 
-- How much better
-- Why, unless asked
-- Much, with few replicates
+- How much better, with farmer yield measures
+- Why, with trait rankings and lab data
+- Reliable results, with about 30 replicates per option
 :::
 
+:::
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+The tasting gives a small sample, so intervals overlap. Session 04 shows the evidence for the right column.
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

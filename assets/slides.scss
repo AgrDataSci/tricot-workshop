@@ -252,3 +252,45 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figside li { margin-bottom: .6em; }
 .reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; }
 .reveal .figside.photo3 p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }
+.reveal .figside.tab table { font-size: .46em; margin: 0; }
+.reveal .figside.tab td, .reveal .figside.tab th { padding: 5px 10px; }
+.reveal .figside.tab td:not(:first-child), .reveal .figside.tab th:not(:first-child) { text-align: center; }
+.reveal .figside.tab td:first-child { font-weight: 400; }
+.reveal .figside.tab ul { font-size: .7em; padding-left: .6em; }
+
+/* photo, figure and text side by side */
+.reveal .figside.photo3 { grid-template-columns: 330px 1fr 420px; gap: 30px; align-items: center; }
+.reveal .figside.photo3 > p:first-child img { height: 600px; object-fit: cover; border-radius: 14px; }
+.reveal .figside.photo3 > ul { font-size: .9em; margin: 0; }
+
+/* photo and table, with the text below the table, one point under the other */
+.reveal .figside.photo3.tab { grid-template-columns: 330px 1fr; grid-template-rows: auto auto; column-gap: 40px; row-gap: 10px; align-items: start; }
+.reveal .figside.photo3.tab > p:first-child { grid-row: 1 / span 2; margin: 0; }
+.reveal .figside.photo3.tab > p:first-child img { height: 640px; }
+.reveal .figside.photo3.tab > table { grid-column: 2; margin: 0; font-size: .5em; width: 100%; }
+.reveal .figside.photo3.tab td, .reveal .figside.photo3.tab th { padding: 4px 10px; }
+.reveal .figside.photo3.tab > ul { grid-column: 2; font-size: .7em; margin: 0; }
+.reveal .figside.photo3.tab > ul li { margin-bottom: .2em; }
+.reveal .figpair.synth { grid-template-columns: 1.5fr 1fr; }
+.reveal .figpair.synth img { max-height: 600px; }
+.reveal .figpair.synth p:nth-of-type(2) img { border: none; }
+.reveal .figside.dw { grid-template-columns: 1fr 300px; gap: 40px; justify-items: stretch; }
+.reveal .figside.dw .stats { grid-template-columns: 1fr; gap: 16px; margin: 0; }
+.reveal .figside.dw .stat { padding: 14px 12px; }
+.reveal .figside.dw .stat .num { font-size: 2em; }
+.reveal .figside.dw img { max-height: 560px; }
+.reveal .figside.dw.br { grid-template-columns: 1fr 340px; }
+.reveal .figside.dw.br .stat { font-size: .6em; padding: 10px 12px; }
+.reveal .figside.dw.br .stat .num { font-size: 2.6em; }
+.reveal .figside.dw.br img { max-height: 500px; }
+.reveal .figtab.eba { grid-template-columns: 640px 1fr; }
+.reveal .figtab.eba img { width: 640px; }
+.reveal .figtab.eba table { font-size: .5em; }
+.reveal .figtab.eba td, .reveal .figtab.eba th { padding: 6px 12px; }
+.reveal .figtab.eba td:not(:first-child), .reveal .figtab.eba th:not(:first-child) { text-align: center; }
+.reveal .figside.photo3.tab.concept > table td:first-child { font-weight: 700; }
+.reveal .figside.photo3.tab.concept > table { font-size: .52em; }
+.reveal .figside.photo3.tab.concept > table td:nth-child(2), .reveal .figside.photo3.tab.concept > table th:nth-child(2) { text-align: left; }
+.reveal .figside.photo3.tab.concept > table { font-size: .6em; }
+.reveal .figside.photo3.tab.concept td, .reveal .figside.photo3.tab.concept th { padding: 8px 14px; }
+.reveal .slides section.gslide img.gfig[src*="donovan-tree"] { max-height: 620px; }

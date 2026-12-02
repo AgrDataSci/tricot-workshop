@@ -63,6 +63,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small |
+| maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any |
 | rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small |
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small |
@@ -119,4 +120,4 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small |
 
-The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.
+`maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.
