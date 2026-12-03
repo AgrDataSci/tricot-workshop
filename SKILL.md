@@ -48,7 +48,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Analysis figure and text | `## Title {.figtext}` then a `::: {.fig}` block with the figure from `assets/img/figures/`, a `::: {.right}` block and `[Step · Script. <link to tricot-analysis-workflows>]{.cite}`. Add `.wide` for wide figures |
 | Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
 
-Every slide shows a CC BY 4.0 badge in the top right corner, linked to the licence. It comes from `assets/cc-by.html`, loaded in `slides/_metadata.yml`, so do not add it by hand. The slide number stays in the bottom right.
+Every slide shows the CC BY button (`assets/img/logos/cc-by.png`) in the top right corner, linked to the licence. It comes from `assets/cc-by.html`, loaded in `slides/_metadata.yml`, so do not add it by hand. The slide number stays in the bottom right.
 
 Never start a block inside a div with a `####` heading. Pandoc turns it into a nested section and reveal.js shows it as a separate slide. Use a `[text]{.ch}` span instead.
 
