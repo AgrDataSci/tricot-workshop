@@ -198,13 +198,15 @@ Station trials in a randomized complete block design control the variation, so t
 
 [van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
-## The wisdom of crowds {.figtext .wide}
+## The wisdom of crowds {.figtext .crowd}
 
 ::: {.fig}
 ![](../assets/img/figures/02/ox.jpg){fig-alt="Engraving of an ox standing in grass, with numbered butcher's cuts on its body"}
 :::
 
 ::: {.right}
+![](../assets/img/figures/02/wisdom-of-crowds-curve.svg){fig-alt="Bell curve of the guessed weights, from about 1,050 to 1,350 pounds. A dashed line marks the average guess and a solid line the actual weight. The two lines almost touch"}
+
 :::: {.stats}
 
 ::: {.stat}
@@ -222,7 +224,7 @@ actual weight of the ox
 ::::
 :::
 
-[Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
+[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
 
 ## On station {.split}
 
