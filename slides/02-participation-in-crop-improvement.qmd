@@ -198,7 +198,29 @@ Station trials in a randomized complete block design control the variation, so t
 
 [van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
-## {background-image="../assets/img/slides/02/s17.jpg" background-size="contain" background-color="white" aria-label="The wisdom of crowds"}
+## The wisdom of crowds {.figtext .wide}
+
+::: {.fig}
+![](../assets/img/figures/02/ox.jpg){fig-alt="Engraving of an ox standing in grass, with numbered butcher's cuts on its body"}
+:::
+
+::: {.right}
+:::: {.stats}
+
+::: {.stat}
+[1,197]{.num}
+
+average of 800 guesses
+:::
+
+::: {.stat}
+[1,198]{.num}
+
+actual weight of the ox
+:::
+
+::::
+:::
 
 [Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
 
