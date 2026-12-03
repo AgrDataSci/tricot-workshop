@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
 
-[Farmers have always experimented.]{.band .bottom}
+[Farmers have always experimented]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
 
@@ -125,7 +125,9 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
-## {background-image="../assets/img/slides/02/s12.jpg" background-size="contain" background-color="white" aria-label="Participatory research"}
+## Farmers back to farmers {.figonly}
+
+![](../assets/img/figures/02/farmer-back-to-farmer.png){.full-fig style="max-height: 700px" fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
 
