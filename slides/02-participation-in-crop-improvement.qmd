@@ -47,15 +47,17 @@ title-slide-attributes:
 ::: {.card}
 [Ronald Fisher, Rothamsted]{.ch}
 
-- Randomization, replication, analysis of variance
-- Rules that make comparisons fair
+- Randomize varieties within blocks
+- Controls field variability
+- Flexible for many varieties and traits
 :::
 
 ::: {.card .alt}
 [William Gosset, Guinness]{.ch}
 
-- Barley trials across Irish farms
-- Answers that hold on real farms, for real users
+- Paired strips (ABBA) to control field trends
+- Simple layout and quick to setup 
+- Good precision with fewer plots
 :::
 
 :::
@@ -127,7 +129,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
-## The origins of agricultural experimentation
+## Experimentation as a scientific discipline
 
 ::: {.figside}
 ![](../assets/img/figures/02/station-trial.svg){fig-alt="Two researchers above two blocks of 16 plots each, a centralized station trial"}
@@ -145,7 +147,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
 
-## Decentralized testing
+## Decentralized on-farm testing
 
 ::: {.figside}
 ![](../assets/img/figures/02/decentralized-trials.svg){fig-alt="One researcher and fourteen farmers, each farmer with a small set of three plots on their own farm"}
