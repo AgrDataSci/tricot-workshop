@@ -10,5 +10,6 @@ This repository holds open materials for the Experimental Design Workshop, "Desi
 6. Do not publish data that are not yet public, such as unpublished station trials. Ask the user when unsure.
 7. Write R with `=` for assignment.
 8. Write maniva and tricot in lowercase, always, including headings, table cells and the start of a sentence. Never write "Maniva" or "Tricot". tricot stands for triadic comparison of technology options. Quote published titles exactly as printed, even where they capitalise tricot or expand it as "triadic comparisons of technologies".
+9. AgrDataSci team members load the maniva suite skills (`ai-ready-suite` in AgrDataSci/ai-ready-documentation-skills) before any change. They set the branch and pull request rules for this repo.
 
 For evidence, protocols, trial data and the team's analytical approaches, follow the links in the "Rules for the assistant" section of `SKILL.md`.
