@@ -125,7 +125,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
-## {background-image="../assets/img/slides/02/s12.jpg" background-size="contain" background-color="white" aria-label="Participatory research"}
+## Farmers back to farmers {.figonly}
+
+![](../assets/img/photos/wheat-plots.jpg){.full-fig style="max-height: 560px; border-radius: 14px" fig-alt="Wheat variety plots in a research station trial"}
+
+[Photo: Neil Palmer (Crop Trust)]{.credit-small style="text-align: center"}
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
 
