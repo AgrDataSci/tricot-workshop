@@ -65,7 +65,29 @@ Farmers as active participants in the research
 Design in ClimMob, add the options, and let ClimMob assign three options to each farm in a balanced way. Blind packages go to registered farmers, who grow the trial and rank the options. ClimMob joins the rankings with other data, and the results go back to every farmer, who learns which option was A, B and C.
 :::
 
-## {background-image="../assets/img/slides/03/s06.jpg" background-size="contain" background-color="white" aria-label="Incomplete block design"}
+## Incomplete block design
+
+::: {.figpair .ibd}
+```
+    item_A  item_B  item_C
+1:  Tech-1  Tech-4  Tech-5
+2:   Check  Tech-2  Tech-3
+3:  Tech-2   Check  Tech-4
+4:  Tech-3  Tech-5  Tech-1
+5:  Tech-5  Tech-1   Check
+6:  Tech-4  Tech-3  Tech-2
+7:  Tech-1  Tech-2  Tech-5
+8:   Check  Tech-3  Tech-4
+9:  Tech-3   Check  Tech-1
+10: Tech-4  Tech-5  Tech-2
+```
+
+::: {}
+![](../assets/img/figures/03/incomplete-block-farms.png){fig-alt="Ten farmers, each with three plots of different shades of green"}
+
+[Which variety is the best overall?<br>Which variety is the worst overall?]{.ibd-q}
+:::
+:::
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
