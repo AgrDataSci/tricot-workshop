@@ -118,6 +118,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any |
+| wheat-plots.jpg | Wheat variety plots in a research station trial | Neil Palmer (Crop Trust) | small |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small |
