@@ -131,7 +131,9 @@ Station trials in a randomized complete block design control the variation, so t
 - But where, for whom, and under which conditions
 :::
 
-## {background-image="../assets/img/slides/02/s16.jpg" background-size="contain" background-color="white" aria-label="Reliability and validity"}
+## Focus on external validity {.figonly}
+
+![](../assets/img/figures/02/reliability-validity.svg){.full-fig style="max-height: 540px" fig-alt="Four targets. High reliability and low validity, low reliability and high validity (circled), low reliability and low validity, high reliability and high validity"}
 
 [van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 

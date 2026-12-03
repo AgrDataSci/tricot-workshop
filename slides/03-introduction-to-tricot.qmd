@@ -83,7 +83,7 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 ```
 
 ::: {}
-![](../assets/img/figures/03/incomplete-block-farms.png){fig-alt="Ten farmers, each with three plots of different shades of green"}
+![](../assets/img/figures/03/incomplete-block-farms.svg){fig-alt="Ten farmers, each with three plots of different shades of green"}
 
 [Which variety is the best overall?<br>Which variety is the worst overall?]{.ibd-q}
 :::
@@ -117,7 +117,27 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 Like a league, no farm tests every option, yet all results join one table. Each line is a pair of options on the same farm. Left, every option is ranked on three farms, so the model compares them on equal terms. Right, a check on every farm is ranked nine times and the other options two or three, so the check dominates the network and its estimate is not comparable to the others. Put the check in as one option among the others, or as a fourth plot outside the triad.
 :::
 
-## {background-image="../assets/img/slides/03/s08.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
+## The local variety as a fourth plot {.localcheck}
+
+::: {.figside}
+![](../assets/img/figures/03/local-check-farms.svg){fig-alt="Eight farmers, each with three coded options and a fourth plot of their local variety, L"}
+
+- Is A better or worse than the local?
+- Is B better or worse than the local?
+- Is C better or worse than the local?
+:::
+
+```
+        variety_a       variety_b   variety_c best worst  var_a  var_b  var_c
+1     BRT 103-182      SJC 730-79 PM2 Don Rey    C     A  Worse  Worse Better
+2       INTA Rojo INTA Centro Sur INTA Sequia    B     A  Worse Better Better
+3    INTA Ferroso  INTA Matagalpa BRT 103-182    A     C Better  Worse  Worse
+4 INTA Centro Sur       INTA Rojo  ALS 0532-6    B     C Better Better Better
+5     INTA Sequia     PM2 Don Rey  SJC 730-79    B     C Better Better Better
+6      ALS 0532-6  INTA Matagalpa   INTA Rojo    A     C Better Better Better
+```
+
+[Record the name of the local variety.]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
