@@ -49,10 +49,6 @@ title-slide-attributes:
 
 - Randomization, replication, analysis of variance
 - Rules that make comparisons fair
-
-![](../assets/img/photos/wheat-plots.jpg){fig-alt="Wheat variety plots in a research station trial"}
-
-[Photo: Neil Palmer (Crop Trust)]{.credit-small}
 :::
 
 ::: {.card .alt}
