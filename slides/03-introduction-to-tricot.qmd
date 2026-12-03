@@ -18,28 +18,36 @@ title-slide-attributes:
 
 ::: {.trio .four}
 ::: {}
-![](../assets/img/photos/citizen-science-warbler.jpg){fig-alt="Citizen science poster counting warbler nests"}
+![](../assets/img/photos/citizen-science-kinglet.jpg){fig-alt="Kinglet on a twig, from a citizen science course"}
+
+[Image: Cornell Lab Bird Academy]{.credit-small}
 
 [Citizen science]{.cap}
 
 Large volumes of data from people not trained in the topic
 :::
 ::: {}
-![](../assets/img/photos/dairy-rotary-milking.jpg){fig-alt="Cows in a rotary milking parlour"}
+![](../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Norwegian Red cow grazing above a fjord"}
+
+[Image: Geno, Norwegian Red]{.credit-small}
 
 [On-farm testing]{.cap}
 
 Technologies tested under real farm conditions
 :::
 ::: {}
-![](../assets/img/photos/digital-agriculture-tablet.jpg){fig-alt="Hands entering field data on a tablet"}
+![](../assets/img/photos/smart-phone.jpg){fig-alt="Woman using a tablet in the field"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
 
 [Digital agriculture]{.cap}
 
 Digital tools for design, data collection and analysis
 :::
 ::: {}
-![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers and researchers in a wheat field in Ethiopia"}
+![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers evaluating wheat in a field in Ethiopia"}
+
+[&nbsp;]{.credit-small}
 
 [Participatory research]{.cap}
 
