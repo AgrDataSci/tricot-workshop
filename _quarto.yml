@@ -11,8 +11,8 @@ project:
     - slides/*.qmd
 
 website:
-  title: "From problem to trial"
-  description: "Designing agricultural and food experiments with users. Open workshop materials, part of maniva"
+  title: "Experimental Design Workshop"
+  description: "Design of agricultural and food experiments with farmers and consumers. Open workshop materials using the tricot approach, part of maniva"
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]
@@ -42,4 +42,4 @@ format:
     theme: [cosmo, assets/site.scss]
     toc: true
     lang: en
-    include-after-body: [assets/credits.html, assets/new-tab.html]
+    include-after-body: [assets/credits.html, assets/copy-button.html]

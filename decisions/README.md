@@ -7,6 +7,7 @@ Start a new record from [`_template.md`](_template.md).
 ## Records
 
 - [01 Why run the workshop as a design process?](01-workshop-as-a-design-process.md)
+- [02 What should the workshop be called?](02-workshop-name.md)
 
 ## Status labels
 

@@ -1,5 +1,5 @@
 {
-  "title": "From problem to trial. Designing agricultural and food experiments with users",
+  "title": "Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach",
   "upload_type": "lesson",
   "description": "<p>Open materials for a workshop that treats product testing with users as a design process, from the problem users report to the experiment that answers it. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. tricot stands for triadic comparison of technology options.</p><p>The release holds 19 session decks written in Quarto reveal.js, a self-study guide, a facilitation guide, an example agenda and photos with their credits. The slides render to a website at https://agrdatasci.github.io/tricot-workshop/.</p><p>Part of maniva, the AgrDataSci open commons for agricultural research.</p>",
   "language": "eng",

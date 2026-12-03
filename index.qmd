@@ -1,6 +1,6 @@
 ---
-title: "From problem to trial"
-subtitle: "Designing agricultural and food experiments with users"
+title: "Design of agricultural and food experiments with farmers and consumers"
+subtitle: "A practical workshop using the tricot approach"
 toc: false
 ---
 
