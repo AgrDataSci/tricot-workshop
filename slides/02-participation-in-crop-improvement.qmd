@@ -104,11 +104,20 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
 
-## {background-image="../assets/img/slides/02/s05.jpg" background-size="contain" background-color="white" aria-label="Challenge 2, farmer participation"}
+## Challenge 2: farmers' active participation
+
+::: {.figside}
+![](../assets/img/figures/02/participation-by-gender.svg){fig-alt="Line chart of how often women and men took part in each crop stage in three participatory trial sites in western Kenya. Participation stays below 100 from planning to harvest and jumps to about 300 at the field day"}
+
+- Farmers do not take part in all crop stages of centralized PVS trials (snapshots)
+- Logistical issues or low interest in some crop stages
+:::
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Misiko (2013) Agricultural Systems <https://doi.org/10.1016/j.agsy.2013.04.004>]{.cite}
 
-## {background-image="../assets/img/slides/02/s06.jpg" background-size="contain" background-color="white" aria-label="Challenge 3, adaptation to climate change"}
+## Challenge 3: adaptation to climate change {.figonly}
+
+![](../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="World map surrounded by three photos: a healthy maize cob in the field with a pest search icon, a crop wilting in dry soil, and a maize cob damaged by pests and mould"}
 
 [Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
