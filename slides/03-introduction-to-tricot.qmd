@@ -49,6 +49,8 @@ Farmers as active participants in the research
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
 ## The tricot workflow {.figonly background-color="white"}
 
 ![](../assets/img/figures/03/tricot-workflow.png){.full-fig fig-alt="tricot workflow from design to feedback"}
