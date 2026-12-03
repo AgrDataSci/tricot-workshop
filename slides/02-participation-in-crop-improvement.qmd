@@ -132,7 +132,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ## Experimentation as a scientific discipline
 
 ::: {.figside}
-![](../assets/img/figures/02/experimental-blocks.svg){fig-alt="Two researchers above two blocks of 16 plots each, a centralized station trial"}
+![](../assets/img/figures/02/conventional-trial.svg){fig-alt="A researcher with a clipboard above two blocks of 16 plots each, a centralized station trial"}
 
 - High internal validity
 - G×E as a nuisance factor
@@ -141,16 +141,20 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
-## Participatory research - farmers back to farmers {.figonly}
+## Participatory research - farmers back to farmers
 
-![](../assets/img/figures/02/farmer-back-to-farmer.png){.full-fig style="max-height: 700px" fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
+::: {.figpair .fbf}
+![](../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
+
+![](../assets/img/figures/02/participatory-trial.svg){fig-alt="Six farmers and a researcher with a clipboard, standing together above two blocks of 16 plots on the station"}
+:::
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
 
 ## Decentralized on-farm testing
 
 ::: {.figside}
-![](../assets/img/figures/02/decentralized-trials.svg){fig-alt="One researcher and fourteen farmers, each farmer with a small set of three plots on their own farm"}
+![](../assets/img/figures/02/tricot-trial.svg){fig-alt="Two researchers and six farmers. Each farmer tests three of six varieties, coded T-1 to T-6, on their own farm"}
 
 - Mother-Baby Trials, highly client-oriented breeding
 - Simple experiments

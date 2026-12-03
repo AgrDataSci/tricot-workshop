@@ -120,7 +120,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 ## The local variety as a fourth plot {.localcheck}
 
 ::: {.figside}
-![](../assets/img/figures/03/local-check-farms.svg){fig-alt="Eight farmers, each with three coded options and a fourth plot of their local variety, L"}
+![](../assets/img/figures/03/tricot-local-check.svg){fig-alt="Two researchers and six farmers. Each farmer tests three varieties and a fourth plot of their own local variety, shown in a different colour on each farm"}
 
 - Is A better or worse than the local?
 - Is B better or worse than the local?
