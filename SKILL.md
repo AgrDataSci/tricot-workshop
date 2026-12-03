@@ -41,7 +41,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Small photo and text | `## Title {.inset}` then a `::: {.pic}` block with the image and `[Photo: credit]{.credit-small}`, and a `::: {.right}` block |
 | Three small photos | a `::: {.trio}` block with three `::: {}` blocks, each an image, a `[caption]{.cap}` and a `[Photo: credit]{.credit-small}` |
 | Photo and text | `## Title {.split}` then `![](../assets/img/photos/x.jpg){.half}`, a `::: {.right}` block and `[Photo: credit]{.credit .left}` |
-| Cards | `::: {.cards}` with `::: {.card}` blocks, each starting with `[Heading]{.ch}` |
+| Cards | `::: {.cards}` with `::: {.card}` blocks, each starting with `[Heading]{.ch}`. Mark the second card `.card .alt` for a second tone of green. Paired cards stay in green, because green against burgundy reads as opposition |
 | Numbers | `::: {.stats}` with `::: {.stat}` blocks, each starting with `[30+]{.num}` |
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
 | Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
@@ -55,7 +55,8 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 ## Rules for the assistant
 
 - **No quizzes.** Do not add question-and-answer slides.
-- **Less text.** One idea per slide, three short bullets at most. Move detail to speaker notes.
+- **Less text.** One idea per slide, three short points at most. Move detail to speaker notes.
+- **Boxes, not bullets.** Write the points beside a photo or figure as a plain `-` list in the `.right` block or the `.figside` block. The theme draws each point as a light green box, so keep each point to one or two lines and add no other styling.
 - **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Do not paste a screenshot of a slide.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.

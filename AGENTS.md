@@ -5,7 +5,7 @@ This repository holds open materials for the Experimental Design Workshop, "Desi
 1. Read `SKILL.md` first. It holds the rules, the slide patterns and an index of the files.
 2. Before changing the structure of the workshop, read the records in `decisions/`. They state why the workshop is built as it is.
 3. Keep the materials generic. Place, date and project details belong in `agenda.qmd`, not in the slides.
-4. Keep slides short. One idea per slide, three bullets at most, a photo where one fits. Credit every photo on the slide that shows it, using the credit in `assets/img/photos/CREDITS.md`.
+4. Keep slides short. One idea per slide, three short points at most, shown as boxes, a photo where one fits. Credit every photo on the slide that shows it, using the credit in `assets/img/photos/CREDITS.md`.
 5. Never invent a DOI, ORCID, ROR ID, licence, funder, date or photo credit. Ask the user, or leave it out and say so.
 6. Do not publish data that are not yet public, such as unpublished station trials. Ask the user when unsure.
 7. Write R with `=` for assignment.
