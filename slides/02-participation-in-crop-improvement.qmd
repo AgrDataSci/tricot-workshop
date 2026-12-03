@@ -201,7 +201,7 @@ Station trials in a randomized complete block design control the variation, so t
 ## The wisdom of crowds {.figtext .wide}
 
 ::: {.fig}
-![](../assets/img/figures/02/ox-and-scale.svg){fig-alt="Engraving of an ox standing in grass, with numbered butcher's cuts on its body, beside a hanging scale"}
+![](../assets/img/figures/02/ox.jpg){fig-alt="Engraving of an ox standing in grass, with numbered butcher's cuts on its body"}
 :::
 
 ::: {.right}
