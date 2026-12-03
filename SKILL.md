@@ -48,6 +48,8 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Analysis figure and text | `## Title {.figtext}` then a `::: {.fig}` block with the figure from `assets/img/figures/`, a `::: {.right}` block and `[Step · Script. <link to tricot-analysis-workflows>]{.cite}`. Add `.wide` for wide figures |
 | Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
 
+Every slide shows a CC BY 4.0 badge in the top right corner, linked to the licence. It comes from `assets/cc-by.html`, loaded in `slides/_metadata.yml`, so do not add it by hand. The slide number stays in the bottom right.
+
 Never start a block inside a div with a `####` heading. Pandoc turns it into a nested section and reveal.js shows it as a separate slide. Use a `[text]{.ch}` span instead.
 
 ## Rules for the assistant
@@ -58,6 +60,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.
+- **Figures from papers.** Take the figure from the paper's open-access PDF in [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) at 300 dpi and keep it in `assets/img/figures/NN/`. Cite the paper in the usual `.cite` line, as for any other source. Do not add the figure number or the licence to the citation.
 - **Show full DOIs.** Cite a paper as its short reference followed by the full DOI or handle as a link, not hidden behind the text. Put each citation on its own line, separated by `<br>` inside the `.cite` span.
 - **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit.
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
