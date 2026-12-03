@@ -78,7 +78,13 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Photo: Neil Palmer]{.credit .left}
 
-## {background-image="../assets/img/slides/02/s04.jpg" background-size="contain" background-color="white" aria-label="Challenge 1, variety turnover"}
+## Challenge 1: variety turnover
+
+::: {.figside}
+![](../assets/img/figures/02/variety-age-adoption.svg){fig-alt="Scatter plot of average variety age in years against adoption of modern varieties in percent, for crops in sub-Saharan Africa. Potato sits near 35 percent adoption with varieties about 19 years old"}
+
+- ~19 years for 35% adoption of new potato varieties
+:::
 
 [Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
 
