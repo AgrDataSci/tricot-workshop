@@ -154,7 +154,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ## Decentralized on-farm testing
 
 ::: {.figside}
-![](../assets/img/figures/02/tricot-trial.svg){fig-alt="Two researchers and six farmers. Each farmer tests three of six varieties, coded T-1 to T-6, on their own farm"}
+![](../assets/img/figures/02/tricot-trial.svg){fig-alt="Two researchers and six farmers. Each farmer tests three of six varieties on their own farm"}
 
 - Mother-Baby Trials, highly client-oriented breeding
 - Simple experiments
