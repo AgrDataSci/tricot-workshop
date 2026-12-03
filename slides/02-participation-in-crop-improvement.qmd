@@ -60,6 +60,12 @@ title-slide-attributes:
 
 :::
 
+::: {.card-figs}
+![](../assets/img/figures/02/rcbd.svg){fig-alt="Randomized complete block design, three blocks of four plots with treatments A, B, C and D in a different random order in each block"}
+
+![](../assets/img/figures/02/gosset-abba.svg){fig-alt="Gosset's ABBA layout, eight strips in the order A B B A A B B A"}
+:::
+
 [Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ::: notes
@@ -121,17 +127,33 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
-## {background-image="../assets/img/slides/02/s10.jpg" background-size="contain" background-color="white" aria-label="The origins of agricultural experimentation"}
+## The origins of agricultural experimentation
+
+::: {.figside}
+![](../assets/img/figures/02/station-trial.svg){fig-alt="Two researchers above two blocks of 16 plots each, a centralized station trial"}
+
+- High internal validity
+- G×E as a nuisance factor
+- Centralized, difficult for farmers to implement
+:::
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
-## Farmers back to farmers {.figonly}
+## Participatory research - farmers back to farmers {.figonly}
 
 ![](../assets/img/figures/02/farmer-back-to-farmer.png){.full-fig style="max-height: 700px" fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
 
-## {background-image="../assets/img/slides/02/s13.jpg" background-size="contain" background-color="white" aria-label="Decentralized testing"}
+## Decentralized testing
+
+::: {.figside}
+![](../assets/img/figures/02/decentralized-trials.svg){fig-alt="One researcher and fourteen farmers, each farmer with a small set of three plots on their own farm"}
+
+- Mother-Baby Trials, highly client-oriented breeding
+- Simple experiments
+- Observations along the crop cycle
+:::
 
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
