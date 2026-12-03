@@ -60,6 +60,12 @@ title-slide-attributes:
 
 :::
 
+::: {.card-figs}
+![](../assets/img/figures/02/rcbd.svg){fig-alt="Randomized complete block design, three blocks of four plots with treatments A, B, C and D in a different random order in each block"}
+
+![](../assets/img/figures/02/gosset-abba.svg){fig-alt="Gosset's ABBA layout, eight strips in the order A B B A A B B A"}
+:::
+
 [Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ::: notes
