@@ -132,7 +132,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ## Experimentation as a scientific discipline
 
 ::: {.figside}
-![](../assets/img/figures/02/station-trial.svg){fig-alt="Two researchers above two blocks of 16 plots each, a centralized station trial"}
+![](../assets/img/figures/02/experimental-blocks.svg){fig-alt="Two researchers above two blocks of 16 plots each, a centralized station trial"}
 
 - High internal validity
 - G×E as a nuisance factor
