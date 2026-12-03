@@ -14,7 +14,38 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
-## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
+## The best of existing approaches
+
+::: {.trio .four}
+::: {}
+![](../assets/img/photos/citizen-science-warbler.jpg){fig-alt="Citizen science poster counting warbler nests"}
+
+[Citizen science]{.cap}
+
+Large volumes of data from people not trained in the topic
+:::
+::: {}
+![](../assets/img/photos/dairy-rotary-milking.jpg){fig-alt="Cows in a rotary milking parlour"}
+
+[On-farm testing]{.cap}
+
+Technologies tested under real farm conditions
+:::
+::: {}
+![](../assets/img/photos/digital-agriculture-tablet.jpg){fig-alt="Hands entering field data on a tablet"}
+
+[Digital agriculture]{.cap}
+
+Digital tools for design, data collection and analysis
+:::
+::: {}
+![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers and researchers in a wheat field in Ethiopia"}
+
+[Participatory research]{.cap}
+
+Farmers as active participants in the research
+:::
+:::
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
