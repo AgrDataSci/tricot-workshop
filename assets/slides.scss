@@ -285,6 +285,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .figpair.ibd img { border: none; max-height: 520px; }
 .reveal .figpair.ibd .ibd-q { display: block; font-size: .85em; line-height: 1.4; margin-top: .6em; }
 .reveal .figpair.synth img { max-height: 600px; }
+.reveal .figpair.fbf { grid-template-columns: 0.85fr 1.15fr; gap: 50px; }
+.reveal .figpair.fbf img { max-height: 640px; }
+.reveal .figpair.fbf p:nth-of-type(2) img { border: none; }
 .reveal .figpair.synth p:nth-of-type(2) img { border: none; }
 .reveal .figside.dw { grid-template-columns: 1fr 300px; gap: 40px; justify-items: stretch; }
 .reveal .figside.dw .stats { grid-template-columns: 1fr; gap: 16px; margin: 0; }
@@ -358,7 +361,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 /* local variety as a fourth plot: farms and questions on top, the data table below */
 .reveal .slides section.localcheck .figside { grid-template-columns: 1fr 560px; gap: 40px; }
-.reveal .slides section.localcheck .figside img { max-height: 360px; }
+.reveal .slides section.localcheck .figside img { max-height: 380px; }
 .reveal .slides section.localcheck .figside > ul { font-size: .7em; }
 .reveal .slides section.localcheck pre { box-shadow: none; margin: 10px 0 0; width: 100%; }
 .reveal .slides section.localcheck pre code { font-size: 19px; line-height: 1.35; max-height: none; padding: 14px 22px; background: $ltg; border-radius: 14px; }
