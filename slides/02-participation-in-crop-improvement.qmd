@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
 
-[Farmers have always experimented.]{.band .bottom}
+[Farmers have always experimented]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
 
