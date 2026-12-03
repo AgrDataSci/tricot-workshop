@@ -202,7 +202,7 @@ Station trials in a randomized complete block design control the variation, so t
 
 ::: {.fig}
 <!-- Ox engraving: source and credit to confirm -->
-![](../assets/img/figures/02/ox.png){fig-alt="Engraving of an ox standing in side view"}
+![](../assets/img/figures/02/ox.png){fig-alt="Engraving of an ox standing in side view, facing right"}
 :::
 
 ::: {.right}
