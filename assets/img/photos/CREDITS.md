@@ -40,12 +40,15 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-29.jpg | Hands holding a seedling, close | Neil Palmer | any |
 | benin-30.jpg | Three leaves in an open hand | Neil Palmer | any |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small |
+| citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any |
 | counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small |
+| dairy-norwegian-red.jpg | Norwegian Red cow grazing above a fjord, cropped from a podcast cover | Geno, Norwegian Red | small |
 | ecuador-workshop-01.jpg | Workshop group seated in a circle, Ecuador | Kauê de Sousa | any |
 | ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any |
 | ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any |
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any |
+| ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small |
 | farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small |

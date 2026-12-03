@@ -7,7 +7,7 @@ format:
     slide-number: c/t
     hash-type: number
     preview-links: false
-    include-after-body: ../assets/copy-button.html
+    include-after-body: [../assets/copy-button.html, ../assets/cc-by.html]
     menu: true
     transition: none
     center: false

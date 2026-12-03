@@ -102,9 +102,21 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
-## {background-image="../assets/img/slides/02/s14.jpg" background-size="contain" background-color="white" aria-label="Decentralized on-farm trials"}
+## Internal and external validity
+
+::: {.figside}
+![](../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Station trials (a) give a coarse recommendation map for two varieties. Decentralized on-farm trials (b), combined with genomics, climate and management, give a detailed map for four varieties"}
+
+- **a** Stations control the noise. High internal validity, low external validity
+- **b** On farms, climate and management explain performance
+- Recommendations that hold in farmers' fields
+:::
 
 [Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+
+::: notes
+Station trials in a randomized complete block design control the variation, so the comparison is sound inside the station. That is internal validity. But a handful of stations cannot represent the range of farms, so the recommendation travels poorly and has a coarse spatial resolution, as in the two-variety map in panel a. Decentralized on-farm trials spread small blinded sets across many farms. Differences in climate, soil and management are no longer noise. They become explanatory variables, which raises external validity and gives the finer four-variety map in panel b.
+:::
 
 ## Variability is information {.inset}
 

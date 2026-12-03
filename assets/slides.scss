@@ -181,6 +181,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .trio img { width: 100%; height: 330px; object-fit: cover; border-radius: 16px; margin: 0; }
 .reveal .trio .cap { display: block; font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-weight: 700; color: $dkg; margin-top: 10px; }
 .reveal .trio p { margin: 0; }
+.reveal .trio.four { grid-template-columns: repeat(4, 1fr); gap: 28px; font-size: .7em; line-height: 1.3; margin-top: 1.1em; }
+.reveal .trio.four img { height: 290px; }
 
 /* thank you, with the Alliance and CGIAR logo and the link home */
 .reveal .slides section.thanks { text-align: center; }

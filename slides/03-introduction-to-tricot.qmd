@@ -14,7 +14,46 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
-## {background-image="../assets/img/slides/03/s03.jpg" background-size="contain" background-color="white" aria-label="Combining the best of each approach"}
+## The best of existing approaches
+
+::: {.trio .four}
+::: {}
+![](../assets/img/photos/citizen-science-kinglet.jpg){fig-alt="Kinglet on a twig, from a citizen science course"}
+
+[Image: Cornell Lab Bird Academy]{.credit-small}
+
+[Citizen science]{.cap}
+
+Large volumes of data from people not trained in the topic
+:::
+::: {}
+![](../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Norwegian Red cow grazing above a fjord"}
+
+[Image: Geno, Norwegian Red]{.credit-small}
+
+[On-farm testing]{.cap}
+
+Technologies tested under real farm conditions
+:::
+::: {}
+![](../assets/img/photos/smart-phone.jpg){fig-alt="Woman using a tablet in the field"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+
+[Digital agriculture]{.cap}
+
+Digital tools for design, data collection and analysis
+:::
+::: {}
+![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers evaluating wheat in a field in Ethiopia"}
+
+[&nbsp;]{.credit-small}
+
+[Participatory research]{.cap}
+
+Farmers as active participants in the research
+:::
+:::
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
