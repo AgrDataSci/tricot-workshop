@@ -56,7 +56,7 @@ quarto preview
 
 ## Write slides
 
-- Short. One idea per slide, three bullets at most.
+- Short. One idea per slide, three short points at most, shown as boxes.
 - Photos first. Use the patterns in existing decks, a full-bleed photo with one line of text, or a photo on the left with short content on the right.
 - Credit every photo on the slide that shows it.
 - Speaker notes go in `::: notes` blocks.
