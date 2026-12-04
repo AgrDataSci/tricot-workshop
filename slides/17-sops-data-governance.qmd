@@ -80,6 +80,24 @@ After one or two seasons, the data show which traits drive the overall ranking. 
 Open data from the common bean tricot trials of CIAT, TARI and One Acre Fund in Tanzania. Only farms that ranked overall performance and all six traits are kept, so every trait is compared on the same farms. Each trait uses its last ranking of the season, and overall performance is the post-harvest ranking. On its own, grain colour is as strongly linked to the overall choice as marketability. The two are close to the same answer, with a Kendall tau of 0.77 between them, so once marketability is in the model grain colour adds nothing and is dropped. Maturity and germination are dropped too. Plant survival stays once germination, its close partner, is out. Bars are 95% intervals from 500 bootstrap resamples of farms. The result holds for this set of six traits, so a different set can give a different answer.
 :::
 
+## Sorghum in Kenya {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/17/trait-drivers-kenya-sorghum.png){fig-alt="Kendall tau of eleven traits with overall performance, sorghum tricot trials in Kenya, with groups of traits that farmers ranked alike"}
+:::
+
+::: {.right}
+- 879 farms, 4 trials, 2021 and 2022
+- Marketability, taste and grain colour got one answer three times
+- Pest resistance and vigour say nothing about the overall choice
+:::
+
+[Trait drivers · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Open data from the sorghum tricot trials of Maseno University in Kenya. Every farm ranked overall performance and all eleven traits. Traits joined by a bracket were ranked alike, with a Kendall tau of 0.76 or more between them. Marketability, taste and grain colour are each strongly linked to the overall choice, but farmers ranked the three almost the same way, so one of them would have been enough. Disease and striga resistance were also ranked alike. Pest resistance and vigour, asked at the first visit, were ranked alike and are not linked to the overall choice at all. Because three traits echo each other, the partial correlations of the workflow are unstable here, and the selection is not shown. That instability is itself the sign that the survey asked the same question more than once. The bird damage question asked which variety birds damaged most, so it is reversed here. Bars are 95% intervals from 500 bootstrap resamples of farms.
+:::
+
 ## Farmer and plot data that go a long way
 
 ::: {.cards}
