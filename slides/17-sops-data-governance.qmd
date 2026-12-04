@@ -59,7 +59,25 @@ Keep the traits that drive overall, drop those that echo another
 [Which traits drive overall preference? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
 
 ::: notes
-After one or two seasons, the data show which traits drive the overall ranking. Ask those in the next seasons. The marginal Kendall tau alone keeps traits that only echo another trait, such as colour riding on yield. The workflow uses partial correlations, so a trait stays only when it adds something beyond the others. A trait with a tau near zero either does not matter to farmers or is one they cannot judge on-farm. Both are reasons to move it to the station or drop it, unless the target product profile requires it.
+After one or two seasons, the data show which traits drive the overall ranking. Ask those in the next seasons. The marginal Kendall tau alone keeps traits that only echo another trait, such as grain colour riding on marketability in the next slide. The workflow uses partial correlations, so a trait stays only when it adds something beyond the others. A trait with a tau near zero either does not matter to farmers or is one they cannot judge on-farm. Both are reasons to move it to the station or drop it, unless the target product profile requires it.
+:::
+
+## Common beans in Tanzania {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/17/trait-drivers-tanzania-bean.png){fig-alt="Association of six traits with overall performance, on their own and with the other traits, common bean tricot trials in Tanzania"}
+:::
+
+::: {.right}
+- 579 farms, 12 trials, 2021 to 2024
+- Grain colour looks as strong as marketability, but only echoes it
+- Yield, marketability and plant survival carry the overall choice
+:::
+
+[Trait drivers · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Workflow <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Open data from the common bean tricot trials of CIAT, TARI and One Acre Fund in Tanzania. Only farms that ranked overall performance and all six traits are kept, so every trait is compared on the same farms. Each trait uses its last ranking of the season, and overall performance is the post-harvest ranking. On its own, grain colour is as strongly linked to the overall choice as marketability. The two are close to the same answer, with a Kendall tau of 0.77 between them, so once marketability is in the model grain colour adds nothing and is dropped. Maturity and germination are dropped too. Plant survival stays once germination, its close partner, is out. Bars are 95% intervals from 500 bootstrap resamples of farms. The result holds for this set of six traits, so a different set can give a different answer.
 :::
 
 ## Farmer and plot data that go a long way
