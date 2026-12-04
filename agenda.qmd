@@ -47,7 +47,7 @@ A four-day agenda that uses all the sessions. Take it as a guide to timing and o
 | 09:00 | Introduction to ClimMob | WorkshopFacilitator | [open](slides/14-introduction-to-climmob.qmd) |
 | 09:30 | Trial design on ClimMob | WorkshopFacilitator | [open](slides/15-trial-design-on-climmob.qmd) |
 | 10:35 | ClimMob advanced design and operations | WorkshopFacilitator | [open](slides/16-climmob-advanced.qmd) |
-| 11:10 | SOPs, just enough data and data governance | WorkshopFacilitator, project leads | [open](slides/17-sops-data-governance.qmd) |
+| 11:10 | Data standards, just enough data and governance | WorkshopFacilitator, project leads | [open](slides/17-sops-data-governance.qmd) |
 | 11:45 | The on-farm testing commons | WorkshopFacilitator | [open](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot in practice II. Plant or food product evaluation | WorkshopFacilitator | [open](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Other cases (integration tools) by hosting country | HostingOrganization | |
