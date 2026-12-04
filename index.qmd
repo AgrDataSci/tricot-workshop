@@ -69,7 +69,7 @@ ClimMob, trial design, data governance and the commons.
 | **Introduction to ClimMob**<br>[What ClimMob does across the trial, who does what, and the three phases of a project.]{.muted} | 30 | [open](slides/14-introduction-to-climmob.qmd) |
 | **Trial design on ClimMob**<br>[Hands-on. Each team drafts its own ClimMob project.]{.muted} | 45 | [open](slides/15-trial-design-on-climmob.qmd) |
 | **ClimMob advanced design and operations**<br>[Running a live trial, troubleshooting, documentation, sharing and the API.]{.muted} | 35 | [open](slides/16-climmob-advanced.qmd) |
-| **SOPs, just enough data and data governance**<br>[Standard protocols, collecting only what is needed, consent, feedback and open data.]{.muted} | 35 | [open](slides/17-sops-data-governance.qmd) |
+| **Data standards, just enough data and governance**<br>[Standard variables, collecting only what is needed, consent, feedback and open data.]{.muted} | 35 | [open](slides/17-sops-data-governance.qmd) |
 | **The on-farm testing commons**<br>[maniva, open tricot data, analysis workflows, the knowledge base and the handbook.]{.muted} | 45 | [open](slides/18-on-farm-testing-commons.qmd) |
 | **tricot in practice II. Plant or food product evaluation**<br>[A multi-trait evaluation where teams choose the traits and record context.]{.muted} | 60 | [open](slides/19-tricot-in-practice-evaluation.qmd) |
 

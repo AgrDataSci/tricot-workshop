@@ -1,6 +1,6 @@
 ---
-title: "SOPs, just enough data and data governance"
-description: "Standard protocols, collecting only what is needed, consent, feedback and open data"
+title: "Data standards, just enough data and governance"
+description: "Standard variables, collecting only what is needed, consent, feedback and open data"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-14.jpg
   data-background-size: cover
@@ -8,11 +8,124 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-15.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}
 
 [Collect just enough data.]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
+
+## Traits worth asking on-farm {.split}
+
+![](../assets/img/photos/tanzania-25.jpg){.half fig-alt="Farmer holding insect-damaged amaranth leaves"}
+
+::: {.right}
+- Linked to the target product profile
+- Likely to change with environment and management
+- Easy for farmers to judge, such as pests and diseases, not one named disease
+
+[Overall performance, yield and marketability are always in.]{.lead}
+:::
+
+[Photo: Neil Palmer]{.credit .left}
+
+::: notes
+A trait earns a place on-farm when it is in the target product profile, when it can show genotype by environment by management interactions, and when farmers can assess it. A very specific pest or disease is hard for farmers to tell apart from others, so it adds noise. That is why the protocols ask about pests and diseases in general, not about one named disease. Overall performance, yield and marketability are the core traits of every on-farm trial. Consumer tests follow the same principle, but they are harder to standardize, because each household prepares the meal differently.
+:::
+
+## Let the data trim the list
+
+::: {.flow}
+
+::: {.step}
+[Seasons 1 and 2]{.chev}
+
+Ask the candidate traits
+:::
+
+::: {.step}
+[Analyse]{.chev}
+
+Kendall tau of each trait with overall performance
+:::
+
+::: {.step}
+[Trim]{.chev}
+
+Keep the traits that drive overall, drop those that echo another
+:::
+
+:::
+
+[Which traits drive overall preference? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
+
+::: notes
+After one or two seasons, the data show which traits drive the overall ranking. Ask those in the next seasons. The marginal Kendall tau alone keeps traits that only echo another trait, such as grain colour riding on marketability in the bean example. The workflow uses partial correlations, so a trait stays only when it adds something beyond the others. A trait with a tau near zero either does not matter to farmers or is one they cannot judge on-farm. Both are reasons to move it to the station or drop it, unless the target product profile requires it.
+:::
+
+## Common beans in Tanzania {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/17/trait-drivers-tanzania-bean.png){fig-alt="Association of six traits with overall performance, on their own and with the other traits, common bean tricot trials in Tanzania"}
+:::
+
+::: {.right}
+- 579 farms, 12 trials, 2021 to 2024
+- Grain colour looks as strong as marketability, but only echoes it
+- Yield, marketability and plant survival carry the overall choice
+:::
+
+[Trait drivers · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Workflow <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Open data from the common bean tricot trials of CIAT, TARI and One Acre Fund in Tanzania. Only farms that ranked overall performance and all six traits are kept, so every trait is compared on the same farms. Each trait uses its last ranking of the season, and overall performance is the post-harvest ranking. On its own, grain colour is as strongly linked to the overall choice as marketability. The two are close to the same answer, with a Kendall tau of 0.77 between them, so once marketability is in the model grain colour adds nothing and is dropped. Maturity and germination are dropped too. Plant survival stays once germination, its close partner, is out. Bars are 95% intervals from 500 bootstrap resamples of farms. The result holds for this set of six traits, so a different set can give a different answer.
+:::
+
+## Sorghum in Kenya and Tanzania {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/17/trait-drivers-sorghum.png){fig-alt="Association of six traits with overall performance, on their own and with the other traits, sorghum tricot trials in Kenya and Tanzania"}
+:::
+
+::: {.right}
+- 1,719 farms, 13 trials, 2018 to 2022
+- Disease resistance looks useful, but only echoes yield
+- Yield, marketability, taste and maturity carry the overall choice
+:::
+
+[Trait drivers · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Sorghum tricot trials of Bioversity International in Kenya and Tanzania and of Maseno University in Kenya, pooled. Only farms that ranked overall performance and all six traits are kept, so every trait is compared on the same farms. Each trait uses its last ranking of the season. On its own, disease resistance is clearly linked to the overall choice. Farmers rank it much like yield, with a Kendall tau of 0.58 between them, so once yield is in the model disease resistance adds nothing and is dropped. Pest resistance is dropped too. Yield, marketability, taste and maturity stay. In both crops, yield and marketability are the core. Bars are 95% intervals from 500 bootstrap resamples of farms. These trials join the open tricot-data with release v2.0.0.
+:::
+
+## Farmer and plot data that go a long way
+
+::: {.cards}
+
+::: {.card}
+[Plot]{.ch}
+
+- GPS coordinates
+- Planting date
+- What the plot held before the trial
+:::
+
+::: {.card .alt}
+[Farmer]{.ch}
+
+- Gender and age
+- Who decides what, on the crop and the harvest
+:::
+
+:::
+
+[Everything else can be linked later, from station, lab and climate data.]{.lead}
+
+[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+With GPS and planting dates, the trial links to climate and soil data. The previous use of the plot explains part of the variation in performance. Gender, age and decision making show whose preferences the rankings carry. Lab and station measurements are linked through the variety names and the trait identifiers, as in the cassava work by Alamu and colleagues and the station and on-farm integration by Kang and colleagues.
+:::
 
 ## {background-image="../assets/img/slides/17/s04.jpg" background-size="contain" background-color="white" aria-label="Data collection protocol"}
 
