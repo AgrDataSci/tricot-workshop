@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. Photos marked yes under Reports are cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. These are the photos of Kauê de Sousa, the Neil Palmer photos shared by the Crop Trust, and the photos credited to CIAT. For a photo marked ask, ask the photographer or the centre before using it outside these materials.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -41,40 +41,40 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-30.jpg | Three leaves in an open hand | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
-| colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | yes |
-| counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | yes |
+| colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
+| counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | no |
 | dairy-norwegian-red.jpg | Norwegian Red cow grazing above a fjord, cropped from a podcast cover | Geno, Norwegian Red | small | ask |
-| ecuador-workshop-01.jpg | Workshop group seated in a circle, Ecuador | Kauê de Sousa | any | yes |
-| ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any | yes |
-| ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | yes |
-| ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | yes |
+| ecuador-workshop-01.jpg | Workshop group seated in a circle, Ecuador | Kauê de Sousa | any | no |
+| ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any | no |
+| ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | no |
+| ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
 | ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
-| farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small | ask |
+| farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small | yes |
 | farmers-maize-group.jpg | Group of farmers discussing in a dry maize field | Stephanie Malyon (CIAT) | small | yes |
-| groundnut-agro-dealer.jpg | Agro-dealer talking in his shop | Rutsaert et al. (2023), CIMMYT | small | ask |
-| groundnut-kernels-large-red.jpg | Large red groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | ask |
-| groundnut-kernels-large-tan.jpg | Large tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | ask |
-| groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | ask |
-| groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | ask |
-| groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | ask |
-| india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | ask |
-| india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | ask |
-| india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | ask |
-| lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | yes |
-| maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | ask |
+| groundnut-agro-dealer.jpg | Agro-dealer talking in his shop | Rutsaert et al. (2023), CIMMYT | small | yes |
+| groundnut-kernels-large-red.jpg | Large red groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
+| groundnut-kernels-large-tan.jpg | Large tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
+| groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
+| groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | yes |
+| groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
+| india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
+| india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
+| india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
+| lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
+| maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | yes |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
-| maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | ask |
-| maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | ask |
-| nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | ask |
-| rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | yes |
-| rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | yes |
-| rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small | yes |
-| rice-panicles-hand.jpg | Rice panicles resting on an open hand | Kauê de Sousa | small | yes |
+| maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
+| maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
+| nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
+| rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | no |
+| rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
+| rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small | no |
+| rice-panicles-hand.jpg | Rice panicles resting on an open hand | Kauê de Sousa | small | no |
 | smart-phone.jpg | Woman smiling, using a tablet | Georgina Smith (CIAT) | small | yes |
 | soil-hand.jpg | Hand holding a seedling in soil, close | Georgina Smith (CIAT) | small | yes |
-| station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any | yes |
+| station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any | no |
 | tanzania-01.jpg | Woman pointing at amaranth, plot label A | Neil Palmer | any | yes |
 | tanzania-02.jpg | Woman beside amaranth and plot label A, close | Neil Palmer | any | yes |
 | tanzania-03.jpg | Woman showing amaranth plots to three visitors | Neil Palmer | any | yes |
@@ -105,22 +105,22 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-28.jpg | Farmer in red working a garden plot, label B | Neil Palmer | any | yes |
 | tanzania-29.jpg | Plot label B in amaranth, close | Neil Palmer | any | yes |
 | tanzania-30.jpg | Hand holding a single diseased leaf | Neil Palmer | any | yes |
-| tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any | yes |
-| tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any | yes |
-| tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any | yes |
-| tanzania-farmer-26.jpg | Farmer seated by her bean harvest on a sheet, cup labelled Farmer 26 | Kauê de Sousa | any | yes |
+| tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any | no |
+| tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any | no |
+| tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any | no |
+| tanzania-farmer-26.jpg | Farmer seated by her bean harvest on a sheet, cup labelled Farmer 26 | Kauê de Sousa | any | no |
 | tanzania-farmer.jpg | Woman planting on a steep hillside | Georgina Smith (CIAT) | small | yes |
-| tanzania-harvest-abc.jpg | Couple behind harvested beans on sheets A, B and C | Mabel Nabateregga | any | ask |
+| tanzania-harvest-abc.jpg | Couple behind harvested beans on sheets A, B and C | Mabel Nabateregga | any | yes |
 | tanzania-landscape.jpg | Hilly farmed landscape | Georgina Smith (CIAT) | small | yes |
-| terraced-rice-01.jpg | Ripening terraced rice, forest and sky, portrait | Kauê de Sousa | small | yes |
-| terraced-rice-02.jpg | Ripening terraced rice, forest and mountains, landscape | Kauê de Sousa | small | yes |
-| terraced-rice-shrine-01.jpg | Terraced rice with a small pagoda shrine and trees, hills behind | Kauê de Sousa | small | yes |
-| terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | yes |
-| training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | yes |
-| training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | yes |
-| woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | ask |
-| woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | ask |
-| woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | ask |
-| women-maize.jpg | Woman harvesting maize cobs | KALRO | small | ask |
+| terraced-rice-01.jpg | Ripening terraced rice, forest and sky, portrait | Kauê de Sousa | small | no |
+| terraced-rice-02.jpg | Ripening terraced rice, forest and mountains, landscape | Kauê de Sousa | small | no |
+| terraced-rice-shrine-01.jpg | Terraced rice with a small pagoda shrine and trees, hills behind | Kauê de Sousa | small | no |
+| terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
+| training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
+| training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
+| woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
+| woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
+| woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
+| women-maize.jpg | Woman harvesting maize cobs | KALRO | small | yes |
 
 `maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.
