@@ -14,6 +14,34 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
+## Fewer questions, used more
+
+::: {.cards}
+
+::: {.card}
+[5Q]{.ch}
+
+- Five questions per round
+- 870 farmers answered in 15 minutes
+:::
+
+::: {.card .alt}
+[Lean data]{.ch}
+
+- Short phone surveys
+- Data to create value, not for compliance
+:::
+
+:::
+
+[Ask only what will change a decision.]{.lead}
+
+[Jarvis et al. (2015) Less is more. The 5Q approach. CIAT <https://hdl.handle.net/10568/70148><br>Dichter et al. (2016) The power of lean data. Stanford Social Innovation Review <https://ssir.org/articles/entry/the_power_of_lean_data>]{.cite}
+
+::: notes
+5Q asks sets of five questions to everyone in a project at regular intervals. In its first phase in Lushoto, Tanzania, 870 farmers gave feedback in 15 minutes at 25 US cents per farmer. Lean data, from Acumen, moves measurement away from reporting to funders and towards value for the enterprise and its customers, using text messages, voice calls and short surveys.
+:::
+
 ## Traits worth asking on-farm {.split}
 
 ![](../assets/img/photos/tanzania-25.jpg){.half fig-alt="Farmer holding insect-damaged amaranth leaves"}

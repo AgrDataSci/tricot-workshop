@@ -66,8 +66,10 @@ Actions, roles and support
 
 :::
 
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
 ::: notes
-Each day moves a case one step. The agenda adapts to the length of the workshop.
+Each day moves a case one step. The agenda adapts to the length of the workshop. Dorst shows that designers first reframe the problem before they solve it, which is what the Understand and Frame days do. Sumberg and colleagues bring the user feedback loops of new product development into agricultural research and find that most feedback is never put to use. Cooper reviews what makes new products succeed in industry, with a clear product definition and the voice of the customer high on the list.
 :::
 
 ## What each team leaves with

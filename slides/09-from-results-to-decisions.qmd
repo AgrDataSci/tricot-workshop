@@ -44,7 +44,7 @@ TARIKA 1 and 2 released, seed by zone
 
 :::
 
-[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228>]{.cite}
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
 
 ## Five checks between a ranking and a decision {.numbered-list}
 
@@ -53,6 +53,12 @@ TARIKA 1 and 2 released, seed by zone
 3. **Drivers.** Which traits move the overall choice?
 4. **Does it hold.** Same ranking across seasons and zones?
 5. **Profile gate.** Does it meet the product profile?
+
+[Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
+
+::: notes
+The five checks work like the stage gates that Egesi and colleagues describe for cassava breeding programmes in sub-Saharan Africa. At each gate a candidate goes forward, goes back or stops, and the evidence for the call is written down.
+:::
 
 ## TARI groundnut trials, five seasons {.figtext}
 
@@ -223,7 +229,7 @@ Farmers per zone: Southern highlands 340, Central 318, Southern 283, Western 146
 
 [TARIKA 1 and 2 are small tan. Farmers prefer them most in Central, home of the largest segment.]{.lead}
 
-[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Photos from the same report]{.cite}
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Photos from the same report]{.cite}
 
 ::: notes
 The segments come from 300 traders and 1,100 farmers. Small to medium tan matures early, large tan is intermediate. In the Southern highlands, where large tan dominates, the small-seeded TARIKA varieties rank lower overall, as the segments predict. Over 70% of farmers leave crop residue as mulch, so haulm yield more likely reflects plant biomass than a fodder market.
@@ -316,10 +322,10 @@ Fewer than 50 farmers on a trait means no call. Most entries have smaller grain 
 :::
 :::
 
-[Seed access figures from Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>]{.cite}
+[Seed access figures from Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
 
 ::: notes
-Genebanks. Farmers screen many accessions, each ranked at least 10 times, and the top quarter goes to breeders, as with durum wheat in Ethiopia (400 accessions on station, then 100 on-farm), bambara groundnut in Tanzania and fonio in Benin. Seed systems. Nine in ten groundnut farmers would buy seed if available, yet 61% get it from neighbours and 31% from local markets. Extension. Trait rankings give the message for each zone, such as disease resistance for TARIKA 1 or marketability for TARIKA 2. Share the results back with the farmers who ran the trials.
+Genebanks. Farmers screen many accessions, each ranked at least 10 times, and the top quarter goes to breeders, as with durum wheat in Ethiopia (400 accessions on station, then 100 on-farm), bambara groundnut in Tanzania and fonio in Benin. Seed systems. Nine in ten groundnut farmers would buy seed if available, yet 61% get it from neighbours and 31% from local markets. Across six countries and 40 crops, McGuire and Sperling found that farmers get 90.2% of their seed from informal systems, half of it from local markets. Extension. Trait rankings give the message for each zone, such as disease resistance for TARIKA 1 or marketability for TARIKA 2. Share the results back with the farmers who ran the trials.
 :::
 
 ## From decisions to use, in numbers

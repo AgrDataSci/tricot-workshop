@@ -55,7 +55,11 @@ Farmers as active participants in the research
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x>]{.cite}
+
+::: notes
+The idea goes back to van Etten (2011), who proposed crowdsourcing crop improvement through mobile phones, inspired by online citizen science, so that many farmers evaluate and share seed.
+:::
 
 ## The tricot workflow {.figonly background-color="white"}
 
