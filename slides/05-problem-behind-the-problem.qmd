@@ -188,8 +188,36 @@ Biopesticides treat the symptom. The photo sets the context and does not show th
 
 [Photo: Neil Palmer]{.credit .left}
 
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
 ::: notes
-Farmers answer first, technical staff second.
+Farmers answer first, technical staff second. van Asten and colleagues show three reasons why farmer and researcher observations differ. Neither side sees the whole system, they use different reference frames, and the way we ask can lead farmers to give the answer they think brings a benefit.
+:::
+
+## The method shapes the problem you find
+
+::: {.cards}
+
+::: {.card}
+[Who runs the process]{.ch}
+
+- Farmers or scientists
+:::
+
+::: {.card .alt}
+[Whose view counts]{.ch}
+
+- Farmers' or scientists'
+:::
+
+:::
+
+[Focus groups, surveys and field data named different constraints in the same places. Choose the method on purpose, and use more than one.]{.lead}
+
+[Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
+
+::: notes
+Kraaijvanger and colleagues reviewed 16 studies that identified crop productivity constraints and sorted the methods by who controls the process and whose opinion is represented. They then compared focus groups, individual surveys and field data in four localities in Tigray, Ethiopia. The methods did not agree on the constraints. Surveys and field data also gave similar rankings across the four localities, so they hid differences between places. Their advice is to justify the choice of method before starting. In the crop rooms, ask how each explanation was found.
 :::
 
 ## {background-image="../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}

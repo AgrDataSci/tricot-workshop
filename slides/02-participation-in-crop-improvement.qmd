@@ -161,7 +161,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 - Observations along the crop cycle
 :::
 
-[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+
+::: notes
+Sumberg, Okali and Reece argue that formal research should hand partially specified technologies to farmers as early as possible, and let farmers finish the specification on their own farms. The kind of technology decides when and how farmers take part.
+:::
 
 ## Internal and external validity
 
@@ -173,10 +177,10 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 - Recommendations that hold in farmers' fields
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
-Station trials in a randomized complete block design control the variation, so the comparison is sound inside the station. That is internal validity. But a handful of stations cannot represent the range of farms, so the recommendation travels poorly and has a coarse spatial resolution, as in the two-variety map in panel a. Decentralized on-farm trials spread small blinded sets across many farms. Differences in climate, soil and management are no longer noise. They become explanatory variables, which raises external validity and gives the finer four-variety map in panel b.
+Suppe, a philosopher of science who also farmed, explained in 1987 why even the best station research often fails to apply on real farms. Station trials in a randomized complete block design control the variation, so the comparison is sound inside the station. That is internal validity. But a handful of stations cannot represent the range of farms, so the recommendation travels poorly and has a coarse spatial resolution, as in the two-variety map in panel a. Decentralized on-farm trials spread small blinded sets across many farms. Differences in climate, soil and management are no longer noise. They become explanatory variables, which raises external validity and gives the finer four-variety map in panel b.
 :::
 
 ## Variability is information {.inset}
@@ -225,7 +229,11 @@ actual weight of the ox
 ::::
 :::
 
-[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday]{.cite}
+[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
+
+::: notes
+Cultural consensus theory gives the formal side of this idea. It pools the answers of many people, estimates how competent each one is, and recovers the shared answer without knowing it in advance. tricot does the same with many partial rankings.
+:::
 
 ## On station {.split}
 

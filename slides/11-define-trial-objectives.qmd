@@ -97,6 +97,12 @@ criteria
 
 [Photo: Neil Palmer]{.credit .left}
 
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre and colleagues compared a simple expert key, based on livestock units and cultivated area, with a statistical typology of 273 farms in southern Ethiopia. The expert key took minutes to apply in the field, and the statistical approach captured more of the farm diversity. Either can guide which farm types the sample must cover.
+:::
+
 ## Sample by role, not by label
 
 ::: {.cards .two}
@@ -165,10 +171,10 @@ Trusted networks build ownership
 
 [Women and men at an even ratio. Invite farmers back every season.]{.lead}
 
-[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)]{.cite}
+[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
 
 ::: notes
-Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle.
+Hauser and colleagues show that farmers who join participatory research take on new roles in the household and the community, and that extension workers who understand these role transitions keep farmers engaged. Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle.
 :::
 
 ## Who took part, in numbers

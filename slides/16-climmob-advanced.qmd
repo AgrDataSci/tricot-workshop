@@ -29,6 +29,12 @@ title-slide-attributes:
 
 [Photo: Bioversity International]{.credit .left}
 
+[Wiggins et al. (2011) IEEE e-Science Workshops <https://doi.org/10.1109/eScienceW.2011.27>]{.cite}
+
+::: notes
+A survey of citizen science projects by Wiggins and colleagues found that most combine several checks on data quality, such as training, expert review and automatic validation, rather than relying on one.
+:::
+
 ## Document the trial
 
 ::: {.cards .four .compact}

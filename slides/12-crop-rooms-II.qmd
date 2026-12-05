@@ -44,6 +44,12 @@ Buyers, prices, seed systems
 
 :::
 
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard and colleagues review how to design farming systems with farmers, either from scratch or step by step. Ronner and colleagues co-designed a basket of climbing bean options with farmers in Uganda over three cycles of demonstration, evaluation and redesign. Farmer scores did not always follow yield, because farmers judged on several criteria.
+:::
+
 ## The task (60 min)
 
 ::: {.flow}
@@ -108,6 +114,12 @@ Research question
 
 ::: {.callout}
 **Research question** which options do [users] prefer for [traits] in [zones]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale and Weltzien set out the path from market demand to product profiles, breeding priorities and breeding decisions. The G+ tools of the CGIAR Gender and Breeding Initiative help teams describe the customer segment first, then check each trait of the profile for its effect on women and men.
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}
