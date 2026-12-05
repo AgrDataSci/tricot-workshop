@@ -70,7 +70,7 @@ These materials are developed by the Alliance of Bioversity International and CI
 
 ## Licence
 
-Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Ask the photographer or the centre before using a photo outside these materials.
+Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, rights held by IPGRI (Bioversity International). Photos keep the rights of their authors and are listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md). Photos marked yes under Reports in that file are cleared for other open materials of the maniva suite, such as reports made with maniva-reports. Ask the photographer or the centre before using any other photo outside these materials.
 
 ## An open commons for agricultural research
 
