@@ -63,7 +63,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.
 - **Figures from papers.** Take the figure from the paper's open-access PDF in [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) at 300 dpi and keep it in `assets/img/figures/NN/`. Cite the paper in the usual `.cite` line, as for any other source. Do not add the figure number or the licence to the citation.
 - **Show full DOIs.** Cite a paper as its short reference followed by the full DOI or handle as a link, not hidden behind the text. Put each citation on its own line, separated by `<br>` inside the `.cite` span.
-- **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit.
+- **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit. The Reports column says which photos other maniva materials may use, yes, no (these materials only) or ask. Add it for every new photo, yes only when the photographer or centre has cleared it.
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
 - **Keep unpublished data out.** Ask before adding results from trials that are not yet public.
 - **Stay generic.** Keep place and date in `agenda.qmd`.
