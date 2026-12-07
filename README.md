@@ -30,7 +30,7 @@ Open materials for a workshop that treats product testing with users as a design
 | `facilitate.qmd` | How to adapt the programme and run the group sessions |
 | `agenda.qmd` | Example agenda to adapt, with timing and order of the sessions |
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
-| `assets/img/slides/` | Figures taken from earlier PowerPoint decks |
+| `assets/img/figures/` | Figures by session. Figures with words are SVG drawn by the scripts in `script/` |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
 | `assets/img/maniva/` | The maniva logo, CC BY 4.0, rights held by IPGRI (Bioversity International) |
 | `decisions/` | Why the workshop is built the way it is |

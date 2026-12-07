@@ -46,7 +46,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
 | Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
 | Analysis figure and text | `## Title {.figtext}` then a `::: {.fig}` block with the figure from `assets/img/figures/`, a `::: {.right}` block and `[Step · Script. <link to tricot-analysis-workflows>]{.cite}`. Add `.wide` for wide figures |
-| Figure from an older deck | `## {background-image="../assets/img/slides/NN/sNN.jpg" background-size="contain" background-color="white"}` |
+| Figure only | `## Title {.figonly}` then the figure with `{.full-fig style="max-height: 640px"}` |
 
 Every slide shows the CC BY button (`assets/img/logos/cc-by.png`) in the top right corner, linked to the licence. It comes from `assets/cc-by.html`, loaded in `slides/_metadata.yml`, so do not add it by hand. The slide number stays in the bottom right.
 
@@ -60,6 +60,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Also link the R script, which is the source of truth, and its Python translation in `script/python/` where one exists, so teams without R can follow. Do not paste a screenshot of a slide.
 - **Python for teams without R.** Point them to the Python translations of tricot-analysis-workflows and the ports pygosset, pyPlackettLuce and pyclimatrends.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
+- **Words stay text.** Every word on a slide is markdown or SVG text, so the decks can be translated. Draw figures with words as SVG from a script in `script/`, keep their labels in a `LABELS` dictionary per language, and write `figure.<lang>.svg` for each extra language. Figures from papers stay as published. `script/workflow-figures-svg.py` redraws the session 09 figures as SVG from the tricot-analysis-workflows scripts.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.
 - **Figures from papers.** Take the figure from the paper's open-access PDF in [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base) at 300 dpi and keep it in `assets/img/figures/NN/`. Cite the paper in the usual `.cite` line, as for any other source. Do not add the figure number or the licence to the citation.

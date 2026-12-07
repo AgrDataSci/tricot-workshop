@@ -109,11 +109,11 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 - Overall opinion, and why
 :::
 
-## Balance the options, not the check {.gslide}
+## Balance the options, not the check
 
-![](../assets/img/figures/03/balanced-network.svg){.gfig fig-alt="Balance the options, not the check"}
+::: {.figside}
+![](../assets/img/figures/03/balanced-network.svg){fig-alt="Two networks of options compared on the same farm. Left, nine options each on three farms. Right, a check on all nine farms and the other options on two or three"}
 
-::: {.right}
 - Every option tested equally
 - All farms (incomplete blocks) join one network (trial)
 - Check embedded in the design
