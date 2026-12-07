@@ -114,6 +114,22 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 
 [Photo: Neil Palmer]{.credit}
 
+
+## Many farmers, accurate results
+
+::: {.figside .wide}
+![](../assets/img/figures/04/steinke-fig2.png){fig-alt="Varieties distinguishable from the best, by number of observers"}
+
+- One farmer's ranking is noisy
+- Together they match the agronomist
+:::
+
+[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+
+::: notes
+Honduras, common bean, 35 farmers against an experienced agronomist. Agreement among farmers was low, but pooled rankings recovered the agronomist order for all four traits. The simulation shows that more observers separate more varieties from the best one, in blue, and that a hard trait such as disease resistance needs about four times as many observers as plant vigor.
+:::
+
 ## Why farmers take part {.gslide}
 
 ![](../assets/img/figures/04/beza-motivation.png){.gfig fig-alt="Why farmers take part"}
@@ -261,74 +277,6 @@ Top two varieties for each area
 Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season.
 :::
 
-## Many farmers, accurate results
-
-::: {.figside .wide}
-![](../assets/img/figures/04/steinke-fig2.png){fig-alt="Varieties distinguishable from the best, by number of observers"}
-
-- One farmer's ranking is noisy
-- Together they match the agronomist
-- 150 to 200 farmers for 10 to 12 varieties
-:::
-
-[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
-
-::: notes
-Honduras, common bean, 35 farmers against an experienced agronomist. Agreement among farmers was low, but pooled rankings recovered the agronomist order for all four traits. The simulation shows that more observers separate more varieties from the best one, in blue, and that a hard trait such as disease resistance needs about four times as many observers as plant vigor.
-:::
-
-## Farmers can measure yield
-
-::: {.figside .photo3}
-![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Farmer with her harvest and a tin"}
-
-![](../assets/img/figures/04/nabateregga-fig3a.png){fig-alt="Farmer and technician tin counts against weighed yield"}
-
-- Count tins of known volume
-- Farmer tins track weighed yield, r = 0.95
-- More robust than scales
-:::
-
-[Photo: Kauê de Sousa]{.credit}
-
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
-
-::: notes
-Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
-:::
-
-## The station does not predict the farm
-
-::: {.figside .photo3 .tab}
-![](../assets/img/photos/station-trial-groundnut.jpg){fig-alt="On-station trial"}
-
-| Variety | Released | Estimate | quasiSE |  |
-|---|---|---|---|---|
-| *Kirundo* | 1989 | 0.000 | 0.173 | a |
-| *Cruza* | 1985 | −0.381 | 0.166 | ab |
-| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
-| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
-| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
-| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
-| *Seka* | 2020 | −0.710 | 0.175 | bcd |
-| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
-| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
-| *Ndeze* | 2019 | −1.064 | 0.175 | de |
-| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
-
-- Potato in Rwanda, 460 farmers, 11 varieties
-- Two varieties from before 1990 ranked first
-- Station values did not predict farm ranks
-:::
-
-[Photo: Kauê de Sousa]{.credit}
-
-[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
-
-::: notes
-Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
-:::
-
 ## Data synthesis
 
 ::: {.figpair .synth}
@@ -379,6 +327,58 @@ farmers
 
 ::: notes
 Ethiopia. Fig. 2 of de Sousa et al. (2021). a, genetic diversity, with the top genotypes for cold and warm areas. b, probability of beating the recommended variety. c, expected yield gain over 15 seasons.
+:::
+
+## Farmer-led yield measurement
+
+::: {.figside .photo3}
+![](../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Farmer with her harvest and a tin"}
+
+![](../assets/img/figures/04/nabateregga-fig3a.png){fig-alt="Farmer and technician tin counts against weighed yield"}
+
+- Count tins of known volume
+- Farmer tins track weighed yield, r = 0.95
+- More robust than scales
+:::
+
+[Photo: Kauê de Sousa]{.credit}
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+
+::: notes
+Tanzania, common bean. Fig. 3A of Nabateregga et al. (2025). Farmer tin counts (red) and technician tin counts (blue) against yield weighed by researchers, r = 0.954 and 0.991. Farmer and technician counts agree at r = 0.96. In Ghana, the tin was the most accurate method, and weighing with scales was error-prone even after training.
+:::
+
+## The station does not predict the farm
+
+::: {.figside .photo3 .tab}
+![](../assets/img/photos/station-trial-groundnut.jpg){fig-alt="On-station trial"}
+
+| Variety | Released | Estimate | quasiSE |  |
+|---|---|---|---|---|
+| *Kirundo* | 1989 | 0.000 | 0.173 | a |
+| *Cruza* | 1985 | −0.381 | 0.166 | ab |
+| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
+| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
+| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
+| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
+| *Seka* | 2020 | −0.710 | 0.175 | bcd |
+| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
+| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
+| *Ndeze* | 2019 | −1.064 | 0.175 | de |
+| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+
+- Potato in Rwanda, 460 farmers, 11 varieties
+- Two varieties from before 1990 ranked first
+- Station values did not predict farm ranks
+:::
+
+[Photo: Kauê de Sousa]{.credit}
+
+[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+Overall performance, part of Table 3 of Kang et al. (2025), ordered by estimate. Log-worth relative to Kirundo. Varieties that share a letter do not differ significantly. Yield ranks shifted with temperature, and marketability with crop income. The photo shows a station trial, not the Rwanda trial.
 :::
 
 ## Farmer rankings are breeding data
@@ -511,40 +511,12 @@ Video-based product concept testing. Eight concepts for future hybrid maize, eac
 Fig. 3 of Donovan et al. (2025). Plackett-Luce tree split by country, gender and farm size. The grey line is the resilient benchmark, set to zero. Letters mark significant differences. Livestock feed and green maize rank lowest everywhere.
 :::
 
-## What tricot tells us
+## Further learning
 
-::: {.cards}
-
-::: {.card}
-[Which and where]{.ch}
-
-- Which options users prefer, for which traits
-- Where and for whom
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapters 1 to 7]{.muted}
 :::
 
-::: {.card .alt}
-[How much better]{.ch}
-
-- Farmers measure yield with tins
-- Rankings give genotype means and heritability
-:::
-
-::: {.card}
-[Why]{.ch}
-
-- Trait rankings show what drives the choice
-- Lab and sensory traits explain preferences
-:::
-
-:::
-
-[With about 30 replicates per option.]{.lead}
-
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
-
-::: notes
-A summary of the session. How much better comes from farmer yield measures (Nabateregga et al. 2025) and from rankings in mixed models (Dorado-Betancourt et al. 2026). Why comes from trait rankings and their link to lab and sensory traits (Alamu et al. 2023). All of it needs enough replicates, about 30 per option (Steinke et al. 2017, Dorado-Betancourt et al. 2026).
-:::
 
 ## Thank you {.thanks background-color="#ffffff"}
 
