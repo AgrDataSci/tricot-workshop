@@ -61,6 +61,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
+| honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |

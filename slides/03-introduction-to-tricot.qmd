@@ -176,7 +176,8 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 ## Trial report to farmers
 
 ::: {.figpair .report}
-![](../assets/img/figures/03/feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a training meeting in Honduras"}
+![](../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a training meeting in Honduras"}
+[Photo: Jonathan Steinke]{.credit-small}
 
 ![](../assets/img/figures/03/farmer-report.png){fig-alt="Certificate of participation and a one-page trial report for a farmer, with the farmer's ranking, the community ranking, trait rankings and recommendations"}
 :::
