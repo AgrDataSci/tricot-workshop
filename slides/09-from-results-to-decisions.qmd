@@ -63,7 +63,7 @@ The five checks work like the stage gates that Egesi and colleagues describe for
 ## TARI groundnut trials, five seasons {.figtext}
 
 ::: {.fig}
-![](../assets/img/figures/09/map-zones.png){fig-alt="Map of Tanzania with the agroecological zones and the farmers who ranked overall preference in each season, 2021 to 2024-25"}
+![](../assets/img/figures/09/map-zones.svg){fig-alt="Map of Tanzania with the agroecological zones and the farmers who ranked overall preference in each season, 2021 to 2024-25"}
 :::
 
 ::: {.right}
@@ -134,7 +134,7 @@ Rust tolerance and yield, tan seed, 110 to 115 days. Tested in 2021 and 2024-25.
 ## Overall preference against Mnanje 2009 {.figtext}
 
 ::: {.fig}
-![](../assets/img/figures/09/reliability-pooled.png){fig-alt="Probability that farmers prefer each entry over Mnanje 2009, five seasons"}
+![](../assets/img/figures/09/reliability-pooled.svg){fig-alt="Probability that farmers prefer each entry over Mnanje 2009, five seasons"}
 :::
 
 ::: {.right}
@@ -154,7 +154,7 @@ Mnanje 2009 is a demanding check. Many pipeline lines rank below it, as expected
 ## Farmers choose on colour, market and grain size {.figtext}
 
 ::: {.fig}
-![](../assets/img/figures/09/kendall-tau.png){fig-alt="Kendall tau between each trait and overall preference"}
+![](../assets/img/figures/09/kendall-tau.svg){fig-alt="Kendall tau between each trait and overall preference"}
 :::
 
 ::: {.right}
@@ -174,7 +174,7 @@ Pod yield, oil content and haulm yield follow yield. Vigour (0.12) also barely m
 ## Each variety has its zone {.figtext .wide}
 
 ::: {.fig}
-![](../assets/img/figures/09/zones.png){fig-alt="Probability of being preferred over Mnanje 2009 by zone for the four recent releases"}
+![](../assets/img/figures/09/zones.svg){fig-alt="Probability of being preferred over Mnanje 2009 by zone for the four recent releases"}
 :::
 
 ::: {.right}

@@ -91,7 +91,17 @@ A survey of citizen science projects by Wiggins and colleagues found that most c
 
 [Without documentation, the data cannot be reused.]{.lead}
 
-## {background-image="../assets/img/slides/16/s07.jpg" background-size="contain" background-color="white" aria-label="The R software suite for tricot data"}
+## The software suite {.suite}
+
+| Package | What it does | Links |
+|---|---|---|
+| [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) | API client for the ClimMob platform | [GitHub](https://github.com/AgrDataSci/ClimMobTools) · [CRAN](https://CRAN.R-project.org/package=ClimMobTools) |
+| [gosset](https://github.com/AgrDataSci/gosset) | Analysis of trial data, from data synthesis to model selection and visualisation | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
+| [climatrends](https://github.com/AgrDataSci/climatrends) | Climate indices for trends, ecology and crop modelling | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
+| [chirps](https://github.com/AgrDataSci/chirps) | Daily rainfall and temperature from CHIRPS and CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | The Plackett-Luce model for rankings | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+
+[Teams without R use the Python ports [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) and [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
 
 [Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
 

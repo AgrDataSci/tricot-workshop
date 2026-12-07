@@ -40,13 +40,41 @@ title-slide-attributes:
 
 [If users can apply it, observe it and rank it in one season, tricot can compare it.]{.lead}
 
-## {background-image="../assets/img/slides/10/s03.jpg" background-size="contain" background-color="white" aria-label="Consumer testing"}
+## Consumer testing, sweetpotato {.gslide}
 
-[Moyo et al (2021) Front. Sustain. Food Syst <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+![](../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Consumers taste boiled sweetpotato at a central tasting and at home"}
 
-## {background-image="../assets/img/slides/10/s04.jpg" background-size="contain" background-color="white" aria-label="Concept testing"}
+[Home and central tastings gave the same top genotype in each country.]{.lead}
 
-[Donovan et al (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X>]{.cite}
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+## Concept testing
+
+::: {.figside .photo3 .tab .concept}
+![](../assets/img/photos/maize-seed-shop.jpg){fig-alt="Seed seller presenting a resilient maize variety in a video"}
+
+| Concept | Main requirement |
+|---|---|
+| Resilience | Resists drought, diseases and low soil fertility |
+| Drought escape | Early harvest, lower production risk |
+| Food and fodder | Household food and cattle fodder |
+| Home use | Taste, flour conversion, storability |
+| Green maize | Sweet taste and large cobs for the fresh market |
+| Livestock feed | Reliable feed for chickens, pigs and other animals |
+| Intercropping | Yield when rows alternate with beans |
+| Family nutrition | Provitamin A for young children |
+
+- Each farmer watches three videos and ranks them
+- 2,400 farmers in Kenya and Uganda
+:::
+
+[Photo: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Eight product concepts for hybrid maize seed. Each concept stands for a change in market segment, from the resilient benchmark to production system (intercropping), end use (food and fodder, home use, green maize), end use and colour (feed), colour (provitamin A) and maturity (drought escape).
+:::
 
 ## The fit check {.numbered-list}
 

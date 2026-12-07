@@ -155,11 +155,109 @@ Sorghum tricot trials of Bioversity International in Kenya and Tanzania and of M
 With GPS and planting dates, the trial links to climate and soil data. The previous use of the plot explains part of the variation in performance. Gender, age and decision making show whose preferences the rankings carry. Lab and station measurements are linked through the variety names and the trait identifiers, as in the cassava work by Alamu and colleagues and the station and on-farm integration by Kang and colleagues.
 :::
 
-## {background-image="../assets/img/slides/17/s04.jpg" background-size="contain" background-color="white" aria-label="Data collection protocol"}
+## Data collection protocol {.iconcards .dense}
 
-## {background-image="../assets/img/slides/17/s05.jpg" background-size="contain" background-color="white" aria-label="From breeding requirements to standardized data"}
+::: {.cards}
 
-[Cremaschi et al (2026) <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+::: {.card}
+[What it standardizes]{.ch}
+
+::: {.ico}
+![](../assets/img/icons/consistency.svg){fig-alt=""}
+
+[Data consistency]{.ih} Same setup and data collection, no missing plot size, planting date or GPS
+:::
+
+::: {.ico}
+![](../assets/img/icons/protection.svg){fig-alt=""}
+
+[Data protection]{.ih} Ethics (IRB) pre-clearance and anonymization
+:::
+:::
+
+::: {.card .alt}
+[Components]{.ch}
+
+::: {.ico}
+![](../assets/img/icons/core-traits.svg){fig-alt=""}
+
+[Core traits]{.ih} Yield, taste, stress tolerance, overall
+:::
+
+::: {.ico}
+![](../assets/img/icons/crop-traits.svg){fig-alt=""}
+
+[Crop-specific traits]{.ih} From target product profiles, such as striga tolerance
+:::
+
+::: {.ico}
+![](../assets/img/icons/integration.svg){fig-alt=""}
+
+[Data integration]{.ih} Lab and station data, for selection indices
+:::
+
+::: {.ico}
+![](../assets/img/icons/trial-design.svg){fig-alt=""}
+
+[Trial design standards]{.ih} Plot size and locations
+:::
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/>]{.cite}
+
+::: notes
+Data consistency means the same trial setup and data collection across trials, no missing plot size, planting dates or GPS, and better metadata. Data protection means IRB pre-clearance and anonymization. Core traits are generic for most crops (yield, taste, stress tolerance, overall). Crop-specific traits come from target product profiles, for example striga tolerance or aphid resistance. Data integration connects the trial with lab and station data for deeper analysis, such as selection indices. Trial design standards cover plot size and locations.
+:::
+
+## From breeding requirements to standard data
+
+::: {.flow .vertical .sop}
+
+::: {.step}
+[Traits]{.chev}
+
+Identified from target product profiles in GloMIP
+:::
+
+::: {.step}
+[Agree]{.chev}
+
+Breeding networks agree what farmers can assess on-farm
+:::
+
+::: {.step}
+[Template]{.chev}
+
+Built in ClimMob in English, with Crop Ontology terms
+:::
+
+::: {.step}
+[Translate]{.chev}
+
+French, Portuguese, Swahili and more, then curated
+:::
+
+::: {.step}
+[Publish]{.chev}
+
+The ClimMob API makes the PDF for ClimMob.net/blog
+:::
+
+::: {.step}
+[Archive]{.chev}
+
+Zenodo keeps versions and gives the citation
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Start with GloMIP, the traits in the target product profiles. Agree with the breeding networks, such as CGIAR Breeding for Tomorrow, on what farmers can assess on-farm. Build and curate the template in ClimMob, with English as the base language. The Crop Ontology bridges ClimMob terms and the breeding terms of the Enterprise Breeding System, so the data can be integrated. Translate and curate. The ClimMob API generates the PDF, published on ClimMob.net/blog. Zenodo archives each version and gives a formal citation.
+:::
 
 ## Protocols published on Zenodo
 
@@ -216,7 +314,60 @@ The protocol is not just a document. Breeding networks first agree on what to me
 Cassava example. The Crop Ontology gives each breeders variable a unique identifier. ClimMob and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
 :::
 
-## {background-image="../assets/img/slides/17/s09.jpg" background-size="contain" background-color="white" aria-label="Personal identifiable information"}
+## Personal identifiable information {.iconcards}
+
+::: {.cards}
+
+::: {.card}
+[What it is]{.ch}
+
+[Any information that can reveal who a person is]{.def}
+
+Names, phone numbers, e-mail, GPS coordinates
+
+::: {.ico .pie}
+![](../assets/img/icons/pie-71.svg){fig-alt="Pie chart, 71% filled"}
+
+[71%]{.ih} of countries have data protection laws
+:::
+
+:::
+
+::: {.card .alt}
+[How ClimMob protects it]{.ch}
+
+::: {.ico}
+![](../assets/img/icons/pseudonymization.svg){fig-alt=""}
+
+[Pseudonymization]{.ih} Pseudo codes replace real IDs
+:::
+
+::: {.ico}
+![](../assets/img/icons/masking.svg){fig-alt=""}
+
+[Masking]{.ih} Placeholders hide sensitive data
+:::
+
+::: {.ico}
+![](../assets/img/icons/aggregation.svg){fig-alt=""}
+
+[Aggregation]{.ih} Grouped data, such as age ranges
+:::
+
+::: {.ico}
+![](../assets/img/icons/suppression.svg){fig-alt=""}
+
+[Suppression]{.ih} Fields that identify people are removed
+:::
+:::
+
+:::
+
+[Regulation (EU) 2016/679 (GDPR), Art. 4 <https://eur-lex.europa.eu/eli/reg/2016/679/oj><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/><br>UNCTAD Global Cyberlaw Tracker, 137 of 194 countries (2021) <https://unctad.org/page/data-protection-and-privacy-legislation-worldwide>]{.cite}
+
+::: notes
+Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensitive data with placeholders. Aggregation uses grouped data, such as age ranges. Suppression removes fields that can identify individuals. The GDPR defines personal data (Art. 4(1)) and pseudonymisation (Art. 4(5)). UNCTAD counted 137 of 194 countries with data protection laws in 2021, and 9% more with draft laws. In 2020 the share was 96% in Europe and 50% in Africa.
+:::
 
 ## Farmers are data contributors {.split}
 

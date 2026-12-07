@@ -18,9 +18,13 @@ title-slide-attributes:
 A training round with three pots, A, B and C, scored on the phone.
 :::
 
-## {background-image="../assets/img/slides/19/s03.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
+## Farmers make simple observations for different criteria {.figonly}
 
-## {background-image="../assets/img/slides/19/s04.jpg" background-size="contain" background-color="white" aria-label="Observation card, filled"}
+![](../assets/img/figures/03/observation-card-blank.svg){.full-fig style="max-height: 640px" fig-alt="Blank observation card, step 1 after 30 days, with a package number, a date and four questions, best and worst leaf development and best and worst in winding, each answered by circling A, B or C"}
+
+## A filled card {.figonly}
+
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
 
 ## How it runs (60 min)
 

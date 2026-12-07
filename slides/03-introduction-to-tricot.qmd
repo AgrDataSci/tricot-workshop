@@ -63,7 +63,7 @@ The idea goes back to van Etten (2011), who proposed crowdsourcing crop improvem
 
 ## The tricot workflow {.figonly background-color="white"}
 
-![](../assets/img/figures/03/tricot-workflow.png){.full-fig fig-alt="tricot workflow from design to feedback"}
+![](../assets/img/figures/03/tricot-workflow.svg){.full-fig fig-alt="tricot workflow from design to feedback"}
 
 ::: notes
 Design in ClimMob, add the options, and let ClimMob assign three options to each farm in a balanced way. Blind packages go to registered farmers, who grow the trial and rank the options. ClimMob joins the rankings with other data, and the results go back to every farmer, who learns which option was A, B and C.
@@ -109,11 +109,11 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 - Overall opinion, and why
 :::
 
-## Balance the options, not the check {.gslide}
+## Balance the options, not the check
 
-![](../assets/img/figures/03/balanced-network.png){.gfig fig-alt="Balance the options, not the check"}
+::: {.figside}
+![](../assets/img/figures/03/balanced-network.svg){fig-alt="Two networks of options compared on the same farm. Left, nine options each on three farms. Right, a check on all nine farms and the other options on two or three"}
 
-::: {.right}
 - Every option tested equally
 - All farms (incomplete blocks) join one network (trial)
 - Check embedded in the design
@@ -183,7 +183,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## Farmers make simple observations for different criteria {.figonly}
 
-![](../assets/img/figures/03/observation-card.png){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
 
 ## Data collection
 

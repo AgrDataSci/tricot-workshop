@@ -8,7 +8,37 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/slides/18/s02.jpg" background-size="contain" background-color="white" aria-label="Data is not in one place"}
+## Data is not in one place
+
+::: {.cards .four}
+
+::: {.card}
+[Trials and breeding]{.ch}
+
+ClimMob, Enterprise Breeding System, BreedBase
+:::
+
+::: {.card .alt}
+[Genebanks and households]{.ch}
+
+Genesys, RHoMIS
+:::
+
+::: {.card}
+[Repositories]{.ch}
+
+Dataverse, Zenodo, DSpace, CKAN
+:::
+
+::: {.card .alt}
+[Offline]{.ch}
+
+Paper forms, laptops and desktops
+:::
+
+:::
+
+[Each system holds part of the evidence. None holds all of it.]{.lead}
 
 ## maniva. An open commons for agricultural research
 

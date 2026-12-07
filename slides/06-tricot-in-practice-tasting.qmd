@@ -18,7 +18,7 @@ title-slide-attributes:
 Peach palm (chontaduro) tasting in Colombia, 2026. Cups coded A, B and C, one ClimMob package per taster.
 :::
 
-## Everybody gets a different variety {.figonly}
+## Everybody gets a different option {.figonly}
 
 ![](../assets/img/figures/03/incomplete-block-farms.svg){.full-fig style="max-height: 640px" fig-alt="Ten farmers, each with three plots of different options, such as T-1, T-4 and T-5, or the local check C"}
 
@@ -68,15 +68,15 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 
 | Section | Question |
 |---|---|
-| | Package code |
-| | Participant name |
-| 1 | Gender |
-| 2 | Chocolate consumption |
-| 3 | Darkness |
-| 4 | Sweetness |
-| 5 | Bitterness |
-| 6 | Cocoa content |
-| 7 | Overall preference |
+| 1 | Package code |
+| 2 | Participant name |
+| 3 | Gender |
+| 4 | Chocolate consumption |
+| 5 | Darkness |
+| 6 | Sweetness |
+| 7 | Bitterness |
+| 8 | Cocoa content |
+| 9 | Overall preference |
 
 ## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
 
