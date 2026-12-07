@@ -151,9 +151,15 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## {background-image="../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
 
-[Farmers manage, observe and rank. All seasons.]{.band .bottom}
+[Farmers manage, observe and rank. All seasons (Cassava, Nigeria)]{.band .bottom}
 
 [Photo: Abolore Bello]{.credit}
+
+## {background-image="../assets/img/photos/benin-33.jpg" background-size="cover" background-position="center 40%" .photo}
+
+[Farmers manage, observe and rank. All seasons (Jute mallow, Benin)]{.band .bottom}
+
+[Photo: Neil Palmer]{.credit}
 
 ## Trial setting
 
@@ -194,7 +200,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## Feedback to farmers, in numbers {.split .wide}
 
-![](../assets/img/photos/farmer-group-meeting.jpg){.half style="object-position: 30% center" fig-alt="Field agent smiling as he talks with a group of women farmers seated outdoors"}
+![](../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Field agent smiling as he talks with a group of women farmers seated outdoors"}
 
 ::: {.right}
 ::: {.stats}
@@ -226,6 +232,28 @@ trait icons described as intended
 
 ::: notes
 Farmers value results. Test the design before printing. Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
+:::
+
+## {.treaty aria-label="tricot and Article 9 of the Plant Treaty"}
+
+::: {.quote}
+"The tricot approach helps implement Article 9 of the Plant Treaty by linking knowledge, technology, and capacity across farmers and researchers."
+
+[Sognigbé N'Danikou (WorldVeg)]{.who}
+:::
+
+![](../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="International Treaty on Plant Genetic Resources for Food and Agriculture"}
+
+::: {.treaty-photos}
+::: {}
+![](../assets/img/photos/tanzania-31.jpg){fig-alt="Man with arms crossed between genebank seed freezers"}
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../assets/img/photos/benin-32.jpg){fig-alt="Four farmers smiling with bunches of amaranth leaves in a tricot plot"}
+[Photo: Neil Palmer]{.credit-small}
+:::
 :::
 
 ## tricot in numbers {.split}
