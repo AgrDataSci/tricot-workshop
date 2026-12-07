@@ -24,4 +24,5 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 - [decisions/02-workshop-name.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/02-workshop-name.md): why the workshop has its name
 - [CITATION.cff](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/CITATION.cff): how to cite the materials
 - [Handbook](https://learn.climmob.net): Product testing with users in agriculture and food
-- [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories
+- [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories. This workshop sits in its protocols layer
+- [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows): the analysis behind the session figures, in R with Python translations checked against R

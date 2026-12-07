@@ -145,10 +145,10 @@ Rust tolerance and yield, tan seed, 110 to 115 days. Tested in 2021 and 2024-25.
 **Tanzanut 2016** and **TARIKA 1** are on par overall. Their strengths show by trait and by zone.
 :::
 
-[Step 2 · gosset::reliability(), entries ranked by 50 or more farmers, blue clearly above, red clearly below (1 SE)<br>[Script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Step 2 · gosset::reliability(), entries ranked by 50 or more farmers, blue clearly above, red clearly below (1 SE)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
 
 ::: notes
-Mnanje 2009 is a demanding check. Many pipeline lines rank below it, as expected before release. The R version of the analysis is <https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R>.
+Mnanje 2009 is a demanding check. Many pipeline lines rank below it, as expected before release. The R script is the source of truth, and its Python translation is checked against it. The figures come from the earlier Python reference run, whose reliabilities and Kendall tau agree with R within 0.005. Its intervals use the delta method and are wider than the quasi standard errors of R.
 :::
 
 ## Farmers choose on colour, market and grain size {.figtext}
@@ -165,7 +165,7 @@ Mnanje 2009 is a demanding check. Many pipeline lines rank below it, as expected
 **Disease resistance** (0.13) barely moves the overall choice.
 :::
 
-[Step 3 · gosset::kendallTau() with overall preference, 492 to 1,135 farmers per trait<br>[Script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Step 3 · gosset::kendallTau() with overall preference, 492 to 1,135 farmers per trait<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
 
 ::: notes
 Pod yield, oil content and haulm yield follow yield. Vigour (0.12) also barely moves the overall choice. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> and the market intelligence report, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, found the same.
@@ -185,7 +185,7 @@ Pod yield, oil content and haulm yield follow yield. Vigour (0.12) also barely m
 **Southern** Mnanje 2009 remains the variety to beat.
 :::
 
-[Step 4 · Plackett-Luce per zone, five seasons<br>[Script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Step 4 · Plackett-Luce per zone, five seasons<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
 
 ::: notes
 Farmers per zone: Southern highlands 340, Central 318, Southern 283, Western 146. The Western zone has too few farmers per variety to call. A Plackett-Luce tree on season and zone finds no significant split yet, so read the zones as a lead to confirm.
@@ -261,7 +261,7 @@ The segments come from 300 traders and 1,100 farmers. Small to medium tan mature
 **Naliendele 2016** leads the released varieties on the farmer index (0.53).
 :::
 
-[Step 5 · TPP00420 shown, the three profiles give the same screen. A tricot screen, not a release criterion<br>[Script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Step 5 · TPP00420 shown, the three profiles give the same screen. A tricot screen, not a release criterion<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
 
 ::: notes
 Fewer than 50 farmers on a trait means no call. Most entries have smaller grain than Mnanje 2009. The only flag on Naliendele 2016 is a later maturity than farmers prefer. TARIKA 2 is preferred overall despite its smaller grain.
@@ -368,7 +368,7 @@ Howland et al. (2025), an independent evaluation of 1000FARMS with 195 survey re
 | Projects | 1000FARMS and AVISA, continued under the Dryland Crops Program |
 | Data | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
 | Profiles | GloMIP TPP00413, TPP00414, TPP00420, ESA groundnut breeding team |
-| Analysis | maniva, tricot-analysis-workflows, gosset and PlackettLuce |
+| Analysis | maniva, tricot-analysis-workflows, gosset and PlackettLuce, with their Python ports pygosset and pyPlackettLuce |
 | Varieties | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, from ICRISAT germplasm |
 
 ## Thank you {.thanks background-color="#ffffff"}
