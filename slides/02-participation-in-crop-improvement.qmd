@@ -48,8 +48,9 @@ title-slide-attributes:
 [Ronald Fisher, Rothamsted]{.ch}
 
 - Randomize varieties within blocks
-- Controls field variability
+- Controls field variability (GxE)
 - Flexible for many varieties and traits
+- Difficult to implement on-farm
 :::
 
 ::: {.card .alt}
@@ -58,6 +59,7 @@ title-slide-attributes:
 - Paired strips (ABBA) to control field trends
 - Simple layout and quick to setup 
 - Good precision with fewer plots
+- Fewer varieties
 :::
 
 :::
@@ -92,7 +94,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ![](../assets/img/figures/02/variety-age-adoption.svg){fig-alt="Scatter plot of average variety age in years against adoption of modern varieties in percent, for crops in sub-Saharan Africa. Potato sits near 35 percent adoption with varieties about 19 years old"}
 
 ::::: {.right}
-- ~19 years for 35% adoption of new potato varieties
+- ~17 years for 30% adoption of new sorghum varieties
 
 :::: {.phones}
 ::: {}
@@ -117,8 +119,9 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ::: {.figside}
 ![](../assets/img/figures/02/participation-by-gender.svg){fig-alt="Line chart of how often women and men took part in each crop stage in three participatory trial sites in western Kenya. Participation stays below 100 from planning to harvest and jumps to about 300 at the field day"}
 
-- Farmers do not take part in all crop stages of centralized PVS trials (snapshots)
-- Logistical issues or low interest in some crop stages
+- Farmers do not take part in all crop stages
+- Evaluation as snapshots
+- Logistical issues
 :::
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Misiko (2013) Agricultural Systems <https://doi.org/10.1016/j.agsy.2013.04.004>]{.cite}
@@ -129,14 +132,16 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 [Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
-## Experimentation as a scientific discipline
+## Experimentation on station
 
 ::: {.figside}
 ![](../assets/img/figures/02/conventional-trial.svg){fig-alt="A researcher with a clipboard above two blocks of 16 plots each, a centralized station trial"}
 
+- Few sites, managed by researchers
+- Blocks and replicates in one field
 - High internal validity
 - G×E as a nuisance factor
-- Centralized, difficult for farmers to implement
+- Precise, but far from farmers' conditions
 :::
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
@@ -146,7 +151,10 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 ::: {.figpair .fbf}
 ![](../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
 
-![](../assets/img/figures/02/participatory-trial.svg){fig-alt="Six farmers and a researcher with a clipboard, standing together above two blocks of 16 plots on the station"}
+- It took 60 years to formalize participation in breeding
+- Farmers idea of yield of different than breeders
+- New design in potato put farmers back at every stage
+
 :::
 
 [Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
@@ -172,8 +180,8 @@ Sumberg, Okali and Reece argue that formal research should hand partially specif
 ::: {.figside}
 ![](../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Station trials (a) give a coarse recommendation map for two varieties. Decentralized on-farm trials (b), combined with genomics, climate and management, give a detailed map for four varieties"}
 
-- **a** Stations control the noise. High internal validity, low external validity
-- **b** On farms, climate and management explain performance
+- Stations control the noise. High internal validity, low external validity
+- On farms, climate and management explain performance
 - Recommendations that hold in farmers' fields
 :::
 
@@ -183,22 +191,9 @@ Sumberg, Okali and Reece argue that formal research should hand partially specif
 Suppe, a philosopher of science who also farmed, explained in 1987 why even the best station research often fails to apply on real farms. Station trials in a randomized complete block design control the variation, so the comparison is sound inside the station. That is internal validity. But a handful of stations cannot represent the range of farms, so the recommendation travels poorly and has a coarse spatial resolution, as in the two-variety map in panel a. Decentralized on-farm trials spread small blinded sets across many farms. Differences in climate, soil and management are no longer noise. They become explanatory variables, which raises external validity and gives the finer four-variety map in panel b.
 :::
 
-## Variability is information {.inset}
-
-::: {.pic}
-![](../assets/img/photos/terraced-rice-02.jpg){fig-alt="Variability is information"}
-
-[Photo: Kauê de Sousa]{.credit-small}
-:::
-
-::: {.right}
-- Not which option is best on average
-- But where, for whom, and under which conditions
-:::
-
 ## Focus on external validity {.figonly}
 
-![](../assets/img/figures/02/reliability-validity.svg){.full-fig style="max-height: 540px" fig-alt="Four targets. High reliability and low validity, low reliability and high validity (circled), low reliability and low validity, high reliability and high validity"}
+![](../assets/img/figures/02/reliability-validity-dartboards.svg){.full-fig style="max-height: 540px" fig-alt="Four targets. High reliability and low validity, low reliability and high validity (circled), low reliability and low validity, high reliability and high validity"}
 
 [van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
@@ -235,32 +230,19 @@ actual weight of the ox
 Cultural consensus theory gives the formal side of this idea. It pools the answers of many people, estimates how competent each one is, and recovers the shared answer without knowing it in advance. tricot does the same with many partial rankings.
 :::
 
-## On station {.split}
-
-![](../assets/img/photos/station-trial-groundnut.jpg){.half fig-alt="On station"}
-
-::: {.right}
-- Few sites, managed by researchers
-- Blocks and replicates in one field
-- Precise, but far from farmers' conditions
-:::
-
-[Photo: Kauê de Sousa]{.credit .left}
-
 ## Each approach answers a different question
 
 | Approach | Where | Who decides | Strength | Limit |
 |---|---|---|---|---|
 | On-station (RCBD) | Few stations | Researchers | Internal validity | Low external validity |
 | Farmer back to farmer, PVS | Few sites | Farmers at a visit | Farmers in design | A snapshot of the season |
-| Mother and baby | Many farms | Farmers and researchers | Real conditions | Hard to scale and analyse |
-| Decentralized (tricot) | Hundreds of farms | Farmers all season | External validity at scale | Many small, noisy plots |
+| Decentralized (MTB, tricot) | Many farms | Farmers all season | Real conditions |  Many small, noisy plots |
 
 [Low reliability per farm, high reliability in aggregate.]{.lead}
 
 [Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
 
-## Go deeper
+## Further learning
 
 ::: {.res .video}
 [Video]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variability, validity, replication and randomization]{.muted}
@@ -278,7 +260,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
 
-[Slides by Kauê de Sousa, Béla Teeken and Jacob van Etten]{.byline}
+[Slides by Kauê de Sousa, Rachel Chase, Béla Teeken and Jacob van Etten]{.byline}
 
 [All sessions and materials]{.muted-line}
 

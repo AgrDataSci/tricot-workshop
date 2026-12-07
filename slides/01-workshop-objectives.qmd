@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
 
-[tricot is a tool. Your case is the work.]{.band .bottom}
+[Tricot is an approach. Your case is the work.]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
 
@@ -21,16 +21,15 @@ title-slide-attributes:
 ::: {.card}
 [Before]{.ch}
 
-- The handbook at learn.climmob.net
-- Seven short video modules
-- Your one-page case brief
+- The handbook at [learn.climmob.net](https://learn.climmob.net)
+- Ten short video modules
 :::
 
 ::: {.card .alt}
 [Together]{.ch}
 
 - Find the real problem
-- Choose the right tool
+- Define research questions
 - Design the trial and the data plan
 :::
 
@@ -55,13 +54,13 @@ From validated problems to research questions
 ::: {.step}
 [Design]{.chev}
 
-ClimMob, trial design, SOPs and data governance
+ClimMob, trial design, survey protocols and data governance
 :::
 
 ::: {.step}
 [Plan]{.chev}
 
-Actions, roles and support
+Actions, roles, timeline and support
 :::
 
 :::
@@ -72,24 +71,12 @@ Actions, roles and support
 Each day moves a case one step. The agenda adapts to the length of the workshop. Dorst shows that designers first reframe the problem before they solve it, which is what the Understand and Frame days do. Sumberg and colleagues bring the user feedback loops of new product development into agricultural research and find that most feedback is never put to use. Cooper reviews what makes new products succeed in industry, with a clear product definition and the voice of the customer high on the list.
 :::
 
-## What each team leaves with
+## What we want to achieve
 
 ::: {.cards .four .compact}
 
 ::: {.card}
-[Reported problem]{.ch}
-
-
-:::
-
-::: {.card}
-[Alternative explanations]{.ch}
-
-
-:::
-
-::: {.card}
-[Validated problem]{.ch}
+[Explored and validated problem]{.ch}
 
 
 :::
@@ -101,7 +88,7 @@ Each day moves a case one step. The agenda adapts to the length of the workshop.
 :::
 
 ::: {.card}
-[Research question]{.ch}
+[Research questions]{.ch}
 
 
 :::
@@ -113,7 +100,7 @@ Each day moves a case one step. The agenda adapts to the length of the workshop.
 :::
 
 ::: {.card}
-[Data plan]{.ch}
+[Data management plan]{.ch}
 
 
 :::
@@ -137,7 +124,6 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 ::: {.right}
 - Groups by crop, farmers and technical staff together
 - Learn by doing, with real data in ClimMob
-- Each morning starts with a recap
 :::
 
 [Photo: Kauê de Sousa]{.credit .left}
