@@ -42,6 +42,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-31.jpg | Field agent smiling as he talks with women farmers seated outdoors | Neil Palmer | any | yes |
 | benin-32.jpg | Four farmers smiling with bunches of amaranth leaves and knives in a tricot plot | Neil Palmer | any | yes |
 | benin-33.jpg | Two women weeding jute mallow plots, tricot plot labels B and C, man behind | Neil Palmer | any | yes |
+| benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
@@ -115,6 +116,10 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-29.jpg | Plot label B in amaranth, close | Neil Palmer | any | yes |
 | tanzania-30.jpg | Hand holding a single diseased leaf | Neil Palmer | any | yes |
 | tanzania-31.jpg | Man with arms crossed between genebank seed freezers | Neil Palmer | any | yes |
+| tanzania-32.jpg | Woman smiling at a market stall, holding up two bunches of leafy vegetables | Neil Palmer | any | yes |
+| tanzania-33.jpg | Woman in a blue jacket and a man in a cap checking leafy vegetable plants | Neil Palmer | any | yes |
+| tanzania-34.jpg | Man in a cap checking leafy vegetable plants, trees behind | Neil Palmer | any | yes |
+| tanzania-35.jpg | Two women at a market, one holding up a large bunch of leafy vegetables | Neil Palmer | any | yes |
 | tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any | no |
 | tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any | no |
 | tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any | no |
