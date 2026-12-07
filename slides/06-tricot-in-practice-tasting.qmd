@@ -62,12 +62,17 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 
 ## What you judge
 
-| Trait | Question |
+| Section | Question |
 |---|---|
-| Overall | Which did you like most, and least? |
-| Taste | Which is the sweetest, and the least sweet? |
-| Texture | Which has the best texture, and the worst? |
-| Why | Why did you choose your best option? |
+| Main section | Package code |
+| | Participant name |
+| 1 | Gender |
+| 2 | Choco consumption |
+| 3 | Darkness |
+| 4 | Sweetness |
+| 5 | Bitterness |
+| 6 | Cocoa content |
+| 7 | Overall preference |
 
 ## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
 

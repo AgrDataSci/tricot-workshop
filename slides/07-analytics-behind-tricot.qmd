@@ -150,7 +150,7 @@ Better than the check?
 
 :::
 
-## Go deeper
+## Further learning
 
 ::: {.res .code}
 [Code]{.kind} **[Trait prioritization and crop performance](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[gosset vignette 1, common bean in Nicaragua]{.muted}

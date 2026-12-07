@@ -443,7 +443,7 @@ Author list of the data paper in preparation for Scientific Data. Everyone credi
 The map shows the density of occurrence records published through GBIF, from the GBIF website. Researchers publish records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
 :::
 
-## Go deeper
+## Further learning
 
 ::: {.res .video}
 [Video]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consent, just enough data, two-way data flow]{.muted}
