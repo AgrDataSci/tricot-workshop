@@ -63,6 +63,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
+| honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
