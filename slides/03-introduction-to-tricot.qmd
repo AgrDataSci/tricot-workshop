@@ -151,13 +151,13 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## {background-image="../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
 
-[Farmers manage, observe and rank. All seasons (Cassava, Nigeria)]{.band .bottom}
+[Farmers manage, observe and rank. All seasons (cassava, Nigeria)]{.band .bottom}
 
 [Photo: Abolore Bello]{.credit}
 
 ## {background-image="../assets/img/photos/benin-33.jpg" background-size="cover" background-position="center 40%" .photo}
 
-[Farmers manage, observe and rank. All seasons (Jute mallow, Benin)]{.band .bottom}
+[Farmers manage, observe and rank. All seasons (jute mallow, Benin)]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
 
