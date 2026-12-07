@@ -73,7 +73,7 @@ Each day moves a case one step. The agenda adapts to the length of the workshop.
 
 ## What we want to achieve
 
-::: {.cards .four .compact}
+::: {.cards .three .compact}
 
 ::: {.card}
 [Explored and validated problem]{.ch}
