@@ -39,6 +39,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-28.jpg | Woman in blue handling seedlings, hands only | Neil Palmer | any | yes |
 | benin-29.jpg | Hands holding a seedling, close | Neil Palmer | any | yes |
 | benin-30.jpg | Three leaves in an open hand | Neil Palmer | any | yes |
+| benin-31.jpg | Field agent smiling as he talks with women farmers seated outdoors | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
@@ -50,7 +51,6 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
 | ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
-| farmer-group-meeting.jpg | Field agent smiling as he talks with women farmers seated outdoors, shared by the Crop Trust | Neil Palmer | any | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
 | farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small | yes |
 | farmers-maize-group.jpg | Group of farmers discussing in a dry maize field | Stephanie Malyon (CIAT) | small | yes |
