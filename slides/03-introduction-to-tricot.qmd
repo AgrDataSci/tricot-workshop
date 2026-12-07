@@ -167,11 +167,28 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 - Same management as the main plot (preferably)
 :::
 
-## {background-image="../assets/img/slides/03/s16.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
+## Farmers make simple observations for different criteria {.figonly}
 
-## {background-image="../assets/img/slides/03/s18.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
+![](../assets/img/figures/03/observation-card.png){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
 
-## {background-image="../assets/img/slides/03/s20.jpg" background-size="contain" background-color="white" aria-label="Trial report to farmers"}
+## Data collection
+
+::: {.figside}
+![](../assets/img/figures/03/climmob-data-collection.png){fig-alt="World map with lines from ClimMob to farmer groups in Central America, West Africa, East Africa and South Asia"}
+
+- ODK App (Android and iOS)
+- Data collected on paper and submitted via Enketo or Excel template
+- QR code farmer-led (tested in Norway)
+:::
+
+## Trial report to farmers
+
+::: {.figpair .report}
+![](../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a training meeting in Honduras"}
+[Photo: Jonathan Steinke]{.credit-small}
+
+![](../assets/img/figures/03/farmer-report.png){fig-alt="Certificate of participation and a one-page trial report for a farmer, with the farmer's ranking, the community ranking, trait rankings and recommendations"}
+:::
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
