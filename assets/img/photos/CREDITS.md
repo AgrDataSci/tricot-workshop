@@ -50,6 +50,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
 | ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
+| farmer-group-meeting.jpg | Field agent smiling as he talks with women farmers seated outdoors, shared by the Crop Trust | Neil Palmer | any | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
 | farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small | yes |
 | farmers-maize-group.jpg | Group of farmers discussing in a dry maize field | Stephanie Malyon (CIAT) | small | yes |
