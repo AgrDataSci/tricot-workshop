@@ -171,7 +171,15 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ![](../assets/img/figures/03/observation-card.png){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
 
-## {background-image="../assets/img/slides/03/s18.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
+## Data collection
+
+::: {.figside}
+![](../assets/img/figures/03/climmob-data-collection.png){fig-alt="World map with lines from ClimMob to farmer groups in Central America, West Africa, East Africa and South Asia"}
+
+- ODK App (Android and iOS)
+- Data collected on paper and submitted via Enketo or Excel template
+- QR code farmer-led (tested in Norway)
+:::
 
 ## Trial report to farmers
 
