@@ -66,7 +66,15 @@ Documentation, report<br>Feedback, sharing
 - Farmers grow, rank and get results
 :::
 
-## {background-image="../assets/img/slides/14/s06.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
+## Data collection
+
+::: {.figside}
+![](../assets/img/figures/03/climmob-data-collection.png){fig-alt="World map with lines from ClimMob to farmer groups in Central America, West Africa, East Africa and South Asia"}
+
+- ODK App (Android and iOS)
+- Data collected on paper and submitted via Enketo or Excel template
+- QR code farmer-led (tested in Norway)
+:::
 
 ## Common mistakes {.big-list}
 

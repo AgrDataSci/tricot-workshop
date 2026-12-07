@@ -396,3 +396,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .solo { text-align: center; }
 .reveal .solo img { height: 540px; width: auto; max-width: 100%; object-fit: cover; border-radius: 16px; margin: 0; }
 .reveal .duo .credit-small, .reveal .solo .credit-small { text-align: left; }
+
+// Six-step vertical flow (session 17, from breeding requirements to standard data)
+.flow.vertical.sop { gap: 14px; margin-top: .2em; }
+.flow.vertical.sop .step { grid-template-columns: 200px 1fr; font-size: .78em; }
+.flow.vertical.sop .step .chev { padding: 14px 10px; }

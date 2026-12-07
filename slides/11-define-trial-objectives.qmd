@@ -47,7 +47,17 @@ title-slide-attributes:
 
 [The benchmark is the market leader of the segment. It goes in the trial as a check.]{.lead}
 
-## {background-image="../assets/img/slides/11/s04.jpg" background-size="contain" background-color="white" aria-label="Local check as a fourth plot"}
+## The local variety as a fourth plot
+
+::: {.figside}
+![](../assets/img/figures/03/tricot-local-check.svg){fig-alt="Two researchers and six farmers. Each farmer tests three varieties and a fourth plot of their own local variety, shown in a different colour on each farm"}
+
+- Is A better or worse than the local?
+- Is B better or worse than the local?
+- Is C better or worse than the local?
+:::
+
+[Record the name of the local variety.]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 

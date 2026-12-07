@@ -155,11 +155,79 @@ Sorghum tricot trials of Bioversity International in Kenya and Tanzania and of M
 With GPS and planting dates, the trial links to climate and soil data. The previous use of the plot explains part of the variation in performance. Gender, age and decision making show whose preferences the rankings carry. Lab and station measurements are linked through the variety names and the trait identifiers, as in the cassava work by Alamu and colleagues and the station and on-farm integration by Kang and colleagues.
 :::
 
-## {background-image="../assets/img/slides/17/s04.jpg" background-size="contain" background-color="white" aria-label="Data collection protocol"}
+## Data collection protocol
 
-## {background-image="../assets/img/slides/17/s05.jpg" background-size="contain" background-color="white" aria-label="From breeding requirements to standardized data"}
+::: {.cards}
 
-[Cremaschi et al (2026) <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+::: {.card}
+[What it standardizes]{.ch}
+
+- Trial setup and data collection
+- No missing plot size, planting date or GPS
+- Data protection, from ethics clearance to anonymization
+:::
+
+::: {.card .alt}
+[Components]{.ch}
+
+- Core traits for most crops, such as yield, taste and overall
+- Crop-specific traits from target product profiles
+- Trial design standards and links to lab and station data
+:::
+
+:::
+
+::: notes
+Data consistency means the same trial setup and data collection across trials, no missing plot size, planting dates or GPS, and better metadata. Data protection means IRB pre-clearance and anonymization. Core traits are generic for most crops (yield, taste, stress tolerance, overall). Crop-specific traits come from target product profiles, for example striga tolerance or aphid resistance. Data integration connects the trial with lab and station data for deeper analysis, such as selection indices. Trial design standards cover plot size and locations.
+:::
+
+## From breeding requirements to standard data
+
+::: {.flow .vertical .sop}
+
+::: {.step}
+[Traits]{.chev}
+
+Identified from target product profiles in GloMIP
+:::
+
+::: {.step}
+[Agree]{.chev}
+
+Breeding networks agree what farmers can assess on-farm
+:::
+
+::: {.step}
+[Template]{.chev}
+
+Built in ClimMob in English, with Crop Ontology terms
+:::
+
+::: {.step}
+[Translate]{.chev}
+
+French, Portuguese, Swahili and more, then curated
+:::
+
+::: {.step}
+[Publish]{.chev}
+
+The ClimMob API makes the PDF for ClimMob.net/blog
+:::
+
+::: {.step}
+[Archive]{.chev}
+
+Zenodo keeps versions and gives the citation
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Start with GloMIP, the traits in the target product profiles. Agree with the breeding networks, such as CGIAR Breeding for Tomorrow, on what farmers can assess on-farm. Build and curate the template in ClimMob, with English as the base language. The Crop Ontology bridges ClimMob terms and the breeding terms of the Enterprise Breeding System, so the data can be integrated. Translate and curate. The ClimMob API generates the PDF, published on ClimMob.net/blog. Zenodo archives each version and gives a formal citation.
+:::
 
 ## Protocols published on Zenodo
 
@@ -216,7 +284,31 @@ The protocol is not just a document. Breeding networks first agree on what to me
 Cassava example. The Crop Ontology gives each breeders variable a unique identifier. ClimMob and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
 :::
 
-## {background-image="../assets/img/slides/17/s09.jpg" background-size="contain" background-color="white" aria-label="Personal identifiable information"}
+## Personal identifiable information
+
+::: {.cards}
+
+::: {.card}
+[What it is]{.ch}
+
+- Any information that can reveal who a person is
+- Names, phone numbers, e-mail, GPS coordinates
+- 75% of countries have data privacy laws on it
+:::
+
+::: {.card .alt}
+[How ClimMob protects it]{.ch}
+
+- Pseudonymization, codes replace real IDs
+- Masking and aggregation, placeholders and age ranges
+- Suppression, fields that identify people are removed
+:::
+
+:::
+
+::: notes
+Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensitive data with placeholders. Aggregation uses grouped data, such as age ranges. Suppression removes fields that can identify individuals.
+:::
 
 ## Farmers are data contributors {.split}
 

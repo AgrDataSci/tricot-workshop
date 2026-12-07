@@ -183,7 +183,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## Farmers make simple observations for different criteria {.figonly}
 
-![](../assets/img/figures/03/observation-card.png){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
 
 ## Data collection
 
