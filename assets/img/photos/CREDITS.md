@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -59,6 +59,10 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
 | groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | yes |
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
+| honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
+| honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
+| honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
+| honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |

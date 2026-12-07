@@ -158,7 +158,8 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 ## Trial setting
 
 ::: {.figside}
-![](../assets/img/figures/03/trial-setting-abc.jpg){fig-alt="Bean field with three small tricot plots marked A, B and C side by side, next to the farmer's main plot"}
+![](../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bean field with three small tricot plots marked A, B and C side by side, next to the farmer's main plot"}
+[Photo: Jonathan Steinke]{.credit-small}
 
 - Side by side
 - On the same day
