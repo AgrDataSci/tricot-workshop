@@ -38,10 +38,13 @@
 
 #let card(fill: ltg, body) = block(fill: fill, radius: 6pt, inset: 10pt, width: 100%, body)
 
-#let field(label, height) = block(width: 100%, below: 0.8em, breakable: false)[
+#let bur = rgb("#6b4044")
+#let field(label, height, body: none) = block(width: 100%, below: 0.8em, breakable: false)[
   #text(weight: "bold", size: 9pt, fill: dkg)[#label]
   #v(-0.25em)
-  #rect(width: 100%, height: height, stroke: 0.6pt + mdg, radius: 4pt)
+  #rect(width: 100%, height: height, stroke: 0.6pt + mdg, radius: 4pt, inset: 7pt)[
+    #if body != none { text(fill: bur, size: 9.5pt, style: "italic")[#body] }
+  ]
 ]
 
 // Page 1. The guide
@@ -65,7 +68,7 @@
     #text(weight: "bold", fill: dkg)[Who is in the room]
     - Farmers and technical staff of one crop and country
     - A facilitator who keeps time. Farmers speak first
-    - A note taker who fills page 2
+    - A note taker who fills page 2. Page 3 shows a filled example
   ],
 )
 
@@ -123,56 +126,79 @@
 
 #pagebreak()
 
-// Page 2. The worksheet
+// Page 2 is the blank worksheet, page 3 the same sheet filled in with the fonio story.
 
-#text(size: 8.5pt, fill: mdg, weight: "bold")[CROP ROOMS I · WORKSHEET]
-#v(-0.2em)
-#text(size: 16pt, weight: "bold")[Our problem, checked with farmers]
-#v(0.2em)
+#let sheet(kicker, title, ex: (:), note: none) = [
+  #text(size: 8.5pt, fill: mdg, weight: "bold")[#kicker]
+  #v(-0.2em)
+  #text(size: 16pt, weight: "bold")[#title]
+  #if note != none [
+    #v(-0.3em)
+    #text(size: 8.5pt, fill: gry)[#note]
+  ]
+  #v(0.2em)
 
-#grid(
-  columns: (1fr, 1fr),
-  column-gutter: 0.4cm,
-  field("Crop and country", 0.9cm),
-  field("People in the room (farmers, staff)", 0.9cm),
-)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 0.4cm,
+    field("Crop and country", 0.9cm, body: ex.at("crop", default: none)),
+    field("People in the room (farmers, staff)", 0.9cm, body: ex.at("people", default: none)),
+  )
 
-#field("1. The reported problem, in the farmers' words", 1.4cm)
+  #field("1. The reported problem, in the farmers' words", 1.5cm, body: ex.at("reported", default: none))
 
-#text(weight: "bold", size: 9pt, fill: dkg)[2\. When, where and how]
-#v(-0.1em)
-#grid(
-  columns: (1fr, 1fr),
-  column-gutter: 0.4cm,
-  row-gutter: 0.15cm,
-  field("Whose problem is it?", 1.4cm),
-  field("When and where does it happen?", 1.4cm),
-  field("How much is lost?", 1.4cm),
-  field("What have farmers tried?", 1.4cm),
-)
+  #text(weight: "bold", size: 9pt, fill: dkg)[2\. When, where and how]
+  #v(-0.1em)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 0.4cm,
+    row-gutter: 0.15cm,
+    field("Whose problem is it?", 1.7cm, body: ex.at("whose", default: none)),
+    field("When and where does it happen?", 1.7cm, body: ex.at("when", default: none)),
+    field("How much is lost?", 1.7cm, body: ex.at("loss", default: none)),
+    field("What have farmers tried?", 1.7cm, body: ex.at("tried", default: none)),
+  )
 
-#text(weight: "bold", size: 9pt, fill: dkg)[3 and 4. Three explanations and the evidence to tell them apart]
-#v(-0.2em)
-#table(
-  columns: (1.6fr, 1fr, 1.6fr, 1.3fr),
-  stroke: 0.6pt + mdg,
-  inset: 6pt,
-  fill: (x, y) => if y == 0 { ltg } else { none },
-  table.header(
-    [*Explanation*], [*Lever*], [*What we would see if it is true*], [*How we check, and who*],
+  #v(0.3em)
+  #text(weight: "bold", size: 9pt, fill: dkg)[3\. Ask why five times, starting from the reported problem]
+  #v(-0.2em)
+  #table(
+    columns: (1.4cm, 1fr),
+    stroke: 0.6pt + mdg,
+    inset: 7pt,
+    ..range(5).map(i => (
+      text(fill: dkg, weight: "bold")[Why?],
+      block(height: 0.75cm, if ex.at("whys", default: none) != none { text(fill: bur, size: 9.5pt, style: "italic")[#ex.whys.at(i)] }),
+    )).flatten(),
+  )
+
+  #v(0.3em)
+  #field("4. The problem in one sentence, checked with farmers, and the evidence to collect. Copy it to the case canvas", 2.2cm, body: ex.at("validated", default: none))
+]
+
+#sheet("CROP ROOMS I · WORKSHEET", "Our problem, checked with farmers")
+
+#pagebreak()
+
+#sheet(
+  "CROP ROOMS I · WORKSHEET · EXAMPLE",
+  "Example: fonio in Nigeria and Benin",
+  note: [Built on the fonio story in session 05. The answers show how a room might fill the sheet. They are illustrative, not data.],
+  ex: (
+    crop: [Fonio, Nigeria and Benin],
+    people: [Fonio farmers, a breeder, two extension officers],
+    reported: ["Our fonio falls over before harvest. We need varieties that do not lodge."],
+    whose: [Farmers whose fields are open, with no trees or hedges around them],
+    when: [Late in the season, when the panicles are heavy, on days with strong wind],
+    loss: [Not measured yet. Farmers say lodged plants are hard to harvest and grain is lost on the ground],
+    tried: [Harvesting earlier, and tying plants together in small parts of the field],
+    whys: (
+      [Why do farmers lose fonio? The plants lodge before harvest.],
+      [Why do they lodge? Strong winds hit the crop when the panicles are heavy.],
+      [Why do the winds hit so hard? The fields are open, with nothing to slow the wind.],
+      [Why are the fields open? Trees and hedges were cleared to make room for crops.],
+      [Why were they not replaced? Nobody tested windbreaks with farmers as an option.],
+    ),
+    validated: [Fonio lodges mainly because open fields are exposed to strong winds, not only because of the varieties. Evidence to collect: compare lodging in fields with and without trees nearby, and ask farmers which tree species they would plant as windbreaks.],
   ),
-  ..range(3).map(_ => (block(height: 1.15cm), [], [], [])).flatten(),
 )
-
-#v(0.2em)
-#text(weight: "bold", size: 9pt, fill: dkg)[Ask why five times, for the strongest explanation]
-#v(-0.2em)
-#table(
-  columns: (1.4cm, 1fr),
-  stroke: 0.6pt + mdg,
-  inset: 6pt,
-  ..range(5).map(i => (text(fill: dkg, weight: "bold")[Why?], block(height: 0.4cm))).flatten(),
-)
-
-#v(0.1em)
-#field("The problem in one sentence, checked with farmers. Copy it to the case canvas", 1.5cm)
