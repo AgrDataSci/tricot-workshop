@@ -155,7 +155,17 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 [Photo: Abolore Bello]{.credit}
 
-## {background-image="../assets/img/slides/03/s14.jpg" background-size="contain" background-color="white" aria-label="Trial setting"}
+## Trial setting
+
+::: {.figside}
+![](../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bean field with three small tricot plots marked A, B and C side by side, next to the farmer's main plot"}
+[Photo: Jonathan Steinke]{.credit-small}
+
+- Side by side
+- On the same day
+- Small to allow comparison
+- Same management as the main plot (preferably)
+:::
 
 ## {background-image="../assets/img/slides/03/s16.jpg" background-size="contain" background-color="white" aria-label="Observation card"}
 
