@@ -173,7 +173,13 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## {background-image="../assets/img/slides/03/s18.jpg" background-size="contain" background-color="white" aria-label="Data collection"}
 
-## {background-image="../assets/img/slides/03/s20.jpg" background-size="contain" background-color="white" aria-label="Trial report to farmers"}
+## Trial report to farmers
+
+::: {.figpair .report}
+![](../assets/img/figures/03/feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a training meeting in Honduras"}
+
+![](../assets/img/figures/03/farmer-report.png){fig-alt="Certificate of participation and a one-page trial report for a farmer, with the farmer's ranking, the community ranking, trait rankings and recommendations"}
+:::
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
