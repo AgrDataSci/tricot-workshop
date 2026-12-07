@@ -161,6 +161,14 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 [Photo: Neil Palmer]{.credit}
 
+## {background-image="../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Three ClimMob seed packages with QR codes"}
+
+[Photo: Neil Palmer]{.credit}
+
+## {background-image="../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo aria-label="Seed bags A, B and C with an observation card"}
+
+[Photo: Jonathan Steinke]{.credit}
+
 ## Trial setting
 
 ::: {.figside}
