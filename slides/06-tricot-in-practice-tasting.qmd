@@ -64,10 +64,10 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 
 | Section | Question |
 |---|---|
-| Main section | Package code |
+| | Package code |
 | | Participant name |
 | 1 | Gender |
-| 2 | Choco consumption |
+| 2 | Chocolate consumption |
 | 3 | Darkness |
 | 4 | Sweetness |
 | 5 | Bitterness |
