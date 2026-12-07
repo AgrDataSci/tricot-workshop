@@ -205,6 +205,8 @@ With GPS and planting dates, the trial links to climate and soil data. The previ
 
 :::
 
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/>]{.cite}
+
 ::: notes
 Data consistency means the same trial setup and data collection across trials, no missing plot size, planting dates or GPS, and better metadata. Data protection means IRB pre-clearance and anonymization. Core traits are generic for most crops (yield, taste, stress tolerance, overall). Crop-specific traits come from target product profiles, for example striga tolerance or aphid resistance. Data integration connects the trial with lab and station data for deeper analysis, such as selection indices. Trial design standards cover plot size and locations.
 :::
@@ -324,9 +326,9 @@ Cassava example. The Crop Ontology gives each breeders variable a unique identif
 Names, phone numbers, e-mail, GPS coordinates
 
 ::: {.ico .pie}
-![](../assets/img/icons/pie-75.svg){fig-alt="Pie chart, three quarters filled"}
+![](../assets/img/icons/pie-71.svg){fig-alt="Pie chart, 71% filled"}
 
-[75%]{.ih} of countries have data privacy laws on it
+[71%]{.ih} of countries have data protection laws
 :::
 
 :::
@@ -361,8 +363,10 @@ Names, phone numbers, e-mail, GPS coordinates
 
 :::
 
+[Regulation (EU) 2016/679 (GDPR), Art. 4 <https://eur-lex.europa.eu/eli/reg/2016/679/oj><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/><br>UNCTAD Global Cyberlaw Tracker, 137 of 194 countries (2021) <https://unctad.org/page/data-protection-and-privacy-legislation-worldwide>]{.cite}
+
 ::: notes
-Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensitive data with placeholders. Aggregation uses grouped data, such as age ranges. Suppression removes fields that can identify individuals.
+Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensitive data with placeholders. Aggregation uses grouped data, such as age ranges. Suppression removes fields that can identify individuals. The GDPR defines personal data (Art. 4(1)) and pseudonymisation (Art. 4(5)). UNCTAD counted 137 of 194 countries with data protection laws in 2021, and 9% more with draft laws. In 2020 the share was 96% in Europe and 50% in Africa.
 :::
 
 ## Farmers are data contributors {.split}
