@@ -43,6 +43,8 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-32.jpg | Four farmers smiling with bunches of amaranth leaves and knives in a tricot plot | Neil Palmer | any | yes |
 | benin-33.jpg | Two women weeding jute mallow plots, tricot plot labels B and C, man behind | Neil Palmer | any | yes |
 | benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
+| benin-35.jpg | Two hands beside cards A, B and C and three leaves, laid on a solar panel | Neil Palmer | any | yes |
+| benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
@@ -70,6 +72,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
+| honduras-seed-packages.jpg | Three seed bags A, B and C for package FR-35, with an observation card and a leaflet in Spanish | Jonathan Steinke | any | yes |
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
