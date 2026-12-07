@@ -155,24 +155,52 @@ Sorghum tricot trials of Bioversity International in Kenya and Tanzania and of M
 With GPS and planting dates, the trial links to climate and soil data. The previous use of the plot explains part of the variation in performance. Gender, age and decision making show whose preferences the rankings carry. Lab and station measurements are linked through the variety names and the trait identifiers, as in the cassava work by Alamu and colleagues and the station and on-farm integration by Kang and colleagues.
 :::
 
-## Data collection protocol
+## Data collection protocol {.iconcards .dense}
 
 ::: {.cards}
 
 ::: {.card}
 [What it standardizes]{.ch}
 
-- Trial setup and data collection
-- No missing plot size, planting date or GPS
-- Data protection, from ethics clearance to anonymization
+::: {.ico}
+![](../assets/img/icons/consistency.svg){fig-alt=""}
+
+[Data consistency]{.ih} Same setup and data collection, no missing plot size, planting date or GPS
+:::
+
+::: {.ico}
+![](../assets/img/icons/protection.svg){fig-alt=""}
+
+[Data protection]{.ih} Ethics (IRB) pre-clearance and anonymization
+:::
 :::
 
 ::: {.card .alt}
 [Components]{.ch}
 
-- Core traits for most crops, such as yield, taste and overall
-- Crop-specific traits from target product profiles
-- Trial design standards and links to lab and station data
+::: {.ico}
+![](../assets/img/icons/core-traits.svg){fig-alt=""}
+
+[Core traits]{.ih} Yield, taste, stress tolerance, overall
+:::
+
+::: {.ico}
+![](../assets/img/icons/crop-traits.svg){fig-alt=""}
+
+[Crop-specific traits]{.ih} From target product profiles, such as striga tolerance
+:::
+
+::: {.ico}
+![](../assets/img/icons/integration.svg){fig-alt=""}
+
+[Data integration]{.ih} Lab and station data, for selection indices
+:::
+
+::: {.ico}
+![](../assets/img/icons/trial-design.svg){fig-alt=""}
+
+[Trial design standards]{.ih} Plot size and locations
+:::
 :::
 
 :::
@@ -284,24 +312,51 @@ The protocol is not just a document. Breeding networks first agree on what to me
 Cassava example. The Crop Ontology gives each breeders variable a unique identifier. ClimMob and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
 :::
 
-## Personal identifiable information
+## Personal identifiable information {.iconcards}
 
 ::: {.cards}
 
 ::: {.card}
 [What it is]{.ch}
 
-- Any information that can reveal who a person is
-- Names, phone numbers, e-mail, GPS coordinates
-- 75% of countries have data privacy laws on it
+[Any information that can reveal who a person is]{.def}
+
+Names, phone numbers, e-mail, GPS coordinates
+
+::: {.ico .pie}
+![](../assets/img/icons/pie-75.svg){fig-alt="Pie chart, three quarters filled"}
+
+[75%]{.ih} of countries have data privacy laws on it
+:::
+
 :::
 
 ::: {.card .alt}
 [How ClimMob protects it]{.ch}
 
-- Pseudonymization, codes replace real IDs
-- Masking and aggregation, placeholders and age ranges
-- Suppression, fields that identify people are removed
+::: {.ico}
+![](../assets/img/icons/pseudonymization.svg){fig-alt=""}
+
+[Pseudonymization]{.ih} Pseudo codes replace real IDs
+:::
+
+::: {.ico}
+![](../assets/img/icons/masking.svg){fig-alt=""}
+
+[Masking]{.ih} Placeholders hide sensitive data
+:::
+
+::: {.ico}
+![](../assets/img/icons/aggregation.svg){fig-alt=""}
+
+[Aggregation]{.ih} Grouped data, such as age ranges
+:::
+
+::: {.ico}
+![](../assets/img/icons/suppression.svg){fig-alt=""}
+
+[Suppression]{.ih} Fields that identify people are removed
+:::
 :::
 
 :::
