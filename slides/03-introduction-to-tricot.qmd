@@ -2,7 +2,7 @@
 title: "Introduction to the tricot approach"
 description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-09.jpg
+  data-background-image: ../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo: Neil Palmer"
@@ -73,7 +73,7 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 
 ::: {.figpair .ibd}
 ```
-    item_A  item_B  item_C
+    variety_a  variety_b  variety_c
 1:  Tech-1  Tech-4  Tech-5
 2:   Check  Tech-2  Tech-3
 3:  Tech-2   Check  Tech-4
@@ -89,7 +89,7 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 ::: {}
 ![](../assets/img/figures/03/incomplete-block-farms.svg){fig-alt="Ten farmers, each with three plots of different shades of green"}
 
-[Which variety is the best overall?<br>Which variety is the worst overall?]{.ibd-q}
+[Which variety gave more yield?<br>Which variety gave less yield?]{.ibd-q}
 :::
 :::
 
@@ -104,16 +104,20 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 :::
 
 ::: {.right}
-- Each farmer gets three options, coded A, B and C
+- Each farmer gets 3 options, coded A, B and C
 - Ranks best and worst for each trait
-- Overall opinion, and why the best was best
+- Overall opinion, and why
 :::
 
 ## Balance the options, not the check {.gslide}
 
 ![](../assets/img/figures/03/balanced-network.png){.gfig fig-alt="Balance the options, not the check"}
 
-[Every option on as many farms. All farms join one network.]{.lead}
+::: {.right}
+- Every option tested equally
+- All farms (incomplete blocks) join one network (trial)
+- Check embedded in the design
+:::
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
 
@@ -121,7 +125,7 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 Like a league, no farm tests every option, yet all results join one table. Each line is a pair of options on the same farm. Left, every option is ranked on three farms, so the model compares them on equal terms. Right, a check on every farm is ranked nine times and the other options two or three, so the check dominates the network and its estimate is not comparable to the others. Put the check in as one option among the others, or as a fourth plot outside the triad.
 :::
 
-## The local variety as a fourth plot {.localcheck}
+## The local variety as a benchmark {.localcheck}
 
 ::: {.figside}
 ![](../assets/img/figures/03/tricot-local-check.svg){fig-alt="Two researchers and six farmers. Each farmer tests three varieties and a fourth plot of their own local variety, shown in a different colour on each farm"}
@@ -141,15 +145,15 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 6      ALS 0532-6  INTA Matagalpa   INTA Rojo    A     C Better Better Better
 ```
 
-[Record the name of the local variety.]{.lead}
+[Record the name of the local variety!]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## {background-image="../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 22%" .photo}
+## {background-image="../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
 
-[Farmers manage, observe and rank. All season.]{.band .bottom}
+[Farmers manage, observe and rank. All seasons.]{.band .bottom}
 
-[Photo: Mabel Nabateregga]{.credit}
+[Photo: Abolore Bello]{.credit}
 
 ## {background-image="../assets/img/slides/03/s14.jpg" background-size="contain" background-color="white" aria-label="Trial setting"}
 
