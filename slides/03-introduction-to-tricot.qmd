@@ -192,9 +192,9 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## Feedback to farmers, in numbers {.split}
+## Feedback to farmers, in numbers {.split .wide}
 
-![](../assets/img/photos/farmer-group-meeting.jpg){.half style="object-position: 12% center" fig-alt="Field agent smiling as he talks with a group of women farmers seated outdoors"}
+![](../assets/img/photos/farmer-group-meeting.jpg){.half style="object-position: 30% center" fig-alt="Field agent smiling as he talks with a group of women farmers seated outdoors"}
 
 ::: {.right}
 ::: {.stats}
