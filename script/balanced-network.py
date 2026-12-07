@@ -3,6 +3,8 @@
 Left, a balanced design: 9 options, 9 farms, 3 options per farm, each option on 3 farms.
 Right, a check on every farm: the check on all 9 farms, the other 8 options on 2 or 3.
 Run from the repository root: python3 script/balanced-network.py
+Writes assets/img/figures/03/balanced-network.svg, with text kept as text so the
+figure can be translated. Add a language to LABELS to write balanced-network.<lang>.svg.
 """
 import itertools
 import matplotlib.pyplot as plt
@@ -10,6 +12,17 @@ import networkx as nx
 
 GREEN, BURGUNDY, INK, LINE = '#34512f', '#6b4044', '#18231a', '#9db596'
 plt.rcParams['font.family'] = 'Inter'
+plt.rcParams['svg.fonttype'] = 'none'
+
+LABELS = {
+    'en': {
+        'check': 'Check',
+        'balanced': 'Balanced',
+        'balanced_sub': '9 options, 9 farms, every option on 3 farms',
+        'every': 'Check on every farm',
+        'every_sub': 'The check on 9 farms, the other options on 2 or 3',
+    },
+}
 
 opts = list('ABCDEFGHI')
 grid = [opts[0:3], opts[3:6], opts[6:9]]
@@ -19,7 +32,7 @@ balanced = [r for r in grid] + [list(c) for c in zip(*grid)] + \
 
 entries = list('ABCDEFGH')
 pairs = [('A', 'B'), ('C', 'D'), ('E', 'F'), ('G', 'H'), ('A', 'C'), ('B', 'D'), ('E', 'G'), ('F', 'H'), ('A', 'E')]
-check_every = [['Check', a, b] for a, b in pairs]
+
 
 
 def graph(blocks):
@@ -54,8 +67,12 @@ def draw(ax, blocks, title, sub, center=None):
     ax.margins(0.12)
 
 
-fig, axes = plt.subplots(1, 2, figsize=(14, 6.6), dpi=200)
-draw(axes[0], balanced, 'Balanced', '9 options, 9 farms, every option on 3 farms')
-draw(axes[1], check_every, 'Check on every farm', 'The check on 9 farms, the other options on 2 or 3', center='Check')
-fig.subplots_adjust(left=0.03, right=0.97, bottom=0.03, top=0.82, wspace=0.2)
-fig.savefig('assets/img/figures/03/balanced-network.png', facecolor='white')
+for lang, L in LABELS.items():
+    check_every = [[L['check'], a, b] for a, b in pairs]
+    fig, axes = plt.subplots(1, 2, figsize=(14, 6.6), dpi=200)
+    draw(axes[0], balanced, L['balanced'], L['balanced_sub'])
+    draw(axes[1], check_every, L['every'], L['every_sub'], center=L['check'])
+    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.03, top=0.82, wspace=0.2)
+    suffix = '' if lang == 'en' else '.' + lang
+    fig.savefig(f'assets/img/figures/03/balanced-network{suffix}.svg', facecolor='white', metadata={'Date': None})
+    plt.close(fig)
