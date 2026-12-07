@@ -2,9 +2,9 @@
 title: "Lessons learned from tricot"
 description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-30.jpg
+  data-background-image: ../assets/img/photos/benin-35.jpg
   data-background-size: cover
-  data-background-position: "center 80%"
+  data-background-position: "center 100%"
   data-credit: "Photo: Neil Palmer"
 ---
 
