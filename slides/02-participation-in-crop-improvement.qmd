@@ -148,11 +148,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## Participatory research - farmers back to farmers
 
-::: {.figpair .fbf}
+::: {.figside}
 ![](../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Farmer-back-to-farmer cycle. 1 Diagnosis of the farmers' problem, 2 research by an interdisciplinary team to solve it, 3 testing and adaptation on the research station, 4 farmer evaluation, which leads to acceptance or rejection and a solution better adapted to the farmers' problem"}
 
 - It took 60 years to formalize participation in breeding
-- Farmers idea of yield of different than breeders
+- Farmers' idea of yield differs from breeders'
 - New design in potato put farmers back at every stage
 
 :::
