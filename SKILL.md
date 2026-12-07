@@ -7,7 +7,7 @@ description: Use when a user plans, adapts or runs a tricot workshop or training
 
 Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach.
 
-Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva). The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
+Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva), in its protocols layer, and maniva sends workshop and training questions here. The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
 
 ## Names
 
@@ -57,7 +57,8 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **No quizzes.** Do not add question-and-answer slides.
 - **Less text.** One idea per slide, three short points at most. Move detail to speaker notes.
 - **Boxes, not bullets.** Write the points beside a photo or figure as a plain `-` list in the `.right` block or the `.figside` block. The theme draws each point as a light green box, so keep each point to one or two lines and add no other styling.
-- **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Do not paste a screenshot of a slide.
+- **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Also link the R script, which is the source of truth, and its Python translation in `script/python/` where one exists, so teams without R can follow. Do not paste a screenshot of a slide.
+- **Python for teams without R.** Point them to the Python translations of tricot-analysis-workflows and the ports pygosset, pyPlackettLuce and pyclimatrends.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.

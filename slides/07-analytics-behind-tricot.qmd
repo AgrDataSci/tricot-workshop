@@ -48,10 +48,10 @@ Each line is a pair of varieties that met on the same farm. Plackett-Luce needs 
 | Same winner on every trait? | `worth_map()` |
 | Does overall agree with yield? | `compare()` |
 
-[[gosset, R package](https://agrdatasci.github.io/gosset/)]{.cite}
+[[gosset, R package](https://agrdatasci.github.io/gosset/) · [pygosset, Python port](https://github.com/AgrDataSci/pygosset)]{.cite}
 
 ::: notes
-Each of the next slides answers one question with one function. The figures come from the two gosset vignettes, with real tricot data.
+Each of the next slides answers one question with one function. The figures come from the two gosset vignettes, with real tricot data. Participants who work in Python use the same function names in pygosset and pyPlackettLuce, the Python ports in maniva.
 :::
 
 ## Which options do people prefer? {.gslide}
@@ -161,7 +161,11 @@ Better than the check?
 :::
 
 ::: {.res .code}
-[Code]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Use cases with decision records, part of maniva]{.muted}
+[Code]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Use cases with decision records, in R and Python, part of maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Python ports of gosset and PlackettLuce, for teams without R]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}
