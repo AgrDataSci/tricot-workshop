@@ -1,0 +1,142 @@
+---
+title: "Objetivos del taller y el proceso de diseño"
+description: "Por qué el taller es un proceso de diseño con tricot integrado, y con qué se va cada equipo"
+source: slides/01-workshop-objectives.qmd
+source-commit: 7df7d00
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-03.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[tricot es un enfoque. Su caso es el verdadero trabajo.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Antes y durante el taller
+
+::: {.cards}
+
+::: {.card}
+[Antes]{.ch}
+
+- El manual en [learn.climmob.net](https://learn.climmob.net)
+- Diez módulos cortos en video
+:::
+
+::: {.card .alt}
+[Juntos]{.ch}
+
+- Encontrar el problema real
+- Definir las preguntas de investigación
+- Diseñar el ensayo y el plan de datos
+:::
+
+:::
+
+## Un solo proceso de diseño
+
+::: {.flow}
+
+::: {.step}
+[Comprender]{.chev}
+
+Por qué tricot, y el problema detrás del problema
+:::
+
+::: {.step}
+[Enmarcar]{.chev}
+
+De problemas validados a preguntas de investigación
+:::
+
+::: {.step}
+[Diseñar]{.chev}
+
+ClimMob, diseño del ensayo, protocolos de encuesta y gobernanza de datos
+:::
+
+::: {.step}
+[Planificar]{.chev}
+
+Acciones, roles, cronograma y apoyo
+:::
+
+:::
+
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
+::: notes
+Cada día avanza un caso un paso. La agenda se adapta a la duración del taller. Dorst muestra que los diseñadores primero replantean el problema antes de resolverlo, y eso es lo que hacen los días Comprender y Enmarcar. Sumberg y sus colegas llevan a la investigación agrícola los ciclos de retroalimentación de usuarios del desarrollo de nuevos productos, y encuentran que la mayor parte de esa retroalimentación nunca se usa. Cooper revisa qué hace exitosos a los nuevos productos en la industria, con una definición clara del producto y la voz del cliente en los primeros lugares.
+:::
+
+## Lo que queremos lograr
+
+::: {.cards .three .compact}
+
+::: {.card}
+[Problema explorado y validado]{.ch}
+
+
+:::
+
+::: {.card}
+[Caminos posibles]{.ch}
+
+
+:::
+
+::: {.card}
+[Preguntas de investigación]{.ch}
+
+
+:::
+
+::: {.card}
+[Diseño del ensayo]{.ch}
+
+
+:::
+
+::: {.card}
+[Plan de gestión de datos]{.ch}
+
+
+:::
+
+::: {.card}
+[Acciones acordadas]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+El lienzo del caso es el hilo conductor del taller. Los equipos llenan un bloque después de cada sesión de grupo.
+:::
+
+## Cómo trabajamos {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Cómo trabajamos"}
+
+::: {.right}
+- Grupos por cultivo, agricultores y personal técnico juntos
+- Aprender haciendo, con datos reales en ClimMob
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

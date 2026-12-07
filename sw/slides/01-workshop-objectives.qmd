@@ -1,0 +1,142 @@
+---
+title: "Malengo ya warsha na mchakato wa usanifu"
+description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
+source: slides/01-workshop-objectives.qmd
+source-commit: 7df7d00
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-03.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[tricot ni mbinu. Kesi yenu ndiyo kazi halisi.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Kabla na wakati wa warsha
+
+::: {.cards}
+
+::: {.card}
+[Kabla]{.ch}
+
+- Kitabu cha mwongozo kwenye [learn.climmob.net](https://learn.climmob.net)
+- Moduli kumi fupi za video
+:::
+
+::: {.card .alt}
+[Pamoja]{.ch}
+
+- Kubaini tatizo halisi
+- Kuweka maswali ya utafiti
+- Kusanifu jaribio na mpango wa data
+:::
+
+:::
+
+## Mchakato mmoja wa usanifu
+
+::: {.flow}
+
+::: {.step}
+[Kuelewa]{.chev}
+
+Kwa nini tricot, na tatizo lililo nyuma ya tatizo
+:::
+
+::: {.step}
+[Kufafanua]{.chev}
+
+Kutoka matatizo yaliyothibitishwa hadi maswali ya utafiti
+:::
+
+::: {.step}
+[Kusanifu]{.chev}
+
+ClimMob, usanifu wa jaribio, itifaki za dodoso na usimamizi wa data
+:::
+
+::: {.step}
+[Kupanga]{.chev}
+
+Hatua, majukumu, ratiba na msaada
+:::
+
+:::
+
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
+::: notes
+Kila siku inasogeza kesi hatua moja mbele. Ratiba inabadilika kulingana na urefu wa warsha. Dorst anaonyesha kwamba wasanifu kwanza hulitazama upya tatizo kabla ya kulitatua, na hilo ndilo linalofanywa katika siku za Kuelewa na Kufafanua. Sumberg na wenzake wanaleta katika utafiti wa kilimo mizunguko ya maoni ya watumiaji inayotumika katika kubuni bidhaa mpya, na wanagundua kwamba maoni mengi hayatumiki kamwe. Cooper anachambua kinachofanya bidhaa mpya kufanikiwa viwandani, ambapo maelezo ya wazi ya bidhaa na sauti ya mteja viko juu kabisa ya orodha.
+:::
+
+## Tunachotaka kufikia
+
+::: {.cards .three .compact}
+
+::: {.card}
+[Tatizo lililochunguzwa na kuthibitishwa]{.ch}
+
+
+:::
+
+::: {.card}
+[Njia zinazowezekana]{.ch}
+
+
+:::
+
+::: {.card}
+[Maswali ya utafiti]{.ch}
+
+
+:::
+
+::: {.card}
+[Usanifu wa jaribio]{.ch}
+
+
+:::
+
+::: {.card}
+[Mpango wa usimamizi wa data]{.ch}
+
+
+:::
+
+::: {.card}
+[Hatua zilizokubaliwa]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Turubai ya kesi ndiyo uzi unaounganisha warsha nzima. Timu hujaza sehemu moja baada ya kila kipindi cha vikundi.
+:::
+
+## Jinsi tunavyofanya kazi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Jinsi tunavyofanya kazi"}
+
+::: {.right}
+- Vikundi kwa zao, wakulima na wataalamu pamoja
+- Kujifunza kwa vitendo, kwa data halisi ndani ya ClimMob
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

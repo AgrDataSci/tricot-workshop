@@ -1,0 +1,16 @@
+format:
+  revealjs:
+    theme: [default, ../../assets/slides.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: c/t
+    hash-type: number
+    preview-links: false
+    include-after-body: [../../assets/copy-button.html, ../../assets/cc-by.html]
+    menu: true
+    transition: none
+    center: false
+    auto-stretch: false
+    pdf-separate-fragments: false
+    lang: es

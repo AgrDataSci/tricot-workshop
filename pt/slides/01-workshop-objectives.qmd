@@ -1,0 +1,142 @@
+---
+title: "Objetivos da oficina e o processo de design"
+description: "Por que a oficina é um processo de design com o tricot integrado, e com o que cada equipe sai"
+source: slides/01-workshop-objectives.qmd
+source-commit: 7df7d00
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-03.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[tricot é uma abordagem. O seu caso é o trabalho de verdade.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Antes e durante a oficina
+
+::: {.cards}
+
+::: {.card}
+[Antes]{.ch}
+
+- O manual em [learn.climmob.net](https://learn.climmob.net)
+- Dez módulos curtos em vídeo
+:::
+
+::: {.card .alt}
+[Juntos]{.ch}
+
+- Encontrar o problema real
+- Definir as perguntas de pesquisa
+- Delinear o ensaio e o plano de dados
+:::
+
+:::
+
+## Um único processo de design
+
+::: {.flow}
+
+::: {.step}
+[Compreender]{.chev}
+
+Por que tricot, e o problema por trás do problema
+:::
+
+::: {.step}
+[Enquadrar]{.chev}
+
+De problemas validados a perguntas de pesquisa
+:::
+
+::: {.step}
+[Delinear]{.chev}
+
+ClimMob, delineamento do ensaio, protocolos de levantamento e governança de dados
+:::
+
+::: {.step}
+[Planejar]{.chev}
+
+Ações, papéis, cronograma e apoio
+:::
+
+:::
+
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
+::: notes
+Cada dia avança um caso em uma etapa. A programação se adapta à duração da oficina. Dorst mostra que os designers primeiro reformulam o problema antes de resolvê-lo, e é isso que fazem os dias Compreender e Enquadrar. Sumberg e colegas trazem para a pesquisa agrícola os ciclos de retorno dos usuários do desenvolvimento de novos produtos, e constatam que a maior parte desse retorno nunca é usada. Cooper revisa o que faz um novo produto dar certo na indústria, com uma definição clara do produto e a voz do cliente no topo da lista.
+:::
+
+## O que queremos alcançar
+
+::: {.cards .three .compact}
+
+::: {.card}
+[Problema explorado e validado]{.ch}
+
+
+:::
+
+::: {.card}
+[Caminhos possíveis]{.ch}
+
+
+:::
+
+::: {.card}
+[Perguntas de pesquisa]{.ch}
+
+
+:::
+
+::: {.card}
+[Delineamento do ensaio]{.ch}
+
+
+:::
+
+::: {.card}
+[Plano de gestão de dados]{.ch}
+
+
+:::
+
+::: {.card}
+[Ações acordadas]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+O canvas do caso é o fio condutor da oficina. As equipes preenchem um bloco depois de cada sessão em grupo.
+:::
+
+## Como trabalhamos {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Como trabalhamos"}
+
+::: {.right}
+- Grupos por cultura, agricultores e equipe técnica juntos
+- Aprender fazendo, com dados reais no ClimMob
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

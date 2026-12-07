@@ -1,0 +1,142 @@
+---
+title: "Objectifs de l'atelier et démarche de conception"
+description: "Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire"
+source: slides/01-workshop-objectives.qmd
+source-commit: 7df7d00
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-03.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[tricot est une approche. Votre cas est le vrai travail.]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## Avant et pendant l'atelier
+
+::: {.cards}
+
+::: {.card}
+[Avant]{.ch}
+
+- Le manuel sur [learn.climmob.net](https://learn.climmob.net)
+- Dix courts modules vidéo
+:::
+
+::: {.card .alt}
+[Ensemble]{.ch}
+
+- Trouver le vrai problème
+- Définir les questions de recherche
+- Concevoir l'essai et le plan de données
+:::
+
+:::
+
+## Une seule démarche de conception
+
+::: {.flow}
+
+::: {.step}
+[Comprendre]{.chev}
+
+Pourquoi tricot, et le problème derrière le problème
+:::
+
+::: {.step}
+[Cadrer]{.chev}
+
+Des problèmes validés aux questions de recherche
+:::
+
+::: {.step}
+[Concevoir]{.chev}
+
+ClimMob, plan d'essai, protocoles d'enquête et gouvernance des données
+:::
+
+::: {.step}
+[Planifier]{.chev}
+
+Actions, rôles, calendrier et appui
+:::
+
+:::
+
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
+::: notes
+Chaque journée fait avancer un cas d'une étape. Le programme s'adapte à la durée de l'atelier. Dorst montre que les concepteurs reformulent d'abord le problème avant de le résoudre, et c'est ce que font les journées Comprendre et Cadrer. Sumberg et ses collègues transposent à la recherche agricole les boucles de retour des utilisateurs du développement de nouveaux produits, et constatent que la plupart de ces retours ne sont jamais utilisés. Cooper passe en revue ce qui fait réussir les nouveaux produits dans l'industrie, avec en tête de liste une définition claire du produit et la voix du client.
+:::
+
+## Ce que nous voulons atteindre
+
+::: {.cards .three .compact}
+
+::: {.card}
+[Problème exploré et validé]{.ch}
+
+
+:::
+
+::: {.card}
+[Pistes possibles]{.ch}
+
+
+:::
+
+::: {.card}
+[Questions de recherche]{.ch}
+
+
+:::
+
+::: {.card}
+[Plan d'essai]{.ch}
+
+
+:::
+
+::: {.card}
+[Plan de gestion des données]{.ch}
+
+
+:::
+
+::: {.card}
+[Actions convenues]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Le canevas du cas est le fil conducteur de l'atelier. Les équipes en remplissent un bloc après chaque séance de groupe.
+:::
+
+## Notre façon de travailler {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Notre façon de travailler"}
+
+::: {.right}
+- Groupes par culture, agriculteurs et personnel technique ensemble
+- Apprendre en faisant, avec de vraies données dans ClimMob
+:::
+
+[Photo : Kauê de Sousa]{.credit .left}
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

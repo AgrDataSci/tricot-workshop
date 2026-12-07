@@ -1,0 +1,122 @@
+---
+title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
+subtitle: "Warsha ya vitendo kwa kutumia mbinu ya tricot"
+toc: false
+source: index.qmd
+source-commit: e6a63f5
+translation: draft
+---
+
+![](../assets/img/photos/tanzania-19.jpg){.hero fig-alt="Wakulima na watafiti shambani nchini Tanzania"}
+[Picha: Neil Palmer]{.hero-credit}
+
+::: {.callout-note appearance="minimal"}
+Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo rasmi. Vipindi vilivyowekwa alama EN bado havijatafsiriwa.
+:::
+
+Timu huleta kesi zao za mazao. Huhakiki kama tatizo lililoripotiwa ndilo tatizo halisi, huamua tricot inafaa wapi, na huondoka na usanifu wa jaribio na mpango wa data. Misingi ya tricot hujifunzwa [kabla ya warsha](../prepare.qmd) (EN), ili muda wa pamoja utumike kwa kesi.
+
+::: {.phases}
+::: {}
+**Kuelewa**
+Kwa nini tricot, na tatizo lililo nyuma ya tatizo
+:::
+::: {}
+**Kufafanua**
+Kutoka matatizo yaliyothibitishwa hadi maswali ya utafiti
+:::
+::: {}
+**Kusanifu**
+ClimMob, usanifu wa jaribio, itifaki na usimamizi wa data
+:::
+::: {}
+**Kupanga**
+Hatua, majukumu na msaada
+:::
+:::
+
+Vipindi vilivyo hapa chini ni vipande vya ujenzi. Chagueni na mpange kulingana na warsha yenu, tazama [kuendesha warsha](../facilitate.qmd) (EN) na [ratiba ya mfano](../agenda.qmd) (EN).
+
+Slaidi hufunguka kwenye kivinjari. Bonyeza `S` kwa maelezo ya mwasilishaji, `F` kwa skrini nzima, na `E` kisha chapisha ili kuhifadhi PDF.
+
+
+## Kuelewa
+
+Kwa nini tricot, inavyofanya kazi, na tatizo lililo nyuma ya tatizo.
+
+| Kipindi | Dak | Slaidi |
+|---|---|---|
+| **Malengo ya warsha na mchakato wa usanifu**<br>[Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini.]{.muted} | 10 | [fungua](slides/01-workshop-objectives.qmd) |
+| **Ushiriki katika uboreshaji wa mazao**<br>[Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika.]{.muted} | 30 | [fungua (EN)](../slides/02-participation-in-crop-improvement.qmd) |
+| **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya ClimMob.]{.muted} | 30 | [fungua (EN)](../slides/03-introduction-to-tricot.qmd) |
+| **Mafunzo kutoka tricot**<br>[Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine.]{.muted} | 40 | [fungua (EN)](../slides/04-lessons-learned.qmd) |
+| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo.]{.muted} | 20 | [fungua (EN)](../slides/05-problem-behind-the-problem.qmd) |
+| **tricot kwa vitendo I. Zoezi la kuonja**<br>[Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob.]{.muted} | 50 | [fungua (EN)](../slides/06-tricot-in-practice-tasting.qmd) |
+
+## Kufafanua
+
+Kutoka matokeo hadi maamuzi, malengo ya jaribio na maswali ya utafiti.
+
+| Kipindi | Dak | Slaidi |
+|---|---|---|
+| **Uchambuzi nyuma ya data ya tricot**<br>[Jinsi modeli ya Plackett-Luce inavyogeuza upangaji wa daraja usio kamili kuwa majibu, kwa kifurushi cha R gosset.]{.muted} | 15 | [fungua (EN)](../slides/07-analytics-behind-tricot.qmd) |
+| **Kusoma matokeo**<br>[Muhtasari na usomaji unaoongozwa wa ripoti ya ClimMob ya zoezi la kuonja.]{.muted} | 30 | [fungua (EN)](../slides/08-reading-the-results.qmd) |
+| **Kutoka matokeo hadi maamuzi**<br>[Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uzalishaji wa mbegu bora, mfumo wa mbegu na upanuzi.]{.muted} | 30 | [fungua (EN)](../slides/09-from-results-to-decisions.qmd) |
+| **Kile ambacho tricot inaweza na haiwezi kupima**<br>[Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala.]{.muted} | 30 | [fungua (EN)](../slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina**<br>[Nini, kwa ajili ya nani, wapi. Aina za majaribio, vigezo, sifa, ukubwa wa sampuli na nani anashiriki.]{.muted} | 25 | [fungua (EN)](../slides/11-define-trial-objectives.qmd) |
+| **Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye nyenzo nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua (EN)](../slides/12-crop-rooms-II.qmd) |
+| **Bajeti ya majaribio ya tricot**<br>[Vichocheo vya gharama za jaribio la tricot na violezo vya bajeti.]{.muted} | 30 | [fungua (EN)](../slides/13-budgeting-for-tricot-trials.qmd) |
+
+## Kusanifu
+
+ClimMob, usanifu wa jaribio, usimamizi wa data na rasilimali za pamoja.
+
+| Kipindi | Dak | Slaidi |
+|---|---|---|
+| **Utangulizi wa ClimMob**<br>[ClimMob inafanya nini katika jaribio lote, nani anafanya nini, na awamu tatu za mradi.]{.muted} | 30 | [fungua (EN)](../slides/14-introduction-to-climmob.qmd) |
+| **Usanifu wa jaribio ndani ya ClimMob**<br>[Kwa vitendo. Kila timu inaandaa mradi wake wa ClimMob.]{.muted} | 45 | [fungua (EN)](../slides/15-trial-design-on-climmob.qmd) |
+| **ClimMob ya hali ya juu, usanifu na uendeshaji**<br>[Kuendesha jaribio linaloendelea, kutatua matatizo, kuweka kumbukumbu, kushirikisha na API.]{.muted} | 35 | [fungua (EN)](../slides/16-climmob-advanced.qmd) |
+| **Viwango vya data, data ya kutosha tu na usimamizi**<br>[Vigezo vya kawaida, kukusanya kinachohitajika tu, ridhaa, mrejesho na data huria.]{.muted} | 35 | [fungua (EN)](../slides/17-sops-data-governance.qmd) |
+| **Rasilimali za pamoja za majaribio shambani**<br>[maniva, data huria ya tricot, mtiririko wa uchambuzi, hazina ya maarifa na kitabu cha mwongozo.]{.muted} | 45 | [fungua (EN)](../slides/18-on-farm-testing-commons.qmd) |
+| **tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula**<br>[Tathmini ya sifa nyingi ambapo timu huchagua sifa na kurekodi mazingira.]{.muted} | 60 | [fungua (EN)](../slides/19-tricot-in-practice-evaluation.qmd) |
+
+## Kupanga
+
+Timu humaliza warsha kwa mpango kazi wa kesi yao. Nani anafanya nini, lini, na kwa msaada gani. Sehemu hii haina slaidi. Tumieni turubai ya kesi kutoka kipindi cha kwanza.
+
+## Rasilimali za pamoja huria kwa utafiti wa kilimo
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
+
+Warsha inategemea [maniva](https://agrdatasci.github.io/maniva/), rasilimali za pamoja huria kwa utafiti wa kilimo. Kila tabaka linajibu swali ambalo timu huuliza wakati wa warsha.
+
+::: {.layers}
+::: {}
+**Hazina ya maarifa**
+*Ushahidi uliochapishwa unasema nini?*
+Vipindi 04 na 10
+:::
+::: {}
+**Itifaki**
+*Ninaendeshaje jaribio?*
+Vipindi 11, 15 na 17
+:::
+::: {}
+**Data**
+*Majaribio yaligundua nini?*
+Vipindi 04, 16 na 18
+:::
+::: {}
+**Uchambuzi**
+*Tunafikiriaje kwa kutumia data?*
+Vipindi 07, 08 na 09
+:::
+:::
+
+Bandika hiki kwenye msaidizi yeyote wa AI wenye mtandao, kisha uliza swali lako.
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+Au tembelea [tovuti ya maniva](https://agrdatasci.github.io/maniva/).

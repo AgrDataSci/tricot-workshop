@@ -72,6 +72,15 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Keep the map current.** Replace `assets/img/maps/` with the files from the latest tricot-data release, and update the numbers on the tricot-data slide.
 - **Point to the other layers.** For evidence, use [tricot-knowledge-base](https://github.com/AgrDataSci/tricot-knowledge-base). For protocols, [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols). For trial data, [tricot-data](https://github.com/AgrDataSci/tricot-data). For the team's analytical approaches, [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows).
 
+## Languages
+
+The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/`), Brazilian Portuguese (`pt/`) and Swahili (`sw/`), with English as the source (`decisions/03-languages.md`).
+
+- A translated file keeps the English file name and records `source`, `source-commit` and `translation` (`draft` or `reviewed`) in its front matter. Asset paths go one level deeper, `../../assets/`.
+- Use the terms in `translations/glossary.csv`. tricot, maniva and ClimMob are never translated.
+- After changing an English deck, run `python3 script/translation-status.py` and update or flag the translations that fall behind.
+- Only a native speaker marks a translation `reviewed`.
+
 ## Index
 
 | File | Open it when |

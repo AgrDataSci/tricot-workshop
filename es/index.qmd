@@ -1,0 +1,122 @@
+---
+title: "Diseño de experimentos agrícolas y alimentarios con agricultores y consumidores"
+subtitle: "Un taller práctico con el enfoque tricot"
+toc: false
+source: index.qmd
+source-commit: e6a63f5
+translation: draft
+---
+
+![](../assets/img/photos/tanzania-19.jpg){.hero fig-alt="Agricultores e investigadores en un campo en Tanzania"}
+[Foto: Neil Palmer]{.hero-credit}
+
+::: {.callout-note appearance="minimal"}
+Traducción preliminar, en revisión. La versión en inglés es la de referencia. Las sesiones marcadas EN aún no están traducidas.
+:::
+
+Los equipos traen sus propios casos de cultivo. Verifican si el problema reportado es el problema real, deciden dónde encaja tricot y se van con un diseño de ensayo y un plan de datos. Las bases de tricot se aprenden [antes del taller](../prepare.qmd) (EN), para que el tiempo juntos se dedique a los casos.
+
+::: {.phases}
+::: {}
+**Comprender**
+Por qué tricot, y el problema detrás del problema
+:::
+::: {}
+**Enmarcar**
+De problemas validados a preguntas de investigación
+:::
+::: {}
+**Diseñar**
+ClimMob, diseño del ensayo, protocolos y gobernanza
+:::
+::: {}
+**Planificar**
+Acciones, roles y apoyo
+:::
+:::
+
+Las sesiones de abajo son bloques. Elíjalas y ordénelas según su taller, vea [organizar un taller](../facilitate.qmd) (EN) y la [agenda de ejemplo](../agenda.qmd) (EN).
+
+Las diapositivas se abren en el navegador. Presione `S` para las notas del orador, `F` para pantalla completa, y `E` y luego imprimir para guardar un PDF.
+
+
+## Comprender
+
+Por qué tricot, cómo funciona, y el problema detrás del problema.
+
+| Sesión | Min | Diapositivas |
+|---|---|---|
+| **Objetivos del taller y el proceso de diseño**<br>[Por qué el taller es un proceso de diseño con tricot integrado, y con qué se va cada equipo.]{.muted} | 10 | [abrir](slides/01-workshop-objectives.qmd) |
+| **La participación en el mejoramiento de cultivos**<br>[De Fisher y Gosset a la participación de agricultores y los ensayos descentralizados.]{.muted} | 30 | [abrir (EN)](../slides/02-participation-in-crop-improvement.qmd) |
+| **Introducción al enfoque tricot**<br>[Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de ClimMob.]{.muted} | 30 | [abrir (EN)](../slides/03-introduction-to-tricot.qmd) |
+| **Lecciones aprendidas de tricot**<br>[Lo que una década de ensayos tricot ha mostrado, con ejemplos de Tanzania y otros países.]{.muted} | 40 | [abrir (EN)](../slides/04-lessons-learned.qmd) |
+| **El problema detrás del problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa.]{.muted} | 20 | [abrir (EN)](../slides/05-problem-behind-the-problem.qmd) |
+| **tricot en la práctica I. Ejercicio de degustación**<br>[Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos en ClimMob.]{.muted} | 50 | [abrir (EN)](../slides/06-tricot-in-practice-tasting.qmd) |
+
+## Enmarcar
+
+De los resultados a las decisiones, objetivos del ensayo y preguntas de investigación.
+
+| Sesión | Min | Diapositivas |
+|---|---|---|
+| **El análisis detrás de los datos tricot**<br>[Cómo el modelo de Plackett-Luce convierte clasificaciones parciales en respuestas, con el paquete R gosset.]{.muted} | 15 | [abrir (EN)](../slides/07-analytics-behind-tricot.qmd) |
+| **Leer los resultados**<br>[Un resumen y una lectura guiada del informe de ClimMob del ejercicio de degustación.]{.muted} | 30 | [abrir (EN)](../slides/08-reading-the-results.qmd) |
+| **De los resultados a las decisiones**<br>[Maní en Tanzania, de las clasificaciones de los agricultores a decisiones de mejoramiento, semillas y escalamiento.]{.muted} | 30 | [abrir (EN)](../slides/09-from-results-to-decisions.qmd) |
+| **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la prueba de ajuste y las alternativas.]{.muted} | 30 | [abrir (EN)](../slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **Definir los objetivos del ensayo. Selección de participantes y variedades**<br>[Qué, para quién, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir (EN)](../slides/11-define-trial-objectives.qmd) |
+| **Salas por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro palancas, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir (EN)](../slides/12-crop-rooms-II.qmd) |
+| **Presupuesto de ensayos tricot**<br>[Los factores de costo de un ensayo tricot y las plantillas de presupuesto.]{.muted} | 30 | [abrir (EN)](../slides/13-budgeting-for-tricot-trials.qmd) |
+
+## Diseñar
+
+ClimMob, diseño del ensayo, gobernanza de datos y bienes comunes.
+
+| Sesión | Min | Diapositivas |
+|---|---|---|
+| **Introducción a ClimMob**<br>[Lo que hace ClimMob a lo largo del ensayo, quién hace qué, y las tres fases de un proyecto.]{.muted} | 30 | [abrir (EN)](../slides/14-introduction-to-climmob.qmd) |
+| **Diseño del ensayo en ClimMob**<br>[Práctica. Cada equipo prepara su propio proyecto en ClimMob.]{.muted} | 45 | [abrir (EN)](../slides/15-trial-design-on-climmob.qmd) |
+| **ClimMob avanzado, diseño y operación**<br>[Conducir un ensayo en curso, resolver problemas, documentar, compartir y la API.]{.muted} | 35 | [abrir (EN)](../slides/16-climmob-advanced.qmd) |
+| **Estándares de datos, solo los datos necesarios y gobernanza**<br>[Variables estándar, recolectar solo lo necesario, consentimiento, retroalimentación y datos abiertos.]{.muted} | 35 | [abrir (EN)](../slides/17-sops-data-governance.qmd) |
+| **Los bienes comunes de los ensayos en finca**<br>[maniva, datos tricot abiertos, flujos de análisis, la base de conocimiento y el manual.]{.muted} | 45 | [abrir (EN)](../slides/18-on-farm-testing-commons.qmd) |
+| **tricot en la práctica II. Evaluación de plantas o productos alimentarios**<br>[Una evaluación de varias características donde los equipos eligen las características y registran el contexto.]{.muted} | 60 | [abrir (EN)](../slides/19-tricot-in-practice-evaluation.qmd) |
+
+## Planificar
+
+Los equipos cierran el taller con un plan de acción para su caso. Quién hace qué, para cuándo y con qué apoyo. Esta parte no tiene diapositivas. Use el lienzo del caso de la primera sesión.
+
+## Bienes comunes abiertos para la investigación agrícola
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
+
+El taller se apoya en [maniva](https://agrdatasci.github.io/maniva/), los bienes comunes abiertos para la investigación agrícola. Cada capa responde a una pregunta que los equipos se hacen durante el taller.
+
+::: {.layers}
+::: {}
+**Base de conocimiento**
+*¿Qué dice la evidencia publicada?*
+Sesiones 04 y 10
+:::
+::: {}
+**Protocolos**
+*¿Cómo conduzco un ensayo?*
+Sesiones 11, 15 y 17
+:::
+::: {}
+**Datos**
+*¿Qué encontraron los ensayos?*
+Sesiones 04, 16 y 18
+:::
+::: {}
+**Análisis**
+*¿Cómo razonamos con los datos?*
+Sesiones 07, 08 y 09
+:::
+:::
+
+Pegue esto en cualquier asistente de IA con acceso a la web y luego haga su pregunta.
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+O visite el [sitio de maniva](https://agrdatasci.github.io/maniva/).
