@@ -42,6 +42,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-31.jpg | Field agent smiling as he talks with women farmers seated outdoors | Neil Palmer | any | yes |
 | benin-32.jpg | Four farmers smiling with bunches of amaranth leaves and knives in a tricot plot | Neil Palmer | any | yes |
 | benin-33.jpg | Two women weeding jute mallow plots, tricot plot labels B and C, man behind | Neil Palmer | any | yes |
+| benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
@@ -51,6 +52,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
+| ecuador-workshop-05.jpg | Farmers and staff seated in a discussion circle under posters on traditional knowledge, Ecuador | Kauê de Sousa | any | no |
 | ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
@@ -115,6 +117,10 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-29.jpg | Plot label B in amaranth, close | Neil Palmer | any | yes |
 | tanzania-30.jpg | Hand holding a single diseased leaf | Neil Palmer | any | yes |
 | tanzania-31.jpg | Man with arms crossed between genebank seed freezers | Neil Palmer | any | yes |
+| tanzania-32.jpg | Woman smiling at a market stall, holding up two bunches of leafy vegetables | Neil Palmer | any | yes |
+| tanzania-33.jpg | Woman in a blue jacket and a man in a cap checking leafy vegetable plants | Neil Palmer | any | yes |
+| tanzania-34.jpg | Man in a cap checking leafy vegetable plants, trees behind | Neil Palmer | any | yes |
+| tanzania-35.jpg | Two women at a market, one holding up a large bunch of leafy vegetables | Neil Palmer | any | yes |
 | tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any | no |
 | tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any | no |
 | tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any | no |
@@ -128,6 +134,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
+| uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |

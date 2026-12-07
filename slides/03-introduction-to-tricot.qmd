@@ -187,14 +187,78 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 - QR code farmer-led (tested in Norway)
 :::
 
-## Trial report to farmers
+## {background-image="../assets/img/photos/benin-31.jpg" background-size="cover" background-position="center 30%" .photo}
 
-::: {.figpair .report}
-![](../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a training meeting in Honduras"}
-[Photo: Jonathan Steinke]{.credit-small}
+[Participatory, from trial design to evaluation]{.band .bottom}
 
-![](../assets/img/figures/03/farmer-report.png){fig-alt="Certificate of participation and a one-page trial report for a farmer, with the farmer's ranking, the community ranking, trait rankings and recommendations"}
+[Photo: Neil Palmer]{.credit}
+
+## {.treaty aria-label="tricot and Article 9 of the Plant Treaty"}
+
+::: {.quote}
+"The tricot approach helps implement Article 9 of the Plant Treaty by linking knowledge, technology, and capacity across farmers and researchers."
+
+[Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
+
+![](../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="International Treaty on Plant Genetic Resources for Food and Agriculture"}
+
+::: {.treaty-photos}
+::: {}
+![](../assets/img/photos/tanzania-31.jpg){fig-alt="Man with arms crossed between genebank seed freezers"}
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../assets/img/photos/benin-32.jpg){fig-alt="Four farmers smiling with bunches of amaranth leaves in a tricot plot"}
+[Photo: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Design {.stage}
+
+[Farmers and researchers in Cotacachi, Ecuador, indicating their priorities on crops and traits to be assessed on-farm]{.lead}
+
+::: {.duo}
+::: {}
+![](../assets/img/photos/ecuador-workshop-01.jpg){fig-alt="Workshop group seated in a circle, Ecuador"}
+[Photo: Kauê de Sousa]{.credit-small}
+:::
+
+::: {}
+![](../assets/img/photos/ecuador-workshop-04.jpg){fig-alt="Farmers and staff in a discussion circle, Ecuador"}
+[Photo: Kauê de Sousa]{.credit-small}
+:::
+:::
+
+## Implementation {.stage}
+
+[Farmers in Benin and Tanzania implementing and evaluating their own small experiments]{.lead}
+
+::: {.duo}
+::: {}
+![](../assets/img/photos/benin-33.jpg){fig-alt="Two women weeding jute mallow plots, Benin"}
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../assets/img/photos/tanzania-05.jpg){fig-alt="Woman showing amaranth plants to a researcher with a notebook, Tanzania"}
+[Photo: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Evaluation {.stage}
+
+[Farmers and researchers in Honduras, discussing the results and indicating priorities for the next growing seasons]{.lead}
+
+::: {.solo}
+![](../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Farmers seated around a table with bean samples, reading their trial results at a meeting in Honduras"}
+[Photo: Jonathan Steinke]{.credit-small}
+:::
+
+## Trial report to farmers {.figonly}
+
+![](../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Certificate of participation and a one-page trial report for a farmer, with the farmer's ranking, the community ranking, trait rankings and recommendations"}
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
@@ -232,28 +296,6 @@ trait icons described as intended
 
 ::: notes
 Farmers value results. Test the design before printing. Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
-:::
-
-## {.treaty aria-label="tricot and Article 9 of the Plant Treaty"}
-
-::: {.quote}
-"The tricot approach helps implement Article 9 of the Plant Treaty by linking knowledge, technology, and capacity across farmers and researchers."
-
-[Sognigbé N'Danikou (WorldVeg)]{.who}
-:::
-
-![](../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="International Treaty on Plant Genetic Resources for Food and Agriculture"}
-
-::: {.treaty-photos}
-::: {}
-![](../assets/img/photos/tanzania-31.jpg){fig-alt="Man with arms crossed between genebank seed freezers"}
-[Photo: Neil Palmer]{.credit-small}
-:::
-
-::: {}
-![](../assets/img/photos/benin-32.jpg){fig-alt="Four farmers smiling with bunches of amaranth leaves in a tricot plot"}
-[Photo: Neil Palmer]{.credit-small}
-:::
 :::
 
 ## tricot in numbers {.split}
