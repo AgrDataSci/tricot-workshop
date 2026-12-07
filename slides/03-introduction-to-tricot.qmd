@@ -73,7 +73,7 @@ Design in ClimMob, add the options, and let ClimMob assign three options to each
 
 ::: {.figpair .ibd}
 ```
-    var_a  var_b  var_c
+    var_a   var_b   var_c
 1:  Tech-1  Tech-4  Tech-5
 2:   Check  Tech-2  Tech-3
 3:  Tech-2   Check  Tech-4
