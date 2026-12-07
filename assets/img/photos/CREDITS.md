@@ -41,6 +41,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-30.jpg | Three leaves in an open hand | Neil Palmer | any | yes |
 | benin-31.jpg | Field agent smiling as he talks with women farmers seated outdoors | Neil Palmer | any | yes |
 | benin-32.jpg | Four farmers smiling with bunches of amaranth leaves and knives in a tricot plot | Neil Palmer | any | yes |
+| benin-33.jpg | Two women weeding jute mallow plots, tricot plot labels B and C, man behind | Neil Palmer | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
