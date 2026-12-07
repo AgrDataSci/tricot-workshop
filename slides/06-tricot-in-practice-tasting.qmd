@@ -18,11 +18,15 @@ title-slide-attributes:
 Peach palm (chontaduro) tasting in Colombia, 2026. Cups coded A, B and C, one ClimMob package per taster.
 :::
 
-## {background-image="../assets/img/slides/06/s03.jpg" background-size="contain" background-color="white" aria-label="Everybody gets a different set of three"}
+## Everybody gets a different variety {.figonly}
+
+![](../assets/img/figures/03/incomplete-block-farms.svg){.full-fig style="max-height: 640px" fig-alt="Ten farmers, each with three plots of different options, such as T-1, T-4 and T-5, or the local check C"}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## {background-image="../assets/img/slides/06/s04.jpg" background-size="contain" background-color="white" aria-label="Options perform differently"}
+## And they will perform differently {.figonly}
+
+![](../assets/img/figures/06/tricot-performance-farms.svg){.full-fig style="max-height: 640px" fig-alt="The same ten farmers and plots, each plot now with a happy, neutral or sad face"}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
