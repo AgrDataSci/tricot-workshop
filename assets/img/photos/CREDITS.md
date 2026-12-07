@@ -52,6 +52,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
+| ecuador-workshop-05.jpg | Farmers and staff seated in a discussion circle under posters on traditional knowledge, Ecuador | Kauê de Sousa | any | no |
 | ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
@@ -133,6 +134,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
+| uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
