@@ -81,6 +81,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the crop rooms |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
+| [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo by its description, credit and size |
 | [.zenodo.json](.zenodo.json) and [CITATION.cff](CITATION.cff) | Citing or archiving a release |

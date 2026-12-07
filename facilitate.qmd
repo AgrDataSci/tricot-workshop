@@ -32,6 +32,8 @@ Teams work in crop rooms, grouped by crop and country. Each room fills a block o
 | II | Which options could solve it, and what do we ask? | Solution space, research question |
 | Planning | What do we do next? | Trial design, data plan, actions |
 
+Print the [Crop rooms I guide and worksheet](guides/crop-rooms-I.pdf) (PDF, two pages), one copy per room.
+
 ## Prepare as a facilitator
 
 - Collect the case briefs one week before

@@ -260,6 +260,8 @@ What evidence tells them apart
 
 :::
 
+[[Room guide and worksheet (PDF)](../guides/crop-rooms-I.pdf)]{.lead}
+
 ## Thank you {.thanks background-color="#ffffff"}
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
