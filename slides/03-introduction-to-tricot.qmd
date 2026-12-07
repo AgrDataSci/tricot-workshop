@@ -194,7 +194,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 ## Feedback to farmers, in numbers {.split}
 
-![](../assets/img/photos/tanzania-farmer-26.jpg){.half fig-alt="Feedback to farmers, in numbers"}
+![](../assets/img/photos/farmer-group-meeting.jpg){.half style="object-position: 12% center" fig-alt="Field agent smiling as he talks with a group of women farmers seated outdoors"}
 
 ::: {.right}
 ::: {.stats}
@@ -222,7 +222,7 @@ trait icons described as intended
 [Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
 :::
 
-[Photo: Kauê de Sousa]{.credit .left}
+[Photo: Neil Palmer]{.credit .left}
 
 ::: notes
 Farmers value results. Test the design before printing. Nigeria, cassava, a redesigned feedback sheet and diploma tested with 44 farmers in 10 communities. 34 of 44 rated usefulness 4 or 5 out of 5 (the slides of the source print about 70%). In a test with 12 farmers, 47 to 50% of free descriptions of the icons matched the intended trait. Schumann et al. (2024) found that feedback breaks down long before the feedback session.
