@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: 5002e09
+source-commit: 9b7d7a9
 translation: draft
 ---
 
@@ -82,6 +82,8 @@ Pergunta de pesquisa
 :::
 
 :::
+
+[[Guia da sala e folha de trabalho (PDF)](../../guides/crop-rooms-II.pt.pdf)]{.lead}
 
 ## Características e G×E
 

@@ -1,7 +1,7 @@
 ---
 title: "Organiser un atelier"
 source: facilitate.qmd
-source-commit: ed0acd9
+source-commit: 9b7d7a9
 translation: draft
 ---
 
@@ -35,7 +35,7 @@ Les équipes travaillent en salles par culture, regroupées par culture et par p
 | II | Quelles options pourraient le résoudre, et que demandons-nous ? | Espace des solutions, question de recherche |
 | Planification | Que faisons-nous ensuite ? | Dispositif de l'essai, plan de données, actions |
 
-Imprimez le [guide et la fiche de travail Salles par culture I](../guides/crop-rooms-I.fr.pdf) (PDF, trois pages, avec un exemple rempli), une copie de la fiche par salle.
+Imprimez le [guide et la fiche de travail Salles par culture I](../guides/crop-rooms-I.fr.pdf) et ceux de [Salles par culture II](../guides/crop-rooms-II.fr.pdf) (PDF, trois pages chacun, avec un exemple rempli), une copie de chaque fiche par salle.
 
 ## Se préparer en tant que facilitateur
 
