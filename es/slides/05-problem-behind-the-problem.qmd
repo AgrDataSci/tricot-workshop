@@ -91,7 +91,7 @@ La respuesta del mejoramiento no está mal, solo no es la palanca más barata. L
 
 ## Historia 3. Chontaduro, Colombia {.split}
 
-![](../../assets/img/photos/benin-28.jpg){.half fig-alt="Historia 3. Chontaduro, Colombia"}
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Historia 3. Chontaduro, Colombia"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -117,10 +117,10 @@ Fertilidad del suelo y distanciamiento.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Los bioplaguicidas tratan el síntoma. La foto da el contexto y no muestra el cultivo de la historia.
+Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en un mercado de Belém, Brasil.
 :::
 
 ## Preguntar por qué, cinco veces

@@ -45,6 +45,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
 | benin-35.jpg | Two hands beside cards A, B and C and three leaves, laid on a solar panel | Neil Palmer | any | yes |
 | benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
+| brazil-peach-palm-market.jpg | Bunches of peach palm fruit, yellow, green and red, at a market in Belém, Brazil | Kauê de Sousa | any | no |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |

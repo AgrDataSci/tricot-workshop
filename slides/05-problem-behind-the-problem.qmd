@@ -88,7 +88,7 @@ The breeding answer is not wrong, just not the cheapest lever. The photo sets th
 
 ## Story 3. Peach palm, Colombia {.split}
 
-![](../assets/img/photos/benin-28.jpg){.half fig-alt="Story 3. Peach palm, Colombia"}
+![](../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Story 3. Peach palm, Colombia"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -114,10 +114,10 @@ Soil fertility and spacing.
 :::
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Biopesticides treat the symptom. The photo sets the context and does not show the crop of the story.
+Biopesticides treat the symptom. The photo shows peach palm fruit at a market in Belém, Brazil.
 :::
 
 ## Ask why, five times
