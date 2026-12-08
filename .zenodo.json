@@ -24,11 +24,33 @@
     },
     {
       "name": "Chase, Rachel",
-      "affiliation": "Bioversity International"
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-5859-6455"
     },
     {
       "name": "Angudubo, Stephen",
-      "affiliation": "Bioversity International"
+      "affiliation": "Bioversity International",
+      "orcid": "0009-0002-4699-9094"
+    },
+    {
+      "name": "Laporte, Marie-Angélique",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-8461-9745"
+    },
+    {
+      "name": "Steinke, Jonathan",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-5742-702X"
+    },
+    {
+      "name": "Teeken, Béla",
+      "affiliation": "International Institute of Tropical Agriculture",
+      "orcid": "0000-0002-3150-1532"
+    },
+    {
+      "name": "van Etten, Jacob",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0001-7554-2558"
     }
   ],
   "notes": "Funding: Gates Foundation, 1000FARMS (INV-031561); Kingdom of Norway through the Global Crop Diversity Trust, BOLD project WP3 and WP7 (CONT-1773). Photos keep the rights of their authors and are listed in assets/img/photos/CREDITS.md. They are not covered by the CC BY 4.0 licence of the text and slides.",

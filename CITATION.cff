@@ -8,9 +8,27 @@ authors:
     affiliation: "Bioversity International; University of Inland Norway"
   - family-names: Chase
     given-names: Rachel
+    orcid: https://orcid.org/0000-0002-5859-6455
     affiliation: "Bioversity International"
   - family-names: Angudubo
     given-names: Stephen
+    orcid: https://orcid.org/0009-0002-4699-9094
+    affiliation: "Bioversity International"
+  - family-names: Laporte
+    given-names: Marie-Angélique
+    orcid: https://orcid.org/0000-0002-8461-9745
+    affiliation: "Bioversity International"
+  - family-names: Steinke
+    given-names: Jonathan
+    orcid: https://orcid.org/0000-0001-5742-702X
+    affiliation: "Bioversity International"
+  - family-names: Teeken
+    given-names: Béla
+    orcid: https://orcid.org/0000-0002-3150-1532
+    affiliation: "International Institute of Tropical Agriculture"
+  - family-names: van Etten
+    given-names: Jacob
+    orcid: https://orcid.org/0000-0001-7554-2558
     affiliation: "Bioversity International"
 repository-code: https://github.com/AgrDataSci/tricot-workshop
 url: https://agrdatasci.github.io/tricot-workshop/
