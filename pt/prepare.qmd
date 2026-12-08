@@ -1,7 +1,7 @@
 ---
 title: "Antes da oficina"
 source: prepare.qmd
-source-commit: 6b74481
+source-commit: a097385
 translation: draft
 ---
 
@@ -44,3 +44,7 @@ Cada equipe de cultura e país traz um resumo de uma página.
 - Uma conta no [climmob.net](https://climmob.net)
 - Um celular para a coleta de dados, com ODK Collect no [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) ou [FormShare](https://apps.apple.com/app/id6790811013) no iPhone, ou um navegador
 - Um notebook para as sessões de ClimMob
+
+## A programação
+
+A [programação de exemplo](agenda.qmd) cobre todas as sessões em quatro dias. Adapte-a ao seu local, às suas datas e aos responsáveis.

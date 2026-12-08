@@ -1,7 +1,7 @@
 ---
 title: "Kabla ya warsha"
 source: prepare.qmd
-source-commit: 6b74481
+source-commit: a097385
 translation: draft
 ---
 
@@ -44,3 +44,7 @@ Kila timu ya zao na nchi inaleta muhtasari wa ukurasa mmoja.
 - Akaunti kwenye [climmob.net](https://climmob.net)
 - Simu ya kukusanya data, yenye ODK Collect kwenye [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) au [FormShare](https://apps.apple.com/app/id6790811013) kwenye iPhone, au kivinjari
 - Kompyuta mpakato kwa vipindi vya ClimMob
+
+## Ratiba
+
+[Ratiba ya mfano](agenda.qmd) inashughulikia vipindi vyote kwa siku nne. Ibadilishe kulingana na ukumbi, tarehe na viongozi wenu.

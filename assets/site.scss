@@ -19,7 +19,7 @@ h1, h2, h3 { letter-spacing: -0.015em; }
 h2 { border-bottom: none !important; margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #111; }
 .navbar { border-bottom: 1px solid #cfdcca; }
 .navbar-brand img { max-height: 40px; }
-.navbar .nav-link { font-weight: 700; }
+.navbar .nav-link { font-weight: 700; white-space: nowrap; }
 a { text-underline-offset: 0.18em; }
 
 .day-head { margin-top: 2rem; padding: .4rem .8rem; background: #e6ede3; border-left: 6px solid #34512f; }
@@ -60,6 +60,7 @@ table td, table th { vertical-align: top; }
   border: 1.5px solid #18231a;
   border-radius: 999px;
   overflow: hidden;
+  flex-shrink: 0;
   margin: 0 0.75rem;
 }
 .lang-switch a {

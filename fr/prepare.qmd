@@ -1,7 +1,7 @@
 ---
 title: "Avant l'atelier"
 source: prepare.qmd
-source-commit: 6b74481
+source-commit: a097385
 translation: draft
 ---
 
@@ -44,3 +44,7 @@ Chaque équipe culture et pays apporte une note d'une page.
 - Un compte sur [climmob.net](https://climmob.net)
 - Un téléphone pour la collecte des données, avec ODK Collect sur [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) ou [FormShare](https://apps.apple.com/app/id6790811013) sur iPhone, ou un navigateur
 - Un ordinateur portable pour les séances ClimMob
+
+## Le programme
+
+Le [programme type](agenda.qmd) couvre toutes les sessions en quatre jours. Adaptez-le à votre lieu, vos dates et vos animateurs.
