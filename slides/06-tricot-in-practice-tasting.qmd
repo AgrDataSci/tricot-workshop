@@ -2,20 +2,20 @@
 title: "tricot in practice I. Tasting exercise"
 description: "A blind tasting with three options per participant, from packages to data in ClimMob"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-17.jpg
+  data-background-image: ../assets/img/photos/colombia-chontaduro-tasting.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-background-position: "center 68%"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/colombia-chontaduro-tasting.jpg" background-size="cover" background-position="center 68%" .photo}
+## {background-image="../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
 [Everyone is a user. Let us test.]{.band .bottom}
 
 [Photo: Kauê de Sousa]{.credit}
 
 ::: notes
-Peach palm (chontaduro) tasting in Colombia, 2026. Cups coded A, B and C, one ClimMob package per taster.
+Chocolate tasting packages, Arusha, Tanzania, 2026. One ClimMob package per taster, pieces coded A, B and C.
 :::
 
 ## Everybody gets a different option {.figonly}

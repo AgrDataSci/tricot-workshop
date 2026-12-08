@@ -127,6 +127,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | tanzania-bean-drying.jpg | Man holding red beans drying on a tarp | Kauê de Sousa | any | no |
 | tanzania-bean-mixture-close.jpg | Hand in a basin of many bean varieties, close | Kauê de Sousa | any | no |
 | tanzania-bean-mixture.jpg | Woman smiling over a basin of mixed beans, by a granary | Kauê de Sousa | any | no |
+| tanzania-chocolate-packages.jpg | Chocolate tasting packages with ClimMob QR labels, pieces coded A, B and C, Arusha | Kauê de Sousa | any | no |
 | tanzania-farmer-26.jpg | Farmer seated by her bean harvest on a sheet, cup labelled Farmer 26 | Kauê de Sousa | any | no |
 | tanzania-farmer.jpg | Woman planting on a steep hillside | Georgina Smith (CIAT) | small | yes |
 | tanzania-harvest-abc.jpg | Couple behind harvested beans on sheets A, B and C | Mabel Nabateregga | any | yes |

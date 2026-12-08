@@ -2,23 +2,23 @@
 title: "tricot en pratique I. Exercice de dégustation"
 description: "Une dégustation à l'aveugle avec trois options par participant, des lots aux données dans ClimMob"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-17.jpg
+  data-background-image: ../../assets/img/photos/colombia-chontaduro-tasting.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-background-position: "center 68%"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
 source-commit: 9efbcbf
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/colombia-chontaduro-tasting.jpg" background-size="cover" background-position="center 68%" .photo}
+## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
 [Tout le monde est utilisateur. Testons.]{.band .bottom}
 
 [Photo : Kauê de Sousa]{.credit}
 
 ::: notes
-Dégustation de palmier pêche (chontaduro) en Colombie, 2026. Gobelets codés A, B et C, un lot ClimMob par dégustateur.
+Lots de dégustation de chocolat, Arusha, Tanzanie, 2026. Un lot ClimMob par dégustateur, morceaux codés A, B et C.
 :::
 
 ## Chacun reçoit des options différentes {.figonly}
