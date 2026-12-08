@@ -1,0 +1,98 @@
+---
+title: "tricot en pratique I. Exercice de dégustation"
+description: "Une dégustation à l'aveugle avec trois options par participant, des lots aux données dans ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-17.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/06-tricot-in-practice-tasting.qmd
+source-commit: 9efbcbf
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/colombia-chontaduro-tasting.jpg" background-size="cover" background-position="center 68%" .photo}
+
+[Tout le monde est utilisateur. Testons.]{.band .bottom}
+
+[Photo : Kauê de Sousa]{.credit}
+
+::: notes
+Dégustation de palmier pêche (chontaduro) en Colombie, 2026. Gobelets codés A, B et C, un lot ClimMob par dégustateur.
+:::
+
+## Chacun reçoit des options différentes {.figonly}
+
+![](../../assets/img/figures/03/incomplete-block-farms.svg){.full-fig style="max-height: 640px" fig-alt="Dix agriculteurs, chacun avec trois parcelles d'options différentes, comme T-1, T-4 et T-5, ou le témoin local C"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Et leurs performances seront différentes {.figonly}
+
+![](../../assets/img/figures/06/tricot-performance-farms.svg){.full-fig style="max-height: 640px" fig-alt="Les mêmes dix agriculteurs et parcelles, chaque parcelle avec un visage content, neutre ou triste"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Déroulement
+
+::: {.flow}
+
+::: {.step}
+[Lot]{.chev}
+
+Notez votre code
+:::
+
+::: {.step}
+[Goûter]{.chev}
+
+A, puis B, puis C
+:::
+
+::: {.step}
+[Classer]{.chev}
+
+Meilleure et pire, caractère par caractère
+:::
+
+::: {.step}
+[Envoyer]{.chev}
+
+Dans ClimMob
+:::
+
+:::
+
+::: notes
+Utilisez du chocolat, un en-cas local ou un plat de la culture. Préparez 6 à 8 options, codées, un lot de trois par personne.
+:::
+
+## Ce que vous évaluez
+
+| Section | Question |
+|---|---|
+| 1 | Code du lot |
+| 2 | Nom du participant |
+| 3 | Genre |
+| 4 | Consommation de chocolat |
+| 5 | Couleur foncée |
+| 6 | Douceur |
+| 7 | Amertume |
+| 8 | Teneur en cacao |
+| 9 | Préférence globale |
+
+## {background-image="../../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+
+[Les résultats reviennent à la séance suivante.]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

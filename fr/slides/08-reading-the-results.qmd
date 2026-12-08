@@ -1,0 +1,70 @@
+---
+title: "Lire les résultats"
+description: "Un récapitulatif et une lecture guidée du rapport ClimMob de l'exercice de dégustation"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-21.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/08-reading-the-results.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Lire le rapport ClimMob
+
+| Section | Ce qu'elle vous dit |
+|---|---|
+| Participation | Qui a répondu à quoi |
+| Préférence | Combien de fois meilleure ou pire |
+| Log-worth | Probabilité d'être préférée |
+| Corrélation des caractères | Ce qui guide le choix global |
+| Face à un témoin | Combien de fois une option le bat |
+
+## Nos résultats
+
+::: {.placeholder}
+Collez ici le graphique log-worth du rapport
+:::
+
+::: notes
+Quelle option a gagné ? Le choix global suit-il le goût ou la texture ? Où les intervalles se chevauchent-ils ?
+:::
+
+## Ce que nous dit le rapport
+
+::: {.cards}
+
+::: {.card}
+[De cet exercice]{.ch}
+
+- La préférence, avec une probabilité
+- Les caractères qui la guident
+- Les différences entre groupes
+:::
+
+::: {.card .alt}
+[Dans un essai complet, en plus]{.ch}
+
+- De combien c'est mieux, avec des mesures de rendement par les agriculteurs
+- Pourquoi, avec les classements par caractère et les données de laboratoire
+- Des résultats fiables, avec environ 30 répétitions par option
+:::
+
+:::
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+La dégustation donne un petit échantillon, donc les intervalles se chevauchent. La séance 04 montre les preuves pour la colonne de droite.
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

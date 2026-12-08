@@ -1,0 +1,182 @@
+---
+title: "L'analyse derrière les données tricot"
+description: "Comment le modèle de Plackett-Luce transforme des classements partiels en réponses, avec le package R gosset"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/07-analytics-behind-tricot.qmd
+source-commit: 302ff18
+translation: draft
+---
+
+## Des classements partiels à une seule échelle {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Des classements partiels à une seule échelle"}
+
+::: {.right}
+- Chaque ferme classe trois options
+- Le modèle de Plackett-Luce réunit tous les classements
+- Le worth est la probabilité qu'une option soit préférée
+:::
+
+[Photo : Mabel Nabateregga]{.credit .left}
+
+## Le modèle de Plackett-Luce {.big-list}
+
+[$$P(i \succ j) = \frac{p_i}{p_i + p_j}$$]{.eq}
+
+- $p_i$ est le worth de l'option $i$, un score positif
+- $i \succ j$ se lit l'option $i$ est préférée à l'option $j$
+
+## Tous les classements forment un seul réseau {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Tous les classements forment un seul réseau"}
+
+[Variétés d'amarante, trois essais tricot regroupés, donc le réseau n'est pas équilibré]{.cite}
+
+::: notes
+Chaque trait relie deux variétés qui se sont rencontrées dans la même ferme. Plackett-Luce a besoin d'un réseau connecté. Comme trois essais sont regroupés ici, certaines variétés se rencontrent souvent et d'autres rarement.
+:::
+
+## Une question, une fonction
+
+| Question | gosset |
+|---|---|
+| Quelles options les gens préfèrent-ils ? | `PlackettLuce()`, `plot()` |
+| Meilleure que le témoin ? | `reliability()` |
+| Quels caractères guident le choix ? | `kendallTau()` |
+| Qui préfère quoi ? | `pltree()` |
+| Le même gagnant pour chaque caractère ? | `worth_map()` |
+| L'appréciation globale concorde-t-elle avec le rendement ? | `compare()` |
+
+[[gosset, package R](https://agrdatasci.github.io/gosset/) · [pygosset, version Python](https://github.com/AgrDataSci/pygosset)]{.cite}
+
+::: notes
+Chacune des diapositives suivantes répond à une question avec une fonction. Les figures viennent des deux vignettes de gosset, avec de vraies données tricot. Les participants qui travaillent en Python utilisent les mêmes noms de fonctions dans pygosset et pyPlackettLuce, les versions Python de maniva.
+:::
+
+## Quelles options les gens préfèrent-ils ? {.gslide}
+
+![](../../assets/img/gosset/plfit-1.png){.gfig fig-alt="Quelles options les gens préfèrent-ils ?"}
+
+[`PlackettLuce()`]{.func}
+
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Log-worth avec intervalles. Les options à droite sont préférées. Des intervalles qui se chevauchent signifient pas de différence claire.
+:::
+
+## Meilleure que le témoin ? {.gslide}
+
+![](../../assets/img/gosset/reliability-1.png){.gfig fig-alt="Meilleure que le témoin ?"}
+
+[`reliability()`]{.func}
+
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Probabilité d'être préférée au témoin, Obasanjo-2. Au-dessus de 0,5, l'option bat le témoin, par marché.
+:::
+
+## Quels caractères guident le choix ? {.gslide}
+
+![](../../assets/img/gosset/kendall-1.png){.gfig fig-alt="Quels caractères guident le choix ?"}
+
+[`kendallTau()`]{.func}
+
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Corrélation de Kendall de chaque caractère avec l'acceptation globale. Le goût arrive en tête sur les deux marchés.
+:::
+
+## Qui préfère quoi ? {.gslide}
+
+![](../../assets/img/gosset/node_info2-1.png){.gfig fig-alt="Qui préfère quoi ?"}
+
+[`pltree()`]{.func}
+
+[Haricot commun, 10 variétés, cinq saisons au Nicaragua, vignette 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Un arbre Plackett-Luce divise les fermes selon la pluie des 45 premiers jours. Le classement change entre les deux groupes.
+:::
+
+## Le même gagnant pour chaque caractère ? {.gslide}
+
+![](../../assets/img/gosset/worthmap-1.png){.gfig fig-alt="Le même gagnant pour chaque caractère ?"}
+
+[`worth_map()`]{.func}
+
+[Haricot commun, 10 variétés, cinq saisons au Nicaragua, vignette 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Worth de chaque variété pour chaque caractère. Cherchez les variétés fortes en global et sur les caractères qui comptent le plus pour les agriculteurs.
+:::
+
+## L'appréciation globale concorde-t-elle avec le rendement ? {.gslide}
+
+![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="L'appréciation globale concorde-t-elle avec le rendement ?"}
+
+[`compare()`]{.func}
+
+[Haricot commun, 10 variétés, cinq saisons au Nicaragua, vignette 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Concordance entre l'appréciation globale et le rendement. Les points loin de zéro sont des variétés que les agriculteurs apprécient pour plus que le rendement.
+:::
+
+## Lire en trois étapes
+
+::: {.flow}
+
+::: {.step}
+[Classement]{.chev}
+
+Quelles options sont en tête ?
+:::
+
+::: {.step}
+[Chevauchement]{.chev}
+
+Les intervalles se chevauchent-ils ?
+:::
+
+::: {.step}
+[Témoin]{.chev}
+
+Meilleure que le témoin ?
+:::
+
+:::
+
+## Pour aller plus loin
+
+::: {.res .code}
+[Code]{.kind} **[Priorisation des caractères et performance des cultures (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Vignette 1 de gosset, haricot commun au Nicaragua]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Tests consommateurs du gari et de l'eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 de gosset, manioc au Nigeria et au Cameroun]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Cas d'usage avec registres de décision, en R et en Python, dans maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Versions Python de gosset et PlackettLuce, pour les équipes sans R]{.muted}
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

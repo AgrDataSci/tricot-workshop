@@ -1,0 +1,98 @@
+---
+title: "tricot kwa vitendo I. Zoezi la kuonja"
+description: "Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-17.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/06-tricot-in-practice-tasting.qmd
+source-commit: 9efbcbf
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/colombia-chontaduro-tasting.jpg" background-size="cover" background-position="center 68%" .photo}
+
+[Kila mtu ni mtumiaji. Tujaribu.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+::: notes
+Kuonja mchikichi wa pichi (chontaduro) nchini Kolombia, 2026. Vikombe vyenye alama A, B na C, kifurushi kimoja cha ClimMob kwa kila mwonjaji.
+:::
+
+## Kila mtu anapata chaguo tofauti {.figonly}
+
+![](../../assets/img/figures/03/incomplete-block-farms.svg){.full-fig style="max-height: 640px" fig-alt="Wakulima kumi, kila mmoja na vipande vitatu vya chaguo tofauti, kama T-1, T-4 na T-5, au kigezo cha kienyeji C"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Na zitafanya vizuri kwa viwango tofauti {.figonly}
+
+![](../../assets/img/figures/06/tricot-performance-farms.svg){.full-fig style="max-height: 640px" fig-alt="Wakulima kumi walewale na vipande vyao, kila kipande sasa na uso wa furaha, wa kawaida au wa huzuni"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Jinsi inavyoendeshwa
+
+::: {.flow}
+
+::: {.step}
+[Kifurushi]{.chev}
+
+Andika namba yako
+:::
+
+::: {.step}
+[Onja]{.chev}
+
+A, kisha B, kisha C
+:::
+
+::: {.step}
+[Panga]{.chev}
+
+Bora na duni, sifa kwa sifa
+:::
+
+::: {.step}
+[Tuma]{.chev}
+
+Ndani ya ClimMob
+:::
+
+:::
+
+::: notes
+Tumia chokoleti, kitafunio cha kienyeji au chakula cha zao. Andaa chaguo 6 hadi 8, zenye alama, kifurushi kimoja cha tatu kwa kila mtu.
+:::
+
+## Unachotathmini
+
+| Sehemu | Swali |
+|---|---|
+| 1 | Namba ya kifurushi |
+| 2 | Jina la mshiriki |
+| 3 | Jinsia |
+| 4 | Ulaji wa chokoleti |
+| 5 | Weusi |
+| 6 | Utamu |
+| 7 | Uchungu |
+| 8 | Kiasi cha kakao |
+| 9 | Pendeleo la jumla |
+
+## {background-image="../../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+
+[Matokeo yatarudi katika kipindi kijacho.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

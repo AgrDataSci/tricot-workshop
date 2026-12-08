@@ -1,0 +1,182 @@
+---
+title: "Uchambuzi nyuma ya data ya tricot"
+description: "Jinsi modeli ya Plackett-Luce inavyogeuza upangaji wa daraja usio kamili kuwa majibu, kwa kifurushi cha R gosset"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/07-analytics-behind-tricot.qmd
+source-commit: 302ff18
+translation: draft
+---
+
+## Kutoka upangaji usio kamili hadi kipimo kimoja {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Kutoka upangaji usio kamili hadi kipimo kimoja"}
+
+::: {.right}
+- Kila shamba hupanga chaguo tatu
+- Modeli ya Plackett-Luce huunganisha upangaji wote
+- Worth ni uwezekano wa chaguo kupendelewa
+:::
+
+[Picha: Mabel Nabateregga]{.credit .left}
+
+## Modeli ya Plackett-Luce {.big-list}
+
+[$$P(i \succ j) = \frac{p_i}{p_i + p_j}$$]{.eq}
+
+- $p_i$ ni worth ya chaguo $i$, alama chanya
+- $i \succ j$ husomeka chaguo $i$ linapendelewa kuliko chaguo $j$
+
+## Upangaji wote huunda mtandao mmoja {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Upangaji wote huunda mtandao mmoja"}
+
+[Aina za mchicha, majaribio matatu ya tricot yaliyounganishwa, hivyo mtandao hauna uwiano]{.cite}
+
+::: notes
+Kila mstari ni jozi ya aina zilizokutana katika shamba moja. Plackett-Luce inahitaji mtandao huu uunganike. Kwa kuwa majaribio matatu yameunganishwa hapa, baadhi ya aina hukutana mara nyingi na nyingine mara chache.
+:::
+
+## Swali moja, kazi moja
+
+| Swali | gosset |
+|---|---|
+| Watu wanapendelea chaguo zipi? | `PlackettLuce()`, `plot()` |
+| Bora kuliko kigezo? | `reliability()` |
+| Sifa zipi zinaongoza uchaguzi? | `kendallTau()` |
+| Nani anapendelea nini? | `pltree()` |
+| Mshindi yuleyule kwa kila sifa? | `worth_map()` |
+| Je, la jumla inakubaliana na mavuno? | `compare()` |
+
+[[gosset, kifurushi cha R](https://agrdatasci.github.io/gosset/) · [pygosset, toleo la Python](https://github.com/AgrDataSci/pygosset)]{.cite}
+
+::: notes
+Kila slaidi inayofuata hujibu swali moja kwa kazi moja. Vielelezo vinatoka vignette mbili za gosset, kwa data halisi za tricot. Washiriki wanaotumia Python hutumia majina yaleyale ya kazi katika pygosset na pyPlackettLuce, matoleo ya Python ndani ya maniva.
+:::
+
+## Watu wanapendelea chaguo zipi? {.gslide}
+
+![](../../assets/img/gosset/plfit-1.png){.gfig fig-alt="Watu wanapendelea chaguo zipi?"}
+
+[`PlackettLuce()`]{.func}
+
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Log-worth pamoja na vipindi. Chaguo zilizo kulia zinapendelewa. Vipindi vinavyoingiliana humaanisha hakuna tofauti ya wazi.
+:::
+
+## Bora kuliko kigezo? {.gslide}
+
+![](../../assets/img/gosset/reliability-1.png){.gfig fig-alt="Bora kuliko kigezo?"}
+
+[`reliability()`]{.func}
+
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Uwezekano wa kupendelewa kuliko kigezo, Obasanjo-2. Juu ya 0.5 hushinda kigezo, kwa soko.
+:::
+
+## Sifa zipi zinaongoza uchaguzi? {.gslide}
+
+![](../../assets/img/gosset/kendall-1.png){.gfig fig-alt="Sifa zipi zinaongoza uchaguzi?"}
+
+[`kendallTau()`]{.func}
+
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Uhusiano wa Kendall wa kila sifa na ukubalifu wa jumla. Ladha inaongoza katika masoko yote mawili.
+:::
+
+## Nani anapendelea nini? {.gslide}
+
+![](../../assets/img/gosset/node_info2-1.png){.gfig fig-alt="Nani anapendelea nini?"}
+
+[`pltree()`]{.func}
+
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Mti wa Plackett-Luce hugawa mashamba kwa mvua ya siku 45 za kwanza. Upangaji hubadilika kati ya makundi hayo mawili.
+:::
+
+## Mshindi yuleyule kwa kila sifa? {.gslide}
+
+![](../../assets/img/gosset/worthmap-1.png){.gfig fig-alt="Mshindi yuleyule kwa kila sifa?"}
+
+[`worth_map()`]{.func}
+
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Worth ya kila aina kwa kila sifa. Tafuta aina zenye nguvu kwa jumla na kwa sifa ambazo wakulima wanazipa uzito zaidi.
+:::
+
+## Je, la jumla inakubaliana na mavuno? {.gslide}
+
+![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="Je, la jumla inakubaliana na mavuno?"}
+
+[`compare()`]{.func}
+
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Makubaliano kati ya tathmini ya jumla na mavuno. Nukta zilizo mbali na sifuri ni aina ambazo wakulima huzithamini kwa zaidi ya mavuno.
+:::
+
+## Isome kwa hatua tatu
+
+::: {.flow}
+
+::: {.step}
+[Daraja]{.chev}
+
+Chaguo zipi ziko juu?
+:::
+
+::: {.step}
+[Kuingiliana]{.chev}
+
+Je, vipindi vinaingiliana?
+:::
+
+::: {.step}
+[Kigezo]{.chev}
+
+Bora kuliko kigezo?
+:::
+
+:::
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[Kupa kipaumbele sifa na utendaji wa mazao (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Vignette 1 ya gosset, maharage ya kawaida Nicaragua]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Majaribio na walaji ya gari na eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 ya gosset, muhogo Nigeria na Kamerun]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Mifano ya matumizi yenye kumbukumbu za maamuzi, kwa R na Python, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Matoleo ya Python ya gosset na PlackettLuce, kwa timu zisizotumia R]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
