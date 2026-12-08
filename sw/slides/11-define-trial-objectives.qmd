@@ -190,12 +190,20 @@ Mwanamke na mwanamume hupanga kila wakati wa jaribio moja
 Mbinu ya kikundi cha kazi, kutoka majaribio ya muhogo ya IITA na NRCRI nchini Nigeria. Mimea ilipangwa na mkulima aliyesimamia jaribio, gari na eba na msindikaji wa kaya, wakiwemo waliolipwa kusindika. Kisha kaya iliamua pamoja aina ya kupanda tena. Jozi, mwanamke mmoja na mwanamume mmoja kwa kila jaribio, hulinganisha upangaji wa wanawake na wanaume kwenye vipande vilevile, shamba likiwa lilelile.
 :::
 
-## Mkulima kiongozi
+## Mkulima kiongozi {.inset}
 
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Mafunzo ya wakulima viongozi"}
+
+[Picha: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
 - Huchaguliwa na washiriki kumi, si na mradi
 - Hufunzwa pamoja na viongozi wengine kabla ya kupanda
 - Sifa hujadiliwa na kutafsiriwa kwa lugha ya wenyeji
 - Huongoza kila kaya kwa kijitabu cha maswali
+:::
 
 [Jenga juu ya taasisi za wenyeji.]{.lead}
 

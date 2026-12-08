@@ -190,12 +190,20 @@ Uma mulher e um homem classificam cada momento do mesmo ensaio
 A abordagem de grupo de tarefa, dos ensaios de mandioca do IITA e do NRCRI na Nigéria. As plantas foram classificadas pelo agricultor que conduzia o ensaio, o gari e o eba pela processadora ou pelo processador da família, incluindo pessoas pagas para processar. Depois, a família escolheu junta qual variedade plantar de novo. As díades, uma mulher e um homem por ensaio, comparam as classificações de mulheres e homens nas mesmas parcelas, com a propriedade constante.
 :::
 
-## O agricultor líder
+## O agricultor líder {.inset}
 
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Capacitação de agricultores líderes"}
+
+[Foto: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
 - Escolhido pelos dez participantes, não pelo projeto
 - Capacitado com outros líderes antes do plantio
 - Características discutidas e traduzidas para a língua local
 - Acompanha cada família com um caderno de perguntas
+:::
 
 [Construa sobre as instituições locais.]{.lead}
 

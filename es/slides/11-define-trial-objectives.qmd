@@ -190,12 +190,20 @@ Una mujer y un hombre clasifican cada momento del mismo ensayo
 El enfoque de grupo de tarea, de los ensayos de yuca de IITA y NRCRI en Nigeria. Las plantas las clasificó el agricultor que manejaba el ensayo, el gari y el eba la procesadora o el procesador del hogar, incluidas las personas pagadas para procesar. Después, el hogar eligió en conjunto qué variedad volver a sembrar. Las díadas, una mujer y un hombre por ensayo, comparan las clasificaciones de mujeres y hombres en las mismas parcelas, con la finca constante.
 :::
 
-## El agricultor líder
+## El agricultor líder {.inset}
 
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Capacitación de agricultores líderes"}
+
+[Foto: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
 - Elegido por los diez participantes, no por el proyecto
 - Capacitado con otros líderes antes de la siembra
 - Características discutidas y traducidas a la lengua local
 - Acompaña a cada hogar con un cuadernillo de preguntas
+:::
 
 [Construya sobre las instituciones locales.]{.lead}
 

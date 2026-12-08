@@ -187,12 +187,20 @@ A woman and a man rank each moment of the same trial
 The task group approach, from the cassava trials of IITA and NRCRI in Nigeria. Plants were ranked by the farmer who managed the trial, gari and eba by the processor in the farmer's household, including people paid to process. The household then chose together which variety to plant again. Dyads, one woman and one man per trial, compare the rankings of women and men on the same plots, with the farm held constant.
 :::
 
-## The lead farmer
+## The lead farmer {.inset}
 
+::: {.pic}
+![](../assets/img/photos/lead-farmer-training.jpg){fig-alt="Lead farmers in training"}
+
+[Photo: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
 - Chosen by the ten participants, not by the project
 - Trained with other lead farmers before planting
 - Traits discussed and translated into the local language
 - Guides each household through a booklet of questions
+:::
 
 [Build on local institutions.]{.lead}
 

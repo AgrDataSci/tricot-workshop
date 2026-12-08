@@ -190,12 +190,20 @@ Une femme et un homme classent chaque moment du même essai
 L'approche groupe de tâche, issue des essais manioc de l'IITA et du NRCRI au Nigeria. Les plantes ont été classées par l'agriculteur qui conduisait l'essai, le gari et l'eba par la transformatrice ou le transformateur du ménage, y compris les personnes rémunérées pour transformer. Le ménage a ensuite choisi ensemble la variété à replanter. Les dyades, une femme et un homme par essai, comparent les classements des femmes et des hommes sur les mêmes parcelles, à exploitation égale.
 :::
 
-## L'agriculteur référent
+## L'agriculteur référent {.inset}
 
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Formation d'agriculteurs référents"}
+
+[Photo : Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
 - Choisi par les dix participants, pas par le projet
 - Formé avec d'autres référents avant la plantation
 - Caractères discutés et traduits dans la langue locale
 - Accompagne chaque ménage avec un livret de questions
+:::
 
 [Appuyez-vous sur les institutions locales.]{.lead}
 

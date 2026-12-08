@@ -51,6 +51,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
 | counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | no |
 | dairy-norwegian-red.jpg | Norwegian Red cow grazing above a fjord, cropped from a podcast cover | Geno, Norwegian Red | small | ask |
+| drc-cassava-abcd.jpg | Family with the cassava roots of tricot plots A, B, C and D, DR Congo | François Wembonyama (INERA) | any | ask |
 | ecuador-workshop-01.jpg | Workshop group seated in a circle, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-02.jpg | Facilitator drawing on a whiteboard, group around, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | no |
@@ -78,6 +79,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
+| lead-farmer-training.jpg | Two views of a lead farmer training in a classroom, flip charts | Béla Teeken (IITA) | small | ask |
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | yes |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
