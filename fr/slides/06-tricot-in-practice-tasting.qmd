@@ -13,7 +13,7 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
-[Tout le monde est utilisateur. Testons.]{.band .bottom}
+[Nous sommes tous participants. Testons.]{.band .bottom}
 
 [Photo : Kauê de Sousa]{.credit}
 

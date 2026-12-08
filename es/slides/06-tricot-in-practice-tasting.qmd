@@ -13,7 +13,7 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
-[Todos somos usuarios. Probemos.]{.band .bottom}
+[Todos somos participantes. Probemos.]{.band .bottom}
 
 [Foto: Kauê de Sousa]{.credit}
 

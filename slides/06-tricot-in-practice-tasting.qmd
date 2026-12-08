@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
-[Everyone is a user. Let us test.]{.band .bottom}
+[We are all participants. Let us test.]{.band .bottom}
 
 [Photo: Kauê de Sousa]{.credit}
 
