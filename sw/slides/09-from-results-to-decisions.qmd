@@ -1,0 +1,383 @@
+---
+title: "Kutoka matokeo hadi maamuzi"
+description: "Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uzalishaji wa mbegu bora, mfumo wa mbegu na upanuzi"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/09-from-results-to-decisions.qmd
+source-commit: 48fe9fd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+
+[Kutoka upangaji hadi mapendekezo, kwa uzalishaji wa mbegu bora, mifumo ya mbegu na upanuzi.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Mnyororo mmoja, kutoka mahitaji ya soko hadi aina zilizoidhinishwa
+
+::: {.flow}
+
+::: {.step}
+[Soko]{.chev}
+
+Dodoso kwa wafanyabiashara na wakulima, 2023
+:::
+
+::: {.step}
+[Wasifu]{.chev}
+
+GloMIP ya mapema kahawia, ya kati nyekundu, ya kati kahawia
+:::
+
+::: {.step}
+[Majaribio]{.chev}
+
+tricot, wakulima 1,186, misimu mitano
+:::
+
+::: {.step}
+[Maamuzi]{.chev}
+
+TARIKA 1 na 2 zimeidhinishwa, mbegu kwa kanda
+:::
+
+:::
+
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
+
+## Ukaguzi mitano kati ya upangaji na uamuzi {.numbered-list}
+
+1. **Usanifu.** Aina zipi, kigezo kipi, wakulima wangapi?
+2. **Shinda kigezo.** Je, wakulima wanaipendelea kuliko aina wanayolima?
+3. **Vichocheo.** Sifa zipi zinasogeza uchaguzi wa jumla?
+4. **Inadumu.** Upangaji uleule katika misimu na kanda?
+5. **Lango la wasifu.** Je, inakidhi wasifu wa bidhaa?
+
+[Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
+
+::: notes
+Ukaguzi mitano hufanya kazi kama malango ya hatua ambayo Egesi na wenzake wanayaelezea kwa mipango ya uzalishaji wa muhogo Afrika kusini mwa Sahara. Katika kila lango mgombea husonga mbele, hurudi nyuma au husimama, na ushahidi wa uamuzi huandikwa.
+:::
+
+## Majaribio ya karanga ya TARI, misimu mitano {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/map-zones.svg){fig-alt="Ramani ya Tanzania yenye kanda za kiikolojia na wakulima waliopanga pendeleo la jumla katika kila msimu, 2021 hadi 2024-25"}
+:::
+
+::: {.right}
+
+::: {.stats}
+
+::: {.stat}
+[1,186]{.num}
+
+wakulima walipanga pendeleo la jumla
+:::
+
+::: {.stat}
+[56]{.num}
+
+aina, Mnanje 2009 ikiwa kigezo
+:::
+
+::: {.stat}
+[16]{.num}
+
+mikoa katika kanda zinazotumiwa na TARI
+:::
+
+::: {.stat}
+[4]{.num}
+
+kanda zenye wakulima 100 au zaidi
+:::
+
+:::
+
+
+:::
+
+[[Ramani](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/map_groundnut_tanzania.py)<br>Data za TARI (Happy Daudi na Joachim Madeni) katika tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Kati (Dodoma, Tabora), Nyanda za juu kusini (Songwe, Katavi, Iringa), Kusini (Mtwara, Ruvuma, Lindi) na Magharibi (Kigoma, Shinyanga, Simiyu). Wakulima waliopanga pendeleo la jumla kwa msimu: 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Wanane hawana viwianishi vilivyochapishwa, hivyo nukta 1,178 zinaonekana. Msimu wa 2024-25 pekee ndio unaorekodi mkoa. Maeneo ya awali huchukua mkoa wa eneo la karibu zaidi lenye mkoa uliorekodiwa. Ziwa (wakulima 74) na Mashariki (17) ni ndogo mno kuchambuliwa peke yake. Mikoa iliyo nje ya jedwali la TARI huchukua kanda yake ya kawaida kwenye ramani. Ramani nyingine zilizochapishwa hupanga baadhi ya mikoa tofauti, kwa mfano Tabora katika Magharibi.
+:::
+
+## Aina nne zilizoidhinishwa hivi karibuni ziko katika majaribio
+
+::: {.cards}
+
+::: {.card}
+[Naliendele 2016]{.ch}
+
+Ustahimilivu wa wadudu na magonjwa. Imejaribiwa tangu 2022-23.
+:::
+
+::: {.card}
+[Tanzanut 2016]{.ch}
+
+Ubora wa bidhaa. Imejaribiwa tangu 2022-23.
+:::
+
+::: {.card}
+[TARIKA 1 na 2]{.ch}
+
+Ustahimilivu wa kutu na mavuno, mbegu za kahawia, siku 110 hadi 115. Zilijaribiwa 2021 na 2024-25.
+:::
+
+:::
+
+[Wapi, na kwa sifa zipi, wakulima huipanga kila moja juu zaidi?]{.lead}
+
+## Pendeleo la jumla dhidi ya Mnanje 2009 {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/reliability-pooled.svg){fig-alt="Uwezekano wa wakulima kupendelea kila aina kuliko Mnanje 2009, misimu mitano"}
+:::
+
+::: {.right}
+**TARIKA 2** inapendelewa kuliko Mnanje 2009 mara 62% (wakulima 58).
+
+**Naliendele 2016** 58% (wakulima 128).
+
+**Tanzanut 2016** na **TARIKA 1** zinalingana kwa jumla. Nguvu zao zinaonekana kwa sifa na kwa kanda.
+:::
+
+[Hatua ya 2 · gosset::reliability(), aina zilizopangwa na wakulima 50 au zaidi, bluu juu kwa wazi, nyekundu chini kwa wazi (1 SE)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Mnanje 2009 ni kigezo kigumu. Mistari mingi inayoendelea kuzalishwa iko chini yake, kama inavyotarajiwa kabla ya kuidhinishwa. Msimbo wa R ndio chanzo rasmi, na tafsiri yake ya Python hukaguliwa dhidi yake. Vielelezo vinatoka mzunguko wa awali wa rejea wa Python, ambao uthabiti wake na tau ya Kendall vinakubaliana na R ndani ya 0.005. Vipindi vyake vinatumia mbinu ya delta na ni vipana kuliko makosa sanifu ya R.
+:::
+
+## Wakulima huchagua kwa rangi, soko na ukubwa wa punje {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/kendall-tau.svg){fig-alt="Tau ya Kendall kati ya kila sifa na pendeleo la jumla"}
+:::
+
+::: {.right}
+**Rangi ya punje** (0.69), **uuzikaji** (0.66) na **ukubwa wa punje** (0.62) vinaongoza.
+
+**Mavuno** yanafuata (0.46).
+
+**Ukinzani wa magonjwa** (0.13) karibu hausogezi uchaguzi wa jumla.
+:::
+
+[Hatua ya 3 · gosset::kendallTau() na pendeleo la jumla, wakulima 492 hadi 1,135 kwa kila sifa<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Mavuno ya maganda, kiasi cha mafuta na mavuno ya majani hufuata mavuno. Nguvu ya mmea (0.12) pia karibu haisogezi uchaguzi wa jumla. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> na ripoti ya taarifa za soko, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, walipata hivyo hivyo.
+:::
+
+## Kila aina ina kanda yake {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/09/zones.svg){fig-alt="Uwezekano wa kupendelewa kuliko Mnanje 2009 kwa kanda kwa aina nne mpya"}
+:::
+
+::: {.right}
+**Kati** Aina zote nne zinashinda Mnanje 2009, TARIKA 2 kwa 0.88, TARIKA 1 kwa 0.72.
+
+**Nyanda za juu kusini** Naliendele 2016 inaongoza (0.66).
+
+**Kusini** Mnanje 2009 bado ndiyo aina ya kushinda.
+:::
+
+[Hatua ya 4 · Plackett-Luce kwa kanda, misimu mitano<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Wakulima kwa kanda: Nyanda za juu kusini 340, Kati 318, Kusini 283, Magharibi 146. Kanda ya Magharibi ina wakulima wachache mno kwa kila aina kuamua. Mti wa Plackett-Luce kwa msimu na kanda bado haujapata mgawanyiko muhimu, hivyo zisome kanda kama dalili ya kuthibitisha.
+:::
+
+## TARIKA 1 (ICGV-SM 16592)
+
+| Sifa | Inapendelewa kuliko Mnanje 2009 | Wakulima |
+|---|---|---|
+| Kukomaa | 0.64 | 82 |
+| Ukinzani wa magonjwa | 0.60 | 88 |
+| Mavuno ya punje | 0.56 | 82 |
+| Jumla | 0.49 | 85 |
+| Ukubwa wa punje | 0.39 | 80 |
+
+[Kanda ya Kati 0.72 kwa jumla. Ukinzani wa magonjwa unaongoza Magharibi (0.88) na Kusini (0.67).]{.lead}
+
+[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.05 hadi 0.06, data zilizounganishwa]{.cite}
+
+## TARIKA 2 (ICGV-SM 16593)
+
+| Sifa | Inapendelewa kuliko Mnanje 2009 | Wakulima |
+|---|---|---|
+| Jumla | 0.62 | 58 |
+| Uuzikaji | 0.62 | 59 |
+| Ukinzani wa magonjwa | 0.61 | 74 |
+| Rangi ya punje | 0.55 | 59 |
+| Ukubwa wa punje | 0.41 | 59 |
+
+[Kanda ya Kati 0.88 kwa jumla, kwa rangi (0.79) na uuzikaji (0.74).]{.lead}
+
+[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.05 hadi 0.06, data zilizounganishwa]{.cite}
+
+## Taarifa za soko zinaelekeza upande uleule
+
+|  | Kundi | Sehemu ya biashara | Eneo kuu | Vipaumbele |
+|---|---|---|---|---|
+| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Punje ndogo za kahawia"} | Kahawia ndogo hadi ya kati | zaidi ya 45% | Ziwa na Kati | mafuta kwa siagi ya karanga |
+| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Punje kubwa za kahawia"} | Kahawia kubwa | zaidi ya 20% | Nyanda za juu kusini | ukubwa mkubwa |
+| ![](../../assets/img/photos/groundnut-kernels-large-red.jpg){.thumb fig-alt="Punje kubwa nyekundu"} | Nyekundu kubwa | chini ya 20% | | ukubwa, ladha |
+
+[TARIKA 1 na 2 ni kahawia ndogo. Wakulima wanazipendelea zaidi Kati, kwenye kundi kubwa zaidi.]{.lead}
+
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Picha kutoka ripoti hiyohiyo]{.cite}
+
+::: notes
+Makundi yanatoka kwa wafanyabiashara 300 na wakulima 1,100. Kahawia ndogo hadi ya kati hukomaa mapema, kahawia kubwa ni ya kati. Katika Nyanda za juu kusini, ambako kahawia kubwa inatawala, aina za TARIKA zenye punje ndogo zinapangwa chini kwa jumla, kama makundi yanavyotabiri. Zaidi ya asilimia 70 ya wakulima huacha mabaki kama matandazo, hivyo mavuno ya majani huenda yanaonyesha zaidi wingi wa mmea kuliko soko la malisho.
+:::
+
+## Wasifu na vipaumbele vya wakulima vinatofautiana
+
+| Sifa | Wasifu | Uzito wa wasifu | Uzito wa wakulima |
+|---|---|---|---|
+| Mavuno na mavuno ya maganda | Muhimu kuboresha | 0.16 | 0.22 |
+| Ukinzani wa magonjwa | Muhimu kuboresha | 0.16 | 0.03 |
+| Rangi ya punje | Muhimu kudumisha | 0.11 | 0.18 |
+| Ukubwa wa punje | Muhimu kudumisha | 0.11 | 0.16 |
+| Majani, mafuta, nguvu | Inapendeza kuwa nayo | 0.16 | 0.22 |
+
+[Wasifu wa GloMIP TPP00413, TPP00414, TPP00420 · uzito wa wakulima kutoka tau ya Kendall, kila seti ina jumla ya 1]{.cite}
+
+## Kila aina inaonyesha mabadilishano dhidi ya wasifu {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/index.png){fig-alt="Kipimo cha uteuzi kwa uzito wa wasifu na wa wakulima kwa kila aina"}
+:::
+
+::: {.right}
+**Kichujio** Aina huwekewa alama wakulima wanapoipanga chini ya kigezo kwa wazi kwa sifa muhimu ya wasifu.
+
+**Ukubwa wa punje** ndio mabadilishano ya kawaida zaidi.
+
+**Naliendele 2016** inaongoza aina zilizoidhinishwa kwenye kipimo cha wakulima (0.53).
+:::
+
+[Hatua ya 5 · TPP00420 imeonyeshwa, wasifu wote watatu hutoa kichujio kilekile. Kichujio cha tricot, si kigezo cha kuidhinisha<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Wakulima chini ya 50 kwa sifa humaanisha hakuna uamuzi. Aina nyingi zina punje ndogo kuliko Mnanje 2009. Alama pekee ya Naliendele 2016 ni kukomaa kwa kuchelewa kuliko wakulima wanavyopendelea. TARIKA 2 inapendelewa kwa jumla licha ya punje zake ndogo.
+:::
+
+## Kutoka ushahidi hadi maamuzi matatu
+
+::: {.cards}
+
+::: {.card}
+[Uzalishaji wa mbegu bora]{.ch}
+
+- Dumisha ukubwa na rangi ya punje katika uteuzi
+- Uliza kama uuzikaji unapaswa kuwa katika wasifu
+:::
+
+::: {.card}
+[Mifumo ya mbegu]{.ch}
+
+- Naliendele 2016 na TARIKA 2 zina uungwaji mkono mpana zaidi
+- Linganisha mbegu na kanda zinazoipanga juu zaidi
+:::
+
+::: {.card}
+[Upanuzi]{.ch}
+
+- Kanda ya Kati kwanza kwa TARIKA 1 na 2
+- Wakulima zaidi kwa kila kanda msimu ujao
+:::
+
+:::
+
+[Maamuzi yanatokana na upangaji, si data za matumizi wala soko]{.cite}
+
+## Mnyororo uleule unahudumia benki za jeni na mifumo ya mbegu
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/groundnut-tricot-plots.jpg){fig-alt="Vipande vya tricot vya karanga vyenye vibandiko vya namba"}
+
+[Benki za jeni. Wakulima huchuja mbegu za benki]{.cap}
+
+[Picha: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-agro-dealer.jpg){fig-alt="Muuzaji wa pembejeo akionyesha mbegu" style="object-position: center 75%;"}
+
+[Mifumo ya mbegu. Aina ipi izalishwe wapi]{.cap}
+
+[Picha: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-processor.jpg){fig-alt="Msindikaji wa karanga kando ya mashine yake" style="object-position: 75% 30%;"}
+
+[Ugani. Ujumbe kwa kila kanda]{.cap}
+
+[Picha: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+:::
+
+[Takwimu za upatikanaji wa mbegu kutoka Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
+
+::: notes
+Benki za jeni. Wakulima huchuja mbegu nyingi za benki, kila moja ikipangwa angalau mara 10, na robo bora huenda kwa wazalishaji wa mbegu, kama ilivyokuwa kwa ngano ngumu Ethiopia (mbegu 400 kituoni, kisha 100 shambani), njugu mawe Tanzania na fonio Benin. Mifumo ya mbegu. Wakulima tisa kati ya kumi wa karanga wangenunua mbegu kama zingepatikana, lakini asilimia 61 huzipata kwa majirani na 31 kutoka masoko ya karibu. Katika nchi sita na mazao 40, McGuire na Sperling waligundua kwamba wakulima hupata asilimia 90.2 ya mbegu kutoka mifumo isiyo rasmi, nusu yake kutoka masoko ya karibu. Ugani. Upangaji wa sifa hutoa ujumbe kwa kila kanda, kama ukinzani wa magonjwa kwa TARIKA 1 au uuzikaji kwa TARIKA 2. Rudisheni matokeo kwa wakulima walioendesha majaribio.
+:::
+
+## Kutoka maamuzi hadi matumizi, kwa takwimu
+
+::: {.numbers}
+:::
+
+::: {.stats}
+::: {.stat}
+[64%]{.num}
+
+ya mipango ya uzalishaji wa mbegu bora ilitumia data za tricot kufanya maamuzi
+:::
+::: {.stat}
+[42%]{.num}
+
+zinaripoti itifaki za tricot katika miongozo rasmi ya uzalishaji
+:::
+::: {.stat}
+[9 kati ya 10]{.num}
+
+wakulima wa karanga wangenunua mbegu zikipatikana, Tanzania
+:::
+:::
+
+[Ushahidi unaofikia maamuzi, na soko la mbegu.]{.lead}
+
+[Howland et al. (2025) Report <https://hdl.handle.net/10568/181675><br>Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773>]{.cite}
+
+::: notes
+Howland et al. (2025), tathmini huru ya 1000FARMS yenye wajibu dodoso 195 na mahojiano 21 nchini Ethiopia, Ghana, Haiti na Uganda. Asilimia 64 ni 91 kati ya 143 waliojibu swali hilo. Asilimia 42 ni 82 kati ya 195, na wengine asilimia 19 wanalifikiria. Rutsaert et al. (2023), wakulima 485 wa karanga Dodoma na Shinyanga. Wengi hupata mbegu kwa majirani (61%) na masoko ya karibu (31%).
+:::
+
+## Shukrani {.credits}
+
+|  |  |
+|---|---|
+| Waandishi | Kauê de Sousa (Bioversity International), Happy Daudi (CIMMYT) |
+| Majaribio | Programu ya karanga ya TARI, Naliendele (Happy Daudi, Joachim Madeni), wakulima wa mikoa 16 |
+| Miradi | 1000FARMS na AVISA, iliyoendelezwa chini ya Dryland Crops Program |
+| Data | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
+| Wasifu | GloMIP TPP00413, TPP00414, TPP00420, timu ya uzalishaji wa karanga ESA |
+| Uchambuzi | maniva, tricot-analysis-workflows, gosset na PlackettLuce, pamoja na matoleo yao ya Python pygosset na pyPlackettLuce |
+| Aina | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, kutoka mbegu za ICRISAT |
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

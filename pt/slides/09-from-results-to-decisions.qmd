@@ -1,0 +1,383 @@
+---
+title: "Dos resultados às decisões"
+description: "Amendoim na Tanzânia, dos ranqueamentos dos agricultores às decisões de melhoramento, sementes e ampliação de escala"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/09-from-results-to-decisions.qmd
+source-commit: 48fe9fd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+
+[Dos ranqueamentos às recomendações, para o melhoramento, os sistemas de sementes e a ampliação de escala.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Uma só cadeia, da demanda do mercado às variedades lançadas
+
+::: {.flow}
+
+::: {.step}
+[Mercado]{.chev}
+
+Levantamentos com comerciantes e agricultores, 2023
+:::
+
+::: {.step}
+[Perfis]{.chev}
+
+GloMIP precoce bege, médio vermelho, médio bege
+:::
+
+::: {.step}
+[Ensaios]{.chev}
+
+tricot, 1.186 agricultores, cinco safras
+:::
+
+::: {.step}
+[Decisões]{.chev}
+
+TARIKA 1 e 2 lançadas, sementes por zona
+:::
+
+:::
+
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
+
+## Cinco verificações entre um ranqueamento e uma decisão {.numbered-list}
+
+1. **Delineamento.** Quais entradas, qual testemunha, quantos agricultores?
+2. **Superar a testemunha.** Os agricultores a preferem à variedade que plantam?
+3. **Fatores.** Quais características movem a escolha geral?
+4. **Se mantém.** Mesmo ranqueamento entre safras e zonas?
+5. **Filtro do perfil.** Atende ao perfil de produto?
+
+[Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
+
+::: notes
+As cinco verificações funcionam como os portões de etapa que Egesi e colegas descrevem para os programas de melhoramento de mandioca na África subsaariana. Em cada portão um candidato avança, volta ou para, e a evidência da decisão fica registrada.
+:::
+
+## Ensaios de amendoim do TARI, cinco safras {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/map-zones.svg){fig-alt="Mapa da Tanzânia com as zonas agroecológicas e os agricultores que ranquearam a preferência geral em cada safra, de 2021 a 2024-25"}
+:::
+
+::: {.right}
+
+::: {.stats}
+
+::: {.stat}
+[1,186]{.num}
+
+agricultores ranquearam a preferência geral
+:::
+
+::: {.stat}
+[56]{.num}
+
+genótipos, Mnanje 2009 como testemunha
+:::
+
+::: {.stat}
+[16]{.num}
+
+regiões nas zonas que o TARI usa
+:::
+
+::: {.stat}
+[4]{.num}
+
+zonas com 100 ou mais agricultores
+:::
+
+:::
+
+
+:::
+
+[[Mapa](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/map_groundnut_tanzania.py)<br>Dados do TARI (Happy Daudi e Joachim Madeni) no tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Centro (Dodoma, Tabora), Planaltos do Sul (Songwe, Katavi, Iringa), Sul (Mtwara, Ruvuma, Lindi) e Oeste (Kigoma, Shinyanga, Simiyu). Agricultores que ranquearam a preferência geral por safra: 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Oito não têm coordenadas publicadas, então aparecem 1.178 pontos. Só 2024-25 registra a região. Os locais anteriores recebem a região do local mais próximo com região registrada. Lago (74 agricultores) e Leste (17) são pequenas demais para análise isolada. As regiões fora da tabela do TARI recebem sua zona habitual no mapa. Outros mapas publicados agrupam algumas regiões de outro jeito, por exemplo Tabora no Oeste.
+:::
+
+## Quatro lançamentos recentes estão nos ensaios
+
+::: {.cards}
+
+::: {.card}
+[Naliendele 2016]{.ch}
+
+Tolerância a pragas e doenças. Testada desde 2022-23.
+:::
+
+::: {.card}
+[Tanzanut 2016]{.ch}
+
+Qualidade do produto. Testada desde 2022-23.
+:::
+
+::: {.card}
+[TARIKA 1 e 2]{.ch}
+
+Tolerância à ferrugem e produtividade, grão bege, 110 a 115 dias. Testadas em 2021 e 2024-25.
+:::
+
+:::
+
+[Onde, e para quais características, os agricultores ranqueiam cada uma mais alto?]{.lead}
+
+## Preferência geral contra Mnanje 2009 {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/reliability-pooled.svg){fig-alt="Probabilidade de os agricultores preferirem cada entrada à Mnanje 2009, cinco safras"}
+:::
+
+::: {.right}
+**TARIKA 2** é preferida à Mnanje 2009 em 62% das vezes (58 agricultores).
+
+**Naliendele 2016** 58% (128 agricultores).
+
+**Tanzanut 2016** e **TARIKA 1** empatam no geral. Suas forças aparecem por característica e por zona.
+:::
+
+[Etapa 2 · gosset::reliability(), entradas ranqueadas por 50 ou mais agricultores, azul claramente acima, vermelho claramente abaixo (1 EP)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+A Mnanje 2009 é uma testemunha exigente. Muitas linhagens em desenvolvimento ficam abaixo dela, como esperado antes do lançamento. O script em R é a fonte de verdade, e sua tradução em Python é verificada contra ele. As figuras vêm da execução de referência anterior em Python, cujas confiabilidades e tau de Kendall concordam com o R dentro de 0,005. Os intervalos usam o método delta e são mais largos que os quase erros-padrão do R.
+:::
+
+## Os agricultores escolhem pela cor, pelo mercado e pelo tamanho do grão {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/kendall-tau.svg){fig-alt="Tau de Kendall entre cada característica e a preferência geral"}
+:::
+
+::: {.right}
+**A cor do grão** (0,69), **a comercialização** (0,66) e **o tamanho do grão** (0,62) lideram.
+
+**A produtividade** vem depois (0,46).
+
+**A resistência a doenças** (0,13) quase não move a escolha geral.
+:::
+
+[Etapa 3 · gosset::kendallTau() com a preferência geral, 492 a 1.135 agricultores por característica<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+A produtividade de vagens, o teor de óleo e a produtividade de rama seguem a produtividade. O vigor (0,12) também quase não move a escolha geral. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> e o relatório de inteligência de mercado, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, encontraram o mesmo.
+:::
+
+## Cada variedade tem sua zona {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/09/zones.svg){fig-alt="Probabilidade de ser preferida à Mnanje 2009 por zona para os quatro lançamentos recentes"}
+:::
+
+::: {.right}
+**Centro** Os quatro lançamentos superam a Mnanje 2009, TARIKA 2 com 0,88, TARIKA 1 com 0,72.
+
+**Planaltos do Sul** Naliendele 2016 lidera (0,66).
+
+**Sul** A Mnanje 2009 continua sendo a variedade a superar.
+:::
+
+[Etapa 4 · Plackett-Luce por zona, cinco safras<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Agricultores por zona: Planaltos do Sul 340, Centro 318, Sul 283, Oeste 146. A zona Oeste tem poucos agricultores por variedade para concluir. Uma árvore Plackett-Luce por safra e zona ainda não encontra divisão significativa, então leia as zonas como uma pista a confirmar.
+:::
+
+## TARIKA 1 (ICGV-SM 16592)
+
+| Característica | Preferida à Mnanje 2009 | Agricultores |
+|---|---|---|
+| Maturação | 0,64 | 82 |
+| Resistência a doenças | 0,60 | 88 |
+| Produtividade de grãos | 0,56 | 82 |
+| Geral | 0,49 | 85 |
+| Tamanho do grão | 0,39 | 80 |
+
+[Zona Centro 0,72 no geral. A resistência a doenças lidera no Oeste (0,88) e no Sul (0,67).]{.lead}
+
+[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,05 a 0,06, dados combinados]{.cite}
+
+## TARIKA 2 (ICGV-SM 16593)
+
+| Característica | Preferida à Mnanje 2009 | Agricultores |
+|---|---|---|
+| Geral | 0,62 | 58 |
+| Comercialização | 0,62 | 59 |
+| Resistência a doenças | 0,61 | 74 |
+| Cor do grão | 0,55 | 59 |
+| Tamanho do grão | 0,41 | 59 |
+
+[Zona Centro 0,88 no geral, pela cor (0,79) e pela comercialização (0,74).]{.lead}
+
+[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,05 a 0,06, dados combinados]{.cite}
+
+## A inteligência de mercado aponta na mesma direção
+
+|  | Segmento | Parte do comércio | Área principal | Prioridades |
+|---|---|---|---|---|
+| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Grãos pequenos bege"} | Bege pequeno a médio | mais de 45% | Lago e Centro | óleo para pasta de amendoim |
+| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Grãos grandes bege"} | Bege grande | mais de 20% | Planaltos do Sul | tamanho grande |
+| ![](../../assets/img/photos/groundnut-kernels-large-red.jpg){.thumb fig-alt="Grãos grandes vermelhos"} | Vermelho grande | menos de 20% | | tamanho, sabor |
+
+[TARIKA 1 e 2 são bege pequenas. Os agricultores as preferem mais no Centro, onde está o maior segmento.]{.lead}
+
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Fotos do mesmo relatório]{.cite}
+
+::: notes
+Os segmentos vêm de 300 comerciantes e 1.100 agricultores. O bege pequeno a médio é precoce, o bege grande é intermediário. Nos Planaltos do Sul, onde domina o bege grande, as TARIKA de grão pequeno ficam mais baixas no geral, como os segmentos preveem. Mais de 70% dos agricultores deixam os restos como cobertura, então a produtividade de rama reflete mais a biomassa do que um mercado de forragem.
+:::
+
+## O perfil e as prioridades dos agricultores diferem
+
+| Característica | Perfil | Peso do perfil | Peso dos agricultores |
+|---|---|---|---|
+| Produtividade e produtividade de vagens | Essencial melhorar | 0,16 | 0,22 |
+| Resistência a doenças | Essencial melhorar | 0,16 | 0,03 |
+| Cor do grão | Essencial manter | 0,11 | 0,18 |
+| Tamanho do grão | Essencial manter | 0,11 | 0,16 |
+| Rama, óleo, vigor | Desejável | 0,16 | 0,22 |
+
+[Perfis GloMIP TPP00413, TPP00414, TPP00420 · pesos dos agricultores a partir do tau de Kendall, cada conjunto soma 1]{.cite}
+
+## Cada entrada mostra trocas frente ao perfil {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/index.png){fig-alt="Índice de seleção com pesos do perfil e dos agricultores para cada entrada"}
+:::
+
+::: {.right}
+**Filtro** Uma entrada é sinalizada quando os agricultores a ranqueiam claramente abaixo da testemunha em uma característica essencial do perfil.
+
+**O tamanho do grão** é a troca mais comum.
+
+**Naliendele 2016** lidera as variedades lançadas no índice dos agricultores (0,53).
+:::
+
+[Etapa 5 · TPP00420 mostrado, os três perfis dão o mesmo filtro. Um filtro tricot, não um critério de lançamento<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Menos de 50 agricultores em uma característica significa sem conclusão. A maioria das entradas tem grão menor que a Mnanje 2009. O único sinal da Naliendele 2016 é uma maturação mais tardia do que os agricultores preferem. A TARIKA 2 é preferida no geral apesar do grão menor.
+:::
+
+## Da evidência a três decisões
+
+::: {.cards}
+
+::: {.card}
+[Melhoramento]{.ch}
+
+- Manter tamanho e cor do grão na seleção
+- Perguntar se a comercialização deve estar no perfil
+:::
+
+::: {.card}
+[Sistemas de sementes]{.ch}
+
+- Naliendele 2016 e TARIKA 2 têm o apoio mais amplo
+- Levar cada semente às zonas que melhor a ranqueiam
+:::
+
+::: {.card}
+[Ampliação de escala]{.ch}
+
+- Primeiro a zona Centro para TARIKA 1 e 2
+- Mais agricultores por zona na próxima safra
+:::
+
+:::
+
+[As decisões vêm dos ranqueamentos, não de dados de adoção ou de mercado]{.cite}
+
+## A mesma cadeia serve bancos de germoplasma e sistemas de sementes
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/groundnut-tricot-plots.jpg){fig-alt="Parcelas tricot de amendoim com etiquetas numeradas"}
+
+[Bancos de germoplasma. Os agricultores triam acessos]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-agro-dealer.jpg){fig-alt="Revendedor de insumos apresentando sementes" style="object-position: center 75%;"}
+
+[Sistemas de sementes. Qual variedade multiplicar onde]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-processor.jpg){fig-alt="Processadora de amendoim ao lado de sua máquina" style="object-position: 75% 30%;"}
+
+[Extensão. A mensagem para cada zona]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+:::
+
+[Números de acesso a sementes de Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
+
+::: notes
+Bancos de germoplasma. Os agricultores triam muitos acessos, cada um ranqueado ao menos 10 vezes, e o melhor quarto vai para os melhoristas, como no trigo duro na Etiópia (400 acessos na estação, depois 100 na propriedade), no amendoim bambara na Tanzânia e no fonio no Benin. Sistemas de sementes. Nove em cada dez produtores de amendoim comprariam sementes se houvesse, mas 61% as obtêm de vizinhos e 31% de mercados locais. Em seis países e 40 culturas, McGuire e Sperling viram que os agricultores obtêm 90,2% das sementes de sistemas informais, metade em mercados locais. Extensão. Os ranqueamentos por característica dão a mensagem de cada zona, como a resistência a doenças para a TARIKA 1 ou a comercialização para a TARIKA 2. Devolva os resultados aos agricultores que conduziram os ensaios.
+:::
+
+## Das decisões ao uso, em números
+
+::: {.numbers}
+:::
+
+::: {.stats}
+::: {.stat}
+[64%]{.num}
+
+dos programas de melhoramento usaram dados tricot para decidir
+:::
+::: {.stat}
+[42%]{.num}
+
+incluem protocolos tricot nas diretrizes oficiais de melhoramento
+:::
+::: {.stat}
+[9 em 10]{.num}
+
+produtores de amendoim comprariam sementes se houvesse, Tanzânia
+:::
+:::
+
+[Evidência que chega às decisões, e um mercado para as sementes.]{.lead}
+
+[Howland et al. (2025) Report <https://hdl.handle.net/10568/181675><br>Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773>]{.cite}
+
+::: notes
+Howland et al. (2025), uma avaliação independente do 1000FARMS com 195 respondentes e 21 entrevistas na Etiópia, Gana, Haiti e Uganda. Os 64% são 91 dos 143 que responderam a essa pergunta. Os 42% são 82 de 195, e outros 19% estão considerando. Rutsaert et al. (2023), 485 produtores de amendoim em Dodoma e Shinyanga. A maioria obtém sementes de vizinhos (61%) e de mercados locais (31%).
+:::
+
+## Créditos {.credits}
+
+|  |  |
+|---|---|
+| Autores | Kauê de Sousa (Bioversity International), Happy Daudi (CIMMYT) |
+| Ensaios | Programa de amendoim do TARI, Naliendele (Happy Daudi, Joachim Madeni), agricultores de 16 regiões |
+| Projetos | 1000FARMS e AVISA, continuados no Dryland Crops Program |
+| Dados | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
+| Perfis | GloMIP TPP00413, TPP00414, TPP00420, equipe de melhoramento de amendoim ESA |
+| Análise | maniva, tricot-analysis-workflows, gosset e PlackettLuce, com suas versões em Python pygosset e pyPlackettLuce |
+| Variedades | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, de germoplasma do ICRISAT |
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}
