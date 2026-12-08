@@ -1,0 +1,70 @@
+---
+title: "Leer los resultados"
+description: "Un resumen y una lectura guiada del informe de ClimMob del ejercicio de degustación"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-21.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/08-reading-the-results.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Leer el informe de ClimMob
+
+| Sección | Qué le dice |
+|---|---|
+| Participación | Quién respondió qué |
+| Preferencia | Cuántas veces mejor o peor |
+| Log-worth | Probabilidad de ser preferida |
+| Correlación de características | Qué guía la elección general |
+| Frente a un testigo | Cuántas veces una opción lo supera |
+
+## Nuestros resultados
+
+::: {.placeholder}
+Pegue aquí el gráfico de log-worth del informe
+:::
+
+::: notes
+¿Qué opción ganó? ¿El general sigue al sabor o a la textura? ¿Dónde se solapan los intervalos?
+:::
+
+## Lo que nos dice el informe
+
+::: {.cards}
+
+::: {.card}
+[De este ejercicio]{.ch}
+
+- La preferencia, con una probabilidad
+- Qué características la guían
+- Diferencias entre grupos
+:::
+
+::: {.card .alt}
+[En un ensayo completo, además]{.ch}
+
+- Cuánto mejor, con mediciones de rendimiento de los agricultores
+- Por qué, con clasificaciones por característica y datos de laboratorio
+- Resultados confiables, con unas 30 repeticiones por opción
+:::
+
+:::
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+La degustación da una muestra pequeña, así que los intervalos se solapan. La sesión 04 muestra la evidencia de la columna derecha.
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

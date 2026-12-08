@@ -1,0 +1,102 @@
+---
+title: "tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula"
+description: "Tathmini ya sifa nyingi ambapo timu huchagua sifa na kurekodi mazingira"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-29.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/19-tricot-in-practice-evaluation.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+
+[Safari hii, ninyi mnachagua sifa.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+::: notes
+Mzunguko wa mafunzo wenye vyungu vitatu, A, B na C, vinavyotathminiwa kwenye simu.
+:::
+
+## Wakulima hufanya uchunguzi rahisi kwa vigezo tofauti {.figonly}
+
+![](../../assets/img/figures/03/observation-card-blank.sw.svg){.full-fig style="max-height: 640px" fig-alt="Kadi tupu ya uchunguzi, hatua ya 1 baada ya siku 30, yenye namba ya kifurushi, tarehe na maswali manne, ukuaji bora na duni wa majani na bora na duni katika kujizungusha, kila moja likijibiwa kwa kuzungushia A, B au C"}
+
+## Kadi iliyojazwa {.figonly}
+
+![](../../assets/img/figures/03/observation-card.sw.svg){.full-fig style="max-height: 640px" fig-alt="Kadi ya uchunguzi iliyojazwa, hatua ya 1 baada ya siku 30, kifurushi FR-35. Mkulima alizungushia C kwa ukuaji bora wa majani, A kwa ukuaji duni, B kwa bora katika kujizungusha na C kwa duni"}
+
+## Jinsi inavyoendeshwa (dak 60)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Kubaliana sifa
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Tathmini, sifa kwa sifa
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Tuma pamoja na mazingira
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Jadili
+:::
+
+:::
+
+## Kanuni za tathmini nzuri {.split}
+
+![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Kanuni za tathmini nzuri"}
+
+::: {.right}
+- Sifa moja kwa wakati
+- Bora na duni, bila sare
+- Jumla mwishoni, kisha kwa nini
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+## Uchaguzi wa sifa huamua tunachojifunza
+
+::: {.cards}
+
+::: {.card}
+[Uliza kuhusu sifa]{.ch}
+
+- Jifunze kama inaongoza uchaguzi
+- Pendekeza kwa kanda
+:::
+
+::: {.card .alt}
+[Usiulize]{.ch}
+
+- Huwezi kujua kwa nini ilishinda
+- Wazalishaji hawapati mwelekeo
+:::
+
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

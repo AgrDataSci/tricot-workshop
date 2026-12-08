@@ -1,0 +1,622 @@
+---
+title: "Estándares de datos, solo los datos necesarios y gobernanza"
+description: "Variables estándar, recolectar solo lo necesario, consentimiento, retroalimentación y datos abiertos"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-14.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/17-sops-data-governance.qmd
+source-commit: dcbb2f8
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Recolecte solo los datos necesarios.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Menos preguntas, más usadas
+
+::: {.cards}
+
+::: {.card}
+[5Q]{.ch}
+
+- Cinco preguntas por ronda
+- 870 agricultores respondieron en 15 minutos
+:::
+
+::: {.card .alt}
+[Lean data]{.ch}
+
+- Encuestas telefónicas cortas
+- Datos para crear valor, no para cumplir
+:::
+
+:::
+
+[Pregunte solo lo que cambiará una decisión.]{.lead}
+
+[Jarvis et al. (2015) Less is more. The 5Q approach. CIAT <https://hdl.handle.net/10568/70148><br>Dichter et al. (2016) The power of lean data. Stanford Social Innovation Review <https://ssir.org/articles/entry/the_power_of_lean_data>]{.cite}
+
+::: notes
+5Q hace series de cinco preguntas a todos en un proyecto a intervalos regulares. En su primera fase en Lushoto, Tanzania, 870 agricultores dieron su opinión en 15 minutos a 25 centavos de dólar por agricultor. Lean data, de Acumen, lleva la medición del informe a los financiadores hacia el valor para la empresa y sus clientes, con mensajes de texto, llamadas de voz y encuestas cortas.
+:::
+
+## Características que vale la pena preguntar en finca {.split}
+
+![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Agricultora sosteniendo hojas de amaranto dañadas por insectos"}
+
+::: {.right}
+- Ligadas al perfil de producto objetivo
+- Que probablemente cambien con el ambiente y el manejo
+- Fáciles de juzgar para los agricultores, como plagas y enfermedades, no una enfermedad específica
+
+[Desempeño general, rendimiento y comerciabilidad siempre van.]{.lead}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Una característica gana su lugar en finca cuando está en el perfil de producto objetivo, cuando puede mostrar interacciones genotipo por ambiente por manejo, y cuando los agricultores pueden evaluarla. Una plaga o enfermedad muy específica es difícil de distinguir de otras para los agricultores, así que agrega ruido. Por eso los protocolos preguntan por plagas y enfermedades en general, no por una enfermedad con nombre. Desempeño general, rendimiento y comerciabilidad son las características centrales de todo ensayo en finca. Las pruebas con consumidores siguen el mismo principio, pero son más difíciles de estandarizar, porque cada hogar prepara la comida de forma distinta.
+:::
+
+## Dejar que los datos recorten la lista
+
+::: {.flow}
+
+::: {.step}
+[Temporadas 1 y 2]{.chev}
+
+Preguntar las características candidatas
+:::
+
+::: {.step}
+[Analizar]{.chev}
+
+Tau de Kendall de cada característica con el desempeño general
+:::
+
+::: {.step}
+[Recortar]{.chev}
+
+Mantener las que guían el general, quitar las que repiten a otra
+:::
+
+:::
+
+[¿Qué características guían la preferencia general? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
+
+::: notes
+Después de una o dos temporadas, los datos muestran qué características guían la clasificación general. Pregunte esas en las siguientes temporadas. El tau de Kendall marginal solo mantiene características que apenas repiten a otra, como el color del grano que va con la comerciabilidad en el ejemplo del frijol. El flujo usa correlaciones parciales, así que una característica se queda solo si aporta algo más allá de las otras. Una característica con tau cercano a cero o no importa a los agricultores o no pueden juzgarla en finca. Ambas son razones para llevarla a la estación o quitarla, salvo que el perfil de producto objetivo la exija.
+:::
+
+## Frijol común en Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-tanzania-bean.png){fig-alt="Asociación de seis características con el desempeño general, solas y con las demás, ensayos tricot de frijol común en Tanzania"}
+:::
+
+::: {.right}
+- 579 fincas, 12 ensayos, 2021 a 2024
+- El color del grano parece tan fuerte como la comerciabilidad, pero solo la repite
+- Rendimiento, comerciabilidad y supervivencia de plantas llevan la elección general
+:::
+
+[Factores de la elección · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Flujo de análisis <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Datos abiertos de los ensayos tricot de frijol común del CIAT, el TARI y One Acre Fund en Tanzania. Solo se mantienen las fincas que clasificaron el desempeño general y las seis características, así que cada característica se compara en las mismas fincas. Cada característica usa su última clasificación de la temporada, y el desempeño general es la clasificación poscosecha. Sola, el color del grano está tan ligado a la elección general como la comerciabilidad. Ambas dan casi la misma respuesta, con un tau de Kendall de 0,77 entre ellas, así que con la comerciabilidad en el modelo el color del grano no aporta nada y se quita. La madurez y la germinación también se quitan. La supervivencia de plantas se queda una vez que sale la germinación, su pareja cercana. Las barras son intervalos al 95% de 500 remuestreos bootstrap de fincas. El resultado vale para este conjunto de seis características, otro conjunto puede dar otra respuesta.
+:::
+
+## Sorgo en Kenia y Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-sorghum.png){fig-alt="Asociación de seis características con el desempeño general, solas y con las demás, ensayos tricot de sorgo en Kenia y Tanzania"}
+:::
+
+::: {.right}
+- 1.719 fincas, 13 ensayos, 2018 a 2022
+- La resistencia a enfermedades parece útil, pero solo repite el rendimiento
+- Rendimiento, comerciabilidad, sabor y madurez llevan la elección general
+:::
+
+[Factores de la elección · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Ensayos tricot de sorgo de Bioversity International en Kenia y Tanzania y de la Universidad de Maseno en Kenia, combinados. Solo se mantienen las fincas que clasificaron el desempeño general y las seis características, así que cada característica se compara en las mismas fincas. Cada característica usa su última clasificación de la temporada. Sola, la resistencia a enfermedades está claramente ligada a la elección general. Los agricultores la clasifican casi como el rendimiento, con un tau de Kendall de 0,58 entre ellos, así que con el rendimiento en el modelo la resistencia a enfermedades no aporta nada y se quita. La resistencia a plagas también se quita. Rendimiento, comerciabilidad, sabor y madurez se quedan. En ambos cultivos, rendimiento y comerciabilidad son el núcleo. Las barras son intervalos al 95% de 500 remuestreos bootstrap de fincas. Estos ensayos se suman a los datos abiertos tricot-data con la versión v2.0.0.
+:::
+
+## Datos de agricultores y parcelas que rinden mucho
+
+::: {.cards}
+
+::: {.card}
+[Parcela]{.ch}
+
+- Coordenadas GPS
+- Fecha de siembra
+- Qué había en la parcela antes del ensayo
+:::
+
+::: {.card .alt}
+[Agricultor]{.ch}
+
+- Género y edad
+- Quién decide qué, sobre el cultivo y la cosecha
+:::
+
+:::
+
+[Todo lo demás se puede vincular después, con datos de estación, laboratorio y clima.]{.lead}
+
+[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+Con GPS y fechas de siembra, el ensayo se vincula a datos de clima y suelo. El uso previo de la parcela explica parte de la variación del desempeño. Género, edad y toma de decisiones muestran de quién son las preferencias que llevan las clasificaciones. Las mediciones de laboratorio y estación se vinculan por los nombres de las variedades y los identificadores de las características, como en el trabajo con yuca de Alamu y colegas y la integración de estación y finca de Kang y colegas.
+:::
+
+## Protocolo de recolección de datos {.iconcards .dense}
+
+::: {.cards}
+
+::: {.card}
+[Qué estandariza]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/consistency.svg){fig-alt=""}
+
+[Consistencia de datos]{.ih} Misma instalación y recolección, sin faltar tamaño de parcela, fecha de siembra ni GPS
+:::
+
+::: {.ico}
+![](../../assets/img/icons/protection.svg){fig-alt=""}
+
+[Protección de datos]{.ih} Aprobación ética (IRB) previa y anonimización
+:::
+:::
+
+::: {.card .alt}
+[Componentes]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/core-traits.svg){fig-alt=""}
+
+[Características centrales]{.ih} Rendimiento, sabor, tolerancia al estrés, general
+:::
+
+::: {.ico}
+![](../../assets/img/icons/crop-traits.svg){fig-alt=""}
+
+[Características del cultivo]{.ih} De los perfiles de producto objetivo, como tolerancia a striga
+:::
+
+::: {.ico}
+![](../../assets/img/icons/integration.svg){fig-alt=""}
+
+[Integración de datos]{.ih} Datos de laboratorio y estación, para índices de selección
+:::
+
+::: {.ico}
+![](../../assets/img/icons/trial-design.svg){fig-alt=""}
+
+[Estándares de diseño]{.ih} Tamaño de parcela y ubicaciones
+:::
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/>]{.cite}
+
+::: notes
+La consistencia de datos significa la misma instalación y recolección entre ensayos, sin faltar tamaño de parcela, fechas de siembra ni GPS, y mejores metadatos. La protección de datos significa aprobación IRB previa y anonimización. Las características centrales son genéricas para la mayoría de los cultivos (rendimiento, sabor, tolerancia al estrés, general). Las características del cultivo vienen de los perfiles de producto objetivo, por ejemplo tolerancia a striga o resistencia a áfidos. La integración de datos conecta el ensayo con datos de laboratorio y estación para un análisis más profundo, como índices de selección. Los estándares de diseño cubren tamaño de parcela y ubicaciones.
+:::
+
+## De los requisitos de mejoramiento a datos estándar
+
+::: {.flow .vertical .sop}
+
+::: {.step}
+[Características]{.chev}
+
+Identificadas en los perfiles de producto objetivo de GloMIP
+:::
+
+::: {.step}
+[Acordar]{.chev}
+
+Las redes de mejoramiento acuerdan qué pueden evaluar los agricultores en finca
+:::
+
+::: {.step}
+[Plantilla]{.chev}
+
+Construida en ClimMob en inglés, con términos de la Crop Ontology
+:::
+
+::: {.step}
+[Traducir]{.chev}
+
+Francés, portugués, suajili y más, luego curado
+:::
+
+::: {.step}
+[Publicar]{.chev}
+
+La API de ClimMob genera el PDF para ClimMob.net/blog
+:::
+
+::: {.step}
+[Archivar]{.chev}
+
+Zenodo guarda las versiones y da la cita
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Empiece con GloMIP, las características de los perfiles de producto objetivo. Acuerde con las redes de mejoramiento, como CGIAR Breeding for Tomorrow, qué pueden evaluar los agricultores en finca. Construya y cure la plantilla en ClimMob, con el inglés como idioma base. La Crop Ontology une los términos de ClimMob con los del Enterprise Breeding System, para que los datos se puedan integrar. Traduzca y cure. La API de ClimMob genera el PDF, publicado en ClimMob.net/blog. Zenodo archiva cada versión y da una cita formal.
+:::
+
+## Protocolos publicados en Zenodo
+
+::: {.figside .wide .shot}
+![](../../assets/img/figures/17/zenodo-sop-sweetpotato.png){fig-alt="Registro en Zenodo del protocolo tricot de camote"}
+
+- Un DOI para cada protocolo de cultivo
+- Cada autor reconocido por su rol
+- Generado a partir de la plantilla de ClimMob
+:::
+
+[Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+El protocolo no es solo un documento. Las redes de mejoramiento acuerdan primero qué medir en finca, eso se codifica como plantilla de ClimMob, las variables se vinculan con la Crop Ontology, y el PDF se genera desde la plantilla. El PDF es una vista de un modelo de datos estandarizado. Investigadores, curador de datos, gestor de datos y editor aparecen cada uno con su rol.
+:::
+
+## Una variedad, tres nombres
+
+::: {.cards}
+
+::: {.card}
+[Mala práctica]{.ch}
+
+- “Jesca”, “JESCA” y “Jesca 1” en un mismo conjunto de datos
+- Combinadas, el análisis ve tres variedades
+:::
+
+::: {.card .alt}
+[Solución]{.ch}
+
+- Una entrada de biblioteca, nombre oficial e identificador
+- Reutilizada en cada proyecto
+:::
+
+:::
+
+[[Módulo 7. Datos FAIR y metadatos (EN)](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)]{.cite}
+
+## Una característica, muchas formas de medirla {.onto}
+
+[Variable = Característica + Método + Escala]{.lead}
+
+| Característica | Método | Escala |
+|---|---|---|
+| Forma de la raíz reservante | Clasificación comparativa por usuarios | Rango de 3 |
+| Forma de la raíz reservante | Calificación visual | Escala de 6 puntos |
+
+[El mismo identificador de característica, así los datos de finca y estación se alinean.]{.lead}
+
+[Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
+
+::: notes
+Ejemplo de yuca. La Crop Ontology da a cada variable de los mejoradores un identificador único. ClimMob y los sistemas de mejoramiento describen las observaciones con las mismas definiciones de características y mantienen sus propios métodos y escalas.
+:::
+
+## Información de identificación personal {.iconcards}
+
+::: {.cards}
+
+::: {.card}
+[Qué es]{.ch}
+
+[Cualquier información que pueda revelar quién es una persona]{.def}
+
+Nombres, números de teléfono, correo electrónico, coordenadas GPS
+
+::: {.ico .pie}
+![](../../assets/img/icons/pie-71.svg){fig-alt="Gráfico circular, lleno al 71%"}
+
+[71%]{.ih} de los países tienen leyes de protección de datos
+:::
+
+:::
+
+::: {.card .alt}
+[Cómo la protege ClimMob]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}
+
+[Seudonimización]{.ih} Seudocódigos reemplazan los identificadores reales
+:::
+
+::: {.ico}
+![](../../assets/img/icons/masking.svg){fig-alt=""}
+
+[Enmascaramiento]{.ih} Marcadores ocultan los datos sensibles
+:::
+
+::: {.ico}
+![](../../assets/img/icons/aggregation.svg){fig-alt=""}
+
+[Agregación]{.ih} Datos agrupados, como rangos de edad
+:::
+
+::: {.ico}
+![](../../assets/img/icons/suppression.svg){fig-alt=""}
+
+[Supresión]{.ih} Se quitan los campos que identifican a las personas
+:::
+:::
+
+:::
+
+[Regulation (EU) 2016/679 (GDPR), Art. 4 <https://eur-lex.europa.eu/eli/reg/2016/679/oj><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/><br>UNCTAD Global Cyberlaw Tracker, 137 of 194 countries (2021) <https://unctad.org/page/data-protection-and-privacy-legislation-worldwide>]{.cite}
+
+::: notes
+La seudonimización reemplaza los identificadores reales con seudocódigos. El enmascaramiento oculta los datos sensibles con marcadores. La agregación usa datos agrupados, como rangos de edad. La supresión quita los campos que pueden identificar a las personas. El RGPD define los datos personales (art. 4(1)) y la seudonimización (art. 4(5)). La UNCTAD contó en 2021 137 de 194 países con leyes de protección de datos, y un 9% más con proyectos de ley. En 2020 la proporción era 96% en Europa y 50% en África.
+:::
+
+## Los agricultores aportan datos {.split}
+
+![](../../assets/img/photos/tanzania-22.jpg){.half fig-alt="Los agricultores aportan datos"}
+
+::: {.right}
+- Consentimiento informado, derecho a retirarse
+- Aceptar explícitamente ser nombrado
+- Resultados de vuelta a cada agricultor
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## FAIR y CARE {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="FAIR y CARE"}
+
+::: {.right}
+- **FAIR** Encontrables, accesibles, interoperables, reutilizables
+- **CARE** Quién se beneficia de los datos, y quién tiene autoridad sobre ellos
+
+[Carroll et al. (2020) Data Science Journal <https://doi.org/10.5334/dsj-2020-043>]{.cite}
+:::
+
+[Foto: Bioversity International]{.credit .left}
+
+## Preguntas para cada proyecto {.big-list}
+
+- ¿Quién firma el consentimiento?
+- ¿Quién ve los datos, y cuándo?
+- ¿Cómo vuelven los resultados a los agricultores?
+- ¿Quién publica, y dónde?
+
+[La mayoría de las respuestas ya están en el acuerdo del proyecto.]{.lead}
+
+::: notes
+Lea el acuerdo antes de que empiece el ensayo, y comparta las cláusulas relevantes con cada socio.
+:::
+
+## Dinero público, datos abiertos {.split}
+
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Dinero público, datos abiertos"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[Abierto]{.num}
+
+por defecto
+:::
+
+::: {.stat}
+[CC0 o CC BY]{.num}
+
+licencia
+:::
+
+::: {.stat}
+[12 meses]{.num}
+
+para publicar los datos al terminar
+:::
+
+:::
+
+[¿Fondos de cooperación, directos o vía CGIAR? Siga la política del CGIAR.]{.lead}
+
+[[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+Regla práctica. Si una agencia de cooperación de un país financia el proyecto, directamente o a través del CGIAR por cualquier donante, se aplica la política Open and FAIR Data Assets del CGIAR. Lo mismo vale para proyectos financiados por el Crop Trust. Los conjuntos de datos se abren dentro de los 12 meses posteriores a la finalización o 6 meses después de una publicación relacionada, lo que ocurra primero. Los activos solo pueden quedar cerrados bajo un acuerdo de uso restringido o de confidencialidad, y sus metadatos se publican igual.
+:::
+
+## El acuerdo del equipo tricot {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="El acuerdo del equipo tricot"}
+
+::: {.right}
+1. Todas las personas que contribuyen reciben crédito
+2. Quienes crean los datos lideran sus artículos, el equipo tricot ayuda con el análisis
+3. Los agricultores también pueden ser coautores
+4. Los datos van a Zenodo bajo CC0
+5. Los datos son un bien público, pagado por los contribuyentes
+
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+maniva ayuda con la sobrecarga de tareas, desde la revisión de datos hasta el análisis. Los proyectos financiados a través del CGIAR o el Crop Trust comprometen a los ejecutores con estos términos. A cambio, se suman a una gran red y reciben crédito por lo que hicieron. Los agricultores a menudo quieren otra cosa, como semillas o resultados, pero pueden sumarse como autores. En Mancini et al. (2017), la comunidad de agricultores de Melfa y Workaye figura entre los autores.
+:::
+
+## El crédito viaja con los datos
+
+::: {.figside .meta}
+```json
+"license": "CC0-1.0",
+"study": { "title": "Ghana Cowpea Tricot Trial-2021",
+           "country_name": "Ghana" },
+"data_producer": {
+  "name": "CSIR-Savanna Agricultural Research Institute (CSIR-SARI)",
+  "identifier": "https://ror.org/037mfwg75",
+  "principal_investigator": "Theophilus Tengey" },
+"contributors": [
+  { "name": "Theophilus Kwabla Tengey", "orcid": "0000-0003-2822-878X",
+    "contributorType": "ProjectLeader" },
+  { "name": "Peter Quandahor",  "contributorType": "DataCollector" },
+  { "name": "Patrick Attamah",  "contributorType": "DataCollector" },
+  { "name": "Ophelia Asirifi",  "contributorType": "DataCollector" },
+  { "name": "Agawini Jonathan", "contributorType": "DataCollector" }, ... ],
+"crop": { "name": "cowpea", "taxon": "Vigna unguiculata (L.) Walp." },
+"participants": { "total": 96, "women": 10, "men": 86 },
+"funder": [ { "funderName": "Gates Foundation",
+              "awardNumber": "INV-009649" } ]
+```
+
+- El productor de los datos, con su ROR
+- Cada colaborador, por su rol
+- El financiador y la subvención
+- CC0, un DOI para todos los ensayos
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Metadatos de un archivo de ensayo, data/cowpea/cowpea-GHA-057fab8893c4.json, abreviados. Cada uno de los 511 archivos de ensayo lleva este bloque, así que quien use los datos ve quién los produjo, quién los recogió y quién pagó.
+:::
+
+## Los socios lideran los artículos {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Los socios lideran los artículos"}
+
+::: {.right}
+::: {.stats}
+::: {.stat}
+[18 de 21]{.num}
+
+artículos de investigación tricot liderados por socios
+:::
+::: {.stat .msg}
+Quienes crean los datos publican sus propios casos de uso.
+:::
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Conteo de la base de conocimiento tricot, artículos de investigación revisados por pares que analizan datos tricot. Socios significa cualquier primer autor distinto de Jacob van Etten y Kauê de Sousa, de programas nacionales, centros del CGIAR, universidades y estudiantes. La base está curada, así que la literatura completa es mayor. Se excluyen revisiones, artículos de software y perspectivas.
+:::
+
+## Construido sobre una alianza multiinstitucional
+
+::: {.figpair .net}
+![](../../assets/img/figures/17/tricot-retrospective-authors.png){fig-alt="Autores de la retrospectiva tricot"}
+
+![](../../assets/img/figures/17/partner-logos.png){fig-alt="Logos de instituciones socias y financiadores"}
+:::
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+La retrospectiva del enfoque tricot tiene 81 autores de programas nacionales, centros del CGIAR, universidades y ONG. Los logos muestran a los socios y financiadores detrás de los ensayos. La red es el valor, cada equipo gana de los demás.
+:::
+
+## Un conjunto de datos, 200+ coautores
+
+::: {.figside .paper}
+![](../../assets/img/figures/17/tricot-data-paper-authors.png){fig-alt="Lista de autores del artículo tricot-data"}
+
+::: {.stats}
+
+::: {.stat}
+[200+]{.num}
+
+coautores
+:::
+
+::: {.stat}
+[56]{.num}
+
+instituciones
+:::
+
+::: {.stat}
+[511]{.num}
+
+ensayos, 20 países
+:::
+
+:::
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Lista de autores del artículo de datos en preparación para Scientific Data. Se suma toda persona reconocida por un productor de datos, más quienes ayudaron con los métodos y el esquema. Cada versión agrega datos y autores bajo el mismo DOI de concepto.
+:::
+
+## Como GBIF para la biodiversidad
+
+::: {.figside .gbif}
+::: {}
+![](../../assets/img/figures/17/gbif-occurrence-map.png){fig-alt="Densidad de registros de ocurrencia compartidos a través de GBIF"}
+
+[Mapa: GBIF.org]{.credit-small}
+:::
+
+- Los ecólogos comparten sus registros por una causa mayor
+- Cada conjunto conserva su DOI y cada uso se cita
+- Juntos responden preguntas que ningún estudio solo puede
+:::
+
+[tricot-data hace lo mismo con los ensayos en finca. Todos ganan.]{.lead}
+
+[[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
+
+::: notes
+El mapa muestra la densidad de registros de ocurrencia publicados en GBIF, del sitio web de GBIF. Los investigadores publican registros en GBIF y reciben crédito cuando otros los descargan y citan. tricot-data funciona igual para datos de ensayos, así que cada equipo recibe crédito y los datos combinados dan ideas que ningún ensayo solo puede dar.
+:::
+
+## Para aprender más
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentimiento, solo los datos necesarios, flujo de datos en dos sentidos]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadatos, ontologías y SOP]{.muted}
+:::
+
+::: {.res .book}
+[Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulo 3]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa y Marie-Angélique Laporte]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

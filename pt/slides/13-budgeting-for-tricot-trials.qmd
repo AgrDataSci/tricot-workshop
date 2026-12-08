@@ -1,0 +1,203 @@
+---
+title: "Orçamento de ensaios tricot"
+description: "Os fatores de custo de um ensaio tricot e os modelos de orçamento"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/13-budgeting-for-tricot-trials.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Por que estimar os custos importa {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Por que estimar os custos importa"}
+
+::: {.right}
+- Orçamentos realistas e mobilização de recursos
+- Fatores de custo e eficiência, sem perder qualidade dos dados
+- Divisão justa de custos entre pesquisa, extensão e sistemas de sementes
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## Estimar os custos apoia a ampliação de escala
+
+::: {.flow}
+
+::: {.step}
+[Planejar]{.chev}
+
+Planejamento e orçamentos padrão
+:::
+
+::: {.step}
+[Negociar]{.chev}
+
+Custos compartilhados entre parceiros
+:::
+
+::: {.step}
+[Relatar]{.chev}
+
+Prestação de contas dos custos
+:::
+
+::: {.step}
+[Ampliar]{.chev}
+
+tricot em mais programas de melhoramento
+:::
+
+:::
+
+::: notes
+Há planos para ampliar o tricot para a maioria dos programas de melhoramento. A estimativa de custos é o que torna isso crível.
+:::
+
+## Modelos de orçamento
+
+| Recurso | Link |
+|---|---|
+| Modelo para culturas de grãos (EN) | <https://hdl.handle.net/10568/182169> |
+| Modelo para raízes, tubérculos e bananas (EN) | <https://hdl.handle.net/10568/182170> |
+| Diretrizes (EN) | <https://hdl.handle.net/10568/181933> |
+
+## Treze planilhas, um orçamento de ensaio
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Introdução]{.ch}
+
+
+:::
+
+::: {.card}
+[Dimensão do ensaio]{.ch}
+
+
+:::
+
+::: {.card}
+[Sementes necessárias]{.ch}
+
+
+:::
+
+::: {.card}
+[Multiplicação de sementes]{.ch}
+
+
+:::
+
+::: {.card}
+[Preços unitários]{.ch}
+
+
+:::
+
+::: {.card}
+[Custos de materiais]{.ch}
+
+
+:::
+
+::: {.card}
+[Tempo de trabalho]{.ch}
+
+
+:::
+
+::: {.card}
+[Custos de mão de obra]{.ch}
+
+
+:::
+
+::: {.card}
+[Despesas de viagem]{.ch}
+
+
+:::
+
+::: {.card}
+[Custos de transporte]{.ch}
+
+
+:::
+
+::: {.card}
+[Comunicação]{.ch}
+
+
+:::
+
+::: {.card}
+[Visão geral]{.ch}
+
+
+:::
+
+::: {.card}
+[Sensibilidade e cenários]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Percorra o modelo planilha por planilha. A visão geral soma os custos, e a última planilha testa cenários.
+:::
+
+## Principais fatores de custo
+
+| Componente | Custo do ensaio (USD) | Parte | Por agricultor (USD) |
+|---|---|---|---|
+| Diárias | 5.752 | 36,8% | 52,29 |
+| Materiais | 4.474 | 28,6% | 40,67 |
+| Mão de obra de campo | 2.236 | 14,3% | 20,33 |
+| Combustível e manutenção | 1.445 | 9,2% | 13,13 |
+| Comunicação | 973 | 6,2% | 8,84 |
+| Ajuda de custo de viagem | 764 | 4,9% | 6,95 |
+| Total | 15.644 |  | 142,22 |
+
+[Ensaio de exemplo, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
+
+## Prática
+
+::: {.cards}
+
+::: {.card}
+[Tarefa]{.ch}
+
+- Formar dois grupos
+- Preencher o modelo de culturas de grãos
+- Salários da sua instituição, preços do mercado local
+:::
+
+::: {.card .alt}
+[Premissas]{.ch}
+
+- 110 agricultores, 10 variedades
+- 84 unidades de plantio por variedade por parcela
+- 2 visitas de pesquisa e 4 de extensão
+- 21 dias úteis por mês, 8 horas por dia
+:::
+
+:::
+
+[Modelo para culturas de grãos (EN) <https://hdl.handle.net/10568/182169><br>Diretrizes (EN) <https://hdl.handle.net/10568/181933>]{.cite}
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Stephen Angudubo e Grecia Benavente]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

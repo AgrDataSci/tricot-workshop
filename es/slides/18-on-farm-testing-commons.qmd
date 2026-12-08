@@ -1,0 +1,196 @@
+---
+title: "Los bienes comunes de los ensayos en finca"
+description: "maniva, datos tricot abiertos, flujos de análisis, la base de conocimiento y el manual"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/18-on-farm-testing-commons.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## Los datos no están en un solo lugar
+
+::: {.cards .four}
+
+::: {.card}
+[Ensayos y mejoramiento]{.ch}
+
+ClimMob, Enterprise Breeding System, BreedBase
+:::
+
+::: {.card .alt}
+[Bancos de germoplasma y hogares]{.ch}
+
+Genesys, RHoMIS
+:::
+
+::: {.card}
+[Repositorios]{.ch}
+
+Dataverse, Zenodo, DSpace, CKAN
+:::
+
+::: {.card .alt}
+[Sin conexión]{.ch}
+
+Formularios en papel, portátiles y computadores de escritorio
+:::
+
+:::
+
+[Cada sistema guarda parte de la evidencia. Ninguno la guarda toda.]{.lead}
+
+## maniva. Bienes comunes abiertos para la investigación agrícola
+
+::: {.layers}
+::: {}
+[Base de conocimiento]{.lh}
+
+*¿Qué dice la evidencia publicada?*
+:::
+::: {}
+[Protocolos]{.lh}
+
+*¿Cómo conduzco un ensayo?*
+:::
+::: {}
+[Datos]{.lh}
+
+*¿Qué encontraron los ensayos?*
+:::
+::: {}
+[Análisis]{.lh}
+
+*¿Cómo razonamos con los datos?*
+:::
+:::
+
+[Pegue esto en cualquier asistente de IA con acceso a la web y luego haga su pregunta.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+::: notes
+Muestre el sitio agrdatasci.github.io/maniva en vivo si hay conexión.
+:::
+
+## tricot-data
+
+::: {.stats}
+
+::: {.stat}
+[511]{.num}
+
+ensayos
+:::
+
+::: {.stat}
+[84.636]{.num}
+
+sitios
+:::
+
+::: {.stat}
+[41]{.num}
+
+cultivos
+:::
+
+::: {.stat}
+[20]{.num}
+
+países
+:::
+
+:::
+
+[Abierto bajo CC0, un DOI permanente.]{.lead}
+
+[doi:10.5281/zenodo.17112491 <https://doi.org/10.5281/zenodo.17112491>, cifras al momento de escribir]{.cite}
+
+## {background-image="../../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Mapa de los sitios de ensayos tricot por grupo de cultivos"}
+
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+## El manual {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="El manual"}
+
+::: {.right}
+- Trece capítulos, diez pasos
+- Calculadoras y SOP
+- [learn.climmob.net](https://learn.climmob.net)
+:::
+
+[Foto: Mabel Nabateregga]{.credit .left}
+
+## Pruébelo con su caso
+
+::: {.cards}
+
+::: {.card}
+[Diseño]{.ch}
+
+¿Cuántas fincas para 10 opciones de sorgo?
+:::
+
+::: {.card}
+[Evidencia]{.ch}
+
+¿Qué sabemos de los segmentos del amaranto?
+:::
+
+::: {.card}
+[Datos]{.ch}
+
+¿Qué ensayos de maní bambara están abiertos?
+:::
+
+:::
+
+[Verifique cada respuesta con su fuente.]{.lead}
+
+## Cómo se suman sus ensayos
+
+::: {.flow}
+
+::: {.step}
+[SOP]{.chev}
+
+Características estándar
+:::
+
+::: {.step}
+[ClimMob]{.chev}
+
+Diseñar y recolectar
+:::
+
+::: {.step}
+[Documentar]{.chev}
+
+Ocho formularios
+:::
+
+::: {.step}
+[Publicar]{.chev}
+
+tricot-data
+:::
+
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

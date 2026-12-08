@@ -1,0 +1,50 @@
+---
+title: "Kuendesha warsha"
+source: facilitate.qmd
+source-commit: ed0acd9
+translation: draft
+---
+
+![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Kikundi cha warsha kikiwa kwenye duara, Ecuador"}
+[Picha: Kauê de Sousa]{.hero-credit}
+
+## Kanuni
+
+- **Kesi ndiyo kazi.** tricot ni moja ya zana. Timu hufanya kazi kwenye zao lao na tatizo lao.
+- **Misingi kabla, kesi pamoja.** Washiriki hujifunza misingi ya tricot [kabla ya warsha](prepare.qmd).
+- **Wakulima ukumbini.** Vipindi vya vikundi huchanganya wakulima na wataalamu, kwa zao na nchi. Wakulima huzungumza kwanza.
+- **Maandishi machache, vitendo zaidi.** Kila kipindi ni kifupi na huishia na kazi kwa vikundi.
+
+## Kurekebisha ratiba
+
+| Muda | Kubaki na |
+|---|---|
+| Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
+| Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
+| Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
+
+[Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne.
+
+## Vipindi vya vikundi
+
+Timu hufanya kazi katika vyumba vya mazao, zikipangwa kwa zao na nchi. Kila chumba hujaza sehemu moja ya turubai ya kesi kutoka kipindi 01.
+
+| Chumba | Swali | Matokeo |
+|---|---|---|
+| I | Je, tatizo lililoripotiwa ndilo tatizo halisi? | Tatizo lililothibitishwa, ushahidi wa kukusanya |
+| II | Chaguo gani zinaweza kulitatua, na tunauliza nini? | Wigo wa suluhisho, swali la utafiti |
+| Kupanga | Tunafanya nini baadaye? | Usanifu wa jaribio, mpango wa data, hatua |
+
+Chapisha [mwongozo na karatasi ya kazi ya Vyumba vya mazao I](../guides/crop-rooms-I.pdf) (PDF kwa Kiingereza, kurasa tatu, na mfano uliojazwa), nakala moja ya karatasi kwa kila chumba.
+
+## Kujiandaa kama mwezeshaji
+
+- Kusanya muhtasari wa kesi wiki moja kabla
+- Andaa chaguo 6 hadi 8 zenye misimbo kwa zoezi la kuonja
+- Tengeneza mradi wa mafunzo wa ClimMob kwa mazoezi
+- Hakikisha kila timu ina simu yenye ODK Collect
+- Badilisha data za mfano kwa data za nchi mwenyeji, pale zilipo
+
+## Kuhariri slaidi
+
+Slaidi ni faili za Quarto katika [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Fanya fork ya hazina, hariri markdown na usukume. GitHub Actions huchapisha tovuti. Maelezo ya mzungumzaji huenda katika vitalu vya `::: notes`. Taja mpiga picha wa kila picha kwenye slaidi inayoionyesha, ona [wapiga picha](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

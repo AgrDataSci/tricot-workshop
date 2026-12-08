@@ -17,6 +17,7 @@ How the slides and site reach teams who work in French, Spanish, Portuguese or S
 - **Words stay text.** Slides keep every word as markdown or SVG text. Figures drawn by the scripts in `script/` take their labels from a `LABELS` dictionary and write `figure.<lang>.svg`. Paper figures and data plots stay in English.
 - **One glossary.** `translations/glossary.csv` fixes the key terms in all five languages. tricot, maniva and ClimMob are never translated and stay as written.
 - **Review before use.** Claude drafts the translations. A native speaker reviews each deck before it is marked `reviewed`. Until then the language home page says the translation is a draft and that the English version prevails.
+- **Reviewers.** Kauê de Sousa reviews Portuguese and Spanish, Rachel Chase reviews French, and a reviewer from WorldVeg reviews Swahili. A reviewer sets `translation: reviewed` in the front matter of each file once it is checked.
 
 ## Alternatives
 

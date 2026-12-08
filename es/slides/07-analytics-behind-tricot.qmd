@@ -1,0 +1,182 @@
+---
+title: "El análisis detrás de los datos tricot"
+description: "Cómo el modelo de Plackett-Luce convierte clasificaciones parciales en respuestas, con el paquete R gosset"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/07-analytics-behind-tricot.qmd
+source-commit: 302ff18
+translation: draft
+---
+
+## De clasificaciones parciales a una sola escala {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="De clasificaciones parciales a una sola escala"}
+
+::: {.right}
+- Cada finca clasifica tres opciones
+- El modelo de Plackett-Luce une todas las clasificaciones
+- El worth es la probabilidad de que una opción sea preferida
+:::
+
+[Foto: Mabel Nabateregga]{.credit .left}
+
+## El modelo de Plackett-Luce {.big-list}
+
+[$$P(i \succ j) = \frac{p_i}{p_i + p_j}$$]{.eq}
+
+- $p_i$ es el worth de la opción $i$, un puntaje positivo
+- $i \succ j$ se lee la opción $i$ es preferida a la opción $j$
+
+## Todas las clasificaciones forman una sola red {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Todas las clasificaciones forman una sola red"}
+
+[Variedades de amaranto, tres ensayos tricot combinados, así que la red no está balanceada]{.cite}
+
+::: notes
+Cada línea es un par de variedades que se encontraron en la misma finca. Plackett-Luce necesita que esta red esté conectada. Como aquí se combinan tres ensayos, algunas variedades se encuentran a menudo y otras rara vez.
+:::
+
+## Una pregunta, una función
+
+| Pregunta | gosset |
+|---|---|
+| ¿Qué opciones prefiere la gente? | `PlackettLuce()`, `plot()` |
+| ¿Mejor que el testigo? | `reliability()` |
+| ¿Qué características guían la elección? | `kendallTau()` |
+| ¿Quién prefiere qué? | `pltree()` |
+| ¿El mismo ganador en cada característica? | `worth_map()` |
+| ¿El general coincide con el rendimiento? | `compare()` |
+
+[[gosset, paquete R](https://agrdatasci.github.io/gosset/) · [pygosset, versión en Python](https://github.com/AgrDataSci/pygosset)]{.cite}
+
+::: notes
+Cada una de las siguientes diapositivas responde una pregunta con una función. Las figuras vienen de las dos viñetas de gosset, con datos tricot reales. Quienes trabajan en Python usan los mismos nombres de funciones en pygosset y pyPlackettLuce, las versiones en Python de maniva.
+:::
+
+## ¿Qué opciones prefiere la gente? {.gslide}
+
+![](../../assets/img/gosset/plfit-1.png){.gfig fig-alt="¿Qué opciones prefiere la gente?"}
+
+[`PlackettLuce()`]{.func}
+
+[Eba de 13 genotipos de yuca, 1.000 consumidores en Nigeria y Camerún, viñeta 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Log-worth con intervalos. Las opciones a la derecha son preferidas. Intervalos que se solapan significan que no hay diferencia clara.
+:::
+
+## ¿Mejor que el testigo? {.gslide}
+
+![](../../assets/img/gosset/reliability-1.png){.gfig fig-alt="¿Mejor que el testigo?"}
+
+[`reliability()`]{.func}
+
+[Eba de 13 genotipos de yuca, 1.000 consumidores en Nigeria y Camerún, viñeta 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Probabilidad de ser preferida sobre el testigo, Obasanjo-2. Por encima de 0,5 supera al testigo, por mercado.
+:::
+
+## ¿Qué características guían la elección? {.gslide}
+
+![](../../assets/img/gosset/kendall-1.png){.gfig fig-alt="¿Qué características guían la elección?"}
+
+[`kendallTau()`]{.func}
+
+[Eba de 13 genotipos de yuca, 1.000 consumidores en Nigeria y Camerún, viñeta 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Correlación de Kendall de cada característica con la aceptación general. El sabor lidera en ambos mercados.
+:::
+
+## ¿Quién prefiere qué? {.gslide}
+
+![](../../assets/img/gosset/node_info2-1.png){.gfig fig-alt="¿Quién prefiere qué?"}
+
+[`pltree()`]{.func}
+
+[Frijol común, 10 variedades, cinco temporadas en Nicaragua, viñeta 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Un árbol Plackett-Luce divide las fincas por la lluvia de los primeros 45 días. La clasificación cambia entre los dos grupos.
+:::
+
+## ¿El mismo ganador en cada característica? {.gslide}
+
+![](../../assets/img/gosset/worthmap-1.png){.gfig fig-alt="¿El mismo ganador en cada característica?"}
+
+[`worth_map()`]{.func}
+
+[Frijol común, 10 variedades, cinco temporadas en Nicaragua, viñeta 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Worth de cada variedad para cada característica. Busque variedades fuertes en el general y en las características que más pesan para los agricultores.
+:::
+
+## ¿El general coincide con el rendimiento? {.gslide}
+
+![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="¿El general coincide con el rendimiento?"}
+
+[`compare()`]{.func}
+
+[Frijol común, 10 variedades, cinco temporadas en Nicaragua, viñeta 1 de gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Coincidencia entre la apreciación general y el rendimiento. Los puntos lejos de cero son variedades que los agricultores valoran por más que el rendimiento.
+:::
+
+## Leer en tres pasos
+
+::: {.flow}
+
+::: {.step}
+[Clasificación]{.chev}
+
+¿Qué opciones están arriba?
+:::
+
+::: {.step}
+[Solapamiento]{.chev}
+
+¿Se solapan los intervalos?
+:::
+
+::: {.step}
+[Testigo]{.chev}
+
+¿Mejor que el testigo?
+:::
+
+:::
+
+## Para aprender más
+
+::: {.res .code}
+[Código]{.kind} **[Priorización de características y desempeño de cultivos (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Viñeta 1 de gosset, frijol común en Nicaragua]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[Pruebas con consumidores de gari y eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Viñeta 2 de gosset, yuca en Nigeria y Camerún]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso con registros de decisión, en R y Python, parte de maniva]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Versiones en Python de gosset y PlackettLuce, para equipos sin R]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

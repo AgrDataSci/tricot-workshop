@@ -1,0 +1,46 @@
+---
+title: "Antes da oficina"
+source: prepare.qmd
+source-commit: 6b74481
+translation: draft
+---
+
+![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Agricultores no Benin"}
+[Foto: Neil Palmer]{.hero-credit}
+
+Para aproveitar ao máximo a oficina, os participantes leem o manual e assistem ao curso on-line antes. Na sala explicamos os conceitos e as lições aprendidas, e passamos a maior parte do tempo delineando o ensaio de cada equipe. O manual e o curso estão em inglês.
+
+## O manual
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Treze capítulos seguem os dez passos de um ensaio tricot, com calculadoras de tamanho de amostra e sementes, SOPs por cultura e modelos de custos.
+
+## O curso on-line
+
+Sete módulos curtos. Todos os vídeos estão na [pasta do curso](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD).
+
+| Módulo | O que cobre | Antes da sessão |
+|---|---|---|
+| [Visão geral do curso](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | Como o curso é organizado | 01 |
+| [1. Experimentação agrícola](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Variabilidade, validade, repetição e casualização | 02 |
+| [2. A participação no melhoramento de culturas](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Experimentos de agricultores, PVS, ensaios mãe e bebê | 02 |
+| [3. A abordagem tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Comparações triádicas, blocos incompletos, ClimMob | 03 |
+| [4. Heterogeneidade no melhoramento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, ambientes-alvo, tipologias de propriedades | 11 |
+| [5. Definir os objetivos do ensaio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Perfis de produto, tipos de ensaio, tamanho de amostra | 11 |
+| [6. Ética e fluxo de dados](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Consentimento, só os dados necessários, retorno aos agricultores | 17 |
+| [7. Dados FAIR e metadados](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Metadados, ontologias, SOPs | 17 |
+
+## O seu caso
+
+Cada equipe de cultura e país traz um resumo de uma página.
+
+- Cultura e área-alvo
+- Usuários-alvo
+- O problema como os agricultores ou parceiros o relataram
+- O que já foi tentado
+- Dados e parceiros existentes
+
+## As suas ferramentas
+
+- Uma conta no [climmob.net](https://climmob.net)
+- Um celular para a coleta de dados, com ODK Collect no [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) ou [FormShare](https://apps.apple.com/app/id6790811013) no iPhone, ou um navegador
+- Um notebook para as sessões de ClimMob

@@ -1,0 +1,64 @@
+---
+title: "Agenda de ejemplo"
+subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
+source: agenda.qmd
+source-commit: e6a63f5
+translation: draft
+---
+
+Una agenda de cuatro días que usa todas las sesiones. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
+
+::: {.day-head}
+### Día 1, martes. Comprender
+:::
+
+| Hora | Sesión | Responsable | Diapositivas |
+|---|---|---|---|
+| 09:15 | Apertura y bienvenida | OrganizaciónAnfitriona | |
+| 10:05 | Presentación del proyecto | LíderProyecto | |
+| 10:20 | Objetivos del taller y el proceso de diseño | LíderTaller | [abrir](slides/01-workshop-objectives.qmd) |
+| 10:30 | La participación en el mejoramiento de cultivos | FacilitadorTaller | [abrir](slides/02-participation-in-crop-improvement.qmd) |
+| 11:20 | Introducción al enfoque tricot | FacilitadorTaller | [abrir](slides/03-introduction-to-tricot.qmd) |
+| 11:50 | Lecciones aprendidas de tricot en el país anfitrión y otros países | FacilitadorTaller | [abrir](slides/04-lessons-learned.qmd) |
+| 13:30 | El problema detrás del problema, y Salas por cultivo I | FacilitadorTaller, facilitadores de sala | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| 15:10 | tricot en la práctica I. Degustación de chocolate | FacilitadorTaller | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
+| 16:00 | Cierre | | |
+
+::: {.day-head}
+### Día 2, miércoles. Enmarcar
+:::
+
+| Hora | Sesión | Responsable | Diapositivas |
+|---|---|---|---|
+| 09:00 | El análisis detrás de los datos tricot | FacilitadorTaller | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| 09:15 | Repaso y resultados del chocolate | FacilitadorTaller | [abrir](slides/08-reading-the-results.qmd) |
+| 09:45 | De los resultados a las decisiones | FacilitadorTaller | [abrir](slides/09-from-results-to-decisions.qmd) |
+| 10:35 | Lo que tricot puede y no puede evaluar | FacilitadorTaller | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| 11:05 | Definir los objetivos del ensayo. Selección de participantes y variedades | FacilitadorTaller | [abrir](slides/11-define-trial-objectives.qmd) |
+| 11:30 | Salas por cultivo II. Espacio de soluciones y preguntas de investigación | FacilitadorTaller | [abrir](slides/12-crop-rooms-II.qmd) |
+| 13:30 | Presupuesto de ensayos tricot | FacilitadorTaller | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
+| 14:00 | Lecciones aprendidas de tricot en el país anfitrión | OrganizaciónAnfitriona | |
+| 15:00 | Visita al banco de germoplasma o al campo | OrganizaciónAnfitriona | |
+| 16:00 | Cierre | | |
+
+::: {.day-head}
+### Día 3, jueves. Elegir y diseñar
+:::
+
+| Hora | Sesión | Responsable | Diapositivas |
+|---|---|---|---|
+| 09:00 | Introducción a ClimMob | FacilitadorTaller | [abrir](slides/14-introduction-to-climmob.qmd) |
+| 09:30 | Diseño del ensayo en ClimMob | FacilitadorTaller | [abrir](slides/15-trial-design-on-climmob.qmd) |
+| 10:35 | ClimMob avanzado, diseño y operación | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
+| 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-sops-data-governance.qmd) |
+| 11:45 | Los bienes comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
+| 13:30 | tricot en la práctica II. Evaluación de plantas o productos alimentarios | FacilitadorTaller | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
+| 14:50 | Otros casos (herramientas de integración) del país anfitrión | OrganizaciónAnfitriona | |
+| 15:30 | Certificados | OrganizaciónAnfitriona | |
+| 16:00 | Cierre | | |
+
+::: {.day-head}
+### Día 4, viernes. Reunión interna del proyecto
+:::
+
+Planificación del proyecto y evaluación del taller, solo para los equipos del proyecto.

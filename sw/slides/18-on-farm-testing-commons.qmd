@@ -1,0 +1,196 @@
+---
+title: "Rasilimali za pamoja za majaribio shambani"
+description: "maniva, data huria ya tricot, mtiririko wa uchambuzi, hazina ya maarifa na kitabu cha mwongozo"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/18-on-farm-testing-commons.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## Data haziko mahali pamoja
+
+::: {.cards .four}
+
+::: {.card}
+[Majaribio na uzalishaji]{.ch}
+
+ClimMob, Enterprise Breeding System, BreedBase
+:::
+
+::: {.card .alt}
+[Benki za jeni na kaya]{.ch}
+
+Genesys, RHoMIS
+:::
+
+::: {.card}
+[Hazina za data]{.ch}
+
+Dataverse, Zenodo, DSpace, CKAN
+:::
+
+::: {.card .alt}
+[Nje ya mtandao]{.ch}
+
+Fomu za karatasi, kompyuta mpakato na za mezani
+:::
+
+:::
+
+[Kila mfumo una sehemu ya ushahidi. Hakuna ulio nao wote.]{.lead}
+
+## maniva. Rasilimali za pamoja huria kwa utafiti wa kilimo
+
+::: {.layers}
+::: {}
+[Hazina ya maarifa]{.lh}
+
+*Ushahidi uliochapishwa unasema nini?*
+:::
+::: {}
+[Itifaki]{.lh}
+
+*Ninaendeshaje jaribio?*
+:::
+::: {}
+[Data]{.lh}
+
+*Majaribio yaligundua nini?*
+:::
+::: {}
+[Uchambuzi]{.lh}
+
+*Tunafikiriaje kwa kutumia data?*
+:::
+:::
+
+[Bandika hiki kwenye msaidizi yeyote wa AI wenye mtandao, kisha uliza swali lako.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+::: notes
+Onyesha tovuti agrdatasci.github.io/maniva moja kwa moja ikiwa kuna mtandao.
+:::
+
+## tricot-data
+
+::: {.stats}
+
+::: {.stat}
+[511]{.num}
+
+majaribio
+:::
+
+::: {.stat}
+[84,636]{.num}
+
+maeneo
+:::
+
+::: {.stat}
+[41]{.num}
+
+mazao
+:::
+
+::: {.stat}
+[20]{.num}
+
+nchi
+:::
+
+:::
+
+[Huria chini ya CC0, DOI moja ya kudumu.]{.lead}
+
+[doi:10.5281/zenodo.17112491 <https://doi.org/10.5281/zenodo.17112491>, takwimu wakati wa kuandika]{.cite}
+
+## {background-image="../../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Ramani ya maeneo ya majaribio ya tricot kwa kundi la mazao"}
+
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+## Kitabu cha mwongozo {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Kitabu cha mwongozo"}
+
+::: {.right}
+- Sura kumi na tatu, hatua kumi
+- Vikokotoo na SOP
+- [learn.climmob.net](https://learn.climmob.net)
+:::
+
+[Picha: Mabel Nabateregga]{.credit .left}
+
+## Jaribu na kesi yako
+
+::: {.cards}
+
+::: {.card}
+[Usanifu]{.ch}
+
+Mashamba mangapi kwa chaguo 10 za mtama?
+:::
+
+::: {.card}
+[Ushahidi]{.ch}
+
+Tunajua nini kuhusu makundi ya mchicha?
+:::
+
+::: {.card}
+[Data]{.ch}
+
+Majaribio gani ya njugu mawe yako huria?
+:::
+
+:::
+
+[Hakiki kila jibu dhidi ya chanzo chake.]{.lead}
+
+## Jinsi majaribio yenu yanavyojiunga
+
+::: {.flow}
+
+::: {.step}
+[SOP]{.chev}
+
+Sifa za kawaida
+:::
+
+::: {.step}
+[ClimMob]{.chev}
+
+Sanifu na kusanya
+:::
+
+::: {.step}
+[Weka kumbukumbu]{.chev}
+
+Fomu nane
+:::
+
+::: {.step}
+[Chapisha]{.chev}
+
+tricot-data
+:::
+
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

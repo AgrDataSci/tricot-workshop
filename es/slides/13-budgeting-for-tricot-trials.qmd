@@ -1,0 +1,203 @@
+---
+title: "Presupuesto de ensayos tricot"
+description: "Los factores de costo de un ensayo tricot y las plantillas de presupuesto"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/13-budgeting-for-tricot-trials.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Por qué importa estimar los costos {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Por qué importa estimar los costos"}
+
+::: {.right}
+- Presupuestos realistas y movilización de recursos
+- Factores de costo y eficiencia, sin perder calidad de datos
+- Reparto justo de costos entre investigación, extensión y sistemas de semillas
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## Estimar los costos apoya el escalamiento
+
+::: {.flow}
+
+::: {.step}
+[Planificar]{.chev}
+
+Planificación y presupuestos estándar
+:::
+
+::: {.step}
+[Negociar]{.chev}
+
+Costos compartidos entre socios
+:::
+
+::: {.step}
+[Reportar]{.chev}
+
+Rendición de cuentas sobre los costos
+:::
+
+::: {.step}
+[Escalar]{.chev}
+
+tricot en más programas de mejoramiento
+:::
+
+:::
+
+::: notes
+Hay planes para escalar tricot a la mayoría de los programas de mejoramiento. La estimación de costos es lo que lo hace creíble.
+:::
+
+## Plantillas de presupuesto
+
+| Recurso | Enlace |
+|---|---|
+| Plantilla para cultivos de grano (EN) | <https://hdl.handle.net/10568/182169> |
+| Plantilla para raíces, tubérculos y bananos (EN) | <https://hdl.handle.net/10568/182170> |
+| Directrices (EN) | <https://hdl.handle.net/10568/181933> |
+
+## Trece hojas, un presupuesto de ensayo
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Introducción]{.ch}
+
+
+:::
+
+::: {.card}
+[Dimensión del ensayo]{.ch}
+
+
+:::
+
+::: {.card}
+[Semilla requerida]{.ch}
+
+
+:::
+
+::: {.card}
+[Multiplicación de semilla]{.ch}
+
+
+:::
+
+::: {.card}
+[Precios unitarios]{.ch}
+
+
+:::
+
+::: {.card}
+[Costos de materiales]{.ch}
+
+
+:::
+
+::: {.card}
+[Tiempo de trabajo]{.ch}
+
+
+:::
+
+::: {.card}
+[Costos de mano de obra]{.ch}
+
+
+:::
+
+::: {.card}
+[Gastos de viaje]{.ch}
+
+
+:::
+
+::: {.card}
+[Costos de transporte]{.ch}
+
+
+:::
+
+::: {.card}
+[Comunicación]{.ch}
+
+
+:::
+
+::: {.card}
+[Resumen]{.ch}
+
+
+:::
+
+::: {.card}
+[Sensibilidad y escenarios]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Recorra la plantilla hoja por hoja. El resumen suma los costos, y la última hoja prueba escenarios.
+:::
+
+## Principales factores de costo
+
+| Componente | Costo del ensayo (USD) | Parte | Por agricultor (USD) |
+|---|---|---|---|
+| Viáticos | 5.752 | 36,8% | 52,29 |
+| Materiales | 4.474 | 28,6% | 40,67 |
+| Mano de obra de campo | 2.236 | 14,3% | 20,33 |
+| Combustible y mantenimiento | 1.445 | 9,2% | 13,13 |
+| Comunicación | 973 | 6,2% | 8,84 |
+| Viático de viaje | 764 | 4,9% | 6,95 |
+| Total | 15.644 |  | 142,22 |
+
+[Ensayo de ejemplo, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
+
+## Práctica
+
+::: {.cards}
+
+::: {.card}
+[Tarea]{.ch}
+
+- Formar dos grupos
+- Llenar la plantilla de cultivos de grano
+- Salarios de su institución, precios del mercado local
+:::
+
+::: {.card .alt}
+[Supuestos]{.ch}
+
+- 110 agricultores, 10 variedades
+- 84 unidades de siembra por variedad por parcela
+- 2 visitas de investigación y 4 de extensión
+- 21 días laborables al mes, 8 horas al día
+:::
+
+:::
+
+[Plantilla para cultivos de grano (EN) <https://hdl.handle.net/10568/182169><br>Directrices (EN) <https://hdl.handle.net/10568/181933>]{.cite}
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Stephen Angudubo y Grecia Benavente]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

@@ -1,0 +1,149 @@
+---
+title: "ClimMob avançado, delineamento e operação"
+description: "Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/16-climmob-advanced.qmd
+source-commit: 32c7042
+translation: draft
+---
+
+## Resolver problemas
+
+| Problema | Solução |
+|---|---|
+| Formulário cancelado no ODK | Perdido de vez. Salvar, nunca cancelar |
+| Agricultor enviado duas vezes | Resolver antes de fechar |
+| QR code ilegível | Digitar o código no Enketo |
+| Opções alteradas depois do delineamento | Rebalancear e confirmar de novo |
+
+## Ficar de olho nos dados {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="Ficar de olho nos dados"}
+
+::: {.right}
+- Envios por momento e por técnico de campo
+- Acompanhar enquanto os agricultores lembram
+- GPS e data de plantio presentes
+:::
+
+[Foto: Bioversity International]{.credit .left}
+
+[Wiggins et al. (2011) IEEE e-Science Workshops <https://doi.org/10.1109/eScienceW.2011.27>]{.cite}
+
+::: notes
+Um levantamento de Wiggins e colegas com projetos de ciência cidadã mostrou que a maioria combina vários controles de qualidade dos dados, como capacitação, revisão por especialistas e validação automática, em vez de depender de um só.
+:::
+
+## Documentar o ensaio
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Colaboradores]{.ch}
+
+
+:::
+
+::: {.card}
+[Financiadores]{.ch}
+
+
+:::
+
+::: {.card}
+[Delineamento]{.ch}
+
+
+:::
+
+::: {.card}
+[Genótipos]{.ch}
+
+
+:::
+
+::: {.card}
+[Recrutamento]{.ch}
+
+
+:::
+
+::: {.card}
+[Capacitação]{.ch}
+
+
+:::
+
+::: {.card}
+[Coleta de dados]{.ch}
+
+
+:::
+
+::: {.card}
+[Comunicação dos resultados]{.ch}
+
+
+:::
+
+:::
+
+[Sem documentação, os dados não podem ser reutilizados.]{.lead}
+
+## O conjunto de software {.suite}
+
+| Pacote | O que faz | Links |
+|---|---|---|
+| [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) | Cliente da API da plataforma ClimMob | [GitHub](https://github.com/AgrDataSci/ClimMobTools) · [CRAN](https://CRAN.R-project.org/package=ClimMobTools) |
+| [gosset](https://github.com/AgrDataSci/gosset) | Análise de dados de ensaios, da síntese à seleção de modelos e à visualização | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
+| [climatrends](https://github.com/AgrDataSci/climatrends) | Índices climáticos para tendências, ecologia e modelagem de culturas | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
+| [chirps](https://github.com/AgrDataSci/chirps) | Chuva e temperatura diárias do CHIRPS e do CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | O modelo de Plackett-Luce para ranqueamentos | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+
+[As equipes sem R usam as versões em Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) e [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+
+[Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
+
+## O ciclo funcionou?
+
+::: {.cards .two}
+
+::: {.card}
+[Conclusão]{.ch}
+
+Agricultores que responderam a todos os momentos
+:::
+
+::: {.card}
+[Gênero]{.ch}
+
+As proporções batem com quem cultiva
+:::
+
+::: {.card}
+[Retorno]{.ch}
+
+Agricultores que entram no ciclo seguinte
+:::
+
+::: {.card}
+[Adoção]{.ch}
+
+Agricultores que ficam com uma opção
+:::
+
+:::
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

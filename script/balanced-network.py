@@ -13,6 +13,7 @@ import networkx as nx
 GREEN, BURGUNDY, INK, LINE = '#34512f', '#6b4044', '#18231a', '#9db596'
 plt.rcParams['font.family'] = 'Inter'
 plt.rcParams['svg.fonttype'] = 'none'
+plt.rcParams['svg.hashsalt'] = 'tricot-workshop'
 
 LABELS = {
     'en': {
@@ -22,6 +23,14 @@ LABELS = {
         'every': 'Check on every farm',
         'every_sub': 'The check on 9 farms, the other options on 2 or 3',
     },
+    'fr': {'check': 'Témoin', 'balanced': 'Équilibré', 'balanced_sub': '9 options, 9 fermes, chaque option dans 3 fermes',
+           'every': 'Témoin dans chaque ferme', 'every_sub': 'Le témoin dans 9 fermes, les autres options dans 2 ou 3'},
+    'es': {'check': 'Testigo', 'balanced': 'Balanceado', 'balanced_sub': '9 opciones, 9 fincas, cada opción en 3 fincas',
+           'every': 'Testigo en cada finca', 'every_sub': 'El testigo en 9 fincas, las demás opciones en 2 o 3'},
+    'pt': {'check': 'Testem.', 'balanced': 'Balanceado', 'balanced_sub': '9 opções, 9 propriedades, cada opção em 3',
+           'every': 'Testemunha em cada propriedade', 'every_sub': 'A testemunha em 9 propriedades, as outras opções em 2 ou 3'},
+    'sw': {'check': 'Kigezo', 'balanced': 'Uwiano sawa', 'balanced_sub': 'Chaguo 9, mashamba 9, kila chaguo katika mashamba 3',
+           'every': 'Kigezo katika kila shamba', 'every_sub': 'Kigezo katika mashamba 9, chaguo nyingine katika 2 au 3'},
 }
 
 opts = list('ABCDEFGHI')

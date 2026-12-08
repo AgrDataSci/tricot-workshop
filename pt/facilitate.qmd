@@ -1,0 +1,50 @@
+---
+title: "Conduzir uma oficina"
+source: facilitate.qmd
+source-commit: ed0acd9
+translation: draft
+---
+
+![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Um grupo da oficina em círculo, Equador"}
+[Foto: Kauê de Sousa]{.hero-credit}
+
+## Princípios
+
+- **O caso é o trabalho.** O tricot é uma das ferramentas. As equipes trabalham na sua própria cultura e no seu próprio problema.
+- **O básico antes, os casos juntos.** Os participantes aprendem o básico do tricot [antes da oficina](prepare.qmd).
+- **Agricultores na sala.** As sessões em grupo misturam agricultores e equipe técnica, por cultura e país. Os agricultores falam primeiro.
+- **Menos texto, mais prática.** Cada sessão é curta e termina com uma tarefa para os grupos.
+
+## Adaptar o programa
+
+| Duração | Manter |
+|---|---|
+| Meio dia | 01, 03, 05 e uma sala por cultura |
+| Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
+| Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
+
+A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias.
+
+## Sessões em grupo
+
+As equipes trabalham em salas por cultura, agrupadas por cultura e país. Cada sala preenche um bloco do canvas do caso da sessão 01.
+
+| Sala | Pergunta | Resultado |
+|---|---|---|
+| I | O problema relatado é o problema real? | Problema validado, evidências a coletar |
+| II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
+| Planejamento | O que fazemos agora? | Delineamento do ensaio, plano de dados, ações |
+
+Imprima o [guia e a folha de trabalho das Salas por cultura I](../guides/crop-rooms-I.pdf) (PDF em inglês, três páginas, com um exemplo preenchido), uma cópia da folha por sala.
+
+## Preparar-se como facilitador
+
+- Recolher os resumos de caso uma semana antes
+- Preparar 6 a 8 opções codificadas para o exercício de degustação
+- Criar um projeto de treinamento no ClimMob para os exercícios
+- Verificar se cada equipe tem um celular com ODK Collect
+- Substituir os dados de exemplo por dados do país anfitrião, onde existirem
+
+## Editar os slides
+
+Os slides são arquivos Quarto em [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Faça um fork do repositório, edite o markdown e faça push. O GitHub Actions publica o site. As notas do apresentador vão em blocos `::: notes`. Dê crédito a cada foto no slide que a mostra, veja os [créditos das fotos](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

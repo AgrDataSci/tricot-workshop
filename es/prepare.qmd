@@ -1,0 +1,46 @@
+---
+title: "Antes del taller"
+source: prepare.qmd
+source-commit: 6b74481
+translation: draft
+---
+
+![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Agricultores en Benín"}
+[Foto: Neil Palmer]{.hero-credit}
+
+Para aprovechar al máximo el taller, los participantes leen el manual y ven el curso en línea antes. En la sala explicamos los conceptos y las lecciones aprendidas, y dedicamos la mayor parte del tiempo a diseñar el ensayo de cada equipo. El manual y el curso están en inglés.
+
+## El manual
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Trece capítulos siguen los diez pasos de un ensayo tricot, con calculadoras de tamaño de muestra y semilla, SOP por cultivo y plantillas de costos.
+
+## El curso en línea
+
+Siete módulos cortos. Todos los videos están en la [carpeta del curso](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD).
+
+| Módulo | Qué cubre | Antes de la sesión |
+|---|---|---|
+| [Presentación del curso](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | Cómo se organiza el curso | 01 |
+| [1. Experimentación agrícola](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Variabilidad, validez, repetición y aleatorización | 02 |
+| [2. La participación en el mejoramiento de cultivos](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Experimentos de agricultores, PVS, ensayos madre y bebé | 02 |
+| [3. El enfoque tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Comparaciones triádicas, bloques incompletos, ClimMob | 03 |
+| [4. Heterogeneidad en el fitomejoramiento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, ambientes objetivo, tipologías de fincas | 11 |
+| [5. Definir los objetivos del ensayo](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Perfiles de producto, tipos de ensayo, tamaño de muestra | 11 |
+| [6. Ética y flujo de datos](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Consentimiento, solo los datos necesarios, retroalimentación a los agricultores | 17 |
+| [7. Datos FAIR y metadatos](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Metadatos, ontologías, SOP | 17 |
+
+## Su caso
+
+Cada equipo por cultivo y país trae un resumen de una página.
+
+- Cultivo y zona objetivo
+- Usuarios objetivo
+- El problema tal como lo reportaron los agricultores o socios
+- Lo que ya se ha probado
+- Datos y socios existentes
+
+## Sus herramientas
+
+- Una cuenta en [climmob.net](https://climmob.net)
+- Un teléfono para la recolección de datos, con ODK Collect en [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) o [FormShare](https://apps.apple.com/app/id6790811013) en iPhone, o un navegador
+- Una computadora portátil para las sesiones de ClimMob

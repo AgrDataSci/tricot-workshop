@@ -1,0 +1,70 @@
+---
+title: "Kusoma matokeo"
+description: "Muhtasari na usomaji unaoongozwa wa ripoti ya ClimMob ya zoezi la kuonja"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-21.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/08-reading-the-results.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Kusoma ripoti ya ClimMob
+
+| Sehemu | Inachokueleza |
+|---|---|
+| Ushiriki | Nani alijibu nini |
+| Kupendwa | Mara ngapi bora au duni |
+| Log-worth | Uwezekano wa kupendelewa |
+| Uhusiano wa sifa | Kinachoongoza uchaguzi wa jumla |
+| Dhidi ya kigezo | Mara ngapi chaguo kinakishinda |
+
+## Matokeo yetu
+
+::: {.placeholder}
+Bandika hapa mchoro wa log-worth kutoka ripoti
+:::
+
+::: notes
+Chaguo lipi lilishinda? Je, la jumla linafuata ladha au umbile? Vipindi vinaingiliana wapi?
+:::
+
+## Ripoti inatueleza nini
+
+::: {.cards}
+
+::: {.card}
+[Kutoka zoezi hili]{.ch}
+
+- Pendeleo, pamoja na uwezekano
+- Sifa zipi zinaliongoza
+- Tofauti kati ya makundi
+:::
+
+::: {.card .alt}
+[Katika jaribio kamili, pia]{.ch}
+
+- Bora kwa kiasi gani, kwa vipimo vya mavuno vya wakulima
+- Kwa nini, kwa upangaji wa sifa na data za maabara
+- Matokeo thabiti, kwa takriban marudio 30 kwa kila chaguo
+:::
+
+:::
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+Kuonja kunatoa sampuli ndogo, hivyo vipindi vinaingiliana. Kipindi cha 04 kinaonyesha ushahidi wa safu ya kulia.
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

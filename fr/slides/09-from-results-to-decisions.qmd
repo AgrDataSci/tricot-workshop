@@ -1,0 +1,383 @@
+---
+title: "Des résultats aux décisions"
+description: "L'arachide en Tanzanie, des classements des agriculteurs aux décisions de sélection, de semences et de mise à l'échelle"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/09-from-results-to-decisions.qmd
+source-commit: 48fe9fd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+
+[Des classements aux recommandations, pour la sélection, les systèmes semenciers et la mise à l'échelle.]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## Une seule chaîne, de la demande du marché aux variétés homologuées
+
+::: {.flow}
+
+::: {.step}
+[Marché]{.chev}
+
+Enquêtes auprès des commerçants et des agriculteurs, 2023
+:::
+
+::: {.step}
+[Profils]{.chev}
+
+GloMIP précoce beige, moyen rouge, moyen beige
+:::
+
+::: {.step}
+[Essais]{.chev}
+
+tricot, 1 186 agriculteurs, cinq saisons
+:::
+
+::: {.step}
+[Décisions]{.chev}
+
+TARIKA 1 et 2 homologuées, semences par zone
+:::
+
+:::
+
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
+
+## Cinq vérifications entre un classement et une décision {.numbered-list}
+
+1. **Dispositif.** Quelles entrées, quel témoin, combien d'agriculteurs ?
+2. **Battre le témoin.** Les agriculteurs la préfèrent-ils à la variété qu'ils cultivent ?
+3. **Moteurs.** Quels caractères font bouger le choix global ?
+4. **Stabilité.** Même classement selon les saisons et les zones ?
+5. **Porte du profil.** Répond-elle au profil de produit ?
+
+[Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
+
+::: notes
+Les cinq vérifications fonctionnent comme les portes d'étape qu'Egesi et ses collègues décrivent pour les programmes de sélection du manioc en Afrique subsaharienne. À chaque porte, un candidat avance, recule ou s'arrête, et les preuves de la décision sont consignées.
+:::
+
+## Essais d'arachide du TARI, cinq saisons {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/map-zones.svg){fig-alt="Carte de la Tanzanie avec les zones agroécologiques et les agriculteurs ayant classé la préférence globale à chaque saison, de 2021 à 2024-25"}
+:::
+
+::: {.right}
+
+::: {.stats}
+
+::: {.stat}
+[1,186]{.num}
+
+agriculteurs ont classé la préférence globale
+:::
+
+::: {.stat}
+[56]{.num}
+
+génotypes, Mnanje 2009 comme témoin
+:::
+
+::: {.stat}
+[16]{.num}
+
+régions dans les zones utilisées par le TARI
+:::
+
+::: {.stat}
+[4]{.num}
+
+zones avec 100 agriculteurs ou plus
+:::
+
+:::
+
+
+:::
+
+[[Carte](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/map_groundnut_tanzania.py)<br>Données du TARI (Happy Daudi et Joachim Madeni) dans tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Centre (Dodoma, Tabora), Hautes terres du Sud (Songwe, Katavi, Iringa), Sud (Mtwara, Ruvuma, Lindi) et Ouest (Kigoma, Shinyanga, Simiyu). Agriculteurs ayant classé la préférence globale par saison : 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Huit n'ont pas de coordonnées publiées, d'où 1 178 points. Seule la saison 2024-25 enregistre la région. Les sites antérieurs prennent la région du site le plus proche dont la région est connue. Lac (74 agriculteurs) et Est (17) sont trop petites pour être analysées seules. Les régions hors du tableau du TARI prennent leur zone habituelle sur la carte. D'autres cartes publiées regroupent certaines régions autrement, par exemple Tabora dans l'Ouest.
+:::
+
+## Quatre variétés récentes sont dans les essais
+
+::: {.cards}
+
+::: {.card}
+[Naliendele 2016]{.ch}
+
+Tolérance aux ravageurs et maladies. Testée depuis 2022-23.
+:::
+
+::: {.card}
+[Tanzanut 2016]{.ch}
+
+Qualité du produit. Testée depuis 2022-23.
+:::
+
+::: {.card}
+[TARIKA 1 et 2]{.ch}
+
+Tolérance à la rouille et rendement, graine beige, 110 à 115 jours. Testées en 2021 et 2024-25.
+:::
+
+:::
+
+[Où, et pour quels caractères, les agriculteurs classent-ils chacune le plus haut ?]{.lead}
+
+## Préférence globale face à Mnanje 2009 {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/reliability-pooled.svg){fig-alt="Probabilité que les agriculteurs préfèrent chaque entrée à Mnanje 2009, cinq saisons"}
+:::
+
+::: {.right}
+**TARIKA 2** est préférée à Mnanje 2009 dans 62 % des cas (58 agriculteurs).
+
+**Naliendele 2016** 58 % (128 agriculteurs).
+
+**Tanzanut 2016** et **TARIKA 1** sont à égalité au global. Leurs atouts apparaissent par caractère et par zone.
+:::
+
+[Étape 2 · gosset::reliability(), entrées classées par 50 agriculteurs ou plus, bleu nettement au-dessus, rouge nettement en dessous (1 ET)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Mnanje 2009 est un témoin exigeant. Beaucoup de lignées en cours de sélection sont classées en dessous, comme attendu avant homologation. Le script R fait foi, et sa traduction Python est vérifiée par rapport à lui. Les figures viennent de l'exécution de référence Python antérieure, dont les fiabilités et le tau de Kendall concordent avec R à 0,005 près. Ses intervalles utilisent la méthode delta et sont plus larges que les quasi-erreurs types de R.
+:::
+
+## Les agriculteurs choisissent sur la couleur, le marché et la taille du grain {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/kendall-tau.svg){fig-alt="Tau de Kendall entre chaque caractère et la préférence globale"}
+:::
+
+::: {.right}
+**La couleur du grain** (0,69), **la valeur marchande** (0,66) et **la taille du grain** (0,62) arrivent en tête.
+
+**Le rendement** suit (0,46).
+
+**La résistance aux maladies** (0,13) fait à peine bouger le choix global.
+:::
+
+[Étape 3 · gosset::kendallTau() avec la préférence globale, 492 à 1 135 agriculteurs par caractère<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Le rendement en gousses, la teneur en huile et le rendement en fanes suivent le rendement. La vigueur (0,12) fait aussi à peine bouger le choix global. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> et le rapport d'intelligence de marché, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, ont trouvé la même chose.
+:::
+
+## Chaque variété a sa zone {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/09/zones.svg){fig-alt="Probabilité d'être préférée à Mnanje 2009 par zone pour les quatre variétés récentes"}
+:::
+
+::: {.right}
+**Centre** Les quatre variétés battent Mnanje 2009, TARIKA 2 à 0,88, TARIKA 1 à 0,72.
+
+**Hautes terres du Sud** Naliendele 2016 arrive en tête (0,66).
+
+**Sud** Mnanje 2009 reste la variété à battre.
+:::
+
+[Étape 4 · Plackett-Luce par zone, cinq saisons<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Agriculteurs par zone : Hautes terres du Sud 340, Centre 318, Sud 283, Ouest 146. La zone Ouest a trop peu d'agriculteurs par variété pour conclure. Un arbre Plackett-Luce sur la saison et la zone ne trouve pas encore de division significative, donc lisez les zones comme une piste à confirmer.
+:::
+
+## TARIKA 1 (ICGV-SM 16592)
+
+| Caractère | Préférée à Mnanje 2009 | Agriculteurs |
+|---|---|---|
+| Maturité | 0,64 | 82 |
+| Résistance aux maladies | 0,60 | 88 |
+| Rendement en grain | 0,56 | 82 |
+| Global | 0,49 | 85 |
+| Taille du grain | 0,39 | 80 |
+
+[Zone Centre 0,72 au global. La résistance aux maladies domine dans l'Ouest (0,88) et le Sud (0,67).]{.lead}
+
+[Probabilité d'être préférée à Mnanje 2009. Erreurs types de 0,05 à 0,06, données regroupées]{.cite}
+
+## TARIKA 2 (ICGV-SM 16593)
+
+| Caractère | Préférée à Mnanje 2009 | Agriculteurs |
+|---|---|---|
+| Global | 0,62 | 58 |
+| Valeur marchande | 0,62 | 59 |
+| Résistance aux maladies | 0,61 | 74 |
+| Couleur du grain | 0,55 | 59 |
+| Taille du grain | 0,41 | 59 |
+
+[Zone Centre 0,88 au global, grâce à la couleur (0,79) et à la valeur marchande (0,74).]{.lead}
+
+[Probabilité d'être préférée à Mnanje 2009. Erreurs types de 0,05 à 0,06, données regroupées]{.cite}
+
+## L'intelligence de marché va dans le même sens
+
+|  | Segment | Part du commerce | Zone principale | Priorités |
+|---|---|---|---|---|
+| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Petites graines beiges"} | Beige petit à moyen | plus de 45 % | Lac et Centre | huile pour beurre d'arachide |
+| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Grosses graines beiges"} | Beige gros | plus de 20 % | Hautes terres du Sud | grande taille |
+| ![](../../assets/img/photos/groundnut-kernels-large-red.jpg){.thumb fig-alt="Grosses graines rouges"} | Rouge gros | moins de 20 % | | taille, goût |
+
+[TARIKA 1 et 2 sont beiges et petites. Les agriculteurs les préfèrent surtout au Centre, où se trouve le plus grand segment.]{.lead}
+
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Photos tirées du même rapport]{.cite}
+
+::: notes
+Les segments viennent de 300 commerçants et 1 100 agriculteurs. Le beige petit à moyen est précoce, le beige gros est intermédiaire. Dans les Hautes terres du Sud, où domine le beige gros, les TARIKA à petites graines sont moins bien classées au global, comme le prévoient les segments. Plus de 70 % des agriculteurs laissent les résidus en paillis, donc le rendement en fanes reflète plutôt la biomasse qu'un marché du fourrage.
+:::
+
+## Le profil et les priorités des agriculteurs diffèrent
+
+| Caractère | Profil | Poids du profil | Poids des agriculteurs |
+|---|---|---|---|
+| Rendement et rendement en gousses | Essentiel à améliorer | 0,16 | 0,22 |
+| Résistance aux maladies | Essentiel à améliorer | 0,16 | 0,03 |
+| Couleur du grain | Essentiel à maintenir | 0,11 | 0,18 |
+| Taille du grain | Essentiel à maintenir | 0,11 | 0,16 |
+| Fanes, huile, vigueur | Souhaitable | 0,16 | 0,22 |
+
+[Profils GloMIP TPP00413, TPP00414, TPP00420 · poids des agriculteurs issus du tau de Kendall, chaque série somme à 1]{.cite}
+
+## Chaque entrée montre des compromis face au profil {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/index.png){fig-alt="Indice de sélection avec les poids du profil et des agriculteurs pour chaque entrée"}
+:::
+
+::: {.right}
+**Filtre** Une entrée est signalée quand les agriculteurs la classent nettement sous le témoin pour un caractère essentiel du profil.
+
+**La taille du grain** est le compromis le plus fréquent.
+
+**Naliendele 2016** mène les variétés homologuées sur l'indice des agriculteurs (0,53).
+:::
+
+[Étape 5 · TPP00420 montré, les trois profils donnent le même filtre. Un filtre tricot, pas un critère d'homologation<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+
+::: notes
+Moins de 50 agriculteurs sur un caractère, pas de conclusion. La plupart des entrées ont un grain plus petit que Mnanje 2009. Le seul signal sur Naliendele 2016 est une maturité plus tardive que ce que préfèrent les agriculteurs. TARIKA 2 est préférée au global malgré son grain plus petit.
+:::
+
+## Des preuves à trois décisions
+
+::: {.cards}
+
+::: {.card}
+[Sélection]{.ch}
+
+- Garder la taille et la couleur du grain dans la sélection
+- Se demander si la valeur marchande a sa place dans le profil
+:::
+
+::: {.card}
+[Systèmes semenciers]{.ch}
+
+- Naliendele 2016 et TARIKA 2 ont le soutien le plus large
+- Adapter les semences aux zones qui les classent le plus haut
+:::
+
+::: {.card}
+[Mise à l'échelle]{.ch}
+
+- Zone Centre d'abord pour TARIKA 1 et 2
+- Plus d'agriculteurs par zone la saison prochaine
+:::
+
+:::
+
+[Les décisions découlent des classements, pas de données d'adoption ou de marché]{.cite}
+
+## La même chaîne sert les banques de gènes et les systèmes semenciers
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/groundnut-tricot-plots.jpg){fig-alt="Parcelles tricot d'arachide avec des étiquettes numérotées"}
+
+[Banques de gènes. Les agriculteurs criblent des accessions]{.cap}
+
+[Photo : Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-agro-dealer.jpg){fig-alt="Agro-dealer présentant des semences" style="object-position: center 75%;"}
+
+[Systèmes semenciers. Quelle variété multiplier où]{.cap}
+
+[Photo : Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-processor.jpg){fig-alt="Transformatrice d'arachide à côté de sa machine" style="object-position: 75% 30%;"}
+
+[Vulgarisation. Le message pour chaque zone]{.cap}
+
+[Photo : Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+:::
+
+[Chiffres sur l'accès aux semences d'après Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
+
+::: notes
+Banques de gènes. Les agriculteurs criblent de nombreuses accessions, chacune classée au moins 10 fois, et le meilleur quart va aux sélectionneurs, comme pour le blé dur en Éthiopie (400 accessions en station, puis 100 à la ferme), le pois bambara en Tanzanie et le fonio au Bénin. Systèmes semenciers. Neuf producteurs d'arachide sur dix achèteraient des semences si elles étaient disponibles, mais 61 % les obtiennent de voisins et 31 % des marchés locaux. Dans six pays et 40 cultures, McGuire et Sperling ont trouvé que les agriculteurs obtiennent 90,2 % de leurs semences des systèmes informels, dont la moitié sur les marchés locaux. Vulgarisation. Les classements par caractère donnent le message de chaque zone, comme la résistance aux maladies pour TARIKA 1 ou la valeur marchande pour TARIKA 2. Restituez les résultats aux agriculteurs qui ont conduit les essais.
+:::
+
+## Des décisions à l'usage, en chiffres
+
+::: {.numbers}
+:::
+
+::: {.stats}
+::: {.stat}
+[64%]{.num}
+
+des programmes de sélection ont utilisé les données tricot pour décider
+:::
+::: {.stat}
+[42%]{.num}
+
+intègrent les protocoles tricot dans les directives officielles de sélection
+:::
+::: {.stat}
+[9 sur 10]{.num}
+
+producteurs d'arachide achèteraient des semences si disponibles, Tanzanie
+:::
+:::
+
+[Des preuves qui arrivent jusqu'aux décisions, et un marché pour les semences.]{.lead}
+
+[Howland et al. (2025) Report <https://hdl.handle.net/10568/181675><br>Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773>]{.cite}
+
+::: notes
+Howland et al. (2025), une évaluation indépendante de 1000FARMS avec 195 répondants à l'enquête et 21 entretiens en Éthiopie, au Ghana, en Haïti et en Ouganda. 64 % correspond à 91 des 143 personnes ayant répondu à cette question. 42 % correspond à 82 sur 195, et 19 % de plus l'envisagent. Rutsaert et al. (2023), 485 producteurs d'arachide à Dodoma et Shinyanga. La plupart obtiennent leurs semences de voisins (61 %) et des marchés locaux (31 %).
+:::
+
+## Crédits {.credits}
+
+|  |  |
+|---|---|
+| Auteurs | Kauê de Sousa (Bioversity International), Happy Daudi (CIMMYT) |
+| Essais | Programme arachide du TARI, Naliendele (Happy Daudi, Joachim Madeni), agriculteurs de 16 régions |
+| Projets | 1000FARMS et AVISA, poursuivis dans le Dryland Crops Program |
+| Données | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
+| Profils | GloMIP TPP00413, TPP00414, TPP00420, équipe de sélection de l'arachide ESA |
+| Analyse | maniva, tricot-analysis-workflows, gosset et PlackettLuce, avec leurs versions Python pygosset et pyPlackettLuce |
+| Variétés | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, issues du matériel génétique de l'ICRISAT |
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

@@ -1,0 +1,437 @@
+---
+title: "Utangulizi wa mbinu ya tricot"
+description: "Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/03-introduction-to-tricot.qmd
+source-commit: 48fe9fd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
+
+[Majaribio mengi madogo, picha moja kubwa.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Bora ya mbinu zilizopo
+
+::: {.trio .four}
+::: {}
+![](../../assets/img/photos/citizen-science-kinglet.jpg){fig-alt="Ndege mdogo juu ya kitawi, kutoka kozi ya sayansi ya raia"}
+
+[Picha: Cornell Lab Bird Academy]{.credit-small}
+
+[Sayansi ya raia]{.cap}
+
+Data nyingi kutoka kwa watu wasio na mafunzo ya fani hiyo
+:::
+::: {}
+![](../../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Ng'ombe wa Norwegian Red akichunga juu ya fyodi"}
+
+[Picha: Geno, Norwegian Red]{.credit-small}
+
+[Majaribio shambani]{.cap}
+
+Teknolojia zinazojaribiwa katika hali halisi za shamba
+:::
+::: {}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="Mwanamke akitumia kishikwambi shambani"}
+
+[Picha: Georgina Smith (CIAT)]{.credit-small}
+
+[Kilimo cha kidijitali]{.cap}
+
+Zana za kidijitali za usanifu, ukusanyaji na uchambuzi wa data
+:::
+::: {}
+![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Wakulima wakitathmini ngano shambani nchini Ethiopia"}
+
+[&nbsp;]{.credit-small}
+
+[Utafiti shirikishi]{.cap}
+
+Wakulima kama washiriki hai katika utafiti
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x>]{.cite}
+
+::: notes
+Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katika uboreshaji wa mazao kupitia simu za mkononi, akihamasishwa na sayansi ya raia mtandaoni, ili wakulima wengi watathmini na kubadilishana mbegu.
+:::
+
+## Mtiririko wa kazi wa tricot {.figonly background-color="white"}
+
+![](../../assets/img/figures/03/tricot-workflow.sw.svg){.full-fig fig-alt="Mtiririko wa tricot kutoka usanifu hadi mrejesho"}
+
+::: notes
+Sanifu ndani ya ClimMob, ongeza chaguo, na acha ClimMob igawe chaguo tatu kwa kila shamba kwa uwiano. Vifurushi visivyo na majina huenda kwa wakulima waliosajiliwa, ambao hulima jaribio na kupanga chaguo kwa daraja. ClimMob huunganisha upangaji huo na data nyingine, na matokeo hurudi kwa kila mkulima, anayejifunza chaguo gani lilikuwa A, B na C.
+:::
+
+## Usanifu wa vitalu pungufu
+
+::: {.figpair .ibd}
+```
+    var_a   var_b   var_c
+1:  Tech-1  Tech-4  Tech-5
+2:   Check  Tech-2  Tech-3
+3:  Tech-2   Check  Tech-4
+4:  Tech-3  Tech-5  Tech-1
+5:  Tech-5  Tech-1   Check
+6:  Tech-4  Tech-3  Tech-2
+7:  Tech-1  Tech-2  Tech-5
+8:   Check  Tech-3  Tech-4
+9:  Tech-3   Check  Tech-1
+10: Tech-4  Tech-5  Tech-2
+```
+
+::: {}
+![](../../assets/img/figures/03/incomplete-block-farms.svg){fig-alt="Wakulima kumi, kila mmoja na vipande vitatu vya rangi tofauti za kijani"}
+
+[Aina ipi ilitoa mavuno mengi zaidi?<br>Aina ipi ilitoa mavuno kidogo zaidi?]{.ibd-q}
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Chaguo tatu, bora na duni {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/india-abc.jpg){fig-alt="Chaguo tatu, bora na duni"}
+
+[Picha: Rashmi Yadav (ICAR)]{.credit-small}
+:::
+
+::: {.right}
+- Kila mkulima anapata chaguo 3, zenye alama A, B na C
+- Hupanga bora na duni kwa kila sifa
+- Maoni ya jumla, na kwa nini
+:::
+
+## Sawazisha chaguo, si kigezo
+
+::: {.figside}
+![](../../assets/img/figures/03/balanced-network.sw.svg){fig-alt="Mitandao miwili ya chaguo zinazolinganishwa katika shamba moja. Kushoto, chaguo tisa kila moja katika mashamba matatu. Kulia, kigezo katika mashamba yote tisa na chaguo nyingine katika mawili au matatu"}
+
+- Kila chaguo hujaribiwa kwa usawa
+- Mashamba yote (vitalu pungufu) huunda mtandao mmoja (jaribio)
+- Kigezo ni sehemu ya usanifu
+:::
+
+[[Msimbo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+
+::: notes
+Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana katika jedwali moja. Kila mstari ni jozi ya chaguo katika shamba moja. Kushoto, kila chaguo hupangwa katika mashamba matatu, hivyo modeli huvilinganisha kwa usawa. Kulia, kigezo kilicho katika kila shamba hupangwa mara tisa na chaguo nyingine mara mbili au tatu, hivyo kigezo hutawala mtandao na makadirio yake hayalinganishwi na mengine. Weka kigezo kama chaguo mojawapo, au kama kipande cha nne nje ya watatu.
+:::
+
+## Aina ya kienyeji kama kipimo {.localcheck}
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Watafiti wawili na wakulima sita. Kila mkulima anajaribu aina tatu na kipande cha nne cha aina yake ya kienyeji, chenye rangi tofauti katika kila shamba"}
+
+- Je, A ni bora au duni kuliko ya kienyeji?
+- Je, B ni bora au duni kuliko ya kienyeji?
+- Je, C ni bora au duni kuliko ya kienyeji?
+:::
+
+```
+        variety_a       variety_b   variety_c best worst  var_a  var_b  var_c
+1     BRT 103-182      SJC 730-79 PM2 Don Rey    C     A  Worse  Worse Better
+2       INTA Rojo INTA Centro Sur INTA Sequia    B     A  Worse Better Better
+3    INTA Ferroso  INTA Matagalpa BRT 103-182    A     C Better  Worse  Worse
+4 INTA Centro Sur       INTA Rojo  ALS 0532-6    B     C Better Better Better
+5     INTA Sequia     PM2 Don Rey  SJC 730-79    B     C Better Better Better
+6      ALS 0532-6  INTA Matagalpa   INTA Rojo    A     C Better Better Better
+```
+
+[Andika jina la aina ya kienyeji!]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## {background-image="../../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
+
+[Wakulima husimamia, huchunguza na kupanga kwa daraja. Msimu mzima (muhogo, Nigeria)]{.band .bottom}
+
+[Picha: Abolore Bello]{.credit}
+
+## {background-image="../../assets/img/photos/benin-33.jpg" background-size="cover" background-position="center 40%" .photo}
+
+[Wakulima husimamia, huchunguza na kupanga kwa daraja. Msimu mzima (mlenda, Benin)]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Vifurushi vitatu vya mbegu vya ClimMob vyenye misimbo ya QR"}
+
+[Picha: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo aria-label="Mifuko ya mbegu A, B na C pamoja na kadi ya uchunguzi"}
+
+[Picha: Jonathan Steinke]{.credit}
+
+## Mpangilio wa jaribio
+
+::: {.figside}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Shamba la maharage lenye vipande vidogo vitatu vya tricot A, B na C kando kwa kando, karibu na shamba kuu la mkulima"}
+[Picha: Jonathan Steinke]{.credit-small}
+
+- Kando kwa kando
+- Siku hiyo hiyo
+- Vidogo ili kuweza kulinganisha
+- Usimamizi sawa na shamba kuu (ikiwezekana)
+:::
+
+## Wakulima hufanya uchunguzi rahisi kwa vigezo tofauti {.figonly}
+
+![](../../assets/img/figures/03/observation-card.sw.svg){.full-fig style="max-height: 640px" fig-alt="Kadi ya uchunguzi iliyojazwa, hatua ya 1 baada ya siku 30, kifurushi FR-35. Mkulima alizungushia C kwa ukuaji bora wa majani, A kwa ukuaji duni, B kwa bora katika kujizungusha na C kwa duni"}
+
+## Ukusanyaji wa data
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Ramani ya dunia yenye mistari kutoka ClimMob hadi vikundi vya wakulima Amerika ya Kati, Afrika Magharibi, Afrika Mashariki na Asia Kusini"}
+
+- Programu ya ODK (Android na iOS)
+- Data hukusanywa kwenye karatasi na kutumwa kupitia Enketo au kiolezo cha Excel
+- Msimbo wa QR unaotumiwa na mkulima (umejaribiwa Norway)
+:::
+
+## {background-image="../../assets/img/photos/benin-31.jpg" background-size="cover" background-position="center 30%" .photo}
+
+[Shirikishi, kutoka usanifu wa jaribio hadi tathmini]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## {.treaty aria-label="tricot na Kifungu cha 9 cha Mkataba wa Rasilimali za Kijenetiki za Mimea"}
+
+::: {.quote}
+"Mbinu ya tricot husaidia kutekeleza Kifungu cha 9 cha Mkataba wa Rasilimali za Kijenetiki za Mimea kwa kuunganisha maarifa, teknolojia na uwezo kati ya wakulima na watafiti."
+
+[Sognigbé N'Danikou (WorldVeg)]{.who}
+:::
+
+![](../../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="Mkataba wa Kimataifa wa Rasilimali za Kijenetiki za Mimea kwa Chakula na Kilimo"}
+
+::: {.treaty-photos}
+::: {}
+![](../../assets/img/photos/tanzania-31.jpg){fig-alt="Mwanaume aliyekunja mikono kati ya majokofu ya mbegu ya benki ya jeni"}
+[Picha: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/benin-32.jpg){fig-alt="Wakulima wanne wakitabasamu na mafungu ya mchicha katika kipande cha tricot"}
+[Picha: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Usanifu {.stage}
+
+[Wakulima na watafiti huko Cotacachi, Ecuador, wakionyesha vipaumbele vyao vya mazao na sifa za kutathmini shambani]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/ecuador-workshop-01.jpg){fig-alt="Kikundi cha warsha kimeketi kwa duara, Ecuador"}
+[Picha: Kauê de Sousa]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/ecuador-workshop-04.jpg){fig-alt="Wakulima na wataalamu katika duara la majadiliano, Ecuador"}
+[Picha: Kauê de Sousa]{.credit-small}
+:::
+:::
+
+## Utekelezaji {.stage}
+
+[Wakulima nchini Benin na Tanzania wakitekeleza na kutathmini majaribio yao madogo]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/benin-33.jpg){fig-alt="Wanawake wawili wakipalilia vipande vya mlenda, Benin"}
+[Picha: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/tanzania-05.jpg){fig-alt="Mwanamke akimwonyesha mtafiti mwenye daftari mimea ya mchicha, Tanzania"}
+[Picha: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Tathmini {.stage}
+
+[Wakulima na watafiti nchini Honduras, wakijadili matokeo na vipaumbele vya misimu ijayo]{.lead}
+
+::: {.solo}
+![](../../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Wakulima wameketi kuzunguka meza yenye sampuli za maharage, wakisoma matokeo yao katika mkutano Honduras"}
+[Picha: Jonathan Steinke]{.credit-small}
+:::
+
+## Ripoti ya jaribio kwa wakulima {.figonly}
+
+![](../../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Cheti cha ushiriki na ripoti ya ukurasa mmoja kwa mkulima, yenye upangaji wake, upangaji wa jamii, upangaji kwa sifa na mapendekezo"}
+
+[Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
+
+## Mrejesho kwa wakulima, kwa takwimu {.split .wide}
+
+![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Afisa ugani akitabasamu akizungumza na kikundi cha wakulima wanawake walioketi nje"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[77%]{.num}
+
+ya wakulima 44 waliona karatasi ya mrejesho ni muhimu
+:::
+
+::: {.stat}
+[70]{.num}
+
+alama halisi ya kupendekeza miongoni mwa wakulima
+:::
+
+::: {.stat}
+[~1 kati ya 2]{.num}
+
+alama za sifa zilizoelezwa kama ilivyokusudiwa
+:::
+
+:::
+
+[Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Wakulima huthamini matokeo. Jaribu muundo kabla ya kuchapisha. Nigeria, kwa muhogo, karatasi ya mrejesho na cheti vilivyosanifiwa upya vilijaribiwa na wakulima 44 katika jamii 10. Wakulima 34 kati ya 44 walitoa alama 4 au 5 kati ya 5 kwa umuhimu (slaidi za chanzo zinaonyesha takriban asilimia 70). Katika jaribio na wakulima 12, asilimia 47 hadi 50 ya maelezo huru ya alama yalilingana na sifa iliyokusudiwa. Schumann et al. (2024) waligundua kwamba mrejesho huvunjika muda mrefu kabla ya kikao cha mrejesho.
+:::
+
+## tricot kwa takwimu {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="tricot kwa takwimu"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[150k]{.num}
+
+vipande vilivyojaribiwa na wakulima
+:::
+
+::: {.stat}
+[27%]{.num}
+
+gharama ndogo kwa kila kipimo kuliko RCBD, Rwanda
+:::
+
+::: {.stat}
+[~30]{.num}
+
+marudio kwa kila chaguo hutoa wastani thabiti
+:::
+
+::: {.stat}
+[511]{.num}
+
+majaribio huria katika tricot&#8209;data
+:::
+
+:::
+
+
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+:::
+
+[Picha: Jonathan Steinke]{.credit .left}
+
+::: notes
+Vipande wakati wa de Sousa et al. (2024). Asilimia 27 inalinganisha gharama kwa kila kipimo sawa cha jaribio katika kesi moja nchini Rwanda, hivyo ichukue kama mfano, si kanuni. Marudio kutoka kwa uigaji na seti nne za data. Idadi ya majaribio wakati wa kuandika.
+:::
+
+## Viwango vya kawaida vya kupanga {.split}
+
+![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Viwango vya kawaida vya kupanga"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[8 hadi 12]{.num}
+
+chaguo
+:::
+
+::: {.stat}
+[3]{.num}
+
+kwa kila mkulima
+:::
+
+::: {.stat}
+[30+]{.num}
+
+marudio kwa kila chaguo
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+sifa
+:::
+
+:::
+
+
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Viwango hivi vinaelezea jaribio kamili. Slaidi inayofuata ni kwa timu ambazo hazijawahi kuendesha tricot wala jaribio lolote shambani.
+:::
+
+## Mara ya kwanza? Anza na majaribio ya awali {.split}
+
+![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Mara ya kwanza? Anza na majaribio ya awali"}
+
+::: {.right}
+- Takriban wakulima 50, hata kwa aina 10 hadi 15
+- Mwaka wa awali hujaribu mbinu na mipango
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Ulinganisho wa mitatu, vitalu pungufu na ClimMob]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 1 hadi 7]{.muted}
+:::
+
+::: {.res .paper}
+[Makala (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

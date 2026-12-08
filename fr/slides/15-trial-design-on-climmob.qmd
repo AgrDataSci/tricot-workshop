@@ -1,0 +1,113 @@
+---
+title: "Conception d'essai dans ClimMob"
+description: "Pratique. Chaque équipe prépare son propre projet ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-19.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/15-trial-design-on-climmob.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[Chaque équipe repart avec une ébauche de projet.]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## 1. Créer le projet {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="1. Créer le projet"}
+
+[Photo : Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Le nommer culture, lieu, année
+- Projet de formation, à la ferme, modèle SOP
+:::
+
+::: notes
+Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## 2. Ajouter les options {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/bean-diversity.jpg){fig-alt="2. Ajouter les options"}
+
+[Photo : Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Depuis la bibliothèque de technologies
+- Nom officiel et identifiant
+:::
+
+::: notes
+Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## 3. Construire les moments {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/cassava-farmer.jpg){fig-alt="3. Construire les moments"}
+
+[Photo : Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Partir de la SOP
+- D'abord la date de semis et la localisation
+:::
+
+::: notes
+Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## 4. Ajouter les agents de terrain {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/extension-worker.jpg){fig-alt="4. Ajouter les agents de terrain"}
+
+[Photo : Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Les former avant l'inscription
+- Un agent pour 10 à 25 agriculteurs
+:::
+
+::: notes
+Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## 5. Randomiser et emballer {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-11.jpg){fig-alt="5. Randomiser et emballer"}
+
+[Photo : Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Finaliser d'abord les options
+- Vérifier les étiquettes avec la liste
+:::
+
+::: notes
+Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

@@ -1,0 +1,150 @@
+---
+title: "Lo que tricot puede y no puede evaluar"
+description: "Variedades, prácticas, productos alimentarios y conceptos, la prueba de ajuste y las alternativas"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/10-what-tricot-can-and-cannot-test.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## Cuatro tipos de opciones
+
+::: {.cards}
+
+::: {.card}
+[Variedades]{.ch}
+
+- Frijol, maní, amaranto
+:::
+
+::: {.card}
+[Prácticas]{.ch}
+
+- Fertilizantes, distanciamiento, secado
+:::
+
+::: {.card}
+[Alimentos]{.ch}
+
+- Camote cocido, gari, eba
+:::
+
+::: {.card}
+[Conceptos]{.ch}
+
+- Productos que aún no existen
+:::
+
+:::
+
+[Si los usuarios pueden aplicarlo, observarlo y clasificarlo en una temporada, tricot puede compararlo.]{.lead}
+
+## Pruebas con consumidores, camote {.gslide}
+
+![](../../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Consumidores prueban camote cocido en una degustación central y en casa"}
+
+[Las degustaciones en casa y centrales dieron el mismo mejor genotipo en cada país.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+## Pruebas de conceptos
+
+::: {.figside .photo3 .tab .concept}
+![](../../assets/img/photos/maize-seed-shop.jpg){fig-alt="Vendedor de semillas presentando una variedad de maíz resiliente en un video"}
+
+| Concepto | Requisito principal |
+|---|---|
+| Resiliencia | Resiste sequía, enfermedades y baja fertilidad del suelo |
+| Escape a la sequía | Cosecha temprana, menor riesgo de producción |
+| Alimento y forraje | Alimento del hogar y forraje para el ganado |
+| Uso en casa | Sabor, rendimiento en harina, almacenamiento |
+| Maíz tierno | Sabor dulce y mazorcas grandes para el mercado fresco |
+| Alimento animal | Alimento confiable para gallinas, cerdos y otros animales |
+| Cultivo asociado | Rendimiento en surcos alternados con frijol |
+| Nutrición familiar | Provitamina A para niños pequeños |
+
+- Cada agricultor ve tres videos y los clasifica
+- 2.400 agricultores en Kenia y Uganda
+:::
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto representa un cambio de segmento de mercado, de la referencia resiliente al sistema de producción (cultivo asociado), al uso final (alimento y forraje, uso en casa, maíz tierno), al uso final y color (alimento animal), al color (provitamina A) y a la madurez (escape a la sequía).
+:::
+
+## La prueba de ajuste {.numbered-list}
+
+1. Los usuarios pueden aplicar las opciones por sí mismos
+2. Juzgan la diferencia en una temporada o un uso
+3. Al menos tres opciones que valga la pena comparar
+4. La respuesta depende del ambiente o del usuario
+5. Una clasificación informa una decisión real
+
+## Dónde le cuesta a tricot {.split}
+
+![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Dónde le cuesta a tricot"}
+
+::: {.right}
+- Las prácticas, más difíciles que las variedades
+- Efectos que tardan años
+- Muy pocas repeticiones
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## Volvamos a las tres historias
+
+| Caso | Palanca | Ajuste |
+|---|---|---|
+| Mijo africano | Secado en lonas | Sí |
+| Fonio | Árboles cortavientos | No solo, toma años |
+| Chontaduro | Fertilidad y densidad | En parte |
+
+## Cuando no es tricot
+
+::: {.cards}
+
+::: {.card}
+[Ensayos en estación]{.ch}
+
+- Mediciones precisas
+:::
+
+::: {.card}
+[Largo plazo en finca]{.ch}
+
+- Árboles, suelos, rotaciones
+:::
+
+::: {.card}
+[Encuestas]{.ch}
+
+- Quién tiene el problema
+:::
+
+::: {.card}
+[Pruebas de conceptos]{.ch}
+
+- Productos aún no hechos
+:::
+
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

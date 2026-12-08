@@ -1,0 +1,136 @@
+---
+title: "Salas por cultivo II. Espacio de soluciones y preguntas de investigación"
+description: "Ubicar las opciones en cuatro palancas, elegir características y escribir la pregunta de investigación"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-06.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/12-crop-rooms-II.qmd
+source-commit: af979a9
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Mapear las opciones juntos.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## Cuatro palancas para un problema
+
+::: {.cards .two}
+
+::: {.card}
+[Variedades]{.ch}
+
+Mejoramiento, semilla
+:::
+
+::: {.card}
+[Manejo]{.ch}
+
+Distanciamiento, fertilidad, árboles
+:::
+
+::: {.card}
+[Poscosecha]{.ch}
+
+Secado, almacenamiento, cocción
+:::
+
+::: {.card}
+[Mercados]{.ch}
+
+Compradores, precios, sistemas de semillas
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard y sus colegas revisan cómo diseñar sistemas de cultivo con los agricultores, desde cero o paso a paso. Ronner y sus colegas codiseñaron una canasta de opciones de frijol voluble con agricultores en Uganda durante tres ciclos de demostración, evaluación y rediseño. Las puntuaciones de los agricultores no siempre siguieron al rendimiento, porque juzgaban con varios criterios.
+:::
+
+## La tarea (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Replantear el problema
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Mapear y clasificar opciones
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Características que los agricultores pueden juzgar
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Pregunta de investigación
+:::
+
+:::
+
+## Características y G×E
+
+::: {.cards}
+
+::: {.card}
+[Suelen cambiar]{.ch}
+
+- Sequía y calor
+- Enfermedades
+- Madurez
+- Rendimiento
+:::
+
+::: {.card .alt}
+[Suelen ser estables]{.ch}
+
+- Color
+- Tamaño de semilla
+- Sabor
+- Comerciabilidad
+:::
+
+:::
+
+## Borrador del perfil de producto
+
+| Característica | Esencial o deseable | Referencia | Meta |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Pregunta de investigación** ¿qué opciones prefieren los [usuarios] para las [características] en las [zonas]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale y Weltzien trazan el camino de la demanda del mercado a los perfiles de producto, las prioridades y las decisiones de mejoramiento. Las herramientas G+ de la CGIAR Gender and Breeding Initiative ayudan a los equipos a describir primero el segmento de clientes y luego revisar el efecto de cada característica del perfil en mujeres y hombres.
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}
