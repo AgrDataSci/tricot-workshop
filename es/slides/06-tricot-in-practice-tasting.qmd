@@ -7,13 +7,13 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: b936160
+source-commit: c32eb47
 translation: draft
 ---
 
 ## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
-[Todos somos usuarios. Probemos.]{.band .bottom}
+[Todos somos participantes. Probemos.]{.band .bottom}
 
 [Foto: Kauê de Sousa]{.credit}
 

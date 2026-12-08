@@ -7,13 +7,13 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: b936160
+source-commit: c32eb47
 translation: draft
 ---
 
 ## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
 
-[Kila mtu ni mtumiaji. Tujaribu.]{.band .bottom}
+[Sote ni washiriki. Tujaribu.]{.band .bottom}
 
 [Picha: Kauê de Sousa]{.credit}
 
