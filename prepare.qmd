@@ -41,3 +41,7 @@ Each crop and country team brings a one-page brief.
 - An account at [climmob.net](https://climmob.net)
 - A phone for data collection, with ODK Collect on [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) or [FormShare](https://apps.apple.com/app/id6790811013) on iPhone, or a browser
 - A laptop for the ClimMob sessions
+
+## The agenda
+
+The [example agenda](agenda.qmd) runs all the sessions over four days. Adapt it to your venue, dates and leads.

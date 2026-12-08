@@ -36,8 +36,6 @@ website:
         text: Before the workshop
       - href: facilitate.qmd
         text: Run a workshop
-      - href: agenda.qmd
-        text: Example agenda
     right:
       - href: https://agrdatasci.github.io/maniva/
         text: maniva
