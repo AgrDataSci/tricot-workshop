@@ -1,0 +1,102 @@
+---
+title: "tricot en pratique II. Évaluation de plantes ou de produits alimentaires"
+description: "Une évaluation sur plusieurs caractères où les équipes choisissent les caractères et notent le contexte"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-29.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/19-tricot-in-practice-evaluation.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+
+[Cette fois, vous choisissez les caractères.]{.band .bottom}
+
+[Photo : Kauê de Sousa]{.credit}
+
+::: notes
+Un tour de formation avec trois pots, A, B et C, notés sur le téléphone.
+:::
+
+## Les agriculteurs font des observations simples sur différents critères {.figonly}
+
+![](../../assets/img/figures/03/observation-card-blank.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation vierge, étape 1 après 30 jours, avec un numéro de lot, une date et quatre questions, meilleur et pire feuillage et meilleur et pire enroulement, chacune répondue en entourant A, B ou C"}
+
+## Une fiche remplie {.figonly}
+
+![](../../assets/img/figures/03/observation-card.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation remplie, étape 1 après 30 jours, lot FR-35. L'agriculteur a entouré C pour le meilleur feuillage, A pour le pire feuillage, B pour le meilleur enroulement et C pour le pire enroulement"}
+
+## Déroulement (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+S'accorder sur les caractères
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Évaluer, caractère par caractère
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Envoyer avec le contexte
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Discuter
+:::
+
+:::
+
+## Règles pour une bonne évaluation {.split}
+
+![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Règles pour une bonne évaluation"}
+
+::: {.right}
+- Un caractère à la fois
+- Meilleure et pire, pas d'ex aequo
+- Le global en dernier, puis pourquoi
+:::
+
+[Photo : Kauê de Sousa]{.credit .left}
+
+## Le choix des caractères façonne ce que nous apprenons
+
+::: {.cards}
+
+::: {.card}
+[Demander un caractère]{.ch}
+
+- Savoir s'il guide le choix
+- Recommander par zone
+:::
+
+::: {.card .alt}
+[Ne pas demander]{.ch}
+
+- Impossible de dire pourquoi elle a gagné
+- Les sélectionneurs n'ont pas de direction
+:::
+
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

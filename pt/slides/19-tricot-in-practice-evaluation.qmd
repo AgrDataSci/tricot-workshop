@@ -1,0 +1,102 @@
+---
+title: "tricot na prática II. Avaliação de plantas ou produtos alimentares"
+description: "Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-29.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/19-tricot-in-practice-evaluation.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+
+[Desta vez, vocês escolhem as características.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+Uma rodada de treino com três vasos, A, B e C, avaliados no celular.
+:::
+
+## Os agricultores fazem observações simples para diferentes critérios {.figonly}
+
+![](../../assets/img/figures/03/observation-card-blank.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação em branco, etapa 1 após 30 dias, com número do pacote, data e quatro perguntas, melhor e pior desenvolvimento das folhas e melhor e pior enrolamento, cada uma respondida circulando A, B ou C"}
+
+## Um cartão preenchido {.figonly}
+
+![](../../assets/img/figures/03/observation-card.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação preenchido, etapa 1 após 30 dias, pacote FR-35. O agricultor circulou C para o melhor desenvolvimento das folhas, A para o pior, B para o melhor enrolamento e C para o pior"}
+
+## Como funciona (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Acordar as características
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Avaliar, característica por característica
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Enviar com o contexto
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Discutir
+:::
+
+:::
+
+## Regras para uma boa avaliação {.split}
+
+![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Regras para uma boa avaliação"}
+
+::: {.right}
+- Uma característica por vez
+- Melhor e pior, sem empates
+- O geral por último, depois o porquê
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## A escolha das características molda o que aprendemos
+
+::: {.cards}
+
+::: {.card}
+[Perguntar sobre uma característica]{.ch}
+
+- Saber se ela guia a escolha
+- Recomendar por zona
+:::
+
+::: {.card .alt}
+[Não perguntar]{.ch}
+
+- Não dá para saber por que venceu
+- Os melhoristas ficam sem direção
+:::
+
+:::
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}
