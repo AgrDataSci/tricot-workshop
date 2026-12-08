@@ -39,19 +39,6 @@ website:
       - href: agenda.qmd
         text: Example agenda
     right:
-      - icon: translate
-        aria-label: "Language"
-        menu:
-          - text: English
-            href: index.qmd
-          - text: Français
-            href: fr/index.qmd
-          - text: Español
-            href: es/index.qmd
-          - text: Português
-            href: pt/index.qmd
-          - text: Kiswahili
-            href: sw/index.qmd
       - href: https://agrdatasci.github.io/maniva/
         text: maniva
       - icon: github
@@ -64,4 +51,4 @@ format:
     theme: [cosmo, assets/site.scss]
     toc: true
     lang: en
-    include-after-body: [assets/credits.html, assets/copy-button.html]
+    include-after-body: [assets/lang-switch.html, assets/credits.html, assets/copy-button.html]

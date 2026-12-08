@@ -52,3 +52,27 @@ table td, table th { vertical-align: top; }
 .credits-note .logo-gates { height: 2.2rem; }
 .credits-note .logo-norway { height: 1.6rem; }
 .credits-note .logo-crop-trust { height: 2.6rem; }
+
+/* Language switcher, as on the maniva site */
+.lang-switch {
+  display: flex;
+  align-self: center;
+  border: 1.5px solid #18231a;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0 0.75rem;
+}
+.lang-switch a {
+  color: #18231a;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.3rem 0.65rem;
+  line-height: 1.2;
+}
+.lang-switch a + a { border-left: 1.5px solid #18231a; }
+.lang-switch a:hover { background: #eeefec; color: #18231a; }
+.lang-switch a[aria-current="true"] { background: #18231a; color: #f8f8f8; }
+@media (max-width: 991.98px) {
+  .lang-switch { align-self: flex-start; width: fit-content; margin: 0.5rem 0; }
+}
