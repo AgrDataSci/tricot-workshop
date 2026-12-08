@@ -1,0 +1,122 @@
+---
+title: "Utangulizi wa ClimMob"
+description: "ClimMob inafanya nini katika jaribio lote, nani anafanya nini, na awamu tatu za mradi"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-06.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/14-introduction-to-climmob.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## ClimMob na tricot
+
+::: {.cards}
+
+::: {.card}
+[tricot]{.ch}
+
+Mbinu ya majaribio yaliyotawanyika shambani
+:::
+
+::: {.card}
+[ClimMob]{.ch}
+
+Programu ya bure mtandaoni ya kusanifu, kuendesha na kuchambua jaribio la tricot
+:::
+
+:::
+
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+## Awamu tatu, hatua kumi na sita
+
+::: {.flow}
+
+::: {.step}
+[Kabla]{.chev}
+
+Mradi, maafisa ugani, chaguo<br>Usajili, ugawaji nasibu, vifurushi
+:::
+
+::: {.step}
+[Wakati]{.chev}
+
+Nyakati za kukusanya data<br>Ufuatiliaji
+:::
+
+::: {.step}
+[Baada]{.chev}
+
+Kumbukumbu, ripoti<br>Mrejesho, kushirikisha
+:::
+
+:::
+
+## Nani anafanya nini {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmer-tablet.jpg){fig-alt="Nani anafanya nini"}
+
+[Picha: Manon Koningstein (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Watekelezaji husanifu na kukagua
+- Maafisa ugani husajili na kukusanya
+- Wakulima hulima, hupanga na hupata matokeo
+:::
+
+## Ukusanyaji wa data
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Ramani ya dunia yenye mistari kutoka ClimMob hadi vikundi vya wakulima Amerika ya Kati, Afrika Magharibi, Afrika Mashariki na Asia Kusini"}
+
+- Programu ya ODK (Android na iOS)
+- Data hukusanywa kwenye karatasi na kutumwa kupitia Enketo au kiolezo cha Excel
+- Msimbo wa QR unaotumiwa na mkulima (umejaribiwa Norway)
+:::
+
+## Makosa ya kawaida {.big-list}
+
+- Majaribio chini ya 30 kwa kila chaguo
+- Vifurushi baada ya kuandaa shamba
+- Fomu ndefu za usajili
+- Majina ya chaguo kuandikwa kwa mkono
+- Hakuna tarehe ya kupanda wala mahali
+
+## Kabla ya kipindi kijacho
+
+::: {.cards}
+
+::: {.card}
+[Akaunti]{.ch}
+
+climmob.net
+:::
+
+::: {.card}
+[Simu]{.ch}
+
+ODK Collect
+:::
+
+::: {.card}
+[Kesi yako]{.ch}
+
+Chaguo na sifa
+:::
+
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

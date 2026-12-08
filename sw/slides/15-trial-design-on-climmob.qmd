@@ -1,0 +1,113 @@
+---
+title: "Usanifu wa jaribio ndani ya ClimMob"
+description: "Kwa vitendo. Kila timu inaandaa mradi wake wa ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-19.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/15-trial-design-on-climmob.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[Kila timu inaondoka na rasimu ya mradi.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## 1. Unda mradi {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="1. Unda mradi"}
+
+[Picha: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Liite zao, mahali, mwaka
+- Mradi wa mafunzo, shambani, kiolezo cha SOP
+:::
+
+::: notes
+Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
+:::
+
+## 2. Ongeza chaguo {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/bean-diversity.jpg){fig-alt="2. Ongeza chaguo"}
+
+[Picha: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Kutoka maktaba ya teknolojia
+- Jina rasmi na kitambulisho
+:::
+
+::: notes
+Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
+:::
+
+## 3. Jenga nyakati {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/cassava-farmer.jpg){fig-alt="3. Jenga nyakati"}
+
+[Picha: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Anza na SOP
+- Tarehe ya kupanda na mahali kwanza
+:::
+
+::: notes
+Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
+:::
+
+## 4. Ongeza maafisa ugani {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/extension-worker.jpg){fig-alt="4. Ongeza maafisa ugani"}
+
+[Picha: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Wafunze kabla ya usajili
+- Afisa mmoja kwa wakulima 10 hadi 25
+:::
+
+::: notes
+Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
+:::
+
+## 5. Gawa kinasibu na funga {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-11.jpg){fig-alt="5. Gawa kinasibu na funga"}
+
+[Picha: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Kamilisha chaguo kwanza
+- Kagua vibandiko dhidi ya orodha
+:::
+
+::: notes
+Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

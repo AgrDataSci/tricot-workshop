@@ -1,0 +1,149 @@
+---
+title: "ClimMob avancé, conception et opérations"
+description: "Conduire un essai en cours, résoudre les problèmes, documenter, partager et l'API"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/16-climmob-advanced.qmd
+source-commit: 32c7042
+translation: draft
+---
+
+## Résoudre les problèmes
+
+| Problème | Solution |
+|---|---|
+| Formulaire annulé dans ODK | Perdu pour de bon. Enregistrer, ne jamais annuler |
+| Agriculteur envoyé deux fois | Résoudre avant la clôture |
+| Code QR illisible | Saisir le code dans Enketo |
+| Options modifiées après la conception | Rééquilibrer et confirmer à nouveau |
+
+## Garder l'œil sur les données {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="Garder l'œil sur les données"}
+
+::: {.right}
+- Envois par moment et par agent de terrain
+- Relancer tant que les agriculteurs se souviennent
+- GPS et date de semis présents
+:::
+
+[Photo : Bioversity International]{.credit .left}
+
+[Wiggins et al. (2011) IEEE e-Science Workshops <https://doi.org/10.1109/eScienceW.2011.27>]{.cite}
+
+::: notes
+Une enquête de Wiggins et ses collègues sur des projets de science citoyenne a montré que la plupart combinent plusieurs contrôles de qualité des données, comme la formation, la revue par des experts et la validation automatique, plutôt que d'en utiliser un seul.
+:::
+
+## Documenter l'essai
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Contributeurs]{.ch}
+
+
+:::
+
+::: {.card}
+[Bailleurs]{.ch}
+
+
+:::
+
+::: {.card}
+[Conception]{.ch}
+
+
+:::
+
+::: {.card}
+[Génotypes]{.ch}
+
+
+:::
+
+::: {.card}
+[Recrutement]{.ch}
+
+
+:::
+
+::: {.card}
+[Renforcement des capacités]{.ch}
+
+
+:::
+
+::: {.card}
+[Collecte des données]{.ch}
+
+
+:::
+
+::: {.card}
+[Communication des résultats]{.ch}
+
+
+:::
+
+:::
+
+[Sans documentation, les données ne peuvent pas être réutilisées.]{.lead}
+
+## La suite logicielle {.suite}
+
+| Package | Ce qu'il fait | Liens |
+|---|---|---|
+| [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) | Client de l'API de la plateforme ClimMob | [GitHub](https://github.com/AgrDataSci/ClimMobTools) · [CRAN](https://CRAN.R-project.org/package=ClimMobTools) |
+| [gosset](https://github.com/AgrDataSci/gosset) | Analyse des données d'essais, de la synthèse au choix du modèle et à la visualisation | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
+| [climatrends](https://github.com/AgrDataSci/climatrends) | Indices climatiques pour les tendances, l'écologie et la modélisation des cultures | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
+| [chirps](https://github.com/AgrDataSci/chirps) | Pluie et température journalières de CHIRPS et CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | Le modèle de Plackett-Luce pour les classements | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+
+[Les équipes sans R utilisent les versions Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) et [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+
+[Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
+
+## Le cycle a-t-il fonctionné ?
+
+::: {.cards .two}
+
+::: {.card}
+[Achèvement]{.ch}
+
+Agriculteurs ayant répondu à tous les moments
+:::
+
+::: {.card}
+[Genre]{.ch}
+
+Les proportions correspondent à qui cultive
+:::
+
+::: {.card}
+[Retour]{.ch}
+
+Agriculteurs qui rejoignent le cycle suivant
+:::
+
+::: {.card}
+[Adoption]{.ch}
+
+Agriculteurs qui gardent une option
+:::
+
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

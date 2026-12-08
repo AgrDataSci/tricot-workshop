@@ -1,0 +1,149 @@
+---
+title: "ClimMob ya hali ya juu, usanifu na uendeshaji"
+description: "Kuendesha jaribio linaloendelea, kutatua matatizo, kuweka kumbukumbu, kushirikisha na API"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/16-climmob-advanced.qmd
+source-commit: 32c7042
+translation: draft
+---
+
+## Kutatua matatizo
+
+| Tatizo | Suluhisho |
+|---|---|
+| Fomu imeghairiwa katika ODK | Imepotea kabisa. Hifadhi, usighairi kamwe |
+| Mkulima amepakiwa mara mbili | Tatua kabla ya kufunga |
+| Msimbo wa QR usiosomeka | Andika namba katika Enketo |
+| Chaguo zimebadilishwa baada ya usanifu | Sawazisha upya na thibitisha tena |
+
+## Fuatilia data {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="Fuatilia data"}
+
+::: {.right}
+- Data zilizotumwa kwa wakati na afisa ugani
+- Fuatilia wakulima wakiwa bado wanakumbuka
+- GPS na tarehe ya kupanda zipo
+:::
+
+[Picha: Bioversity International]{.credit .left}
+
+[Wiggins et al. (2011) IEEE e-Science Workshops <https://doi.org/10.1109/eScienceW.2011.27>]{.cite}
+
+::: notes
+Utafiti wa Wiggins na wenzake kuhusu miradi ya sayansi ya raia uligundua kwamba mingi huchanganya ukaguzi kadhaa wa ubora wa data, kama mafunzo, mapitio ya wataalamu na uthibitishaji wa kiotomatiki, badala ya kutegemea mmoja.
+:::
+
+## Weka kumbukumbu za jaribio
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Wachangiaji]{.ch}
+
+
+:::
+
+::: {.card}
+[Wafadhili]{.ch}
+
+
+:::
+
+::: {.card}
+[Usanifu]{.ch}
+
+
+:::
+
+::: {.card}
+[Aina]{.ch}
+
+
+:::
+
+::: {.card}
+[Uajiri]{.ch}
+
+
+:::
+
+::: {.card}
+[Kujenga uwezo]{.ch}
+
+
+:::
+
+::: {.card}
+[Ukusanyaji wa data]{.ch}
+
+
+:::
+
+::: {.card}
+[Kuwasilisha matokeo]{.ch}
+
+
+:::
+
+:::
+
+[Bila kumbukumbu, data haziwezi kutumika tena.]{.lead}
+
+## Mkusanyiko wa programu {.suite}
+
+| Kifurushi | Kinachofanya | Viungo |
+|---|---|---|
+| [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) | Kiunganishi cha API ya jukwaa la ClimMob | [GitHub](https://github.com/AgrDataSci/ClimMobTools) · [CRAN](https://CRAN.R-project.org/package=ClimMobTools) |
+| [gosset](https://github.com/AgrDataSci/gosset) | Uchambuzi wa data za majaribio, kutoka kuunganisha data hadi kuchagua modeli na kuonyesha | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
+| [climatrends](https://github.com/AgrDataSci/climatrends) | Viashiria vya tabianchi kwa mwenendo, ikolojia na uigaji wa mazao | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
+| [chirps](https://github.com/AgrDataSci/chirps) | Mvua na joto la kila siku kutoka CHIRPS na CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | Modeli ya Plackett-Luce kwa upangaji wa daraja | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+
+[Timu zisizotumia R hutumia matoleo ya Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) na [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+
+[Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
+
+## Je, mzunguko ulifanya kazi?
+
+::: {.cards .two}
+
+::: {.card}
+[Ukamilishaji]{.ch}
+
+Wakulima waliojibu nyakati zote
+:::
+
+::: {.card}
+[Jinsia]{.ch}
+
+Uwiano unalingana na wanaolima zao
+:::
+
+::: {.card}
+[Wanaorudi]{.ch}
+
+Wakulima wanaojiunga na mzunguko unaofuata
+:::
+
+::: {.card}
+[Wanaobaki nayo]{.ch}
+
+Wakulima wanaoendelea na chaguo
+:::
+
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

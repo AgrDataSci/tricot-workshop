@@ -1,0 +1,122 @@
+---
+title: "Introduction à ClimMob"
+description: "Ce que fait ClimMob tout au long de l'essai, qui fait quoi, et les trois phases d'un projet"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-06.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/14-introduction-to-climmob.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## ClimMob et tricot
+
+::: {.cards}
+
+::: {.card}
+[tricot]{.ch}
+
+L'approche des essais décentralisés à la ferme
+:::
+
+::: {.card}
+[ClimMob]{.ch}
+
+Logiciel en ligne gratuit pour concevoir, conduire et analyser un essai tricot
+:::
+
+:::
+
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+## Trois phases, seize étapes
+
+::: {.flow}
+
+::: {.step}
+[Avant]{.chev}
+
+Projet, agents de terrain, options<br>Inscription, randomisation, lots
+:::
+
+::: {.step}
+[Pendant]{.chev}
+
+Moments de collecte des données<br>Suivi
+:::
+
+::: {.step}
+[Après]{.chev}
+
+Documentation, rapport<br>Retour, partage
+:::
+
+:::
+
+## Qui fait quoi {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmer-tablet.jpg){fig-alt="Qui fait quoi"}
+
+[Photo : Manon Koningstein (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Les responsables conçoivent et vérifient
+- Les agents de terrain inscrivent et collectent
+- Les agriculteurs cultivent, classent et reçoivent les résultats
+:::
+
+## Collecte des données
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Carte du monde avec des lignes reliant ClimMob à des groupes d'agriculteurs en Amérique centrale, Afrique de l'Ouest, Afrique de l'Est et Asie du Sud"}
+
+- Application ODK (Android et iOS)
+- Données collectées sur papier puis saisies via Enketo ou un modèle Excel
+- Code QR, saisie par l'agriculteur (testé en Norvège)
+:::
+
+## Erreurs fréquentes {.big-list}
+
+- Moins de 30 tests par option
+- Lots livrés après la préparation du sol
+- Formulaires d'inscription trop longs
+- Noms d'options tapés à la main
+- Pas de date de semis ni de localisation
+
+## Avant la prochaine séance
+
+::: {.cards}
+
+::: {.card}
+[Compte]{.ch}
+
+climmob.net
+:::
+
+::: {.card}
+[Téléphone]{.ch}
+
+ODK Collect
+:::
+
+::: {.card}
+[Votre cas]{.ch}
+
+Options et caractères
+:::
+
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}
