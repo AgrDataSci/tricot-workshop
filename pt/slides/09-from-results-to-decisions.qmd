@@ -148,10 +148,10 @@ Tolerância à ferrugem e produtividade, grão bege, 110 a 115 dias. Testadas em
 **Tanzanut 2016** e **TARIKA 1** empatam no geral. Suas forças aparecem por característica e por zona.
 :::
 
-[Etapa 2 · gosset::reliability(), entradas ranqueadas por 50 ou mais agricultores, azul claramente acima, vermelho claramente abaixo (1 EP)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Etapa 2 · gosset::reliability(), entradas ranqueadas por 50 ou mais agricultores, azul claramente acima, vermelho claramente abaixo (1 EP)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
-A Mnanje 2009 é uma testemunha exigente. Muitas linhagens em desenvolvimento ficam abaixo dela, como esperado antes do lançamento. O script em R é a fonte de verdade, e sua tradução em Python é verificada contra ele. As figuras vêm da execução de referência anterior em Python, cujas confiabilidades e tau de Kendall concordam com o R dentro de 0,005. Os intervalos usam o método delta e são mais largos que os quase erros-padrão do R.
+A Mnanje 2009 é uma testemunha exigente. Muitas linhagens em desenvolvimento ficam abaixo dela, como esperado antes do lançamento. O script em R é a fonte de verdade, e sua tradução em Python é verificada contra ele. As figuras são desenhadas a partir da tradução em Python verificada, que concorda com o R dentro de 1e-8, erros-padrão incluídos.
 :::
 
 ## Os agricultores escolhem pela cor, pelo mercado e pelo tamanho do grão {.figtext}
@@ -163,12 +163,12 @@ A Mnanje 2009 é uma testemunha exigente. Muitas linhagens em desenvolvimento fi
 ::: {.right}
 **A cor do grão** (0,69), **a comercialização** (0,66) e **o tamanho do grão** (0,62) lideram.
 
-**A produtividade** vem depois (0,46).
+**A produtividade** vem depois (0,45).
 
 **A resistência a doenças** (0,13) quase não move a escolha geral.
 :::
 
-[Etapa 3 · gosset::kendallTau() com a preferência geral, 492 a 1.135 agricultores por característica<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Etapa 3 · gosset::kendallTau() com a preferência geral, 492 a 1.135 agricultores por característica<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 A produtividade de vagens, o teor de óleo e a produtividade de rama seguem a produtividade. O vigor (0,12) também quase não move a escolha geral. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> e o relatório de inteligência de mercado, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, encontraram o mesmo.
@@ -188,7 +188,7 @@ A produtividade de vagens, o teor de óleo e a produtividade de rama seguem a pr
 **Sul** A Mnanje 2009 continua sendo a variedade a superar.
 :::
 
-[Etapa 4 · Plackett-Luce por zona, cinco safras<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Etapa 4 · Plackett-Luce por zona, cinco safras<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Agricultores por zona: Planaltos do Sul 340, Centro 318, Sul 283, Oeste 146. A zona Oeste tem poucos agricultores por variedade para concluir. Uma árvore Plackett-Luce por safra e zona ainda não encontra divisão significativa, então leia as zonas como uma pista a confirmar.
@@ -206,7 +206,7 @@ Agricultores por zona: Planaltos do Sul 340, Centro 318, Sul 283, Oeste 146. A z
 
 [Zona Centro 0,72 no geral. A resistência a doenças lidera no Oeste (0,88) e no Sul (0,67).]{.lead}
 
-[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,05 a 0,06, dados combinados]{.cite}
+[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,04 a 0,05, dados combinados]{.cite}
 
 ## TARIKA 2 (ICGV-SM 16593)
 
@@ -220,7 +220,7 @@ Agricultores por zona: Planaltos do Sul 340, Centro 318, Sul 283, Oeste 146. A z
 
 [Zona Centro 0,88 no geral, pela cor (0,79) e pela comercialização (0,74).]{.lead}
 
-[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,05 a 0,06, dados combinados]{.cite}
+[Probabilidade de ser preferida à Mnanje 2009. Erros-padrão de 0,04 a 0,05, dados combinados]{.cite}
 
 ## A inteligência de mercado aponta na mesma direção
 
@@ -253,7 +253,7 @@ Os segmentos vêm de 300 comerciantes e 1.100 agricultores. O bege pequeno a mé
 ## Cada entrada mostra trocas frente ao perfil {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/09/index.png){fig-alt="Índice de seleção com pesos do perfil e dos agricultores para cada entrada"}
+![](../../assets/img/figures/09/index.svg){fig-alt="Índice de seleção com pesos do perfil e dos agricultores para cada entrada"}
 :::
 
 ::: {.right}
@@ -264,7 +264,7 @@ Os segmentos vêm de 300 comerciantes e 1.100 agricultores. O bege pequeno a mé
 **Naliendele 2016** lidera as variedades lançadas no índice dos agricultores (0,53).
 :::
 
-[Etapa 5 · TPP00420 mostrado, os três perfis dão o mesmo filtro. Um filtro tricot, não um critério de lançamento<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Etapa 5 · TPP00420 mostrado, os três perfis dão o mesmo filtro. Um filtro tricot, não um critério de lançamento<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figura](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Menos de 50 agricultores em uma característica significa sem conclusão. A maioria das entradas tem grão menor que a Mnanje 2009. O único sinal da Naliendele 2016 é uma maturação mais tardia do que os agricultores preferem. A TARIKA 2 é preferida no geral apesar do grão menor.
