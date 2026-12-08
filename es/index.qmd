@@ -14,7 +14,7 @@ translation: draft
 Traducción preliminar, en revisión. La versión en inglés es la de referencia. Las sesiones marcadas EN aún no están traducidas.
 :::
 
-Los equipos traen sus propios casos de cultivo. Verifican si el problema reportado es el problema real, deciden dónde encaja tricot y se van con un diseño de ensayo y un plan de datos. Las bases de tricot se aprenden [antes del taller](prepare.qmd), para que el tiempo juntos se dedique a los casos.
+Los equipos traen sus propios estudios de caso sobre cultivos. Verifican si el problema reportado es el problema real, deciden dónde encaja tricot y se van con un diseño de ensayo y un plan de gestión de datos. Las bases de tricot se aprenden [antes del taller](prepare.qmd), para dedicar el tiempo de trabajo conjunto a los estudios de caso.
 
 ::: {.phases}
 ::: {}
@@ -35,7 +35,7 @@ Acciones, roles y apoyo
 :::
 :::
 
-Las sesiones de abajo son bloques. Elíjalas y ordénelas según su taller, vea [organizar un taller](facilitate.qmd) y la [agenda de ejemplo](agenda.qmd).
+Las siguientes sesiones son módulos independientes. Elíjalas y ordénelas según su taller, vea [organizar un taller](facilitate.qmd) y la [agenda de ejemplo](agenda.qmd).
 
 Las diapositivas se abren en el navegador. Presione `S` para las notas del orador, `F` para pantalla completa, y `E` y luego imprimir para guardar un PDF.
 
@@ -59,10 +59,10 @@ De los resultados a las decisiones, objetivos del ensayo y preguntas de investig
 
 | Sesión | Min | Diapositivas |
 |---|---|---|
-| **El análisis detrás de los datos tricot**<br>[Cómo el modelo de Plackett-Luce convierte clasificaciones parciales en respuestas, con el paquete R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| **El análisis detrás de los datos tricot**<br>[Cómo el modelo de Plackett-Luce convierte ordenamientos parciales de preferencias en respuestas, con el paquete R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
 | **Leer los resultados**<br>[Un resumen y una lectura guiada del informe de ClimMob del ejercicio de degustación.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
-| **De los resultados a las decisiones**<br>[Maní en Tanzania, de las clasificaciones de los agricultores a decisiones de mejoramiento, semillas y escalamiento.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
-| **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la prueba de ajuste y las alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **De los resultados a las decisiones**<br>[Maní en Tanzania, de las ordenamientos de preferencias de los agricultores a decisiones sobre mejoramiento genético, sistemas de semillas y escalamiento.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
+| **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la evaluación de pertinencia y las alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Definir los objetivos del ensayo. Selección de participantes y variedades**<br>[Qué, para quién, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
 | **Salas por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro palancas, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
 | **Presupuesto de ensayos tricot**<br>[Los factores de costo de un ensayo tricot y las plantillas de presupuesto.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
@@ -82,7 +82,7 @@ ClimMob, diseño del ensayo, gobernanza de datos y bienes comunes.
 
 ## Planificar
 
-Los equipos cierran el taller con un plan de acción para su caso. Quién hace qué, para cuándo y con qué apoyo. Esta parte no tiene diapositivas. Use el lienzo del caso de la primera sesión.
+Los equipos cierran el taller con un plan de acción para su caso. Quién hace qué, para cuándo y con qué apoyo. Esta parte no tiene diapositivas. Use el plantilla del estudio de caso de la primera sesión.
 
 ## Bienes comunes abiertos para la investigación agrícola
 
