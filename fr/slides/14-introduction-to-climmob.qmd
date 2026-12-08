@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/14-introduction-to-climmob.qmd
-source-commit: 3a40198
+source-commit: c1dbe84
 translation: draft
 ---
 
@@ -86,6 +86,7 @@ Documentation, rapport<br>Retour, partage
 - Formulaires d'inscription trop longs
 - Noms d'options tapés à la main
 - Pas de date de semis ni de localisation
+- Distribuer les semences avant la clôture des inscriptions
 
 ## Avant la prochaine séance
 

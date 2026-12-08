@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 5002e09
+source-commit: c1dbe84
 translation: draft
 ---
 
@@ -127,6 +127,27 @@ Manioc au Nigeria, 2023 à 2024. Les agriculteurs ont classé les plantes à 1, 
 
 ::: notes
 Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## Pré-inscrire, puis livrer les semences {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Trois lots de semences ClimMob avec codes QR"}
+
+[Photo : Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Inscrire d'abord les agriculteurs, sans semences
+- Clôturer les inscriptions et construire l'essai
+- Préparer les lots pour les seuls inscrits
+- Livrer les semences comme premier moment
+:::
+
+[Aucun lot perdu pour des agriculteurs qui abandonnent.]{.lead}
+
+::: notes
+Les agents de terrain inscrivent les agriculteurs avant le semis, sans semences. Une fois les inscriptions closes, l'essai est construit dans ClimMob pour les agriculteurs inscrits, et les lots sont randomisés et préparés pour eux. La livraison des semences devient alors le premier moment de collecte, qui enregistre aussi qui a reçu quel lot et quand.
 :::
 
 ## 5. Randomiser et emballer {.inset}

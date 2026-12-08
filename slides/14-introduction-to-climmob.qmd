@@ -83,6 +83,7 @@ Documentation, report<br>Feedback, sharing
 - Long registration forms
 - Option names typed by hand
 - No planting date or location
+- Handing out seed before registration closes
 
 ## Before the next session
 

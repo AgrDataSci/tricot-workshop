@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 5002e09
+source-commit: c1dbe84
 translation: draft
 ---
 
@@ -127,6 +127,27 @@ Mandioca na Nigéria, 2023 a 2024. Os agricultores classificaram as plantas a 1,
 
 ::: notes
 Prática. Os facilitadores circulam entre as equipes.
+:::
+
+## Pré-cadastrar, depois entregar a semente {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Três pacotes de sementes do ClimMob com códigos QR"}
+
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Cadastrar primeiro os agricultores, sem semente
+- Fechar o cadastro e montar o ensaio
+- Embalar só para quem se cadastrou
+- Entregar a semente como primeiro momento
+:::
+
+[Nenhum pacote perdido com agricultores que desistem.]{.lead}
+
+::: notes
+Os técnicos de campo cadastram os agricultores antes do plantio, sem semente em mãos. Fechado o cadastro, o ensaio é montado no ClimMob para os agricultores inscritos, e os pacotes são aleatorizados e embalados para eles. A entrega da semente passa a ser o primeiro momento de coleta de dados, que também registra quem recebeu qual pacote e quando.
 :::
 
 ## 5. Aleatorizar e embalar {.inset}
