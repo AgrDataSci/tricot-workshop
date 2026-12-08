@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 48fe9fd
+source-commit: 24544a2
 translation: draft
 ---
 
