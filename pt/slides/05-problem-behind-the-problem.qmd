@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 983e6b9
+source-commit: 9e9778e
 translation: draft
 ---
 
@@ -91,7 +91,7 @@ A resposta do melhoramento não está errada, só não é a alavanca mais barata
 
 ## História 3. Pupunha, Colômbia {.split}
 
-![](../../assets/img/photos/benin-28.jpg){.half fig-alt="História 3. Pupunha, Colômbia"}
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="História 3. Pupunha, Colômbia"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -117,10 +117,10 @@ Fertilidade do solo e espaçamento.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Os biopesticidas tratam o sintoma. A foto dá o contexto e não mostra a cultura da história.
+Os biopesticidas tratam o sintoma. A foto mostra frutos de pupunha em uma feira de Belém, no Brasil.
 :::
 
 ## Perguntar por quê, cinco vezes

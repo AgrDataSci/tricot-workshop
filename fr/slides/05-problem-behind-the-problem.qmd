@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 983e6b9
+source-commit: 9e9778e
 translation: draft
 ---
 
@@ -91,7 +91,7 @@ La réponse par la sélection n'est pas fausse, ce n'est simplement pas le levie
 
 ## Histoire 3. Palmier pêche, Colombie {.split}
 
-![](../../assets/img/photos/benin-28.jpg){.half fig-alt="Histoire 3. Palmier pêche, Colombie"}
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Histoire 3. Palmier pêche, Colombie"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -117,10 +117,10 @@ Fertilité du sol et espacement.
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ::: notes
-Les biopesticides traitent le symptôme. La photo donne le contexte et ne montre pas la culture de l'histoire.
+Les biopesticides traitent le symptôme. La photo montre des fruits de palmier pêche sur un marché de Belém, au Brésil.
 :::
 
 ## Demander pourquoi, cinq fois

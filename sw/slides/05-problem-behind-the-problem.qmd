@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 983e6b9
+source-commit: 9e9778e
 translation: draft
 ---
 
@@ -91,7 +91,7 @@ Jibu la uzalishaji wa mbegu si baya, ila si nyenzo nafuu zaidi. Picha inatoa muk
 
 ## Hadithi 3. Mchikichi wa pichi, Kolombia {.split}
 
-![](../../assets/img/photos/benin-28.jpg){.half fig-alt="Hadithi 3. Mchikichi wa pichi, Kolombia"}
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Hadithi 3. Mchikichi wa pichi, Kolombia"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -117,10 +117,10 @@ Rutuba ya udongo na nafasi kati ya mimea.
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ::: notes
-Viuatilifu vya asili hutibu dalili. Picha inatoa muktadha na haionyeshi zao la hadithi.
+Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pichi sokoni Belém, Brazil.
 :::
 
 ## Uliza kwa nini, mara tano
