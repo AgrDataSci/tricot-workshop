@@ -1,0 +1,249 @@
+---
+title: "Definir os objetivos do ensaio. Seleção de participantes e variedades"
+description: "O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-08.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/11-define-trial-objectives.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
+
+[O que estamos testando, para quem e onde?]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Quatro tipos de ensaios
+
+| Tipo | Opções | Testemunhas | Regra |
+|---|---|---|---|
+| Pré-melhoramento, banco de germoplasma | Muitas | Poucas | 30 testes por opção |
+| Fase final, lançamento | 8 a 14 | 30% | Duas safras, manter metade |
+| Sistema de sementes, promoção | 5 a 10 | 30% | 30 testes por opção |
+| Consumidores, produto | Poucas | Um produto do mercado | Mais testes que um ensaio de campo |
+
+[[Módulo 5. Definir os objetivos do ensaio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Perfil de produto-alvo
+
+::: {.cards}
+
+::: {.card}
+[Essencial]{.ch}
+
+- Características limiares, pelo menos tão boas quanto a referência
+- Características a melhorar, melhores que a referência
+:::
+
+::: {.card .alt}
+[Desejável]{.ch}
+
+- Agregam valor
+- Uma vantagem competitiva, não obrigatória
+:::
+
+:::
+
+[A referência é a líder de mercado do segmento. Ela entra no ensaio como testemunha.]{.lead}
+
+## A variedade local como quarta parcela
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Dois pesquisadores e seis agricultores. Cada agricultor testa três variedades e uma quarta parcela com a própria variedade local, de cor diferente em cada propriedade"}
+
+- A é melhor ou pior que a local?
+- B é melhor ou pior que a local?
+- C é melhor ou pior que a local?
+:::
+
+[Registre o nome da variedade local.]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Quantos
+
+::: {.stats}
+
+::: {.stat}
+[30+]{.num}
+
+testes por opção
+:::
+
+::: {.stat}
+[3]{.num}
+
+opções por propriedade
+:::
+
+::: {.stat}
+[100]{.num}
+
+propriedades para 10 opções
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+critérios
+:::
+
+:::
+
+[Primeira vez com tricot? Faça um piloto com cerca de 50 agricultores para testar a abordagem e a logística.]{.lead}
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Quem participa {.split}
+
+![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Quem participa"}
+
+::: {.right}
+- Planejar a amostra, não sorteá-la ao acaso
+- Cobrir tipos de propriedade, gênero e ambientes
+- Depois atribuir as opções ao acaso
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre e colegas compararam uma chave de especialista simples, baseada em unidades animais e área cultivada, com uma tipologia estatística de 273 propriedades no sul da Etiópia. A chave levava minutos no campo, e a abordagem estatística captou mais da diversidade das propriedades. Ambas podem orientar quais tipos de propriedade a amostra deve cobrir.
+:::
+
+## Amostrar por papel, não por rótulo
+
+::: {.cards .two}
+
+::: {.card}
+[Base]{.ch}
+
+Comunidades onde a cultura é amplamente plantada
+:::
+
+::: {.card}
+[Papéis]{.ch}
+
+Cultivo, processamento, comercialização, em todas as idades
+:::
+
+::: {.card}
+[Proporção]{.ch}
+
+Grupos sociais aproximadamente como na comunidade
+:::
+
+::: {.card}
+[Desistências]{.ch}
+
+Substituir por alguém do mesmo grupo e papel
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Exemplo da mandioca na Nigéria. Dez participantes por comunidade, sob um agricultor líder escolhido pelos próprios participantes. Comece um a dois meses antes da entrega do material de plantio.
+:::
+
+## Onde encontrar participantes
+
+::: {.cards}
+
+::: {.card}
+[Técnicos de campo]{.ch}
+
+Recrutam nas próprias comunidades
+:::
+
+::: {.card}
+[Cartazes]{.ch}
+
+Lojas, salões comunitários
+:::
+
+::: {.card}
+[Grupos]{.ch}
+
+Comitês, cooperativas, com uma propriedade anfitriã
+:::
+
+::: {.card}
+[Extensão]{.ch}
+
+Redes de confiança criam apropriação
+:::
+
+:::
+
+[Mulheres e homens em proporção igual. Convide os agricultores de volta a cada safra.]{.lead}
+
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+
+::: notes
+Hauser e colegas mostram que os agricultores que entram na pesquisa participativa assumem novos papéis na família e na comunidade, e que os extensionistas que entendem essas transições mantêm os agricultores engajados. Grupos de pesquisa de mulheres, cada um responsável por várias parcelas, aumentam a participação das mulheres. Agricultores experientes ajudam os novatos no ciclo seguinte.
+:::
+
+## Quem participou, em números
+
+::: {.numbers}
+:::
+::: {.stats}
+
+::: {.stat}
+[2,040]{.num}
+
+propriedades levantadas para construir uma tipologia, Zimbábue
+:::
+
+::: {.stat}
+[32.5%]{.num}
+
+de famílias chefiadas por mulheres entre os anfitriões, contra 31,7% na população
+:::
+
+::: {.stat}
+[56%]{.num}
+
+de mulheres entre 1.380 agricultores tricot, Quênia 2023
+:::
+
+:::
+
+[A equipe de extensão consegue recrutar anfitriões que representam a população.]{.lead}
+
+[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+
+::: notes
+Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela extensão com uma tipologia de 2.040 propriedades de milho levantadas. Os anfitriões correspondiam aos tipos de propriedade, mas produziam mais milho que os demais, cerca de 20 a 30%. Voss et al. (2023), um projeto de milho do CIMMYT no Quênia que passou os ensaios na propriedade para o tricot e para cientistas sociais, chegou a mais da metade de mulheres como anfitriãs.
+:::
+
+## Para aprender mais
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes-alvo e tipologias de propriedades]{.muted}
+:::
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfis de produto, tipos de ensaio e tamanho da amostra]{.muted}
+:::
+
+::: {.res .book}
+[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 e 3, com as calculadoras]{.muted}
+:::
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

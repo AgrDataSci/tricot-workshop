@@ -1,0 +1,249 @@
+---
+title: "Définir les objectifs de l'essai. Choix des participants et des variétés"
+description: "Quoi, pour qui, où. Types d'essais, témoins, caractères, taille d'échantillon et participants"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-08.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/11-define-trial-objectives.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
+
+[Que testons-nous, pour qui, et où ?]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## Quatre types d'essais
+
+| Type | Options | Témoins | Règle |
+|---|---|---|---|
+| Pré-sélection, banque de gènes | Beaucoup | Peu | 30 tests par option |
+| Stade avancé, homologation | 8 à 14 | 30 % | Deux saisons, garder la moitié |
+| Système semencier, promotion | 5 à 10 | 30 % | 30 tests par option |
+| Consommateurs, produit | Peu | Un produit du marché | Plus de tests qu'un essai au champ |
+
+[[Module 5. Définir les objectifs de l'essai (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Profil de produit cible
+
+::: {.cards}
+
+::: {.card}
+[Essentiel]{.ch}
+
+- Caractères seuils, au moins aussi bons que la référence
+- Caractères à améliorer, meilleurs que la référence
+:::
+
+::: {.card .alt}
+[Souhaitable]{.ch}
+
+- Ajoutent de la valeur
+- Un avantage concurrentiel, non exigé
+:::
+
+:::
+
+[La référence est le leader du marché dans le segment. Elle entre dans l'essai comme témoin.]{.lead}
+
+## La variété locale comme quatrième parcelle
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Deux chercheurs et six agriculteurs. Chaque agriculteur teste trois variétés et une quatrième parcelle de sa propre variété locale, d'une couleur différente dans chaque ferme"}
+
+- A est-elle meilleure ou pire que la locale ?
+- B est-elle meilleure ou pire que la locale ?
+- C est-elle meilleure ou pire que la locale ?
+:::
+
+[Notez le nom de la variété locale.]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Combien
+
+::: {.stats}
+
+::: {.stat}
+[30+]{.num}
+
+tests par option
+:::
+
+::: {.stat}
+[3]{.num}
+
+options par ferme
+:::
+
+::: {.stat}
+[100]{.num}
+
+fermes pour 10 options
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+critères
+:::
+
+:::
+
+[Première fois avec tricot ? Faites un pilote avec environ 50 agriculteurs pour tester l'approche et la logistique.]{.lead}
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Qui participe {.split}
+
+![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Qui participe"}
+
+::: {.right}
+- Planifier l'échantillon, ne pas le tirer au hasard
+- Couvrir les types de fermes, le genre et les milieux
+- Puis attribuer les options au hasard
+:::
+
+[Photo : Neil Palmer]{.credit .left}
+
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre et ses collègues ont comparé une clé d'expert simple, fondée sur les unités de bétail et la surface cultivée, avec une typologie statistique de 273 fermes du sud de l'Éthiopie. La clé d'expert s'appliquait en quelques minutes sur le terrain, et l'approche statistique captait davantage la diversité des fermes. Les deux peuvent guider les types de fermes que l'échantillon doit couvrir.
+:::
+
+## Échantillonner par rôle, pas par étiquette
+
+::: {.cards .two}
+
+::: {.card}
+[Base]{.ch}
+
+Les communautés où la culture est très répandue
+:::
+
+::: {.card}
+[Rôles]{.ch}
+
+Culture, transformation, commercialisation, à tous les âges
+:::
+
+::: {.card}
+[Proportion]{.ch}
+
+Les groupes sociaux à peu près comme dans la communauté
+:::
+
+::: {.card}
+[Abandons]{.ch}
+
+Remplacer par quelqu'un du même groupe et du même rôle
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Exemple du manioc au Nigeria. Dix participants par communauté, sous la conduite d'un agriculteur référent choisi par les participants eux-mêmes. Commencez un à deux mois avant la distribution du matériel de plantation.
+:::
+
+## Où trouver les participants
+
+::: {.cards}
+
+::: {.card}
+[Agents de terrain]{.ch}
+
+Recrutent dans leurs propres communautés
+:::
+
+::: {.card}
+[Affiches]{.ch}
+
+Boutiques, salles communales
+:::
+
+::: {.card}
+[Groupes]{.ch}
+
+Comités, coopératives, avec une ferme hôte
+:::
+
+::: {.card}
+[Vulgarisation]{.ch}
+
+Des réseaux de confiance créent l'appropriation
+:::
+
+:::
+
+[Femmes et hommes à parts égales. Réinvitez les agriculteurs chaque saison.]{.lead}
+
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+
+::: notes
+Hauser et ses collègues montrent que les agriculteurs qui rejoignent une recherche participative prennent de nouveaux rôles dans le ménage et la communauté, et que les vulgarisateurs qui comprennent ces transitions de rôle gardent les agriculteurs engagés. Des groupes de recherche de femmes, chacun responsable de plusieurs parcelles, augmentent la part des femmes. Les agriculteurs expérimentés aident les nouveaux au cycle suivant.
+:::
+
+## Qui a participé, en chiffres
+
+::: {.numbers}
+:::
+::: {.stats}
+
+::: {.stat}
+[2,040]{.num}
+
+fermes enquêtées pour construire une typologie, Zimbabwe
+:::
+
+::: {.stat}
+[32.5%]{.num}
+
+de ménages dirigés par une femme parmi les hôtes, contre 31,7 % dans la population
+:::
+
+::: {.stat}
+[56%]{.num}
+
+de femmes parmi 1 380 agriculteurs tricot, Kenya 2023
+:::
+
+:::
+
+[Les agents de vulgarisation peuvent recruter des hôtes représentatifs de la population.]{.lead}
+
+[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+
+::: notes
+Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais à la ferme à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
+:::
+
+## Pour aller plus loin
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, environnements cibles et typologies de fermes]{.muted}
+:::
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Profils de produit, types d'essais et taille d'échantillon]{.muted}
+:::
+
+::: {.res .book}
+[Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitres 2 et 3, avec les calculateurs]{.muted}
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

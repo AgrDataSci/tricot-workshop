@@ -1,0 +1,150 @@
+---
+title: "Kile ambacho tricot inaweza na haiwezi kupima"
+description: "Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/10-what-tricot-can-and-cannot-test.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## Aina nne za chaguo
+
+::: {.cards}
+
+::: {.card}
+[Aina za mazao]{.ch}
+
+- Maharage, karanga, mchicha
+:::
+
+::: {.card}
+[Mbinu]{.ch}
+
+- Mbolea, nafasi, ukaushaji
+:::
+
+::: {.card}
+[Chakula]{.ch}
+
+- Viazi vitamu vilivyochemshwa, gari, eba
+:::
+
+::: {.card}
+[Dhana]{.ch}
+
+- Bidhaa ambazo bado hazipo
+:::
+
+:::
+
+[Ikiwa watumiaji wanaweza kukitumia, kukiangalia na kukipanga katika msimu mmoja, tricot inaweza kukilinganisha.]{.lead}
+
+## Majaribio na walaji, viazi vitamu {.gslide}
+
+![](../../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Walaji wakionja viazi vitamu vilivyochemshwa katika uonjaji wa pamoja na nyumbani"}
+
+[Uonjaji nyumbani na wa pamoja ulitoa aina bora ileile katika kila nchi.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+## Majaribio ya dhana
+
+::: {.figside .photo3 .tab .concept}
+![](../../assets/img/photos/maize-seed-shop.jpg){fig-alt="Muuza mbegu akionyesha aina ya mahindi stahimilivu katika video"}
+
+| Dhana | Hitaji kuu |
+|---|---|
+| Ustahimilivu | Hustahimili ukame, magonjwa na udongo usio na rutuba |
+| Kukwepa ukame | Mavuno ya mapema, hatari ndogo ya uzalishaji |
+| Chakula na lishe ya mifugo | Chakula cha kaya na lishe ya ng'ombe |
+| Matumizi ya nyumbani | Ladha, kiwango cha unga, uhifadhi |
+| Mahindi mabichi | Ladha tamu na magunzi makubwa kwa soko la mahindi mabichi |
+| Chakula cha mifugo | Chakula cha uhakika kwa kuku, nguruwe na wanyama wengine |
+| Kilimo mseto | Mavuno mistari ikipishana na maharage |
+| Lishe ya familia | Provitamini A kwa watoto wadogo |
+
+- Kila mkulima hutazama video tatu na kuzipanga kwa daraja
+- Wakulima 2,400 nchini Kenya na Uganda
+:::
+
+[Picha: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadiliko ya kundi la soko, kutoka kipimo cha ustahimilivu hadi mfumo wa uzalishaji (kilimo mseto), matumizi ya mwisho (chakula na lishe ya mifugo, matumizi ya nyumbani, mahindi mabichi), matumizi na rangi (chakula cha mifugo), rangi (provitamini A) na kukomaa (kukwepa ukame).
+:::
+
+## Kipimo cha kufaa {.numbered-list}
+
+1. Watumiaji wanaweza kutumia chaguo wenyewe
+2. Wanatathmini tofauti katika msimu mmoja au matumizi moja
+3. Angalau chaguo tatu zinazostahili kulinganishwa
+4. Jibu linategemea mazingira au mtumiaji
+5. Upangaji unasaidia uamuzi halisi
+
+## Pale tricot inapopata shida {.split}
+
+![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Pale tricot inapopata shida"}
+
+::: {.right}
+- Mbinu, ngumu kuliko aina
+- Athari zinazochukua miaka
+- Marudio machache mno
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+## Turudi kwenye hadithi tatu
+
+| Kesi | Nyenzo | Inafaa |
+|---|---|---|
+| Ulezi | Kukausha juu ya turubai | Ndiyo |
+| Fonio | Miti ya kuzuia upepo | Si peke yake, huchukua miaka |
+| Mchikichi wa pichi | Rutuba na msongamano | Kwa sehemu |
+
+## Wakati si tricot
+
+::: {.cards}
+
+::: {.card}
+[Majaribio kituoni]{.ch}
+
+- Vipimo sahihi
+:::
+
+::: {.card}
+[Muda mrefu shambani]{.ch}
+
+- Miti, udongo, mzunguko wa mazao
+:::
+
+::: {.card}
+[Dodoso]{.ch}
+
+- Nani ana tatizo
+:::
+
+::: {.card}
+[Majaribio ya dhana]{.ch}
+
+- Bidhaa ambazo bado hazijatengenezwa
+:::
+
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

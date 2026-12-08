@@ -1,0 +1,150 @@
+---
+title: "Ce que tricot peut et ne peut pas tester"
+description: "Variétés, pratiques, produits alimentaires et concepts, le test d'adéquation et les alternatives"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/10-what-tricot-can-and-cannot-test.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## Quatre types d'options
+
+::: {.cards}
+
+::: {.card}
+[Variétés]{.ch}
+
+- Haricot, arachide, amarante
+:::
+
+::: {.card}
+[Pratiques]{.ch}
+
+- Engrais, espacement, séchage
+:::
+
+::: {.card}
+[Aliments]{.ch}
+
+- Patate douce bouillie, gari, eba
+:::
+
+::: {.card}
+[Concepts]{.ch}
+
+- Des produits qui n'existent pas encore
+:::
+
+:::
+
+[Si les utilisateurs peuvent l'appliquer, l'observer et le classer en une saison, tricot peut le comparer.]{.lead}
+
+## Tests consommateurs, patate douce {.gslide}
+
+![](../../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Des consommateurs goûtent de la patate douce bouillie lors d'une dégustation centrale et à domicile"}
+
+[Les dégustations à domicile et centrales ont donné le même meilleur génotype dans chaque pays.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+## Tests de concepts
+
+::: {.figside .photo3 .tab .concept}
+![](../../assets/img/photos/maize-seed-shop.jpg){fig-alt="Vendeur de semences présentant une variété de maïs résiliente dans une vidéo"}
+
+| Concept | Exigence principale |
+|---|---|
+| Résilience | Résiste à la sécheresse, aux maladies et aux sols pauvres |
+| Esquive de la sécheresse | Récolte précoce, risque de production plus faible |
+| Nourriture et fourrage | Nourriture du ménage et fourrage du bétail |
+| Usage domestique | Goût, rendement en farine, conservation |
+| Maïs frais | Goût sucré et gros épis pour le marché du frais |
+| Aliment du bétail | Aliment fiable pour poules, porcs et autres animaux |
+| Culture associée | Rendement en rangs alternés avec le haricot |
+| Nutrition familiale | Provitamine A pour les jeunes enfants |
+
+- Chaque agriculteur regarde trois vidéos et les classe
+- 2 400 agriculteurs au Kenya et en Ouganda
+:::
+
+[Photo : Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Huit concepts de produits pour les semences de maïs hybride. Chaque concept représente un changement de segment de marché, de la référence résiliente au système de production (culture associée), à l'usage final (nourriture et fourrage, usage domestique, maïs frais), à l'usage final et la couleur (aliment du bétail), à la couleur (provitamine A) et à la maturité (esquive de la sécheresse).
+:::
+
+## Le test d'adéquation {.numbered-list}
+
+1. Les utilisateurs peuvent appliquer les options eux-mêmes
+2. Ils jugent la différence en une saison ou un usage
+3. Au moins trois options qui valent d'être comparées
+4. La réponse dépend de l'environnement ou de l'utilisateur
+5. Un classement éclaire une vraie décision
+
+## Là où tricot a du mal {.split}
+
+![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Là où tricot a du mal"}
+
+::: {.right}
+- Les pratiques, plus difficiles que les variétés
+- Les effets qui prennent des années
+- Trop peu de répétitions
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Photo : Neil Palmer]{.credit .left}
+
+## Retour aux trois histoires
+
+| Cas | Levier | Adapté |
+|---|---|---|
+| Éleusine | Séchage sur bâches | Oui |
+| Fonio | Arbres brise-vent | Pas seul, prend des années |
+| Palmier pêche | Fertilité et densité | En partie |
+
+## Quand ce n'est pas tricot
+
+::: {.cards}
+
+::: {.card}
+[Essais en station]{.ch}
+
+- Des mesures précises
+:::
+
+::: {.card}
+[Long terme à la ferme]{.ch}
+
+- Arbres, sols, rotations
+:::
+
+::: {.card}
+[Enquêtes]{.ch}
+
+- Qui a le problème
+:::
+
+::: {.card}
+[Tests de concepts]{.ch}
+
+- Des produits pas encore fabriqués
+:::
+
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

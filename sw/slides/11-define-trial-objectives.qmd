@@ -1,0 +1,249 @@
+---
+title: "Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina"
+description: "Nini, kwa ajili ya nani, wapi. Aina za majaribio, vigezo, sifa, ukubwa wa sampuli na nani anashiriki"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-08.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/11-define-trial-objectives.qmd
+source-commit: 3a40198
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
+
+[Tunajaribu nini, kwa ajili ya nani, na wapi?]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Aina nne za majaribio
+
+| Aina | Chaguo | Vigezo | Kanuni |
+|---|---|---|---|
+| Kabla ya uzalishaji, benki ya jeni | Nyingi | Vichache | Majaribio 30 kwa kila chaguo |
+| Hatua ya mwisho, kuidhinisha | 8 hadi 14 | 30% | Misimu miwili, baki na nusu |
+| Mfumo wa mbegu, uhamasishaji | 5 hadi 10 | 30% | Majaribio 30 kwa kila chaguo |
+| Walaji, bidhaa | Chache | Bidhaa ya sokoni | Majaribio mengi kuliko ya shambani |
+
+[[Moduli 5. Kuweka malengo ya jaribio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Wasifu wa bidhaa lengwa
+
+::: {.cards}
+
+::: {.card}
+[Muhimu]{.ch}
+
+- Sifa za kiwango cha chini, angalau sawa na kipimo
+- Sifa za kuboresha, bora kuliko kipimo
+:::
+
+::: {.card .alt}
+[Inapendeza kuwa nayo]{.ch}
+
+- Huongeza thamani
+- Faida ya ushindani, si lazima
+:::
+
+:::
+
+[Kipimo ni kiongozi wa soko katika kundi hilo. Huingia katika jaribio kama kigezo.]{.lead}
+
+## Aina ya kienyeji kama kipande cha nne
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Watafiti wawili na wakulima sita. Kila mkulima anajaribu aina tatu na kipande cha nne cha aina yake ya kienyeji, chenye rangi tofauti katika kila shamba"}
+
+- Je, A ni bora au duni kuliko ya kienyeji?
+- Je, B ni bora au duni kuliko ya kienyeji?
+- Je, C ni bora au duni kuliko ya kienyeji?
+:::
+
+[Andika jina la aina ya kienyeji.]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Ngapi
+
+::: {.stats}
+
+::: {.stat}
+[30+]{.num}
+
+majaribio kwa kila chaguo
+:::
+
+::: {.stat}
+[3]{.num}
+
+chaguo kwa kila shamba
+:::
+
+::: {.stat}
+[100]{.num}
+
+mashamba kwa chaguo 10
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+vigezo
+:::
+
+:::
+
+[Mara ya kwanza na tricot? Fanya majaribio ya awali na takriban wakulima 50 kupima mbinu na mipango.]{.lead}
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Nani anashiriki {.split}
+
+![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Nani anashiriki"}
+
+::: {.right}
+- Panga sampuli, usiichague kinasibu
+- Husisha aina za mashamba, jinsia na mazingira
+- Kisha gawa chaguo kinasibu
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre na wenzake walilinganisha ufunguo rahisi wa wataalamu, unaotegemea vipimo vya mifugo na eneo linalolimwa, na mgawanyo wa kitakwimu wa mashamba 273 kusini mwa Ethiopia. Ufunguo wa wataalamu ulichukua dakika chache shambani, na mbinu ya kitakwimu ilinasa utofauti zaidi wa mashamba. Vyote vinaweza kuongoza aina za mashamba ambazo sampuli lazima ihusishe.
+:::
+
+## Chagua sampuli kwa majukumu, si kwa majina
+
+::: {.cards .two}
+
+::: {.card}
+[Msingi]{.ch}
+
+Jamii ambako zao linalimwa kwa wingi
+:::
+
+::: {.card}
+[Majukumu]{.ch}
+
+Kulima, kusindika, kuuza, katika rika zote
+:::
+
+::: {.card}
+[Uwiano]{.ch}
+
+Makundi ya kijamii takriban kama yalivyo katika jamii
+:::
+
+::: {.card}
+[Wanaojitoa]{.ch}
+
+Badilisha kwa mtu wa kundi na jukumu lilelile
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Mfano kutoka muhogo nchini Nigeria. Washiriki kumi kwa kila jamii, chini ya mkulima kiongozi waliyemchagua wenyewe. Anza mwezi mmoja hadi miwili kabla ya kusambaza vipando.
+:::
+
+## Wapi pa kupata washiriki
+
+::: {.cards}
+
+::: {.card}
+[Maafisa ugani]{.ch}
+
+Huajiri katika jamii zao
+:::
+
+::: {.card}
+[Mabango]{.ch}
+
+Maduka, kumbi za kijiji
+:::
+
+::: {.card}
+[Vikundi]{.ch}
+
+Kamati, vyama vya ushirika, na shamba mwenyeji mmoja
+:::
+
+::: {.card}
+[Ugani]{.ch}
+
+Mitandao inayoaminika hujenga umiliki
+:::
+
+:::
+
+[Wanawake na wanaume kwa uwiano sawa. Waalike wakulima tena kila msimu.]{.lead}
+
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+
+::: notes
+Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi huchukua majukumu mapya katika kaya na jamii, na kwamba maafisa ugani wanaoelewa mabadiliko hayo ya majukumu huwaweka wakulima wakishiriki. Vikundi vya utafiti vya wanawake, kila kimoja kikisimamia vipande kadhaa, huongeza idadi ya wanawake. Wakulima wenye uzoefu huwasaidia wapya katika mzunguko unaofuata.
+:::
+
+## Nani alishiriki, kwa takwimu
+
+::: {.numbers}
+:::
+::: {.stats}
+
+::: {.stat}
+[2,040]{.num}
+
+mashamba yaliyohojiwa kujenga mgawanyo, Zimbabwe
+:::
+
+::: {.stat}
+[32.5%]{.num}
+
+ya kaya zinazoongozwa na wanawake miongoni mwa wenyeji, dhidi ya 31.7% katika jamii
+:::
+
+::: {.stat}
+[56%]{.num}
+
+ya wanawake kati ya wakulima 1,380 wa tricot, Kenya 2023
+:::
+
+:::
+
+[Maafisa ugani wanaweza kuajiri wenyeji wanaowakilisha jamii.]{.lead}
+
+[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+
+::: notes
+Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na ugani na mgawanyo wa mashamba 2,040 ya mahindi yaliyohojiwa. Wenyeji walilingana na aina za mashamba, lakini walizalisha mahindi zaidi kuliko wengine, takriban asilimia 20 hadi 30. Voss et al. (2023), mradi wa mahindi wa CIMMYT nchini Kenya uliohamisha majaribio shambani kwenda tricot na wanasayansi wa jamii, ulifikia zaidi ya nusu ya wenyeji kuwa wanawake.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, mazingira lengwa na mgawanyo wa mashamba]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Wasifu wa bidhaa, aina za majaribio na ukubwa wa sampuli]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 2 na 3, pamoja na vikokotoo]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
