@@ -126,6 +126,27 @@ Cassava in Nigeria, 2023 to 2024. Farmers ranked the plants at 1, 3, 6, 9 and 12
 Hands-on. Facilitators circulate between teams.
 :::
 
+## Pre-register, then deliver seed {.inset}
+
+::: {.pic}
+![](../assets/img/photos/benin-36.jpg){fig-alt="Three ClimMob seed packages with QR codes"}
+
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Register farmers first, without seed
+- Close registration and build the trial
+- Pack only for farmers who registered
+- Deliver seed as the first moment
+:::
+
+[No packages wasted on farmers who drop out.]{.lead}
+
+::: notes
+Field agents register farmers before planting, with no seed in hand. Once registration closes, the trial is built in ClimMob for the farmers who signed up, and the packages are randomized and packed for them. Seed delivery then becomes the first data collection moment, which also records who received which package and when.
+:::
+
 ## 5. Randomize and pack {.inset}
 
 ::: {.pic}
