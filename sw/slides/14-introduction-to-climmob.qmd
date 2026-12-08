@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/14-introduction-to-climmob.qmd
-source-commit: 3a40198
+source-commit: c1dbe84
 translation: draft
 ---
 
@@ -86,6 +86,7 @@ Kumbukumbu, ripoti<br>Mrejesho, kushirikisha
 - Fomu ndefu za usajili
 - Majina ya chaguo kuandikwa kwa mkono
 - Hakuna tarehe ya kupanda wala mahali
+- Kutoa mbegu kabla ya kufunga usajili
 
 ## Kabla ya kipindi kijacho
 

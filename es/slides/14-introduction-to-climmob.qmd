@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/14-introduction-to-climmob.qmd
-source-commit: 3a40198
+source-commit: c1dbe84
 translation: draft
 ---
 
@@ -86,6 +86,7 @@ Documentación, informe<br>Retroalimentación, compartir
 - Formularios de registro largos
 - Nombres de opciones escritos a mano
 - Sin fecha de siembra ni ubicación
+- Entregar semilla antes de cerrar el registro
 
 ## Antes de la próxima sesión
 
