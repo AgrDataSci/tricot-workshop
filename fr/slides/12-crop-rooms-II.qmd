@@ -1,0 +1,136 @@
+---
+title: "Salles par culture II. Espace des solutions et questions de recherche"
+description: "Situer les options sur quatre leviers, choisir les caractères et écrire la question de recherche"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-06.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/12-crop-rooms-II.qmd
+source-commit: af979a9
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Cartographier les options ensemble.]{.band .bottom}
+
+[Photo : Kauê de Sousa]{.credit}
+
+## Quatre leviers pour un problème
+
+::: {.cards .two}
+
+::: {.card}
+[Variétés]{.ch}
+
+Sélection, semences
+:::
+
+::: {.card}
+[Conduite]{.ch}
+
+Espacement, fertilité, arbres
+:::
+
+::: {.card}
+[Post-récolte]{.ch}
+
+Séchage, stockage, cuisson
+:::
+
+::: {.card}
+[Marchés]{.ch}
+
+Acheteurs, prix, systèmes semenciers
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard et ses collègues passent en revue la conception de systèmes de culture avec les agriculteurs, soit de zéro, soit pas à pas. Ronner et ses collègues ont co-conçu un panier d'options de haricot volubile avec des agriculteurs en Ouganda sur trois cycles de démonstration, d'évaluation et de reconception. Les notes des agriculteurs ne suivaient pas toujours le rendement, car ils jugeaient sur plusieurs critères.
+:::
+
+## La tâche (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Reformuler le problème
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Cartographier et classer les options
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Caractères que les agriculteurs peuvent juger
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Question de recherche
+:::
+
+:::
+
+## Caractères et G×E
+
+::: {.cards}
+
+::: {.card}
+[Varient souvent]{.ch}
+
+- Sécheresse et chaleur
+- Maladies
+- Maturité
+- Rendement
+:::
+
+::: {.card .alt}
+[Souvent stables]{.ch}
+
+- Couleur
+- Taille des graines
+- Goût
+- Valeur marchande
+:::
+
+:::
+
+## Ébauche de profil de produit
+
+| Caractère | Essentiel ou souhaitable | Référence | Cible |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Question de recherche** quelles options les [utilisateurs] préfèrent-ils pour les [caractères] dans les [zones] ?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale et Weltzien décrivent le chemin de la demande du marché aux profils de produit, aux priorités et aux décisions de sélection. Les outils G+ de la CGIAR Gender and Breeding Initiative aident les équipes à décrire d'abord le segment de clientèle, puis à vérifier l'effet de chaque caractère du profil sur les femmes et les hommes.
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

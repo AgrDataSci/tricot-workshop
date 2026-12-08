@@ -1,0 +1,203 @@
+---
+title: "Bajeti ya majaribio ya tricot"
+description: "Vichocheo vya gharama za jaribio la tricot na violezo vya bajeti"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/13-budgeting-for-tricot-trials.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Kwa nini kukadiria gharama ni muhimu {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Kwa nini kukadiria gharama ni muhimu"}
+
+::: {.right}
+- Bajeti halisi na upatikanaji wa rasilimali
+- Vichocheo vya gharama na ufanisi, bila kupoteza ubora wa data
+- Kugawana gharama kwa haki kati ya utafiti, ugani na mifumo ya mbegu
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+## Kukadiria gharama husaidia upanuzi
+
+::: {.flow}
+
+::: {.step}
+[Panga]{.chev}
+
+Mipango na bajeti za kawaida
+:::
+
+::: {.step}
+[Jadiliana]{.chev}
+
+Gharama za pamoja kati ya washirika
+:::
+
+::: {.step}
+[Ripoti]{.chev}
+
+Uwajibikaji kwa gharama
+:::
+
+::: {.step}
+[Panua]{.chev}
+
+tricot katika mipango zaidi ya uzalishaji
+:::
+
+:::
+
+::: notes
+Kuna mipango ya kupanua tricot katika mipango mingi ya uzalishaji wa mbegu bora. Makadirio ya gharama ndiyo yanayoifanya iaminike.
+:::
+
+## Violezo vya bajeti
+
+| Rasilimali | Kiungo |
+|---|---|
+| Kiolezo cha mazao ya nafaka (EN) | <https://hdl.handle.net/10568/182169> |
+| Kiolezo cha mizizi, viazi na ndizi (EN) | <https://hdl.handle.net/10568/182170> |
+| Miongozo (EN) | <https://hdl.handle.net/10568/181933> |
+
+## Karatasi kumi na tatu, bajeti moja ya jaribio
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Utangulizi]{.ch}
+
+
+:::
+
+::: {.card}
+[Ukubwa wa jaribio]{.ch}
+
+
+:::
+
+::: {.card}
+[Mbegu zinazohitajika]{.ch}
+
+
+:::
+
+::: {.card}
+[Kuzalisha mbegu]{.ch}
+
+
+:::
+
+::: {.card}
+[Bei za kipimo]{.ch}
+
+
+:::
+
+::: {.card}
+[Gharama za vifaa]{.ch}
+
+
+:::
+
+::: {.card}
+[Muda wa kazi]{.ch}
+
+
+:::
+
+::: {.card}
+[Gharama za vibarua]{.ch}
+
+
+:::
+
+::: {.card}
+[Gharama za safari]{.ch}
+
+
+:::
+
+::: {.card}
+[Gharama za usafiri]{.ch}
+
+
+:::
+
+::: {.card}
+[Mawasiliano]{.ch}
+
+
+:::
+
+::: {.card}
+[Muhtasari]{.ch}
+
+
+:::
+
+::: {.card}
+[Unyeti na hali mbalimbali]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Pitia kiolezo karatasi kwa karatasi. Muhtasari hujumlisha gharama, na karatasi ya mwisho hujaribu hali mbalimbali.
+:::
+
+## Vichocheo vikuu vya gharama
+
+| Kipengele | Gharama ya jaribio (USD) | Sehemu | Kwa mkulima (USD) |
+|---|---|---|---|
+| Posho ya kujikimu | 5,752 | 36.8% | 52.29 |
+| Vifaa | 4,474 | 28.6% | 40.67 |
+| Vibarua wa shambani | 2,236 | 14.3% | 20.33 |
+| Mafuta na matengenezo | 1,445 | 9.2% | 13.13 |
+| Mawasiliano | 973 | 6.2% | 8.84 |
+| Posho ya safari | 764 | 4.9% | 6.95 |
+| Jumla | 15,644 |  | 142.22 |
+
+[Mfano wa jaribio, wakulima 110 <https://hdl.handle.net/10568/182411>]{.cite}
+
+## Kwa vitendo
+
+::: {.cards}
+
+::: {.card}
+[Kazi]{.ch}
+
+- Unda vikundi viwili
+- Jaza kiolezo cha mazao ya nafaka
+- Mishahara ya taasisi yako, bei za soko la karibu
+:::
+
+::: {.card .alt}
+[Makisio]{.ch}
+
+- Wakulima 110, aina 10
+- Vipando 84 kwa kila aina kwa kipande
+- Ziara 2 za utafiti na 4 za ugani
+- Siku 21 za kazi kwa mwezi, saa 8 kwa siku
+:::
+
+:::
+
+[Kiolezo cha mazao ya nafaka (EN) <https://hdl.handle.net/10568/182169><br>Miongozo (EN) <https://hdl.handle.net/10568/181933>]{.cite}
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Stephen Angudubo na Grecia Benavente]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

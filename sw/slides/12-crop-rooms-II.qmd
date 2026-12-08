@@ -1,0 +1,136 @@
+---
+title: "Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti"
+description: "Panga chaguo kwenye nyenzo nne, chagua sifa, na andika swali la utafiti"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-06.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/12-crop-rooms-II.qmd
+source-commit: af979a9
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Pangeni chaguo pamoja.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+## Nyenzo nne kwa tatizo moja
+
+::: {.cards .two}
+
+::: {.card}
+[Aina za mazao]{.ch}
+
+Uzalishaji wa mbegu bora, mbegu
+:::
+
+::: {.card}
+[Usimamizi]{.ch}
+
+Nafasi, rutuba, miti
+:::
+
+::: {.card}
+[Baada ya mavuno]{.ch}
+
+Ukaushaji, uhifadhi, upishi
+:::
+
+::: {.card}
+[Masoko]{.ch}
+
+Wanunuzi, bei, mifumo ya mbegu
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard na wenzake wanachambua jinsi ya kusanifu mifumo ya kilimo pamoja na wakulima, kuanzia mwanzo au hatua kwa hatua. Ronner na wenzake walisanifu pamoja kikapu cha chaguo za maharage ya kutambaa na wakulima nchini Uganda katika mizunguko mitatu ya maonyesho, tathmini na usanifu upya. Alama za wakulima hazikufuata mavuno kila mara, kwa sababu wakulima walitathmini kwa vigezo kadhaa.
+:::
+
+## Kazi (dak 60)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Eleza tatizo upya
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Panga na weka chaguo kwa daraja
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Sifa ambazo wakulima wanaweza kutathmini
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Swali la utafiti
+:::
+
+:::
+
+## Sifa na G×E
+
+::: {.cards}
+
+::: {.card}
+[Hubadilika mara nyingi]{.ch}
+
+- Ukame na joto
+- Magonjwa
+- Kukomaa
+- Mavuno
+:::
+
+::: {.card .alt}
+[Huwa thabiti]{.ch}
+
+- Rangi
+- Ukubwa wa mbegu
+- Ladha
+- Uuzikaji
+:::
+
+:::
+
+## Rasimu ya wasifu wa bidhaa
+
+| Sifa | Muhimu au inapendeza | Kipimo | Lengo |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Swali la utafiti** [watumiaji] wanapendelea chaguo zipi kwa [sifa] katika [kanda]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale na Weltzien wanaeleza njia kutoka mahitaji ya soko hadi wasifu wa bidhaa, vipaumbele na maamuzi ya uzalishaji wa mbegu bora. Zana za G+ za CGIAR Gender and Breeding Initiative husaidia timu kueleza kwanza kundi la wateja, kisha kukagua athari ya kila sifa ya wasifu kwa wanawake na wanaume.
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

@@ -1,0 +1,203 @@
+---
+title: "Budgétiser les essais tricot"
+description: "Les postes de coût d'un essai tricot et les modèles de budget"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-27.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/13-budgeting-for-tricot-trials.qmd
+source-commit: 018da3a
+translation: draft
+---
+
+## Pourquoi l'estimation des coûts compte {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Pourquoi l'estimation des coûts compte"}
+
+::: {.right}
+- Des budgets réalistes et la mobilisation des ressources
+- Postes de coût et efficacité, sans perdre en qualité des données
+- Un partage équitable des coûts entre recherche, vulgarisation et systèmes semenciers
+:::
+
+[Photo : Neil Palmer]{.credit .left}
+
+## L'estimation des coûts soutient la mise à l'échelle
+
+::: {.flow}
+
+::: {.step}
+[Planifier]{.chev}
+
+Planification et budgets standard
+:::
+
+::: {.step}
+[Négocier]{.chev}
+
+Des coûts partagés entre partenaires
+:::
+
+::: {.step}
+[Rendre compte]{.chev}
+
+La redevabilité sur les coûts
+:::
+
+::: {.step}
+[Passer à l'échelle]{.chev}
+
+tricot dans plus de programmes de sélection
+:::
+
+:::
+
+::: notes
+Des plans existent pour étendre tricot à la plupart des programmes de sélection. L'estimation des coûts est ce qui rend cela crédible.
+:::
+
+## Modèles de budget
+
+| Ressource | Lien |
+|---|---|
+| Modèle pour les céréales et légumineuses à grain (EN) | <https://hdl.handle.net/10568/182169> |
+| Modèle pour les racines, tubercules et bananes (EN) | <https://hdl.handle.net/10568/182170> |
+| Lignes directrices (EN) | <https://hdl.handle.net/10568/181933> |
+
+## Treize feuilles, un budget d'essai
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Introduction]{.ch}
+
+
+:::
+
+::: {.card}
+[Dimension de l'essai]{.ch}
+
+
+:::
+
+::: {.card}
+[Semences nécessaires]{.ch}
+
+
+:::
+
+::: {.card}
+[Multiplication des semences]{.ch}
+
+
+:::
+
+::: {.card}
+[Prix unitaires]{.ch}
+
+
+:::
+
+::: {.card}
+[Coûts du matériel]{.ch}
+
+
+:::
+
+::: {.card}
+[Temps de travail]{.ch}
+
+
+:::
+
+::: {.card}
+[Coûts de main-d'œuvre]{.ch}
+
+
+:::
+
+::: {.card}
+[Frais de déplacement]{.ch}
+
+
+:::
+
+::: {.card}
+[Coûts de transport]{.ch}
+
+
+:::
+
+::: {.card}
+[Communication]{.ch}
+
+
+:::
+
+::: {.card}
+[Vue d'ensemble]{.ch}
+
+
+:::
+
+::: {.card}
+[Sensibilité et scénarios]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Parcourez le modèle feuille par feuille. La vue d'ensemble additionne les coûts, et la dernière feuille teste des scénarios.
+:::
+
+## Principaux postes de coût
+
+| Poste | Coût de l'essai (USD) | Part | Par agriculteur (USD) |
+|---|---|---|---|
+| Per diem | 5 752 | 36,8 % | 52,29 |
+| Matériel | 4 474 | 28,6 % | 40,67 |
+| Main-d'œuvre au champ | 2 236 | 14,3 % | 20,33 |
+| Carburant et entretien | 1 445 | 9,2 % | 13,13 |
+| Communication | 973 | 6,2 % | 8,84 |
+| Indemnité de déplacement | 764 | 4,9 % | 6,95 |
+| Total | 15 644 |  | 142,22 |
+
+[Exemple d'essai, 110 agriculteurs <https://hdl.handle.net/10568/182411>]{.cite}
+
+## Pratique
+
+::: {.cards}
+
+::: {.card}
+[Tâche]{.ch}
+
+- Former deux groupes
+- Remplir le modèle pour les grains
+- Salaires de votre institution, prix du marché local
+:::
+
+::: {.card .alt}
+[Hypothèses]{.ch}
+
+- 110 agriculteurs, 10 variétés
+- 84 unités de plantation par variété et par parcelle
+- 2 visites de recherche et 4 de vulgarisation
+- 21 jours ouvrés par mois, 8 heures par jour
+:::
+
+:::
+
+[Modèle pour les grains (EN) <https://hdl.handle.net/10568/182169><br>Lignes directrices (EN) <https://hdl.handle.net/10568/181933>]{.cite}
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Stephen Angudubo et Grecia Benavente]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}
