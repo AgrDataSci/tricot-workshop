@@ -1,0 +1,622 @@
+---
+title: "Viwango vya data, data ya kutosha tu na usimamizi"
+description: "Vigezo vya kawaida, kukusanya kinachohitajika tu, ridhaa, mrejesho na data huria"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-14.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/17-sops-data-governance.qmd
+source-commit: dcbb2f8
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Kusanya data ya kutosha tu.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Maswali machache, yanayotumika zaidi
+
+::: {.cards}
+
+::: {.card}
+[5Q]{.ch}
+
+- Maswali matano kwa kila mzunguko
+- Wakulima 870 walijibu kwa dakika 15
+:::
+
+::: {.card .alt}
+[Lean data]{.ch}
+
+- Dodoso fupi kwa simu
+- Data za kuongeza thamani, si za kutimiza masharti
+:::
+
+:::
+
+[Uliza tu kinachoweza kubadilisha uamuzi.]{.lead}
+
+[Jarvis et al. (2015) Less is more. The 5Q approach. CIAT <https://hdl.handle.net/10568/70148><br>Dichter et al. (2016) The power of lean data. Stanford Social Innovation Review <https://ssir.org/articles/entry/the_power_of_lean_data>]{.cite}
+
+::: notes
+5Q huuliza seti za maswali matano kwa kila mtu katika mradi kwa vipindi vya kawaida. Katika awamu yake ya kwanza Lushoto, Tanzania, wakulima 870 walitoa maoni kwa dakika 15 kwa senti 25 za Marekani kwa kila mkulima. Lean data, kutoka Acumen, huhamisha upimaji kutoka kuripoti kwa wafadhili kwenda kwenye thamani kwa biashara na wateja wake, kwa ujumbe mfupi, simu za sauti na dodoso fupi.
+:::
+
+## Sifa zinazostahili kuulizwa shambani {.split}
+
+![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Mkulima ameshika majani ya mchicha yaliyoharibiwa na wadudu"}
+
+::: {.right}
+- Zinazohusiana na wasifu wa bidhaa lengwa
+- Zinazoweza kubadilika na mazingira na usimamizi
+- Rahisi kwa wakulima kutathmini, kama wadudu na magonjwa, si ugonjwa mmoja maalum
+
+[Utendaji wa jumla, mavuno na uuzikaji huwemo kila mara.]{.lead}
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Sifa hupata nafasi shambani inapokuwa katika wasifu wa bidhaa lengwa, inapoweza kuonyesha mwingiliano wa aina na mazingira na usimamizi, na wakulima wanapoweza kuitathmini. Mdudu au ugonjwa mahususi sana ni vigumu kwa wakulima kuutofautisha na mingine, hivyo huongeza kelele. Ndiyo sababu itifaki huuliza kuhusu wadudu na magonjwa kwa ujumla, si ugonjwa mmoja uliotajwa. Utendaji wa jumla, mavuno na uuzikaji ni sifa kuu za kila jaribio shambani. Majaribio na walaji hufuata kanuni hiyohiyo, lakini ni vigumu zaidi kuyasanifisha, kwa sababu kila kaya huandaa chakula kwa namna tofauti.
+:::
+
+## Acha data ipunguze orodha
+
+::: {.flow}
+
+::: {.step}
+[Misimu 1 na 2]{.chev}
+
+Uliza sifa zinazopendekezwa
+:::
+
+::: {.step}
+[Chambua]{.chev}
+
+Tau ya Kendall ya kila sifa na utendaji wa jumla
+:::
+
+::: {.step}
+[Punguza]{.chev}
+
+Baki na sifa zinazoongoza jumla, ondoa zinazorudia nyingine
+:::
+
+:::
+
+[Sifa zipi zinaongoza pendeleo la jumla? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
+
+::: notes
+Baada ya msimu mmoja au miwili, data huonyesha sifa zipi zinaongoza upangaji wa jumla. Uliza hizo katika misimu inayofuata. Tau ya Kendall peke yake huweka sifa zinazorudia sifa nyingine tu, kama rangi ya punje inayofuata uuzikaji katika mfano wa maharage. Mtiririko hutumia uhusiano wa sehemu, hivyo sifa hubaki tu inapoongeza kitu zaidi ya nyingine. Sifa yenye tau karibu na sifuri ama haina umuhimu kwa wakulima ama hawawezi kuitathmini shambani. Zote ni sababu za kuipeleka kituoni au kuiondoa, isipokuwa wasifu wa bidhaa lengwa unaihitaji.
+:::
+
+## Maharage ya kawaida nchini Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-tanzania-bean.png){fig-alt="Uhusiano wa sifa sita na utendaji wa jumla, peke yake na pamoja na sifa nyingine, majaribio ya tricot ya maharage nchini Tanzania"}
+:::
+
+::: {.right}
+- Mashamba 579, majaribio 12, 2021 hadi 2024
+- Rangi ya punje inaonekana na nguvu kama uuzikaji, lakini inaurudia tu
+- Mavuno, uuzikaji na kuishi kwa mimea ndivyo vinavyobeba uchaguzi wa jumla
+:::
+
+[Vichocheo vya sifa · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Mtiririko <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Data huria kutoka majaribio ya tricot ya maharage ya kawaida ya CIAT, TARI na One Acre Fund nchini Tanzania. Mashamba yaliyopanga utendaji wa jumla na sifa zote sita pekee ndiyo yamebaki, hivyo kila sifa inalinganishwa katika mashamba yaleyale. Kila sifa inatumia upangaji wake wa mwisho wa msimu, na utendaji wa jumla ni upangaji wa baada ya mavuno. Peke yake, rangi ya punje inahusiana na uchaguzi wa jumla kama uuzikaji. Hizo mbili zinatoa jibu karibu sawa, zikiwa na tau ya Kendall ya 0.77 kati yao, hivyo uuzikaji ukiwa katika modeli rangi ya punje haiongezi kitu na inaondolewa. Kukomaa na kuota pia vinaondolewa. Kuishi kwa mimea kunabaki baada ya kuota, mwenzake wa karibu, kuondolewa. Mistari ni vipindi vya asilimia 95 kutoka sampuli 500 za bootstrap za mashamba. Matokeo yanahusu seti hii ya sifa sita, hivyo seti nyingine inaweza kutoa jibu tofauti.
+:::
+
+## Mtama nchini Kenya na Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-sorghum.png){fig-alt="Uhusiano wa sifa sita na utendaji wa jumla, peke yake na pamoja na sifa nyingine, majaribio ya tricot ya mtama nchini Kenya na Tanzania"}
+:::
+
+::: {.right}
+- Mashamba 1,719, majaribio 13, 2018 hadi 2022
+- Ukinzani wa magonjwa unaonekana muhimu, lakini unarudia mavuno tu
+- Mavuno, uuzikaji, ladha na kukomaa ndivyo vinavyobeba uchaguzi wa jumla
+:::
+
+[Vichocheo vya sifa · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Majaribio ya tricot ya mtama ya Bioversity International nchini Kenya na Tanzania na ya Chuo Kikuu cha Maseno nchini Kenya, yameunganishwa. Mashamba yaliyopanga utendaji wa jumla na sifa zote sita pekee ndiyo yamebaki, hivyo kila sifa inalinganishwa katika mashamba yaleyale. Kila sifa inatumia upangaji wake wa mwisho wa msimu. Peke yake, ukinzani wa magonjwa unahusiana wazi na uchaguzi wa jumla. Wakulima huupanga karibu kama mavuno, ukiwa na tau ya Kendall ya 0.58 kati yao, hivyo mavuno yakiwa katika modeli ukinzani wa magonjwa hauongezi kitu na unaondolewa. Ukinzani wa wadudu pia unaondolewa. Mavuno, uuzikaji, ladha na kukomaa vinabaki. Katika mazao yote mawili, mavuno na uuzikaji ndio kiini. Mistari ni vipindi vya asilimia 95 kutoka sampuli 500 za bootstrap za mashamba. Majaribio haya yanajiunga na data huria ya tricot-data katika toleo v2.0.0.
+:::
+
+## Data za mkulima na kipande zinazofika mbali
+
+::: {.cards}
+
+::: {.card}
+[Kipande]{.ch}
+
+- Viwianishi vya GPS
+- Tarehe ya kupanda
+- Kilichokuwa kwenye kipande kabla ya jaribio
+:::
+
+::: {.card .alt}
+[Mkulima]{.ch}
+
+- Jinsia na umri
+- Nani anaamua nini, kuhusu zao na mavuno
+:::
+
+:::
+
+[Kila kitu kingine kinaweza kuunganishwa baadaye, kutoka data za kituo, maabara na hali ya hewa.]{.lead}
+
+[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+Kwa GPS na tarehe za kupanda, jaribio huunganishwa na data za hali ya hewa na udongo. Matumizi ya awali ya kipande huelezea sehemu ya tofauti ya utendaji. Jinsia, umri na ufanyaji maamuzi huonyesha mapendeleo ya nani yamo katika upangaji. Vipimo vya maabara na kituo huunganishwa kupitia majina ya aina na vitambulisho vya sifa, kama katika kazi ya muhogo ya Alamu na wenzake na uunganishaji wa kituo na shamba wa Kang na wenzake.
+:::
+
+## Itifaki ya ukusanyaji wa data {.iconcards .dense}
+
+::: {.cards}
+
+::: {.card}
+[Kinachosanifishwa]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/consistency.svg){fig-alt=""}
+
+[Uthabiti wa data]{.ih} Mpangilio na ukusanyaji uleule, bila kukosa ukubwa wa kipande, tarehe ya kupanda au GPS
+:::
+
+::: {.ico}
+![](../../assets/img/icons/protection.svg){fig-alt=""}
+
+[Ulinzi wa data]{.ih} Kibali cha maadili (IRB) mapema na kuficha utambulisho
+:::
+:::
+
+::: {.card .alt}
+[Vipengele]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/core-traits.svg){fig-alt=""}
+
+[Sifa kuu]{.ih} Mavuno, ladha, ustahimilivu, jumla
+:::
+
+::: {.ico}
+![](../../assets/img/icons/crop-traits.svg){fig-alt=""}
+
+[Sifa mahususi za zao]{.ih} Kutoka wasifu wa bidhaa lengwa, kama ustahimilivu wa kiduha
+:::
+
+::: {.ico}
+![](../../assets/img/icons/integration.svg){fig-alt=""}
+
+[Kuunganisha data]{.ih} Data za maabara na kituo, kwa vipimo vya uteuzi
+:::
+
+::: {.ico}
+![](../../assets/img/icons/trial-design.svg){fig-alt=""}
+
+[Viwango vya usanifu]{.ih} Ukubwa wa kipande na maeneo
+:::
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/>]{.cite}
+
+::: notes
+Uthabiti wa data humaanisha mpangilio na ukusanyaji uleule katika majaribio, bila kukosa ukubwa wa kipande, tarehe za kupanda au GPS, na metadata bora. Ulinzi wa data humaanisha kibali cha IRB mapema na kuficha utambulisho. Sifa kuu ni za jumla kwa mazao mengi (mavuno, ladha, ustahimilivu, jumla). Sifa mahususi za zao zinatoka wasifu wa bidhaa lengwa, kwa mfano ustahimilivu wa kiduha au ukinzani wa vidukari. Kuunganisha data huunganisha jaribio na data za maabara na kituo kwa uchambuzi wa kina, kama vipimo vya uteuzi. Viwango vya usanifu vinahusu ukubwa wa kipande na maeneo.
+:::
+
+## Kutoka mahitaji ya uzalishaji hadi data za kawaida
+
+::: {.flow .vertical .sop}
+
+::: {.step}
+[Sifa]{.chev}
+
+Zimebainishwa kutoka wasifu wa bidhaa lengwa katika GloMIP
+:::
+
+::: {.step}
+[Kubaliana]{.chev}
+
+Mitandao ya uzalishaji inakubaliana kile ambacho wakulima wanaweza kutathmini shambani
+:::
+
+::: {.step}
+[Kiolezo]{.chev}
+
+Kimejengwa ndani ya ClimMob kwa Kiingereza, kwa istilahi za Crop Ontology
+:::
+
+::: {.step}
+[Tafsiri]{.chev}
+
+Kifaransa, Kireno, Kiswahili na mengine, kisha kuhakikiwa
+:::
+
+::: {.step}
+[Chapisha]{.chev}
+
+API ya ClimMob hutengeneza PDF kwa ajili ya ClimMob.net/blog
+:::
+
+::: {.step}
+[Hifadhi]{.chev}
+
+Zenodo huhifadhi matoleo na hutoa nukuu
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Anza na GloMIP, sifa zilizo katika wasifu wa bidhaa lengwa. Kubaliana na mitandao ya uzalishaji, kama CGIAR Breeding for Tomorrow, kile ambacho wakulima wanaweza kutathmini shambani. Jenga na hakiki kiolezo ndani ya ClimMob, Kiingereza kikiwa lugha ya msingi. Crop Ontology huunganisha istilahi za ClimMob na za Enterprise Breeding System, ili data ziweze kuunganishwa. Tafsiri na hakiki. API ya ClimMob hutengeneza PDF, inayochapishwa kwenye ClimMob.net/blog. Zenodo huhifadhi kila toleo na hutoa nukuu rasmi.
+:::
+
+## Itifaki zilizochapishwa kwenye Zenodo
+
+::: {.figside .wide .shot}
+![](../../assets/img/figures/17/zenodo-sop-sweetpotato.png){fig-alt="Kumbukumbu ya Zenodo ya itifaki ya tricot ya viazi vitamu"}
+
+- DOI kwa kila itifaki ya zao
+- Kila mwandishi anatambuliwa kwa jukumu lake
+- Imetengenezwa kutoka kiolezo cha ClimMob
+:::
+
+[Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Itifaki si hati tu. Mitandao ya uzalishaji kwanza hukubaliana kipimwe nini shambani, hilo huwekwa kama kiolezo cha ClimMob, vigezo huunganishwa kupitia Crop Ontology, na PDF hutengenezwa kutoka kiolezo. PDF ni mtazamo mmoja wa modeli ya data iliyosanifishwa. Watafiti, mhakiki wa data, msimamizi wa data na mhariri kila mmoja anaonekana na jukumu lake.
+:::
+
+## Aina moja, majina matatu
+
+::: {.cards}
+
+::: {.card}
+[Desturi mbaya]{.ch}
+
+- “Jesca”, “JESCA” na “Jesca 1” katika seti moja ya data
+- Zikiunganishwa, uchambuzi unaona aina tatu
+:::
+
+::: {.card .alt}
+[Suluhisho]{.ch}
+
+- Kiingilio kimoja cha maktaba, jina rasmi na kitambulisho
+- Kinatumika tena katika kila mradi
+:::
+
+:::
+
+[[Moduli 7. Data za FAIR na metadata (EN)](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)]{.cite}
+
+## Sifa moja, njia nyingi za kuipima {.onto}
+
+[Kigezo = Sifa + Mbinu + Kipimo]{.lead}
+
+| Sifa | Mbinu | Kipimo |
+|---|---|---|
+| Umbo la mzizi wa hifadhi | Upangaji linganishi na watumiaji | Daraja kati ya 3 |
+| Umbo la mzizi wa hifadhi | Tathmini kwa macho | Kipimo cha alama 6 |
+
+[Kitambulisho kilekile cha sifa, hivyo data za shamba na kituo zinalingana.]{.lead}
+
+[Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
+
+::: notes
+Mfano wa muhogo. Crop Ontology hupa kila kigezo cha wazalishaji kitambulisho cha kipekee. ClimMob na mifumo ya uzalishaji huelezea uchunguzi kwa ufafanuzi uleule wa sifa huku zikibaki na mbinu na vipimo vyao.
+:::
+
+## Taarifa binafsi zinazomtambulisha mtu {.iconcards}
+
+::: {.cards}
+
+::: {.card}
+[Ni nini]{.ch}
+
+[Taarifa yoyote inayoweza kufichua mtu ni nani]{.def}
+
+Majina, namba za simu, barua pepe, viwianishi vya GPS
+
+::: {.ico .pie}
+![](../../assets/img/icons/pie-71.svg){fig-alt="Chati ya duara, imejaa 71%"}
+
+[71%]{.ih} ya nchi zina sheria za ulinzi wa data
+:::
+
+:::
+
+::: {.card .alt}
+[ClimMob inavyozilinda]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}
+
+[Kutumia majina bandia]{.ih} Namba bandia hubadilisha vitambulisho halisi
+:::
+
+::: {.ico}
+![](../../assets/img/icons/masking.svg){fig-alt=""}
+
+[Kuficha]{.ih} Alama za muda huficha data nyeti
+:::
+
+::: {.ico}
+![](../../assets/img/icons/aggregation.svg){fig-alt=""}
+
+[Kujumlisha]{.ih} Data zilizopangwa kwa makundi, kama makundi ya umri
+:::
+
+::: {.ico}
+![](../../assets/img/icons/suppression.svg){fig-alt=""}
+
+[Kuondoa]{.ih} Sehemu zinazotambulisha watu huondolewa
+:::
+:::
+
+:::
+
+[Regulation (EU) 2016/679 (GDPR), Art. 4 <https://eur-lex.europa.eu/eli/reg/2016/679/oj><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/><br>UNCTAD Global Cyberlaw Tracker, 137 of 194 countries (2021) <https://unctad.org/page/data-protection-and-privacy-legislation-worldwide>]{.cite}
+
+::: notes
+Kutumia majina bandia hubadilisha vitambulisho halisi kwa namba bandia. Kuficha data huficha data nyeti kwa alama za muda. Kujumlisha hutumia data zilizopangwa kwa makundi, kama makundi ya umri. Kuondoa huondoa sehemu zinazoweza kutambulisha watu. GDPR inafafanua data binafsi (Kif. 4(1)) na matumizi ya majina bandia (Kif. 4(5)). UNCTAD ilihesabu mwaka 2021 nchi 137 kati ya 194 zenye sheria za ulinzi wa data, na asilimia 9 zaidi zenye miswada. Mwaka 2020 kiwango kilikuwa asilimia 96 Ulaya na 50 Afrika.
+:::
+
+## Wakulima ni wachangiaji wa data {.split}
+
+![](../../assets/img/photos/tanzania-22.jpg){.half fig-alt="Wakulima ni wachangiaji wa data"}
+
+::: {.right}
+- Ridhaa baada ya kuelezwa, haki ya kujitoa
+- Kukubali kutajwa kwa jina
+- Matokeo hurudi kwa kila mkulima
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+## FAIR na CARE {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="FAIR na CARE"}
+
+::: {.right}
+- **FAIR** Zinapatikana, zinafikika, zinaingiliana, zinatumika tena
+- **CARE** Nani ananufaika na data, na nani ana mamlaka juu yake
+
+[Carroll et al. (2020) Data Science Journal <https://doi.org/10.5334/dsj-2020-043>]{.cite}
+:::
+
+[Picha: Bioversity International]{.credit .left}
+
+## Maswali kwa kila mradi {.big-list}
+
+- Nani anasaini ridhaa?
+- Nani anaona data, na lini?
+- Matokeo yanarudije kwa wakulima?
+- Nani anachapisha, na wapi?
+
+[Majibu mengi tayari yamo katika makubaliano ya mradi.]{.lead}
+
+::: notes
+Soma makubaliano kabla jaribio halijaanza, na washirikishe kila mshirika vifungu vinavyohusika.
+:::
+
+## Fedha za umma, data huria {.split}
+
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Fedha za umma, data huria"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[Huria]{.num}
+
+kwa msingi
+:::
+
+::: {.stat}
+[CC0 au CC BY]{.num}
+
+leseni
+:::
+
+::: {.stat}
+[Miezi 12]{.num}
+
+kuchapisha seti ya data baada ya kukamilika
+:::
+
+:::
+
+[Unafadhiliwa na shirika la misaada, moja kwa moja au kupitia CGIAR? Fuata sera ya CGIAR.]{.lead}
+
+[[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+::: notes
+Kanuni ya jumla. Ikiwa shirika la misaada la nchi linafadhili mradi, moja kwa moja au kupitia CGIAR na mfadhili yeyote, sera ya CGIAR Open and FAIR Data Assets inatumika. Vivyo hivyo kwa miradi inayofadhiliwa na Crop Trust. Seti za data huwa huria ndani ya miezi 12 baada ya kukamilika au miezi 6 baada ya chapisho linalohusiana, chochote kinachotangulia. Rasilimali zinaweza kubaki zimefungwa tu chini ya makubaliano ya matumizi yenye mipaka au ya usiri, na metadata zake huchapishwa hata hivyo.
+:::
+
+## Makubaliano ya timu ya tricot {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Makubaliano ya timu ya tricot"}
+
+::: {.right}
+1. Kila anayechangia anatambuliwa
+2. Wazalishaji wa data huongoza makala zao, timu ya tricot husaidia uchambuzi
+3. Wakulima wanaweza pia kuwa waandishi wenza
+4. Data huenda Zenodo chini ya CC0
+5. Data ni mali ya umma, inayolipiwa na walipa kodi
+
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+::: notes
+maniva husaidia na mzigo wa kazi, kutoka ukaguzi wa data hadi uchambuzi. Miradi inayofadhiliwa kupitia CGIAR au Crop Trust huwafunga watekelezaji kwa masharti haya. Kwa malipo, wanajiunga na mtandao mkubwa na wanatambuliwa kwa walichofanya. Wakulima mara nyingi wanataka kitu kingine, kama mbegu au matokeo, lakini wanaweza kujiunga kama waandishi. Katika Mancini et al. (2017), jamii ya wakulima wa Melfa na Workaye imeorodheshwa miongoni mwa waandishi.
+:::
+
+## Utambuzi husafiri pamoja na data
+
+::: {.figside .meta}
+```json
+"license": "CC0-1.0",
+"study": { "title": "Ghana Cowpea Tricot Trial-2021",
+           "country_name": "Ghana" },
+"data_producer": {
+  "name": "CSIR-Savanna Agricultural Research Institute (CSIR-SARI)",
+  "identifier": "https://ror.org/037mfwg75",
+  "principal_investigator": "Theophilus Tengey" },
+"contributors": [
+  { "name": "Theophilus Kwabla Tengey", "orcid": "0000-0003-2822-878X",
+    "contributorType": "ProjectLeader" },
+  { "name": "Peter Quandahor",  "contributorType": "DataCollector" },
+  { "name": "Patrick Attamah",  "contributorType": "DataCollector" },
+  { "name": "Ophelia Asirifi",  "contributorType": "DataCollector" },
+  { "name": "Agawini Jonathan", "contributorType": "DataCollector" }, ... ],
+"crop": { "name": "cowpea", "taxon": "Vigna unguiculata (L.) Walp." },
+"participants": { "total": 96, "women": 10, "men": 86 },
+"funder": [ { "funderName": "Gates Foundation",
+              "awardNumber": "INV-009649" } ]
+```
+
+- Mzalishaji wa data, na ROR yake
+- Kila mchangiaji, kwa jukumu lake
+- Mfadhili na ruzuku
+- CC0, DOI moja kwa majaribio yote
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Metadata za faili moja la jaribio, data/cowpea/cowpea-GHA-057fab8893c4.json, zimefupishwa. Kila faili kati ya 511 lina sehemu hii, hivyo yeyote anayetumia data huona nani alizizalisha, nani alizikusanya na nani alilipia.
+:::
+
+## Washirika huongoza makala {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Washirika huongoza makala"}
+
+::: {.right}
+::: {.stats}
+::: {.stat}
+[18 kati ya 21]{.num}
+
+makala za utafiti wa tricot zinazoongozwa na washirika
+:::
+::: {.stat .msg}
+Wazalishaji wa data huchapisha mifano yao ya matumizi.
+:::
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Hesabu kutoka hazina ya maarifa ya tricot, makala za utafiti zilizopitiwa na wataalamu zinazochambua data za tricot. Washirika ni mwandishi yeyote wa kwanza zaidi ya Jacob van Etten na Kauê de Sousa, kutoka mipango ya kitaifa, vituo vya CGIAR, vyuo vikuu na wanafunzi. Hazina imechaguliwa, hivyo machapisho yote ni mengi zaidi. Mapitio, makala za programu na mitazamo havijajumuishwa.
+:::
+
+## Imejengwa juu ya ushirikiano wa taasisi nyingi
+
+::: {.figpair .net}
+![](../../assets/img/figures/17/tricot-retrospective-authors.png){fig-alt="Waandishi wa mapitio ya tricot"}
+
+![](../../assets/img/figures/17/partner-logos.png){fig-alt="Nembo za taasisi washirika na wafadhili"}
+:::
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Mapitio ya mbinu ya tricot yana waandishi 81 kutoka mipango ya kitaifa, vituo vya CGIAR, vyuo vikuu na mashirika yasiyo ya kiserikali. Nembo zinaonyesha washirika na wafadhili wa majaribio. Mtandao ndio thamani, kila timu hunufaika na nyingine.
+:::
+
+## Seti moja ya data, waandishi wenza 200+
+
+::: {.figside .paper}
+![](../../assets/img/figures/17/tricot-data-paper-authors.png){fig-alt="Orodha ya waandishi wa makala ya tricot-data"}
+
+::: {.stats}
+
+::: {.stat}
+[200+]{.num}
+
+waandishi wenza
+:::
+
+::: {.stat}
+[56]{.num}
+
+taasisi
+:::
+
+::: {.stat}
+[511]{.num}
+
+majaribio, nchi 20
+:::
+
+:::
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Orodha ya waandishi wa makala ya data inayoandaliwa kwa Scientific Data. Kila aliyetambuliwa na mzalishaji wa data anajiunga, pamoja na waliosaidia mbinu na muundo. Kila toleo huongeza data na waandishi chini ya DOI ileile ya dhana.
+:::
+
+## Kama GBIF kwa bioanuai
+
+::: {.figside .gbif}
+::: {}
+![](../../assets/img/figures/17/gbif-occurrence-map.png){fig-alt="Wingi wa kumbukumbu za matukio zinazoshirikishwa kupitia GBIF"}
+
+[Ramani: GBIF.org]{.credit-small}
+:::
+
+- Wanaikolojia hushirikisha kumbukumbu zao kwa lengo kubwa zaidi
+- Kila seti ya data hubaki na DOI yake, na kila matumizi hunukuliwa
+- Kumbukumbu zilizounganishwa hujibu maswali ambayo utafiti mmoja hauwezi
+:::
+
+[tricot-data hufanya vivyo hivyo kwa majaribio shambani. Kila mtu ananufaika.]{.lead}
+
+[[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
+
+::: notes
+Ramani inaonyesha wingi wa kumbukumbu za matukio zilizochapishwa kupitia GBIF, kutoka tovuti ya GBIF. Watafiti huchapisha kumbukumbu kupitia GBIF na hutambuliwa wengine wanapozipakua na kuzinukuu. tricot-data hufanya kazi kwa njia hiyohiyo kwa data za majaribio, hivyo kila timu inatambuliwa na data zilizounganishwa hutoa maarifa ambayo jaribio moja haliwezi.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Ridhaa, data ya kutosha tu, mtiririko wa data pande mbili]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontolojia na SOP]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 3]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa na Marie-Angélique Laporte]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
