@@ -415,7 +415,7 @@ Passez au dispositif complet à la deuxième saison, une fois que l'équipe et l
 ## Pour aller plus loin
 
 ::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Comparaisons triadiques, blocs incomplets et ClimMob]{.muted}
+[Vidéo (EN)]{.kind} **[Module 3. L’approche tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Comparaisons triadiques, blocs incomplets et ClimMob]{.muted}
 :::
 
 ::: {.res .book}

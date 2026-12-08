@@ -415,7 +415,7 @@ Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
 ## Kujifunza zaidi
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Ulinganisho wa mitatu, vitalu pungufu na ClimMob]{.muted}
+[Video (EN)]{.kind} **[Moduli 3. Mbinu ya tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Ulinganisho wa mitatu, vitalu pungufu na ClimMob]{.muted}
 :::
 
 ::: {.res .book}

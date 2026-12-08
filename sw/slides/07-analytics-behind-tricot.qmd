@@ -18,7 +18,7 @@ translation: draft
 ::: {.right}
 - Kila shamba hupanga chaguo tatu
 - Modeli ya Plackett-Luce huunganisha upangaji wote
-- Worth ni uwezekano wa chaguo kupendelewa
+- *Worth* ni kipimo cha jinsi chaguo linavyopendelewa ikilinganishwa na mengine
 :::
 
 [Picha: Mabel Nabateregga]{.credit .left}
@@ -40,7 +40,7 @@ translation: draft
 Kila mstari ni jozi ya aina zilizokutana katika shamba moja. Plackett-Luce inahitaji mtandao huu uunganike. Kwa kuwa majaribio matatu yameunganishwa hapa, baadhi ya aina hukutana mara nyingi na nyingine mara chache.
 :::
 
-## Swali moja, kazi moja
+## Kila swali lina amri yake ya R
 
 | Swali | gosset |
 |---|---|
@@ -49,7 +49,7 @@ Kila mstari ni jozi ya aina zilizokutana katika shamba moja. Plackett-Luce inahi
 | Sifa zipi zinaongoza uchaguzi? | `kendallTau()` |
 | Nani anapendelea nini? | `pltree()` |
 | Mshindi yuleyule kwa kila sifa? | `worth_map()` |
-| Je, la jumla inakubaliana na mavuno? | `compare()` |
+| Je, tathmini ya jumla inalingana na mavuno? | `compare()` |
 
 [[gosset, kifurushi cha R](https://agrdatasci.github.io/gosset/) · [pygosset, toleo la Python](https://github.com/AgrDataSci/pygosset)]{.cite}
 
@@ -63,7 +63,7 @@ Kila slaidi inayofuata hujibu swali moja kwa kazi moja. Vielelezo vinatoka vigne
 
 [`PlackettLuce()`]{.func}
 
-[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, mfano wa 2 wa gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth pamoja na vipindi. Chaguo zilizo kulia zinapendelewa. Vipindi vinavyoingiliana humaanisha hakuna tofauti ya wazi.
@@ -75,7 +75,7 @@ Log-worth pamoja na vipindi. Chaguo zilizo kulia zinapendelewa. Vipindi vinavyoi
 
 [`reliability()`]{.func}
 
-[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, mfano wa 2 wa gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Uwezekano wa kupendelewa kuliko kigezo, Obasanjo-2. Juu ya 0.5 hushinda kigezo, kwa soko.
@@ -87,7 +87,7 @@ Uwezekano wa kupendelewa kuliko kigezo, Obasanjo-2. Juu ya 0.5 hushinda kigezo, 
 
 [`kendallTau()`]{.func}
 
-[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, vignette 2 ya gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba kutoka aina 13 za muhogo, walaji 1,000 nchini Nigeria na Kamerun, mfano wa 2 wa gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Uhusiano wa Kendall wa kila sifa na ukubalifu wa jumla. Ladha inaongoza katika masoko yote mawili.
@@ -99,7 +99,7 @@ Uhusiano wa Kendall wa kila sifa na ukubalifu wa jumla. Ladha inaongoza katika m
 
 [`pltree()`]{.func}
 
-[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, mfano wa 1 wa gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Mti wa Plackett-Luce hugawa mashamba kwa mvua ya siku 45 za kwanza. Upangaji hubadilika kati ya makundi hayo mawili.
@@ -111,19 +111,19 @@ Mti wa Plackett-Luce hugawa mashamba kwa mvua ya siku 45 za kwanza. Upangaji hub
 
 [`worth_map()`]{.func}
 
-[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, mfano wa 1 wa gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Worth ya kila aina kwa kila sifa. Tafuta aina zenye nguvu kwa jumla na kwa sifa ambazo wakulima wanazipa uzito zaidi.
 :::
 
-## Je, la jumla inakubaliana na mavuno? {.gslide}
+## Je, tathmini ya jumla inalingana na mavuno? {.gslide}
 
-![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="Je, la jumla inakubaliana na mavuno?"}
+![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="Je, tathmini ya jumla inalingana na mavuno?"}
 
 [`compare()`]{.func}
 
-[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, vignette 1 ya gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[Maharage ya kawaida, aina 10, misimu mitano nchini Nicaragua, mfano wa 1 wa gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
 Makubaliano kati ya tathmini ya jumla na mavuno. Nukta zilizo mbali na sifuri ni aina ambazo wakulima huzithamini kwa zaidi ya mavuno.
@@ -156,11 +156,11 @@ Bora kuliko kigezo?
 ## Kujifunza zaidi
 
 ::: {.res .code}
-[Msimbo]{.kind} **[Kupa kipaumbele sifa na utendaji wa mazao (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Vignette 1 ya gosset, maharage ya kawaida Nicaragua]{.muted}
+[Msimbo]{.kind} **[Kupa kipaumbele sifa na utendaji wa mazao (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Mfano wa 1 wa gosset, maharage ya kawaida Nicaragua]{.muted}
 :::
 
 ::: {.res .code}
-[Msimbo]{.kind} **[Majaribio na walaji ya gari na eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 ya gosset, muhogo Nigeria na Kamerun]{.muted}
+[Msimbo]{.kind} **[Majaribio na walaji ya gari na eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Mfano wa 2 wa gosset, muhogo Nigeria na Kamerun]{.muted}
 :::
 
 ::: {.res .code}

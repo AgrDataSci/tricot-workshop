@@ -248,11 +248,11 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 ## Pour aller plus loin
 
 ::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variabilité, validité, répétition et randomisation]{.muted}
+[Vidéo (EN)]{.kind} **[Module 1. Expérimentation agricole](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variabilité, validité, répétition et randomisation]{.muted}
 :::
 
 ::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Expériences paysannes, sélection variétale participative, essais mère-bébé]{.muted}
+[Vidéo (EN)]{.kind} **[Module 2. Participation à l’amélioration des cultures](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Expériences paysannes, sélection variétale participative, essais mère-bébé]{.muted}
 :::
 
 ::: {.res .book}

@@ -263,7 +263,7 @@ Que evidência as diferencia
 
 :::
 
-[[Guia da sala e ficha de trabalho (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+[[Guia da sala e folha de trabalho (PDF)](../../guides/crop-rooms-I.pt.pdf)]{.lead}
 
 ## Obrigado {.thanks background-color="#ffffff"}
 

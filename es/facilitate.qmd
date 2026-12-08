@@ -35,7 +35,7 @@ Los equipos trabajan en salas por cultivo, agrupados por cultivo y país. Cada s
 | II | ¿Qué opciones podrían resolverlo, y qué preguntamos? | Espacio de soluciones, pregunta de investigación |
 | Planificación | ¿Qué hacemos ahora? | Diseño del ensayo, plan de datos, acciones |
 
-Imprima la [guía y hoja de trabajo de Salas por cultivo I](../guides/crop-rooms-I.pdf) (PDF en inglés, tres páginas, con un ejemplo lleno), una copia de la hoja por sala.
+Imprima la [guía y hoja de trabajo de Salas por cultivo I](../guides/crop-rooms-I.es.pdf) (PDF de tres páginas, con un ejemplo completado), una copia de la hoja por sala.
 
 ## Prepararse como facilitador
 

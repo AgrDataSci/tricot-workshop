@@ -21,7 +21,7 @@ translation: draft
 
 | Aina | Chaguo | Vigezo | Kanuni |
 |---|---|---|---|
-| Kabla ya uzalishaji, benki ya jeni | Nyingi | Vichache | Majaribio 30 kwa kila chaguo |
+| Uboreshaji wa awali, benki ya jeni | Nyingi | Vichache | Majaribio 30 kwa kila chaguo |
 | Hatua ya mwisho, kuidhinisha | 8 hadi 14 | 30% | Misimu miwili, baki na nusu |
 | Mfumo wa mbegu, uhamasishaji | 5 hadi 10 | 30% | Majaribio 30 kwa kila chaguo |
 | Walaji, bidhaa | Chache | Bidhaa ya sokoni | Majaribio mengi kuliko ya shambani |
@@ -227,11 +227,11 @@ Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na u
 ## Kujifunza zaidi
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, mazingira lengwa na mgawanyo wa mashamba]{.muted}
+[Video (EN)]{.kind} **[Moduli 4. Tofauti katika uboreshaji shirikishi wa mazao](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, mazingira lengwa na mgawanyo wa mashamba]{.muted}
 :::
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Wasifu wa bidhaa, aina za majaribio na ukubwa wa sampuli]{.muted}
+[Video (EN)]{.kind} **[Moduli 5. Kuweka malengo ya jaribio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Wasifu wa bidhaa, aina za majaribio na ukubwa wa sampuli]{.muted}
 :::
 
 ::: {.res .book}

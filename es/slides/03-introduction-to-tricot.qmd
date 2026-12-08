@@ -415,7 +415,7 @@ Pase al diseño completo en la segunda temporada, cuando el equipo y los agricul
 ## Para aprender más
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Comparaciones triádicas, bloques incompletos y ClimMob]{.muted}
+[Video (EN)]{.kind} **[Módulo 3. El enfoque tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Comparaciones triádicas, bloques incompletos y ClimMob]{.muted}
 :::
 
 ::: {.res .book}

@@ -11,10 +11,10 @@ translation: draft
 [Photo : Neil Palmer]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les séances marquées EN ne sont pas encore traduites.
+Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par EN sont en anglais.
 :::
 
-Les équipes apportent leurs propres cas de culture. Elles vérifient si le problème signalé est le vrai problème, décident où tricot a sa place, et repartent avec un plan d'essai et un plan de données. Les bases de tricot s'apprennent [avant l'atelier](prepare.qmd), pour que le temps passé ensemble aille aux cas.
+Les équipes apportent leurs propres études de cas portant sur des cultures. Elles vérifient si le problème signalé est le vrai problème, décident où tricot a sa place, et repartent avec un plan d'essai et un plan de gestion des données. Les bases de tricot s'apprennent [avant l'atelier](prepare.qmd), afin de consacrer le temps de travail collectif aux études de cas.
 
 ::: {.phases}
 ::: {}
@@ -35,7 +35,7 @@ Actions, rôles et appui
 :::
 :::
 
-Les séances ci-dessous sont des briques. Choisissez-les et ordonnez-les selon votre atelier, voir [organiser un atelier](facilitate.qmd) et le [programme type](agenda.qmd).
+Les séances ci-dessous sont des modules indépendants. Choisissez-les et ordonnez-les selon votre atelier, voir [organiser un atelier](facilitate.qmd) et le [programme type](agenda.qmd).
 
 Les diapositives s'ouvrent dans le navigateur. Appuyez sur `S` pour les notes de l'orateur, `F` pour le plein écran, et `E` puis imprimer pour enregistrer un PDF.
 
@@ -48,7 +48,7 @@ Pourquoi tricot, comment il fonctionne, et le problème derrière le problème.
 |---|---|---|
 | **Objectifs de l'atelier et démarche de conception**<br>[Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire.]{.muted} | 10 | [ouvrir](slides/01-workshop-objectives.qmd) |
 | **La participation dans l'amélioration des cultures**<br>[De Fisher et Gosset à la participation des agriculteurs et aux essais décentralisés.]{.muted} | 30 | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
-| **Introduction à l'approche tricot**<br>[Comparaisons triadiques, blocs incomplets, agriculteurs scientifiques citoyens et rôle de ClimMob.]{.muted} | 30 | [ouvrir](slides/03-introduction-to-tricot.qmd) |
+| **Introduction à l'approche tricot**<br>[Comparaisons triadiques, blocs incomplets, agriculteurs participant à la science citoyenne et rôle de ClimMob.]{.muted} | 30 | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | **Leçons tirées de tricot**<br>[Ce qu'une décennie d'essais tricot a montré, avec des exemples de Tanzanie et d'autres pays.]{.muted} | 40 | [ouvrir](slides/04-lessons-learned.qmd) |
 | **Le problème derrière le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour trouver la cause.]{.muted} | 20 | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot en pratique I. Exercice de dégustation**<br>[Une dégustation à l'aveugle avec trois options par participant, des lots aux données dans ClimMob.]{.muted} | 50 | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
@@ -61,7 +61,7 @@ Des résultats aux décisions, objectifs de l'essai et questions de recherche.
 |---|---|---|
 | **L'analyse derrière les données tricot**<br>[Comment le modèle de Plackett-Luce transforme des classements partiels en réponses, avec le package R gosset.]{.muted} | 15 | [ouvrir](slides/07-analytics-behind-tricot.qmd) |
 | **Lire les résultats**<br>[Un récapitulatif et une lecture guidée du rapport ClimMob de l'exercice de dégustation.]{.muted} | 30 | [ouvrir](slides/08-reading-the-results.qmd) |
-| **Des résultats aux décisions**<br>[L'arachide en Tanzanie, des classements des agriculteurs aux décisions de sélection, de semences et de mise à l'échelle.]{.muted} | 30 | [ouvrir](slides/09-from-results-to-decisions.qmd) |
+| **Des résultats aux décisions**<br>[L'arachide en Tanzanie, des classements des agriculteurs aux décisions relatives à l'amélioration variétale, aux systèmes semenciers et au changement d'échelle.]{.muted} | 30 | [ouvrir](slides/09-from-results-to-decisions.qmd) |
 | **Ce que tricot peut et ne peut pas tester**<br>[Variétés, pratiques, produits alimentaires et concepts, le test d'adéquation et les alternatives.]{.muted} | 30 | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Définir les objectifs de l'essai. Choix des participants et des variétés**<br>[Quoi, pour qui, où. Types d'essais, témoins, caractères, taille d'échantillon et participants.]{.muted} | 25 | [ouvrir](slides/11-define-trial-objectives.qmd) |
 | **Salles par culture II. Espace des solutions et questions de recherche**<br>[Situer les options sur quatre leviers, choisir les caractères et écrire la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-crop-rooms-II.qmd) |
@@ -93,7 +93,7 @@ L'atelier s'appuie sur [maniva](https://agrdatasci.github.io/maniva/), les biens
 ::: {.layers}
 ::: {}
 **Base de connaissances**
-*Que disent les données publiées ?*
+*Que disent les résultats scientifiques publiés ?*
 Séances 04 et 10
 :::
 ::: {}

@@ -11,10 +11,10 @@ translation: draft
 [Picha: Neil Palmer]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo rasmi. Vipindi vilivyowekwa alama EN bado havijatafsiriwa.
+Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza.
 :::
 
-Timu huleta kesi zao za mazao. Huhakiki kama tatizo lililoripotiwa ndilo tatizo halisi, huamua tricot inafaa wapi, na huondoka na usanifu wa jaribio na mpango wa data. Misingi ya tricot hujifunzwa [kabla ya warsha](prepare.qmd), ili muda wa pamoja utumike kwa kesi.
+Kila timu huleta mfano wake wa utafiti kuhusu zao. Huhakiki kama tatizo lililoripotiwa ndilo tatizo halisi, huamua tricot inafaa wapi, na huondoka na usanifu wa jaribio na mpango wa data. Misingi ya tricot hujifunzwa [kabla ya warsha](prepare.qmd), ili muda wa kufanya kazi pamoja utumike kuchambua mifano hiyo.
 
 ::: {.phases}
 ::: {}
@@ -35,7 +35,7 @@ Hatua, majukumu na msaada
 :::
 :::
 
-Vipindi vilivyo hapa chini ni vipande vya ujenzi. Chagueni na mpange kulingana na warsha yenu, tazama [kuendesha warsha](facilitate.qmd) na [ratiba ya mfano](agenda.qmd).
+Vipindi vifuatavyo ni sehemu za mafunzo zinazoweza kutumiwa kwa kujitegemea. Chagueni na mpange kulingana na warsha yenu, tazama [kuendesha warsha](facilitate.qmd) na [ratiba ya mfano](agenda.qmd).
 
 Slaidi hufunguka kwenye kivinjari. Bonyeza `S` kwa maelezo ya mwasilishaji, `F` kwa skrini nzima, na `E` kisha chapisha ili kuhifadhi PDF.
 
@@ -48,7 +48,7 @@ Kwa nini tricot, inavyofanya kazi, na tatizo lililo nyuma ya tatizo.
 |---|---|---|
 | **Malengo ya warsha na mchakato wa usanifu**<br>[Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini.]{.muted} | 10 | [fungua](slides/01-workshop-objectives.qmd) |
 | **Ushiriki katika uboreshaji wa mazao**<br>[Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika.]{.muted} | 30 | [fungua](slides/02-participation-in-crop-improvement.qmd) |
-| **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya ClimMob.]{.muted} | 30 | [fungua](slides/03-introduction-to-tricot.qmd) |
+| **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa chaguo tatu, vitalu pungufu, wakulima kama washiriki katika sayansi shirikishi na nafasi ya ClimMob.]{.muted} | 30 | [fungua](slides/03-introduction-to-tricot.qmd) |
 | **Mafunzo kutoka tricot**<br>[Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine.]{.muted} | 40 | [fungua](slides/04-lessons-learned.qmd) |
 | **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
 | **tricot kwa vitendo I. Zoezi la kuonja**<br>[Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob.]{.muted} | 50 | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
@@ -59,13 +59,13 @@ Kutoka matokeo hadi maamuzi, malengo ya jaribio na maswali ya utafiti.
 
 | Kipindi | Dak | Slaidi |
 |---|---|---|
-| **Uchambuzi nyuma ya data ya tricot**<br>[Jinsi modeli ya Plackett-Luce inavyogeuza upangaji wa daraja usio kamili kuwa majibu, kwa kifurushi cha R gosset.]{.muted} | 15 | [fungua](slides/07-analytics-behind-tricot.qmd) |
+| **Uchambuzi wa data za tricot**<br>[Jinsi modeli ya Plackett-Luce inavyogeuza upangaji wa chaguo kwa mpangilio wa upendeleo usio kamili kuwa majibu, kwa kifurushi cha R gosset.]{.muted} | 15 | [fungua](slides/07-analytics-behind-tricot.qmd) |
 | **Kusoma matokeo**<br>[Muhtasari na usomaji unaoongozwa wa ripoti ya ClimMob ya zoezi la kuonja.]{.muted} | 30 | [fungua](slides/08-reading-the-results.qmd) |
-| **Kutoka matokeo hadi maamuzi**<br>[Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uzalishaji wa mbegu bora, mfumo wa mbegu na upanuzi.]{.muted} | 30 | [fungua](slides/09-from-results-to-decisions.qmd) |
+| **Kutoka matokeo hadi maamuzi**<br>[Karanga nchini Tanzania, kutoka kwenye mpangilio wa chaguo kulingana na upendeleo wa wakulima hadi maamuzi kuhusu uboreshaji wa mazao, mfumo wa mbegu na upanuzi.]{.muted} | 30 | [fungua](slides/09-from-results-to-decisions.qmd) |
 | **Kile ambacho tricot inaweza na haiwezi kupima**<br>[Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala.]{.muted} | 30 | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| **Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina**<br>[Nini, kwa ajili ya nani, wapi. Aina za majaribio, vigezo, sifa, ukubwa wa sampuli na nani anashiriki.]{.muted} | 25 | [fungua](slides/11-define-trial-objectives.qmd) |
+| **Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina**<br>[Nini, kwa ajili ya nani, wapi. Aina za majaribio, aina za mazao za kulinganisha, sifa, ukubwa wa sampuli na nani anashiriki.]{.muted} | 25 | [fungua](slides/11-define-trial-objectives.qmd) |
 | **Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye nyenzo nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua](slides/12-crop-rooms-II.qmd) |
-| **Bajeti ya majaribio ya tricot**<br>[Vichocheo vya gharama za jaribio la tricot na violezo vya bajeti.]{.muted} | 30 | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
+| **Bajeti ya majaribio ya tricot**<br>[Sababu zinazoathiri gharama za jaribio la tricot na violezo vya bajeti.]{.muted} | 30 | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Kusanifu
 
@@ -82,7 +82,7 @@ ClimMob, usanifu wa jaribio, usimamizi wa data na rasilimali za pamoja.
 
 ## Kupanga
 
-Timu humaliza warsha kwa mpango kazi wa kesi yao. Nani anafanya nini, lini, na kwa msaada gani. Sehemu hii haina slaidi. Tumieni turubai ya kesi kutoka kipindi cha kwanza.
+Timu humaliza warsha kwa mpango kazi wa kesi yao. Nani anafanya nini, lini, na kwa msaada gani. Sehemu hii haina slaidi. Tumieni kiolezo cha kupanga utafiti kutoka kipindi cha kwanza.
 
 ## Rasilimali za pamoja huria kwa utafiti wa kilimo
 

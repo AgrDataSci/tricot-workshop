@@ -149,7 +149,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 
 [Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
-## Kutoka kwa wakulima kurudi kwa wakulima
+## Utafiti shirikishi, kutoka kwa wakulima na kurudi kwao
 
 ::: {.figside}
 ![](../../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Mzunguko wa kutoka kwa mkulima kurudi kwa mkulima. 1 Kubaini tatizo la wakulima, 2 utafiti wa timu ya fani mbalimbali kulitatua, 3 kujaribu na kurekebisha kituoni, 4 tathmini ya wakulima, inayopelekea kukubali au kukataa na suluhisho linalofaa zaidi"}
@@ -183,7 +183,7 @@ Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknoloj
 ::: {.figside}
 ![](../../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Majaribio ya kituoni (a) yanatoa ramani ya mapendekezo isiyo na undani kwa aina mbili. Majaribio yaliyotawanyika shambani (b), pamoja na jenomu, hali ya hewa na usimamizi, yanatoa ramani ya kina kwa aina nne"}
 
-- Vituo hudhibiti kelele. Uhalali wa ndani wa juu, uhalali wa nje mdogo
+- Vituo hupunguza utofauti usiohusiana na chaguo. Uhalali wa ndani ni mkubwa na wa nje ni mdogo
 - Shambani, hali ya hewa na usimamizi huelezea utendaji
 - Mapendekezo yanayofanya kazi katika mashamba ya wakulima
 :::
@@ -239,7 +239,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 |---|---|---|---|---|
 | Kituoni (RCBD) | Vituo vichache | Watafiti | Uhalali wa ndani | Uhalali mdogo wa nje |
 | Mkulima kwa mkulima, PVS | Maeneo machache | Wakulima wakati wa ziara | Wakulima katika usanifu | Picha ya muda mfupi ya msimu |
-| Iliyotawanyika (mama-mtoto, tricot) | Mashamba mengi | Wakulima msimu mzima | Hali halisi | Vipande vingi vidogo vyenye kelele |
+| Iliyotawanyika (mama-mtoto, tricot) | Mashamba mengi | Wakulima msimu mzima | Hali halisi | Vipande vingi vidogo vyenye utofauti mkubwa |
 
 [Uthabiti mdogo kwa kila shamba, uthabiti wa juu kwa jumla.]{.lead}
 
@@ -248,11 +248,11 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 ## Kujifunza zaidi
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Tofauti, uhalali, marudio na ugawaji nasibu]{.muted}
+[Video (EN)]{.kind} **[Moduli 1. Majaribio ya kilimo](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Tofauti, uhalali, marudio na ugawaji nasibu]{.muted}
 :::
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Majaribio ya wakulima, uteuzi shirikishi wa aina, majaribio ya mama na mtoto]{.muted}
+[Video (EN)]{.kind} **[Moduli 2. Ushiriki katika uboreshaji wa mazao](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Majaribio ya wakulima, uteuzi shirikishi wa aina, majaribio ya mama na mtoto]{.muted}
 :::
 
 ::: {.res .book}

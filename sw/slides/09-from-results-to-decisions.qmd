@@ -49,7 +49,7 @@ TARIKA 1 na 2 zimeidhinishwa, mbegu kwa kanda
 
 [Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
 
-## Ukaguzi mitano kati ya upangaji na uamuzi {.numbered-list}
+## Hatua tano za ukaguzi kati ya upangaji na uamuzi {.numbered-list}
 
 1. **Usanifu.** Aina zipi, kigezo kipi, wakulima wangapi?
 2. **Shinda kigezo.** Je, wakulima wanaipendelea kuliko aina wanayolima?
@@ -60,7 +60,7 @@ TARIKA 1 na 2 zimeidhinishwa, mbegu kwa kanda
 [Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
 
 ::: notes
-Ukaguzi mitano hufanya kazi kama malango ya hatua ambayo Egesi na wenzake wanayaelezea kwa mipango ya uzalishaji wa muhogo Afrika kusini mwa Sahara. Katika kila lango mgombea husonga mbele, hurudi nyuma au husimama, na ushahidi wa uamuzi huandikwa.
+Hatua tano za ukaguzi hufanya kazi kama malango ya hatua ambayo Egesi na wenzake wanayaelezea kwa mipango ya uzalishaji wa muhogo Afrika kusini mwa Sahara. Katika kila lango mgombea husonga mbele, hurudi nyuma au husimama, na ushahidi wa uamuzi huandikwa.
 :::
 
 ## Majaribio ya karanga ya TARI, misimu mitano {.figtext}
@@ -134,7 +134,7 @@ Ustahimilivu wa kutu na mavuno, mbegu za kahawia, siku 110 hadi 115. Zilijaribiw
 
 [Wapi, na kwa sifa zipi, wakulima huipanga kila moja juu zaidi?]{.lead}
 
-## Pendeleo la jumla dhidi ya Mnanje 2009 {.figtext}
+## Upendeleo wa jumla dhidi ya Mnanje 2009 {.figtext}
 
 ::: {.fig}
 ![](../../assets/img/figures/09/reliability-pooled.svg){fig-alt="Uwezekano wa wakulima kupendelea kila aina kuliko Mnanje 2009, misimu mitano"}

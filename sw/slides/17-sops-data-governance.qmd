@@ -600,11 +600,11 @@ Ramani inaonyesha wingi wa kumbukumbu za matukio zilizochapishwa kupitia GBIF, k
 ## Kujifunza zaidi
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Ridhaa, data ya kutosha tu, mtiririko wa data pande mbili]{.muted}
+[Video (EN)]{.kind} **[Moduli 6. Maadili na mtiririko wa data](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Ridhaa, data ya kutosha tu, mtiririko wa data pande mbili]{.muted}
 :::
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontolojia na SOP]{.muted}
+[Video (EN)]{.kind} **[Moduli 7. Data za FAIR na metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontolojia na SOP]{.muted}
 :::
 
 ::: {.res .book}
