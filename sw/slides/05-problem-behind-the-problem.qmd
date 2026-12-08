@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 983e6b9
+source-commit: 9e9778e
 translation: draft
 ---
 
