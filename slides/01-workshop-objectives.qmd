@@ -10,7 +10,7 @@ title-slide-attributes:
 
 ## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
 
-[Tricot is an approach. Your case is the work.]{.band .bottom}
+[tricot is an approach. Your case is the work.]{.band .bottom}
 
 [Photo: Neil Palmer]{.credit}
 

@@ -10,6 +10,14 @@ project:
     - agenda.qmd
     - facilitate.qmd
     - slides/*.qmd
+    - fr/index.qmd
+    - fr/slides/*.qmd
+    - es/index.qmd
+    - es/slides/*.qmd
+    - pt/index.qmd
+    - pt/slides/*.qmd
+    - sw/index.qmd
+    - sw/slides/*.qmd
 
 website:
   title: "Experimental Design Workshop"
@@ -31,6 +39,19 @@ website:
       - href: agenda.qmd
         text: Example agenda
     right:
+      - icon: translate
+        aria-label: "Language"
+        menu:
+          - text: English
+            href: index.qmd
+          - text: Français
+            href: fr/index.qmd
+          - text: Español
+            href: es/index.qmd
+          - text: Português
+            href: pt/index.qmd
+          - text: Kiswahili
+            href: sw/index.qmd
       - href: https://agrdatasci.github.io/maniva/
         text: maniva
       - icon: github
