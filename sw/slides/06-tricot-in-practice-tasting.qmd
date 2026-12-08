@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: 9efbcbf
+source-commit: b936160
 translation: draft
 ---
 
