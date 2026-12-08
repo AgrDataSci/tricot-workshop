@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -151,6 +151,26 @@ Kuna mipango ya kupanua tricot katika mipango mingi ya uzalishaji wa mbegu bora.
 
 ::: notes
 Pitia kiolezo karatasi kwa karatasi. Muhtasari hujumlisha gharama, na karatasi ya mwisho hujaribu hali mbalimbali.
+:::
+
+## Mbegu kwa kila aina
+
+::: {.callout}
+**Mbegu kwa kila aina** = majaribio × 3 ÷ aina × mbegu kwa kipande, pamoja na ziada
+:::
+
+| Hatua | Mfano |
+|---|---|
+| Majaribio | 200 |
+| Vipande, vitatu kwa jaribio | 600 |
+| Vipande kwa kila aina, aina 8 | 75 |
+| Mbegu kwa kipande, mistari 4 ya 22 | 88 |
+| Mbegu kwa kila aina | 6,600, agiza 7,000 |
+
+[[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Maharage nchini Tanzania. Vipande vilikuwa na mistari 4 ya mimea 22, baadaye ikapunguzwa hadi mistari 4 ya 16 ili ilingane na mbegu zilizopo. Karatasi ya Mbegu zinazohitajika katika kiolezo cha gharama hufanya hesabu hii kwa kila aina.
 :::
 
 ## Vichocheo vikuu vya gharama

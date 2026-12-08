@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -151,6 +151,26 @@ Des plans existent pour étendre tricot à la plupart des programmes de sélecti
 
 ::: notes
 Parcourez le modèle feuille par feuille. La vue d'ensemble additionne les coûts, et la dernière feuille teste des scénarios.
+:::
+
+## Semences par variété
+
+::: {.callout}
+**Semences par variété** = essais × 3 ÷ variétés × semences par parcelle, plus une marge
+:::
+
+| Étape | Exemple |
+|---|---|
+| Essais | 200 |
+| Parcelles, trois par essai | 600 |
+| Parcelles par variété, 8 variétés | 75 |
+| Semences par parcelle, 4 lignes de 22 | 88 |
+| Semences par variété | 6 600, commander 7 000 |
+
+[[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Haricot en Tanzanie. Les parcelles comptaient 4 lignes de 22 plants, réduites ensuite à 4 lignes de 16 pour s'adapter aux semences disponibles. La feuille Semences nécessaires du modèle de budget fait ce calcul pour chaque variété.
 :::
 
 ## Principaux postes de coût

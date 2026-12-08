@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Photo : Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 8cbef80
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -199,6 +199,38 @@ de coût en moins que la sélection participative en groupe, même adoption
 Éthiopie, Seeds for Needs. Deux variétés paysannes caractérisées avec les agriculteurs en 2011 et 2012 ont été homologuées en 2017, soit 4 ans plus vite que la moyenne selon Fadda et al. (2020). La figure, tirée d'Occelli et al. (2024), montre comment tricot et la sélection participative en groupe mènent à l'adoption. Dans un essai randomisé avec 1 978 producteurs de haricot en Amérique centrale, les deux ont donné une diversification et une adoption semblables, tricot pour un coût total inférieur de 28 %.
 :::
 
+## Des classements paysans au catalogue national
+
+::: {.stats}
+
+::: {.stat}
+[120]{.num}
+
+ménages dans six États, dont 51 femmes
+:::
+
+::: {.stat}
+[8]{.num}
+
+variétés de manioc, avec témoins et variétés préférées des agriculteurs
+:::
+
+::: {.stat}
+[2]{.num}
+
+variétés homologuées en 2024, Biggie et Renewed Hope
+:::
+
+:::
+
+[Le comité d'homologation a suivi les essais. Les agriculteurs ont aidé à nommer les variétés.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf>]{.cite}
+
+::: notes
+Nigeria, 2023 à 2024. L'IITA a suivi 60 agriculteurs dans les États d'Oyo, d'Osun et de Benue, le NRCRI 60 dans ceux d'Abia, d'Akwa Ibom et d'Imo. Le comité national d'homologation des variétés, au NACGRAB à Ibadan, a visité les essais et inscrit au catalogue national TMS17F1387P0008 sous le nom de Biggie et TMS14F1036P0007 sous celui de Renewed Hope, sur la base des résultats tricot. Les noms viennent des retours des agriculteurs. En RD Congo, des essais tricot conduits avec le SENASEM, l'autorité semencière nationale, testent séparément le manioc jaune et le manioc blanc, un essai par profil de produit.
+:::
+
 ## Plus de variétés, des fermes plus diversifiées
 
 ::: {.figside .dw .br}
@@ -324,7 +356,7 @@ agriculteurs
 :::
 :::
 
-[Les données à la ferme ont environ doublé la précision de la prédiction génomique.]{.lead}
+[Les données en milieu paysan ont environ doublé la précision de la prédiction génomique.]{.lead}
 
 [Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
@@ -373,7 +405,7 @@ Tanzanie, haricot commun. Fig. 3A de Nabateregga et al. (2025). Comptages de bo�
 
 - Pomme de terre au Rwanda, 460 agriculteurs, 11 variétés
 - Deux variétés d'avant 1990 classées en tête
-- Les valeurs en station ne prédisaient pas les classements à la ferme
+- Les valeurs en station ne prédisaient pas les classements en milieu paysan
 :::
 
 [Photo : Kauê de Sousa]{.credit}
@@ -471,7 +503,7 @@ Ghana, patate douce bouillie. À gauche, fig. 3A de Moyo et al. (2021), scores d
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-600 consommateurs au Nigeria. Fig. 6 et tableau 6 d'Alamu et al. (2023). Les préférences se divisent selon le groupe ethnique. Dans le groupe Idoma, Igede et Yoruba, l'appréciation globale augmentait avec un eba cohésif et un gari plus clair, plus rouge et moins jaune. Dans le groupe Hausa, Ibo, Igbira et Tiv, seules la solubilité et la rougeur comptaient. Les estimations sont des effets sur la préférence, significatifs à 5 % (*), 1 % (**) et 0,1 % (***).
+600 consommateurs au Nigeria. Fig. 6 et tableau 6 d'Alamu et al. (2023). Les préférences se divisent selon le groupe ethnique. Dans le groupe Idoma, Igede et Yoruba, l'appréciation globale augmentait avec un eba cohésif et un gari plus clair, plus rouge et moins jaune. Dans le groupe Hausa, Ibo, Igbira et Tiv, seules la solubilité et la rougeur comptaient. Les estimations sont des effets sur la préférence, significatifs à 5 % (*), 1 % (**) et 0,1 % (***). Dans les tests consommateurs tricot, préparez tous les échantillons à partir d'un seul champ qui contient toutes les variétés, pour que la comparaison reflète la variété et non le champ. Chaque échantillon devient une option.
 :::
 
 ## Tests de concepts

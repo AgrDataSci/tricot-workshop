@@ -120,7 +120,7 @@ Huit concepts de produits pour les semences de maïs hybride. Chaque concept rep
 :::
 
 ::: {.card}
-[Long terme à la ferme]{.ch}
+[Long terme en milieu paysan]{.ch}
 
 - Arbres, sols, rotations
 :::

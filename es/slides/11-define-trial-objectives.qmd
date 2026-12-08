@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3a40198
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -21,10 +21,10 @@ translation: draft
 
 | Tipo | Opciones | Testigos | Regla |
 |---|---|---|---|
-| Premejoramiento, banco de germoplasma | Muchas | Pocos | 30 pruebas por opción |
+| Premejoramiento, banco de germoplasma | Desde 25 | 3 variedades locales | 30 pruebas por opción |
 | Etapa final, liberación | 8 a 14 | 30% | Dos temporadas, quedarse con la mitad |
 | Sistema de semillas, promoción | 5 a 10 | 30% | 30 pruebas por opción |
-| Consumidores, producto | Pocas | Un producto del mercado | Más pruebas que un ensayo de campo |
+| Consumidores, producto | Hasta 8 | Un producto del mercado | 50 pruebas por opción |
 
 [[Módulo 5. Definir los objetivos del ensayo (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
@@ -150,6 +150,59 @@ Reemplazar con alguien del mismo grupo y rol
 
 ::: notes
 Ejemplo de yuca en Nigeria. Diez participantes por comunidad, bajo un agricultor líder elegido por los propios participantes. Empiece uno a dos meses antes de entregar el material de siembra.
+:::
+
+## Cada tarea, su evaluador
+
+::: {.cards .two}
+
+::: {.card}
+[Campo]{.ch}
+
+El agricultor que maneja la parcela clasifica las plantas
+:::
+
+::: {.card}
+[Procesamiento]{.ch}
+
+Quien procesa clasifica el producto, aunque se le pague por el trabajo
+:::
+
+::: {.card}
+[Elección final]{.ch}
+
+El hogar decide en conjunto qué variedad volver a sembrar
+:::
+
+::: {.card}
+[Díadas]{.ch}
+
+Una mujer y un hombre clasifican cada momento del mismo ensayo
+:::
+
+:::
+
+[Pregunte a quien hace el trabajo.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+El enfoque de grupo de tarea, de los ensayos de yuca de IITA y NRCRI en Nigeria. Las plantas las clasificó el agricultor que manejaba el ensayo, el gari y el eba la procesadora o el procesador del hogar, incluidas las personas pagadas para procesar. Después, el hogar eligió en conjunto qué variedad volver a sembrar. Las díadas, una mujer y un hombre por ensayo, comparan las clasificaciones de mujeres y hombres en las mismas parcelas, con la finca constante.
+:::
+
+## El agricultor líder
+
+- Elegido por los diez participantes, no por el proyecto
+- Capacitado con otros líderes antes de la siembra
+- Características discutidas y traducidas a la lengua local
+- Acompaña a cada hogar con un cuadernillo de preguntas
+
+[Construya sobre las instituciones locales.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+En Nigeria, cada comunidad tenía diez agricultores tricot que, juntos, tenían todas las variedades del bloque incompleto. Eligieron a un agricultor líder de confianza, por su liderazgo y su lugar en la comunidad. Los líderes se capacitaron en grupo, acordaron cómo decir cada característica en la lengua local y ayudaron a cada hogar a clasificar plantas y alimentos con quien hacía la tarea. Un cuadernillo daba una pregunta de mejor y una de peor por característica, con una casilla de no observado.
 :::
 
 ## Dónde encontrar participantes

@@ -34,7 +34,7 @@ De grands volumes de données de personnes non formées au sujet
 
 [Image : Geno, Norwegian Red]{.credit-small}
 
-[Essais à la ferme]{.cap}
+[Essais en milieu paysan]{.cap}
 
 Des technologies testées en conditions réelles
 :::
@@ -228,7 +228,7 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 
 ## Conception {.stage}
 
-[Agriculteurs et chercheurs à Cotacachi, en Équateur, indiquant leurs priorités de cultures et de caractères à évaluer à la ferme]{.lead}
+[Agriculteurs et chercheurs à Cotacachi, en Équateur, indiquant leurs priorités de cultures et de caractères à évaluer en milieu paysan]{.lead}
 
 ::: {.duo}
 ::: {}
@@ -394,7 +394,7 @@ caractères
 [Photo : Neil Palmer]{.credit .left}
 
 ::: notes
-Ces repères décrivent un essai complet. La diapositive suivante s'adresse aux équipes qui n'ont jamais conduit d'essai tricot ni d'essai à la ferme.
+Ces repères décrivent un essai complet. La diapositive suivante s'adresse aux équipes qui n'ont jamais conduit d'essai tricot ni d'essai en milieu paysan.
 :::
 
 ## Première fois ? Commencez par un pilote {.split}

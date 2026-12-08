@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: af979a9
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -105,6 +105,38 @@ Pergunta de pesquisa
 - Comercialização
 :::
 
+:::
+
+## Não melhore para cada segmento
+
+::: {.cards}
+
+::: {.card}
+[Mapear]{.ch}
+
+Agricultores, processadoras, comerciantes e consumidores da cultura
+:::
+
+::: {.card}
+[Escolher]{.ch}
+
+Os segmentos que mais pesam para o impacto
+:::
+
+::: {.card}
+[Monitorar]{.ch}
+
+As características que os outros segmentos não podem perder
+:::
+
+:::
+
+[Um só programa não serve a todos os segmentos.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+O GenderUp, de McGuire, Leeuwis, Rietveld e Teeken, ajuda as equipes a identificar gênero e outras diferenças sociais entre os usuários de uma inovação, e a antecipar consequências não desejadas para cada grupo. Na mandioca, uma variedade produtiva e resistente a doenças pode servir ao mercado, enquanto as mulheres que processam gari também precisam de descascamento fácil, massa clara e bom rendimento de gari. Mapeie os usuários, escolha os segmentos que o programa atende e mantenha as características críticas dos demais como limiares.
 :::
 
 ## Rascunho do perfil de produto

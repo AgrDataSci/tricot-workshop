@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: af979a9
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -105,6 +105,38 @@ Pregunta de investigación
 - Comerciabilidad
 :::
 
+:::
+
+## No mejore para cada segmento
+
+::: {.cards}
+
+::: {.card}
+[Mapear]{.ch}
+
+Agricultores, procesadoras, comerciantes y consumidores del cultivo
+:::
+
+::: {.card}
+[Elegir]{.ch}
+
+Los segmentos que más pesan para el impacto
+:::
+
+::: {.card}
+[Vigilar]{.ch}
+
+Las características que los demás segmentos no pueden perder
+:::
+
+:::
+
+[Un solo programa no puede servir a todos los segmentos.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, de McGuire, Leeuwis, Rietveld y Teeken, ayuda a los equipos a identificar el género y otras diferencias sociales entre los usuarios de una innovación, y a anticipar consecuencias no deseadas para cada grupo. En yuca, una variedad productiva y resistente a enfermedades puede servir al mercado, mientras que las mujeres que procesan gari también necesitan un pelado fácil, una masa clara y un buen rendimiento de gari. Mapee a los usuarios, elija los segmentos que sirve el programa y mantenga las características críticas de los demás como umbrales.
 :::
 
 ## Borrador del perfil de producto

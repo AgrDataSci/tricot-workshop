@@ -45,7 +45,7 @@ translation: draft
 5Q pose des séries de cinq questions à tous les participants d'un projet à intervalles réguliers. Lors de sa première phase à Lushoto, en Tanzanie, 870 agriculteurs ont donné leur avis en 15 minutes pour 25 cents US par agriculteur. Lean data, d'Acumen, déplace la mesure du compte rendu aux bailleurs vers la valeur pour l'entreprise et ses clients, avec des SMS, des appels vocaux et de courtes enquêtes.
 :::
 
-## Les caractères qui méritent d'être demandés à la ferme {.split}
+## Les caractères qui méritent d'être demandés en milieu paysan {.split}
 
 ![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Agricultrice tenant des feuilles d'amarante abîmées par des insectes"}
 
@@ -60,7 +60,7 @@ translation: draft
 [Photo : Neil Palmer]{.credit .left}
 
 ::: notes
-Un caractère mérite sa place à la ferme quand il figure dans le profil de produit cible, quand il peut montrer des interactions génotype par environnement par conduite, et quand les agriculteurs peuvent l'évaluer. Un ravageur ou une maladie très spécifique est difficile à distinguer des autres pour les agriculteurs, donc il ajoute du bruit. C'est pourquoi les protocoles demandent les ravageurs et maladies en général, pas une maladie nommée. Performance globale, rendement et valeur marchande sont les caractères de base de tout essai à la ferme. Les tests consommateurs suivent le même principe, mais ils sont plus difficiles à standardiser, car chaque ménage prépare le plat différemment.
+Un caractère mérite sa place en milieu paysan quand il figure dans le profil de produit cible, quand il peut montrer des interactions génotype par environnement par conduite, et quand les agriculteurs peuvent l'évaluer. Un ravageur ou une maladie très spécifique est difficile à distinguer des autres pour les agriculteurs, donc il ajoute du bruit. C'est pourquoi les protocoles demandent les ravageurs et maladies en général, pas une maladie nommée. Performance globale, rendement et valeur marchande sont les caractères de base de tout essai en milieu paysan. Les tests consommateurs suivent le même principe, mais ils sont plus difficiles à standardiser, car chaque ménage prépare le plat différemment.
 :::
 
 ## Laisser les données réduire la liste
@@ -90,7 +90,7 @@ Garder les caractères qui guident le global, retirer ceux qui font écho à un 
 [Quels caractères guident la préférence globale ? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
 
 ::: notes
-Après une ou deux saisons, les données montrent quels caractères guident le classement global. Demandez ceux-là les saisons suivantes. Le tau de Kendall marginal seul garde des caractères qui ne font qu'écho à un autre, comme la couleur du grain portée par la valeur marchande dans l'exemple du haricot. Le flux d'analyse utilise des corrélations partielles, donc un caractère ne reste que s'il apporte quelque chose au-delà des autres. Un caractère au tau proche de zéro soit ne compte pas pour les agriculteurs, soit ne peut pas être jugé à la ferme. Dans les deux cas, on le déplace vers la station ou on le retire, sauf si le profil de produit cible l'exige.
+Après une ou deux saisons, les données montrent quels caractères guident le classement global. Demandez ceux-là les saisons suivantes. Le tau de Kendall marginal seul garde des caractères qui ne font qu'écho à un autre, comme la couleur du grain portée par la valeur marchande dans l'exemple du haricot. Le flux d'analyse utilise des corrélations partielles, donc un caractère ne reste que s'il apporte quelque chose au-delà des autres. Un caractère au tau proche de zéro soit ne compte pas pour les agriculteurs, soit ne peut pas être jugé en milieu paysan. Dans les deux cas, on le déplace vers la station ou on le retire, sauf si le profil de produit cible l'exige.
 :::
 
 ## Haricot commun en Tanzanie {.figtext}
@@ -227,7 +227,7 @@ Identifiés à partir des profils de produit cibles dans GloMIP
 ::: {.step}
 [S'accorder]{.chev}
 
-Les réseaux de sélection s'accordent sur ce que les agriculteurs peuvent évaluer à la ferme
+Les réseaux de sélection s'accordent sur ce que les agriculteurs peuvent évaluer en milieu paysan
 :::
 
 ::: {.step}
@@ -259,7 +259,7 @@ Zenodo garde les versions et donne la citation
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Commencez par GloMIP, les caractères des profils de produit cibles. Convenez avec les réseaux de sélection, comme CGIAR Breeding for Tomorrow, de ce que les agriculteurs peuvent évaluer à la ferme. Construisez et révisez le modèle dans ClimMob, avec l'anglais comme langue de base. La Crop Ontology fait le pont entre les termes de ClimMob et ceux de l'Enterprise Breeding System, pour que les données puissent être intégrées. Traduisez et révisez. L'API ClimMob produit le PDF, publié sur ClimMob.net/blog. Zenodo archive chaque version et donne une citation formelle.
+Commencez par GloMIP, les caractères des profils de produit cibles. Convenez avec les réseaux de sélection, comme CGIAR Breeding for Tomorrow, de ce que les agriculteurs peuvent évaluer en milieu paysan. Construisez et révisez le modèle dans ClimMob, avec l'anglais comme langue de base. La Crop Ontology fait le pont entre les termes de ClimMob et ceux de l'Enterprise Breeding System, pour que les données puissent être intégrées. Traduisez et révisez. L'API ClimMob produit le PDF, publié sur ClimMob.net/blog. Zenodo archive chaque version et donne une citation formelle.
 :::
 
 ## Des protocoles publiés sur Zenodo
@@ -275,7 +275,7 @@ Commencez par GloMIP, les caractères des profils de produit cibles. Convenez av
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'abord sur ce qu'il faut mesurer à la ferme, cela est codé dans un modèle ClimMob, les variables sont reliées par la Crop Ontology, et le PDF est produit à partir du modèle. Le PDF est une vue d'un modèle de données standardisé. Chercheurs, curateur de données, gestionnaire de données et éditeur apparaissent chacun avec leur rôle.
+Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'abord sur ce qu'il faut mesurer en milieu paysan, cela est codé dans un modèle ClimMob, les variables sont reliées par la Crop Ontology, et le PDF est produit à partir du modèle. Le PDF est une vue d'un modèle de données standardisé. Chercheurs, curateur de données, gestionnaire de données et éditeur apparaissent chacun avec leur rôle.
 :::
 
 ## Une variété, trois noms
@@ -309,7 +309,7 @@ Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'
 | Forme des racines tubéreuses | Classement comparatif par les utilisateurs | Rang sur 3 |
 | Forme des racines tubéreuses | Notation visuelle | Échelle en 6 points |
 
-[Même identifiant de caractère, donc les données à la ferme et en station concordent.]{.lead}
+[Même identifiant de caractère, donc les données en milieu paysan et en station concordent.]{.lead}
 
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
@@ -589,7 +589,7 @@ Liste des auteurs de l'article de données en préparation pour Scientific Data.
 - Ensemble, elles répondent à ce qu'aucune étude seule ne peut
 :::
 
-[tricot-data fait de même pour les essais à la ferme. Tout le monde y gagne.]{.lead}
+[tricot-data fait de même pour les essais en milieu paysan. Tout le monde y gagne.]{.lead}
 
 [[GBIF, Global Biodiversity Information Facility](https://www.gbif.org)]{.cite}
 

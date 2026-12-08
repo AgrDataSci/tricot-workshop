@@ -18,7 +18,7 @@ translation: draft
 ::: {.card}
 [tricot]{.ch}
 
-L'approche des essais décentralisés à la ferme
+L'approche des essais décentralisés en milieu paysan
 :::
 
 ::: {.card}

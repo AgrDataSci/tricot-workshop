@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -151,6 +151,26 @@ Há planos para ampliar o tricot para a maioria dos programas de melhoramento. A
 
 ::: notes
 Percorra o modelo planilha por planilha. A visão geral soma os custos, e a última planilha testa cenários.
+:::
+
+## Sementes por variedade
+
+::: {.callout}
+**Sementes por variedade** = ensaios × 3 ÷ variedades × sementes por parcela, mais uma margem
+:::
+
+| Passo | Exemplo |
+|---|---|
+| Ensaios | 200 |
+| Parcelas, três por ensaio | 600 |
+| Parcelas por variedade, 8 variedades | 75 |
+| Sementes por parcela, 4 linhas de 22 | 88 |
+| Sementes por variedade | 6.600, pedir 7.000 |
+
+[[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Feijão na Tanzânia. As parcelas tinham 4 linhas de 22 plantas, depois reduzidas a 4 linhas de 16 para caber nas sementes disponíveis. A planilha Sementes necessárias do modelo de orçamento faz este cálculo para cada variedade.
 :::
 
 ## Principais fatores de custo

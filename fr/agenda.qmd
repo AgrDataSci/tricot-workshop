@@ -51,7 +51,7 @@ Un programme de quatre jours qui utilise toutes les séances. Prenez-le comme un
 | 09:30 | Conception d'essai dans ClimMob | FacilitateurAtelier | [ouvrir](slides/15-trial-design-on-climmob.qmd) |
 | 10:35 | ClimMob avancé, conception et opérations | FacilitateurAtelier | [ouvrir](slides/16-climmob-advanced.qmd) |
 | 11:10 | Normes de données, juste assez de données et gouvernance | FacilitateurAtelier, responsables de projet | [ouvrir](slides/17-sops-data-governance.qmd) |
-| 11:45 | Les biens communs des essais à la ferme | FacilitateurAtelier | [ouvrir](slides/18-on-farm-testing-commons.qmd) |
+| 11:45 | Les biens communs des essais en milieu paysan | FacilitateurAtelier | [ouvrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot en pratique II. Évaluation de plantes ou de produits alimentaires | FacilitateurAtelier | [ouvrir](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Autres cas (outils d'intégration) du pays hôte | OrganisationHôte | |
 | 15:30 | Certificats | OrganisationHôte | |

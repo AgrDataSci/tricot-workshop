@@ -6,8 +6,8 @@ Experimental Design Workshop,Atelier de conception expérimentale,Taller de Dise
 Design of agricultural and food experiments with farmers and consumers,Conception d'expérimentations agricoles et alimentaires avec les agriculteurs et les consommateurs,Diseño de experimentos agrícolas y alimentarios con agricultores y consumidores,Delineamento de experimentos agrícolas e alimentares com agricultores e consumidores,Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji,"Full title"
 farmer,agriculteur,agricultor,agricultor,mkulima,"Farmers, agriculteurs, agricultores, agricultores, wakulima"
 consumer,consommateur,consumidor,consumidor,mlaji,
-trial,essai,ensayo,ensaio,jaribio,"on-farm trial: essai à la ferme, ensayo en finca, ensaio em propriedade, jaribio shambani"
-on-farm,à la ferme,en finca,na propriedade,shambani,
+trial,essai,ensayo,ensaio,jaribio,"on-farm trial: essai en milieu paysan, ensayo en finca, ensaio em propriedade, jaribio shambani"
+on-farm,en milieu paysan,en finca,na propriedade,shambani,"fr: the usual term in West and Central Africa, not à la ferme"
 option (technology option),option,opción,opção,chaguo,"The items a farmer compares, A, B and C"
 variety,variété,variedad,variedade,aina,
 local variety,variété locale,variedad local,variedade local,aina ya kienyeji,
@@ -35,3 +35,19 @@ Understand,Comprendre,Comprender,Compreender,Kuelewa,"Phase 1"
 Frame,Cadrer,Enmarcar,Enquadrar,Kufafanua,"Phase 2"
 Design,Concevoir,Diseñar,Delinear,Kusanifu,"Phase 3"
 Plan,Planifier,Planificar,Planejar,Kupanga,"Phase 4"
+variety release,homologation,liberación,lançamento,kuidhinisha aina,"fr: inscription au catalogue national for the legal step of registration"
+release committee,comité d'homologation,comité de liberación,comitê de lançamento,kamati ya kuidhinisha aina,
+lead farmer,agriculteur référent,agricultor líder,agricultor líder,mkulima kiongozi,"Chosen by the participants of a community"
+processor,"transformatrice, transformateur","procesadora, procesador","processadora, processador",msindikaji,"Use the feminine form when the group is mostly women"
+task group approach,approche groupe de tâche,enfoque de grupo de tarea,abordagem de grupo de tarefa,mbinu ya kikundi cha kazi,"Each task is evaluated by the person who does it"
+dyad,dyade,díada,díade,jozi,"One woman and one man per trial"
+free riders,resquilleurs,aprovechados,caronas,wanaonufaika bila kuchangia,
+balanced incomplete block design,plan en blocs incomplets équilibrés,diseño de bloques incompletos balanceados,delineamento em blocos incompletos balanceados,usanifu wa vitalu pungufu vilivyosawazishwa,
+citizen science,science citoyenne,ciencia ciudadana,ciência cidadã,sayansi ya wananchi,
+breeder,sélectionneur,mejorador,melhorista,mzalishaji wa mbegu bora,
+dry matter,matière sèche,materia seca,matéria seca,maada kavu,
+peeling,épluchage,pelado,descascamento,kumenya,"Cassava processing"
+mash,pulpe,masa,massa,unga mbichi,"Grated cassava before pressing"
+roasting,torréfaction,tostado,torração,kukaanga,"Gari processing"
+mouldability,malléabilité,moldeabilidad,moldabilidade,kufinyangika,"Eba quality"
+drawability,étirabilité,elasticidad,elasticidade,kuvutika,"Eba quality"

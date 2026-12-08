@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 8cbef80
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -197,6 +197,38 @@ menor custo que a seleção participativa em grupo, mesma adoção
 
 ::: notes
 Etiópia, Seeds for Needs. Duas variedades de agricultores caracterizadas com eles em 2011 e 2012 foram lançadas em 2017, o que Fadda et al. (2020) chamam de 4 anos mais rápido que a média. A figura, de Occelli et al. (2024), mostra como o tricot e a seleção participativa em grupo levam à adoção. Em um ensaio aleatorizado com 1.978 produtores de feijão na América Central, ambos deram diversificação e adoção semelhantes, o tricot com custo total 28% menor.
+:::
+
+## Das classificações dos agricultores ao catálogo nacional
+
+::: {.stats}
+
+::: {.stat}
+[120]{.num}
+
+famílias em seis estados, 51 mulheres
+:::
+
+::: {.stat}
+[8]{.num}
+
+variedades de mandioca, com testemunhas e favoritas dos agricultores
+:::
+
+::: {.stat}
+[2]{.num}
+
+variedades lançadas em 2024, Biggie e Renewed Hope
+:::
+
+:::
+
+[O comitê de lançamento acompanhou os ensaios. Os agricultores ajudaram a nomear as variedades.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf>]{.cite}
+
+::: notes
+Nigéria, 2023 a 2024. O IITA conduziu 60 agricultores em Oyo, Osun e Benue, o NRCRI 60 em Abia, Akwa Ibom e Imo. O Comitê Nacional de Lançamento de Variedades, no NACGRAB em Ibadan, visitou os ensaios e lançou TMS17F1387P0008 como Biggie e TMS14F1036P0007 como Renewed Hope, com base nos resultados tricot. Os nomes vieram do retorno dos agricultores. Na RD Congo, ensaios tricot com o SENASEM, a autoridade nacional de sementes, testam separadamente a mandioca amarela e a branca, um ensaio por perfil de produto.
 :::
 
 ## Mais variedades, propriedades mais diversas
@@ -471,7 +503,7 @@ Gana, batata-doce cozida. À esquerda, fig. 3A de Moyo et al. (2021), escores de
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-600 consumidores na Nigéria. Fig. 6 e tabela 6 de Alamu et al. (2023). As preferências se dividem por grupo étnico. No grupo Idoma, Igede e Yoruba, a aceitação geral subiu com eba coeso e gari mais claro, mais vermelho e menos amarelo. No grupo Hausa, Ibo, Igbira e Tiv, só a solubilidade e o vermelho importaram. As estimativas são efeitos sobre a preferência, com significância a 5% (*), 1% (**) e 0,1% (***).
+600 consumidores na Nigéria. Fig. 6 e tabela 6 de Alamu et al. (2023). As preferências se dividem por grupo étnico. No grupo Idoma, Igede e Yoruba, a aceitação geral subiu com eba coeso e gari mais claro, mais vermelho e menos amarelo. No grupo Hausa, Ibo, Igbira e Tiv, só a solubilidade e o vermelho importaram. As estimativas são efeitos sobre a preferência, com significância a 5% (*), 1% (**) e 0,1% (***). Nos testes tricot com consumidores, prepare todas as amostras a partir de um só campo que tenha todas as variedades, para que a comparação reflita a variedade e não o campo. Cada amostra de alimento vira uma opção.
 :::
 
 ## Testes de conceitos
