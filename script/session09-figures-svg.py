@@ -1,0 +1,158 @@
+"""Draw the session 09 analysis figures as SVG from the checked Python
+translation of tricot-analysis-workflows.
+
+The use case "does-this-variety-fit-the-product-profile" carries
+script/python/02-groundnut-tanzania.py, a translation of the R workflow
+written with pyPlackettLuce and pygosset and checked against R by
+tests/test_python_parity.py. This script runs that translation, reads its
+outputs and draws four figures with text kept as text, so they can be
+translated.
+
+    reliability-pooled.svg  probability of being preferred over the check
+    kendall-tau.svg         Kendall tau of each trait with overall preference
+    zones.svg               preference over the check by agroecological zone
+    index.svg               selection index with profile and farmer weights
+
+Standard errors are the quasi standard errors of gosset::reliability(), as
+reproduced by pygosset. The map, map-zones.svg, comes from
+script/workflow-figures-svg.py.
+
+Install the ports, then run from the repository root:
+    pip install git+https://github.com/AgrDataSci/pyPlackettLuce git+https://github.com/AgrDataSci/pygosset
+    python3 script/session09-figures-svg.py ../tricot-analysis-workflows
+
+Data: TARI groundnut trials in tricot-data, CC0 1.0, https://doi.org/10.5281/zenodo.17112491
+"""
+import os, re, subprocess, sys
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+taw = os.path.abspath(sys.argv[1])
+out = os.path.abspath('assets/img/figures/09')
+uc = os.path.join(taw, 'use-cases/does-this-variety-fit-the-product-profile')
+
+# ---- run the checked translation ------------------------------------------
+subprocess.run([sys.executable, 'script/python/02-groundnut-tanzania.py'], cwd=uc, check=True)
+res = os.path.join(uc, 'output/groundnut-tanzania-python')
+rel = pd.read_csv(os.path.join(res, 'reliability-overall.csv'))
+kt = pd.read_csv(os.path.join(res, 'kendall-tau.csv'))
+grp = pd.read_csv(os.path.join(res, 'reliability-by-group.csv'))
+gate = pd.read_csv(os.path.join(res, 'gate-and-index.csv'))
+
+CHECK = 'Mnanje 2009'
+N_MIN = 50   # farmers who ranked an entry, below which it is not shown
+ZONES = ['Central', 'Southern highlands', 'Southern', 'Western']
+
+# farmers who ranked overall preference, per zone
+dat = pd.read_csv(os.path.join(uc, 'data/groundnut-tza-rankings.csv'))
+zone = pd.read_csv(os.path.join(uc, 'data/site-regions.csv')).set_index('site_id').zone
+sites = dat.loc[dat.trait == 'overall_performance', 'site_id'].unique()
+zone_n = zone.reindex(sites).value_counts()
+
+# ---- style, as the earlier slide figures ------------------------------------
+# Set1 and RdBu from ColorBrewer
+SET1 = ['#E41A1C', '#377EB8', '#4DAF4A', '#984EA3', '#FF7F00']
+RDBU = {'neg': '#B2182B', 'pos': '#2166AC'}
+GREY = '#878787'
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 14, 'axes.spines.top': False,
+                     'axes.spines.right': False, 'svg.fonttype': 'none',
+                     'svg.hashsalt': 'tricot-workshop'})
+
+
+def save(fig, name):
+    fig.tight_layout()
+    path = os.path.join(out, name + '.svg')
+    fig.savefig(path, metadata={'Date': None})
+    plt.close(fig)
+    svg = open(path).read()
+    # a fallback, so the text still shows where the plotting font is not installed
+    svg = svg.replace("font-family: 'DejaVu Sans'", "font-family: 'DejaVu Sans', Arial, sans-serif")
+    # one decimal is plenty for coordinates at slide size; text such as tick
+    # labels (0.45) is left as drawn
+    parts = re.split(r'(>[^<]*<)', svg)
+    svg = ''.join(p if p.startswith('>') else re.sub(r'(\d+\.\d)\d+', r'\1', p) for p in parts)
+    open(path, 'w').write(svg)
+
+
+def side(r, s):
+    """Blue clearly above the check, red clearly below (1 SE), grey on par."""
+    return RDBU['pos'] if r - s > 0.5 else RDBU['neg'] if r + s < 0.5 else GREY
+
+
+# ---- Step 2, overall preference against the check ---------------------------
+# Methods: reliability-pooled.svg
+# 1. Overall preference rankings from five seasons of TARI groundnut trials, pooled.
+# 2. Plackett-Luce model (pyPlackettLuce, npseudo 0.5), as in the R workflow.
+# 3. Probability of being preferred over Mnanje 2009, pygosset.reliability().
+# 4. Entries ranked by fewer than 50 farmers are left out.
+# 5. Bars are 1 quasi standard error; blue clearly above 0.5, red clearly below.
+d = rel[(rel.season == 'pooled') & (rel.genotype != CHECK) & (rel.n >= N_MIN)].sort_values('reliability')
+fig, ax = plt.subplots(figsize=(7, 7.6))
+y = range(len(d))
+ax.errorbar(d.reliability, y, xerr=d.se, fmt='none', ecolor=GREY, capsize=3, lw=1)
+ax.scatter(d.reliability, y, c=[side(r, s) for r, s in zip(d.reliability, d.se)], s=45, zorder=3)
+ax.axvline(0.5, color='#4d4d4d', lw=1.5)
+ax.set_yticks(list(y))
+ax.set_yticklabels(d.genotype)
+ax.set_xlabel(f'Probability of being preferred over {CHECK}')
+save(fig, 'reliability-pooled')
+
+# ---- Step 3, what drives the overall choice ---------------------------------
+# Methods: kendall-tau.svg
+# 1. For each trait, the farmer's ranking compared with the overall preference ranking.
+# 2. Kendall tau per farmer, averaged over farmers, pygosset.kendallTau().
+k = kt.sort_values('kendall_tau')
+fig, ax = plt.subplots(figsize=(7, 6))
+ax.barh(k.trait.str.replace('_rank', '').str.replace('_', ' '), k.kendall_tau, color=SET1[1], height=0.65)
+ax.set_xlabel('Kendall tau with overall preference')
+save(fig, 'kendall-tau')
+
+# ---- Step 4, each variety has its zone --------------------------------------
+# Methods: zones.svg
+# 1. Overall preference rankings split by the agroecological zones TARI uses.
+# 2. One Plackett-Luce model per zone, all five seasons.
+# 3. Probability of being preferred over Mnanje 2009, with 1 quasi standard error.
+show = ['Naliendele 2016', 'TARIKA 2', 'Tanzanut 2016', 'Mangaka 2009', 'TARIKA 1']
+fig, ax = plt.subplots(figsize=(11, 5.6))
+for i, z in enumerate(ZONES):
+    sub = grp[(grp.grouping == 'zone') & (grp.group == z)].set_index('genotype')
+    for j, g in enumerate(show):
+        if g not in sub.index:
+            continue
+        ax.errorbar(sub.reliability[g], j + (i - 1.5) * 0.17, xerr=sub.se[g], fmt='o', color=SET1[i],
+                    ms=8, capsize=3, label=f'{z} ({zone_n[z]} farmers)' if j == 0 else None)
+ax.axvline(0.5, color='#4d4d4d', lw=1.5)
+ax.set_yticks(range(len(show)))
+ax.set_yticklabels(show)
+ax.invert_yaxis()
+ax.set_xlabel(f'Probability of being preferred over {CHECK}')
+ax.legend(frameon=False, loc='center left', bbox_to_anchor=(1, 0.5))
+save(fig, 'zones')
+
+# ---- Step 5, profile gate and selection index -------------------------------
+# Methods: index.svg
+# 1. Probability of being preferred over Mnanje 2009 for each profile trait.
+# 2. Index weighted by the GloMIP profile TPP00420 (squares) or by Kendall tau (circles).
+# 3. Red, ranked clearly below the check on an essential profile trait; grey, fewer than 50 farmers on one.
+# 4. Entries ranked for overall preference by fewer than 50 farmers are left out.
+n_ov = rel[rel.season == 'pooled'].set_index('genotype').n
+g1 = gate[(gate.tpp_id == 'TPP00420') & (gate.genotype.map(n_ov) >= N_MIN)].sort_values('index_farmer')
+fig, ax = plt.subplots(figsize=(7, 7.6))
+y = range(len(g1))
+for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
+    ax.plot([a, b], [i, i], color='#bababa', lw=1, zorder=1)
+ax.scatter(g1.index_profile, y, marker='s', s=40, color=SET1[3], label='Profile weights', zorder=3)
+ax.scatter(g1.index_farmer, y, marker='o', s=45, zorder=3,
+           color=[{'passes': RDBU['pos'], 'fails': RDBU['neg']}.get(v, '#bababa') for v in g1.verdict],
+           label='Farmer weights (blue no flag, red flagged, grey too few farmers)')
+ax.axvline(0.5, color='#4d4d4d', lw=1)
+ax.set_yticks(list(y))
+ax.set_yticklabels(g1.genotype)
+ax.set_xlabel(f'Selection index (0.5 = {CHECK})')
+ax.set_xticks([0.40, 0.45, 0.50, 0.55])
+ax.legend(frameon=False, loc='upper center', bbox_to_anchor=(0.35, -0.1), ncol=1, fontsize=11)
+save(fig, 'index')
+
+print('wrote reliability-pooled.svg, kendall-tau.svg, zones.svg, index.svg')

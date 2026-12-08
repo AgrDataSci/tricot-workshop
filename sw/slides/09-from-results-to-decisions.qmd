@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 48fe9fd
+source-commit: 24544a2
 translation: draft
 ---
 
@@ -148,10 +148,10 @@ Ustahimilivu wa kutu na mavuno, mbegu za kahawia, siku 110 hadi 115. Zilijaribiw
 **Tanzanut 2016** na **TARIKA 1** zinalingana kwa jumla. Nguvu zao zinaonekana kwa sifa na kwa kanda.
 :::
 
-[Hatua ya 2 · gosset::reliability(), aina zilizopangwa na wakulima 50 au zaidi, bluu juu kwa wazi, nyekundu chini kwa wazi (1 SE)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Hatua ya 2 · gosset::reliability(), aina zilizopangwa na wakulima 50 au zaidi, bluu juu kwa wazi, nyekundu chini kwa wazi (1 SE)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
-Mnanje 2009 ni kigezo kigumu. Mistari mingi inayoendelea kuzalishwa iko chini yake, kama inavyotarajiwa kabla ya kuidhinishwa. Msimbo wa R ndio chanzo rasmi, na tafsiri yake ya Python hukaguliwa dhidi yake. Vielelezo vinatoka mzunguko wa awali wa rejea wa Python, ambao uthabiti wake na tau ya Kendall vinakubaliana na R ndani ya 0.005. Vipindi vyake vinatumia mbinu ya delta na ni vipana kuliko makosa sanifu ya R.
+Mnanje 2009 ni kigezo kigumu. Mistari mingi inayoendelea kuzalishwa iko chini yake, kama inavyotarajiwa kabla ya kuidhinishwa. Msimbo wa R ndio chanzo rasmi, na tafsiri yake ya Python hukaguliwa dhidi yake. Vielelezo vimechorwa kutoka tafsiri ya Python iliyokaguliwa, inayokubaliana na R ndani ya 1e-8, pamoja na makosa sanifu.
 :::
 
 ## Wakulima huchagua kwa rangi, soko na ukubwa wa punje {.figtext}
@@ -163,12 +163,12 @@ Mnanje 2009 ni kigezo kigumu. Mistari mingi inayoendelea kuzalishwa iko chini ya
 ::: {.right}
 **Rangi ya punje** (0.69), **uuzikaji** (0.66) na **ukubwa wa punje** (0.62) vinaongoza.
 
-**Mavuno** yanafuata (0.46).
+**Mavuno** yanafuata (0.45).
 
 **Ukinzani wa magonjwa** (0.13) karibu hausogezi uchaguzi wa jumla.
 :::
 
-[Hatua ya 3 · gosset::kendallTau() na pendeleo la jumla, wakulima 492 hadi 1,135 kwa kila sifa<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Hatua ya 3 · gosset::kendallTau() na pendeleo la jumla, wakulima 492 hadi 1,135 kwa kila sifa<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Mavuno ya maganda, kiasi cha mafuta na mavuno ya majani hufuata mavuno. Nguvu ya mmea (0.12) pia karibu haisogezi uchaguzi wa jumla. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> na ripoti ya taarifa za soko, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, walipata hivyo hivyo.
@@ -188,7 +188,7 @@ Mavuno ya maganda, kiasi cha mafuta na mavuno ya majani hufuata mavuno. Nguvu ya
 **Kusini** Mnanje 2009 bado ndiyo aina ya kushinda.
 :::
 
-[Hatua ya 4 · Plackett-Luce kwa kanda, misimu mitano<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Hatua ya 4 · Plackett-Luce kwa kanda, misimu mitano<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Wakulima kwa kanda: Nyanda za juu kusini 340, Kati 318, Kusini 283, Magharibi 146. Kanda ya Magharibi ina wakulima wachache mno kwa kila aina kuamua. Mti wa Plackett-Luce kwa msimu na kanda bado haujapata mgawanyiko muhimu, hivyo zisome kanda kama dalili ya kuthibitisha.
@@ -206,7 +206,7 @@ Wakulima kwa kanda: Nyanda za juu kusini 340, Kati 318, Kusini 283, Magharibi 14
 
 [Kanda ya Kati 0.72 kwa jumla. Ukinzani wa magonjwa unaongoza Magharibi (0.88) na Kusini (0.67).]{.lead}
 
-[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.05 hadi 0.06, data zilizounganishwa]{.cite}
+[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.04 hadi 0.05, data zilizounganishwa]{.cite}
 
 ## TARIKA 2 (ICGV-SM 16593)
 
@@ -220,7 +220,7 @@ Wakulima kwa kanda: Nyanda za juu kusini 340, Kati 318, Kusini 283, Magharibi 14
 
 [Kanda ya Kati 0.88 kwa jumla, kwa rangi (0.79) na uuzikaji (0.74).]{.lead}
 
-[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.05 hadi 0.06, data zilizounganishwa]{.cite}
+[Uwezekano wa kupendelewa kuliko Mnanje 2009. Makosa sanifu 0.04 hadi 0.05, data zilizounganishwa]{.cite}
 
 ## Taarifa za soko zinaelekeza upande uleule
 
@@ -253,7 +253,7 @@ Makundi yanatoka kwa wafanyabiashara 300 na wakulima 1,100. Kahawia ndogo hadi y
 ## Kila aina inaonyesha mabadilishano dhidi ya wasifu {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/09/index.png){fig-alt="Kipimo cha uteuzi kwa uzito wa wasifu na wa wakulima kwa kila aina"}
+![](../../assets/img/figures/09/index.svg){fig-alt="Kipimo cha uteuzi kwa uzito wa wasifu na wa wakulima kwa kila aina"}
 :::
 
 ::: {.right}
@@ -264,7 +264,7 @@ Makundi yanatoka kwa wafanyabiashara 300 na wakulima 1,100. Kahawia ndogo hadi y
 **Naliendele 2016** inaongoza aina zilizoidhinishwa kwenye kipimo cha wakulima (0.53).
 :::
 
-[Hatua ya 5 · TPP00420 imeonyeshwa, wasifu wote watatu hutoa kichujio kilekile. Kichujio cha tricot, si kigezo cha kuidhinisha<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/groundnut_tanzania.py)]{.cite}
+[Hatua ya 5 · TPP00420 imeonyeshwa, wasifu wote watatu hutoa kichujio kilekile. Kichujio cha tricot, si kigezo cha kuidhinisha<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [kielelezo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Wakulima chini ya 50 kwa sifa humaanisha hakuna uamuzi. Aina nyingi zina punje ndogo kuliko Mnanje 2009. Alama pekee ya Naliendele 2016 ni kukomaa kwa kuchelewa kuliko wakulima wanavyopendelea. TARIKA 2 inapendelewa kwa jumla licha ya punje zake ndogo.

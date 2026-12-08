@@ -9,7 +9,7 @@
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.1.2, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -359,7 +359,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_20">
-      <text style="font-size: 14px; font-family: 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="144.5" y="134.2" transform="rotate(-0 144.5 134.2)">pod yield rank</text>
+      <text style="font-size: 14px; font-family: 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="144.5" y="134.2" transform="rotate(-0 144.5 134.2)">pod yield</text>
      </g>
     </g>
     <g id="ytick_12">
@@ -369,7 +369,7 @@ L -3.5 0
       </g>
      </g>
      <g id="text_21">
-      <text style="font-size: 14px; font-family: 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="144.5" y="111.7" transform="rotate(-0 144.5 111.7)">yield rank</text>
+      <text style="font-size: 14px; font-family: 'DejaVu Sans', Arial, sans-serif; text-anchor: end" x="144.5" y="111.7" transform="rotate(-0 144.5 111.7)">yield</text>
      </g>
     </g>
     <g id="ytick_13">

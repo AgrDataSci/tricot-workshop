@@ -1,8 +1,10 @@
-"""Redraw the session 09 figures as SVG from the checked Python figure scripts
-of tricot-analysis-workflows, without changing those scripts.
+"""Redraw the session 09 map, map-zones.svg, as SVG from the map script of
+tricot-analysis-workflows, without changing that script. The analysis figures
+come from script/session09-figures-svg.py, which runs the checked Python
+translation.
 
-The scripts save PNG. This wrapper makes every savefig also write an SVG with
-text kept as text, so the figures can be translated, then copies the SVGs to
+The script saves PNG. This wrapper makes every savefig also write an SVG with
+text kept as text, so the figures can be translated, then copies the SVG to
 assets/img/figures/09/.
 
 Run from the repository root:
@@ -21,10 +23,7 @@ taw, td, ne = [os.path.abspath(a) for a in sys.argv[1:4]]
 here = os.getcwd()
 out = os.path.join(here, 'assets/img/figures/09')
 uc = os.path.join(taw, 'use-cases/does-this-variety-fit-the-product-profile')
-# index is left out until the slide text is checked. The current workflow gives
-# different selection index values from the index.png on the slide (Naliendele 2016
-# farmer index 0.53 on the slide), after the Python changes of December 2026.
-FIGS = ['reliability-pooled', 'kendall-tau', 'zones', 'map-zones']
+FIGS = ['map-zones']
 
 _save = Figure.savefig
 
@@ -44,9 +43,6 @@ Figure.savefig = savefig
 os.chdir(uc)
 script = os.path.join(uc, 'script/other-language')
 sys.path.insert(0, script)
-sys.argv = ['groundnut_tanzania.py', td]
-runpy.run_path(os.path.join(script, 'groundnut_tanzania.py'), run_name='__main__')
-plt.close('all')
 sys.argv = ['map_groundnut_tanzania.py', td, ne]
 runpy.run_path(os.path.join(script, 'map_groundnut_tanzania.py'), run_name='__main__')
 
