@@ -1,7 +1,7 @@
 ---
 title: "Antes del taller"
 source: prepare.qmd
-source-commit: 6b74481
+source-commit: a097385
 translation: draft
 ---
 
@@ -44,3 +44,7 @@ Cada equipo por cultivo y país trae un resumen de una página.
 - Una cuenta en [climmob.net](https://climmob.net)
 - Un teléfono para la recolección de datos, con ODK Collect en [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) o [FormShare](https://apps.apple.com/app/id6790811013) en iPhone, o un navegador
 - Una computadora portátil para las sesiones de ClimMob
+
+## La agenda
+
+La [agenda de ejemplo](agenda.qmd) cubre todas las sesiones en cuatro días. Adáptela a su sede, sus fechas y sus responsables.
