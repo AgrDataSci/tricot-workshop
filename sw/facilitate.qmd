@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: ed0acd9
+source-commit: 9b7d7a9
 translation: draft
 ---
 
@@ -35,7 +35,7 @@ Timu hufanya kazi katika vyumba vya mazao, zikipangwa kwa zao na nchi. Kila chum
 | II | Chaguo gani zinaweza kulitatua, na tunauliza nini? | Wigo wa suluhisho, swali la utafiti |
 | Kupanga | Tunafanya nini baadaye? | Usanifu wa jaribio, mpango wa data, hatua |
 
-Chapisha [mwongozo na karatasi ya kazi ya Vyumba vya mazao I](../guides/crop-rooms-I.sw.pdf) (PDF ya kurasa tatu yenye mfano uliojazwa), nakala moja ya karatasi kwa kila chumba.
+Chapisha [mwongozo na karatasi ya kazi ya Vyumba vya mazao I](../guides/crop-rooms-I.sw.pdf) na ya [Vyumba vya mazao II](../guides/crop-rooms-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila chumba.
 
 ## Kujiandaa kama mwezeshaji
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: 5002e09
+source-commit: 9b7d7a9
 translation: draft
 ---
 
@@ -82,6 +82,8 @@ Swali la utafiti
 :::
 
 :::
+
+[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/crop-rooms-II.sw.pdf)]{.lead}
 
 ## Sifa na G×E
 
