@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -66,6 +66,50 @@ Práctica. Los facilitadores circulan entre los equipos.
 
 ::: notes
 Práctica. Los facilitadores circulan entre los equipos.
+:::
+
+## Los momentos siguen al cultivo hasta el plato
+
+::: {.flow}
+
+::: {.step}
+[1 a 12 meses]{.chev}
+
+Emergencia, vigor, malezas, plagas, primeras raíces
+:::
+
+::: {.step}
+[Cosecha]{.chev}
+
+Rendimiento, tamaño de raíz, pudrición, materia seca
+:::
+
+::: {.step}
+[Gari]{.chev}
+
+Pelado, color de la masa, escurrido, rendimiento de gari
+:::
+
+::: {.step}
+[Eba]{.chev}
+
+Hinchamiento, moldeabilidad, elasticidad, sabor
+:::
+
+::: {.step}
+[Resembrar]{.chev}
+
+La mejor y la peor para volver a sembrar
+:::
+
+:::
+
+[La elección final llega al final, con el alimento ya preparado.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+
+::: notes
+Yuca en Nigeria, 2023 a 2024. Los agricultores clasificaron las plantas a 1, 3, 6, 9 y 12 meses después de la siembra, luego en la cosecha, durante el procesamiento a gari, como eba fresco y como eba después del almacenamiento. Por último, cada hogar eligió cuál de sus tres variedades volver a sembrar. En ClimMob, cada uno es un momento de recolección de datos con sus propias preguntas.
 :::
 
 ## 4. Agregar técnicos de campo {.inset}

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3a40198
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -21,10 +21,10 @@ translation: draft
 
 | Type | Options | Témoins | Règle |
 |---|---|---|---|
-| Pré-sélection, banque de gènes | Beaucoup | Peu | 30 tests par option |
+| Pré-sélection, banque de gènes | À partir de 25 | 3 variétés locales | 30 tests par option |
 | Stade avancé, homologation | 8 à 14 | 30 % | Deux saisons, garder la moitié |
 | Système semencier, promotion | 5 à 10 | 30 % | 30 tests par option |
-| Consommateurs, produit | Peu | Un produit du marché | Plus de tests qu'un essai au champ |
+| Consommateurs, produit | Jusqu'à 8 | Un produit du marché | 50 tests par option |
 
 [[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
@@ -152,6 +152,67 @@ Remplacer par quelqu'un du même groupe et du même rôle
 Exemple du manioc au Nigeria. Dix participants par communauté, sous la conduite d'un agriculteur référent choisi par les participants eux-mêmes. Commencez un à deux mois avant la distribution du matériel de plantation.
 :::
 
+## Chaque tâche, son évaluateur
+
+::: {.cards .two}
+
+::: {.card}
+[Champ]{.ch}
+
+L'agriculteur qui conduit la parcelle classe les plantes
+:::
+
+::: {.card}
+[Transformation]{.ch}
+
+La personne qui transforme classe le produit, même rémunérée pour ce travail
+:::
+
+::: {.card}
+[Choix final]{.ch}
+
+Le ménage décide ensemble quelle variété replanter
+:::
+
+::: {.card}
+[Dyades]{.ch}
+
+Une femme et un homme classent chaque moment du même essai
+:::
+
+:::
+
+[Interrogez la personne qui fait le travail.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+L'approche groupe de tâche, issue des essais manioc de l'IITA et du NRCRI au Nigeria. Les plantes ont été classées par l'agriculteur qui conduisait l'essai, le gari et l'eba par la transformatrice ou le transformateur du ménage, y compris les personnes rémunérées pour transformer. Le ménage a ensuite choisi ensemble la variété à replanter. Les dyades, une femme et un homme par essai, comparent les classements des femmes et des hommes sur les mêmes parcelles, à exploitation égale.
+:::
+
+## L'agriculteur référent {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Formation d'agriculteurs référents"}
+
+[Photo : Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Choisi par les dix participants, pas par le projet
+- Formé avec d'autres référents avant la plantation
+- Caractères discutés et traduits dans la langue locale
+- Accompagne chaque ménage avec un livret de questions
+:::
+
+[Appuyez-vous sur les institutions locales.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Au Nigeria, chaque communauté comptait dix agriculteurs tricot qui, ensemble, détenaient toutes les variétés du bloc incomplet. Ils ont choisi un agriculteur référent de confiance, pour son leadership et sa place dans la communauté. Les référents ont été formés en groupe, se sont accordés sur la façon de dire chaque caractère dans la langue locale et ont aidé chaque ménage à classer plantes et produits avec la personne qui faisait la tâche. Un livret donnait une question meilleure et une question pire par caractère, avec une case non observé.
+:::
+
 ## Où trouver les participants
 
 ::: {.cards}
@@ -221,7 +282,7 @@ de femmes parmi 1 380 agriculteurs tricot, Kenya 2023
 [Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais à la ferme à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
+Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais en milieu paysan à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
 :::
 
 ## Pour aller plus loin

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: af979a9
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -105,6 +105,38 @@ Question de recherche
 - Valeur marchande
 :::
 
+:::
+
+## Ne pas sélectionner pour chaque segment
+
+::: {.cards}
+
+::: {.card}
+[Cartographier]{.ch}
+
+Agriculteurs, transformatrices, commerçants et consommateurs de la culture
+:::
+
+::: {.card}
+[Choisir]{.ch}
+
+Les segments qui comptent le plus pour l'impact
+:::
+
+::: {.card}
+[Surveiller]{.ch}
+
+Les caractères que les autres segments ne peuvent pas perdre
+:::
+
+:::
+
+[Un même programme ne peut pas servir tous les segments.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, de McGuire, Leeuwis, Rietveld et Teeken, aide les équipes à repérer le genre et les autres différences sociales parmi les utilisateurs d'une innovation, et à anticiper les conséquences non voulues pour chaque groupe. Pour le manioc, une variété productive et résistante aux maladies peut convenir au marché, alors que les femmes qui transforment le gari ont aussi besoin d'un épluchage facile, d'une pulpe claire et d'un bon rendement en gari. Cartographiez les utilisateurs, choisissez les segments que le programme sert et gardez les caractères critiques des autres comme seuils.
 :::
 
 ## Ébauche de profil de produit

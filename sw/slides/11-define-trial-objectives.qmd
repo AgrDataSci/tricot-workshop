@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3a40198
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -21,10 +21,10 @@ translation: draft
 
 | Aina | Chaguo | Vigezo | Kanuni |
 |---|---|---|---|
-| Uboreshaji wa awali, benki ya jeni | Nyingi | Vichache | Majaribio 30 kwa kila chaguo |
+| Uboreshaji wa awali, benki ya jeni | Kuanzia 25 | Aina 3 za kienyeji | Majaribio 30 kwa kila chaguo |
 | Hatua ya mwisho, kuidhinisha | 8 hadi 14 | 30% | Misimu miwili, baki na nusu |
 | Mfumo wa mbegu, uhamasishaji | 5 hadi 10 | 30% | Majaribio 30 kwa kila chaguo |
-| Walaji, bidhaa | Chache | Bidhaa ya sokoni | Majaribio mengi kuliko ya shambani |
+| Walaji, bidhaa | Hadi 8 | Bidhaa ya sokoni | Majaribio 50 kwa kila chaguo |
 
 [[Moduli 5. Kuweka malengo ya jaribio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
@@ -150,6 +150,67 @@ Badilisha kwa mtu wa kundi na jukumu lilelile
 
 ::: notes
 Mfano kutoka muhogo nchini Nigeria. Washiriki kumi kwa kila jamii, chini ya mkulima kiongozi waliyemchagua wenyewe. Anza mwezi mmoja hadi miwili kabla ya kusambaza vipando.
+:::
+
+## Kila kazi, mtathmini wake
+
+::: {.cards .two}
+
+::: {.card}
+[Shamba]{.ch}
+
+Mkulima anayesimamia kipande hupanga mimea kwa daraja
+:::
+
+::: {.card}
+[Usindikaji]{.ch}
+
+Anayesindika hupanga chakula kwa daraja, hata akilipwa kwa kazi hiyo
+:::
+
+::: {.card}
+[Uamuzi wa mwisho]{.ch}
+
+Kaya huamua pamoja aina ya kupanda tena
+:::
+
+::: {.card}
+[Jozi]{.ch}
+
+Mwanamke na mwanamume hupanga kila wakati wa jaribio moja
+:::
+
+:::
+
+[Muulize anayefanya kazi hiyo.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Mbinu ya kikundi cha kazi, kutoka majaribio ya muhogo ya IITA na NRCRI nchini Nigeria. Mimea ilipangwa na mkulima aliyesimamia jaribio, gari na eba na msindikaji wa kaya, wakiwemo waliolipwa kusindika. Kisha kaya iliamua pamoja aina ya kupanda tena. Jozi, mwanamke mmoja na mwanamume mmoja kwa kila jaribio, hulinganisha upangaji wa wanawake na wanaume kwenye vipande vilevile, shamba likiwa lilelile.
+:::
+
+## Mkulima kiongozi {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Mafunzo ya wakulima viongozi"}
+
+[Picha: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Huchaguliwa na washiriki kumi, si na mradi
+- Hufunzwa pamoja na viongozi wengine kabla ya kupanda
+- Sifa hujadiliwa na kutafsiriwa kwa lugha ya wenyeji
+- Huongoza kila kaya kwa kijitabu cha maswali
+:::
+
+[Jenga juu ya taasisi za wenyeji.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Nchini Nigeria, kila jamii ilikuwa na wakulima kumi wa tricot ambao kwa pamoja walikuwa na aina zote za kitalu pungufu. Walimchagua mkulima kiongozi wanayemwamini, kwa uongozi wake na nafasi yake katika jamii. Viongozi walifunzwa kwa vikundi, wakakubaliana jinsi ya kusema kila sifa kwa lugha ya wenyeji, na wakasaidia kila kaya kupanga mimea na chakula pamoja na anayefanya kazi hiyo. Kijitabu kilikuwa na swali moja la bora na moja la mbaya kwa kila sifa, pamoja na kisanduku cha haikuonekana.
 :::
 
 ## Wapi pa kupata washiriki

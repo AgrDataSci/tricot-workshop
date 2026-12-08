@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 8cbef80
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -198,6 +198,44 @@ gharama ndogo kuliko uteuzi shirikishi wa kikundi, matumizi sawa
 ::: notes
 Ethiopia, Seeds for Needs. Aina mbili za wakulima zilizochambuliwa pamoja nao mwaka 2011 na 2012 ziliidhinishwa mwaka 2017, ambayo Fadda et al. (2020) wanaiita miaka 4 haraka kuliko wastani. Kielelezo, kutoka Occelli et al. (2024), kinaonyesha jinsi tricot na uteuzi shirikishi wa kikundi vinavyoleta matumizi. Katika jaribio la nasibu na wakulima 1,978 wa maharage Amerika ya Kati, vyote vilitoa utofauti na matumizi yanayofanana, tricot kwa gharama jumla ndogo kwa asilimia 28.
 :::
+
+## Kutoka upangaji wa wakulima hadi orodha ya taifa
+
+::: {.stats}
+
+::: {.stat}
+[120]{.num}
+
+kaya katika majimbo sita, wanawake 51
+:::
+
+::: {.stat}
+[8]{.num}
+
+aina za muhogo, pamoja na vigezo na aina wanazopenda wakulima
+:::
+
+::: {.stat}
+[2]{.num}
+
+aina zilizoidhinishwa 2024, Biggie na Renewed Hope
+:::
+
+:::
+
+[Kamati ya kuidhinisha aina ilifuatilia majaribio. Wakulima walisaidia kuzipa aina majina.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf>]{.cite}
+
+::: notes
+Nigeria, 2023 hadi 2024. IITA ilisimamia wakulima 60 katika Oyo, Osun na Benue, NRCRI 60 katika Abia, Akwa Ibom na Imo. Kamati ya Taifa ya Kuidhinisha Aina, iliyoko NACGRAB Ibadan, ilitembelea majaribio na kuidhinisha TMS17F1387P0008 kama Biggie na TMS14F1036P0007 kama Renewed Hope, kwa kuzingatia matokeo ya tricot. Majina yalitokana na maoni ya wakulima. Nchini DR Congo, majaribio ya tricot pamoja na SENASEM, mamlaka ya taifa ya mbegu, hupima muhogo wa njano na mweupe kando, jaribio moja kwa kila wasifu wa bidhaa.
+:::
+
+## {background-image="../../assets/img/photos/drc-cassava-abcd.jpg" background-size="cover" background-position="center 40%" .photo aria-label="Familia pamoja na mizizi ya muhogo ya vipande A, B, C na D"}
+
+[Jaribio la tricot la muhogo lenye chaguo nne, DR Congo]{.band .bottom}
+
+[Picha: François Wembonyama (INERA)]{.credit}
 
 ## Aina nyingi zaidi, mashamba yenye utofauti zaidi
 
@@ -471,7 +509,7 @@ Ghana, viazi vitamu vilivyochemshwa. Kushoto, Kielelezo 3A cha Moyo et al. (2021
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-Walaji 600 nchini Nigeria. Kielelezo 6 na Jedwali 6 la Alamu et al. (2023). Mapendeleo yanagawanyika kwa kabila. Katika kundi la Idoma, Igede na Yoruba, kupendwa kwa jumla kuliongezeka kwa eba inayoshikamana na gari angavu zaidi, nyekundu zaidi na isiyo njano sana. Katika kundi la Hausa, Ibo, Igbira na Tiv, uyeyukaji na wekundu tu ndivyo vilivyokuwa muhimu. Makadirio ni athari kwa mapendeleo, yenye umuhimu wa takwimu kwa asilimia 5 (*), 1 (**) na 0.1 (***).
+Walaji 600 nchini Nigeria. Kielelezo 6 na Jedwali 6 la Alamu et al. (2023). Mapendeleo yanagawanyika kwa kabila. Katika kundi la Idoma, Igede na Yoruba, kupendwa kwa jumla kuliongezeka kwa eba inayoshikamana na gari angavu zaidi, nyekundu zaidi na isiyo njano sana. Katika kundi la Hausa, Ibo, Igbira na Tiv, uyeyukaji na wekundu tu ndivyo vilivyokuwa muhimu. Makadirio ni athari kwa mapendeleo, yenye umuhimu wa takwimu kwa asilimia 5 (*), 1 (**) na 0.1 (***). Katika majaribio ya tricot ya walaji, andaa sampuli zote kutoka shamba moja lenye aina zote, ili ulinganisho uonyeshe aina na si shamba. Kila sampuli ya chakula inakuwa chaguo.
 :::
 
 ## Majaribio ya dhana

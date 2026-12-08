@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 8cbef80
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -198,6 +198,44 @@ menos costo que la selección participativa en grupo, misma adopción
 ::: notes
 Etiopía, Seeds for Needs. Dos variedades de agricultores caracterizadas con ellos en 2011 y 2012 se liberaron en 2017, lo que Fadda et al. (2020) consideran 4 años más rápido que el promedio. La figura, de Occelli et al. (2024), muestra cómo tricot y la selección participativa en grupo llevan a la adopción. En un ensayo aleatorizado con 1.978 productores de frijol en Centroamérica, ambos dieron diversificación y adopción similares, tricot con un costo total 28% menor.
 :::
+
+## De las clasificaciones de agricultores al catálogo nacional
+
+::: {.stats}
+
+::: {.stat}
+[120]{.num}
+
+hogares en seis estados, 51 mujeres
+:::
+
+::: {.stat}
+[8]{.num}
+
+variedades de yuca, con testigos y favoritas de los agricultores
+:::
+
+::: {.stat}
+[2]{.num}
+
+variedades liberadas en 2024, Biggie y Renewed Hope
+:::
+
+:::
+
+[El comité de liberación siguió los ensayos. Los agricultores ayudaron a nombrar las variedades.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf>]{.cite}
+
+::: notes
+Nigeria, 2023 a 2024. IITA manejó 60 agricultores en Oyo, Osun y Benue, NRCRI 60 en Abia, Akwa Ibom e Imo. El Comité Nacional de Liberación de Variedades, en NACGRAB en Ibadan, visitó los ensayos y liberó TMS17F1387P0008 como Biggie y TMS14F1036P0007 como Renewed Hope, con base en los resultados tricot. Los nombres vinieron de la retroalimentación de los agricultores. En RD Congo, ensayos tricot con SENASEM, la autoridad nacional de semillas, prueban por separado la yuca amarilla y la blanca, un ensayo por perfil de producto.
+:::
+
+## {background-image="../../assets/img/photos/drc-cassava-abcd.jpg" background-size="cover" background-position="center 40%" .photo aria-label="Familia con las raíces de yuca de las parcelas A, B, C y D"}
+
+[Ensayo tricot de yuca con cuatro opciones, RD Congo]{.band .bottom}
+
+[Foto: François Wembonyama (INERA)]{.credit}
 
 ## Más variedades, fincas más diversas
 
@@ -471,7 +509,7 @@ Ghana, camote cocido. A la izquierda, fig. 3A de Moyo et al. (2021), puntajes de
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-600 consumidores en Nigeria. Fig. 6 y cuadro 6 de Alamu et al. (2023). Las preferencias se dividen por grupo étnico. En el grupo Idoma, Igede y Yoruba, el gusto general subió con eba cohesivo y gari más claro, más rojo y menos amarillo. En el grupo Hausa, Ibo, Igbira y Tiv, solo importaron la solubilidad y el rojo. Las estimaciones son efectos sobre la preferencia, con significancia al 5% (*), 1% (**) y 0,1% (***).
+600 consumidores en Nigeria. Fig. 6 y cuadro 6 de Alamu et al. (2023). Las preferencias se dividen por grupo étnico. En el grupo Idoma, Igede y Yoruba, el gusto general subió con eba cohesivo y gari más claro, más rojo y menos amarillo. En el grupo Hausa, Ibo, Igbira y Tiv, solo importaron la solubilidad y el rojo. Las estimaciones son efectos sobre la preferencia, con significancia al 5% (*), 1% (**) y 0,1% (***). En las pruebas tricot con consumidores, prepare todas las muestras a partir de un solo campo que contenga todas las variedades, para que la comparación refleje la variedad y no el campo. Cada muestra de alimento se convierte en una opción.
 :::
 
 ## Pruebas de conceptos

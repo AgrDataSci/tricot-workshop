@@ -1,5 +1,5 @@
 ---
-title: "Les biens communs des essais à la ferme"
+title: "Les biens communs des essais en milieu paysan"
 description: "maniva, données tricot ouvertes, flux d'analyse, base de connaissances et manuel"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-16.jpg

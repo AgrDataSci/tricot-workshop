@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -66,6 +66,50 @@ Prática. Os facilitadores circulam entre as equipes.
 
 ::: notes
 Prática. Os facilitadores circulam entre as equipes.
+:::
+
+## Os momentos seguem a cultura até o prato
+
+::: {.flow}
+
+::: {.step}
+[1 a 12 meses]{.chev}
+
+Emergência, vigor, plantas daninhas, pragas, primeiras raízes
+:::
+
+::: {.step}
+[Colheita]{.chev}
+
+Produtividade, tamanho da raiz, podridão, matéria seca
+:::
+
+::: {.step}
+[Gari]{.chev}
+
+Descascamento, cor da massa, drenagem, rendimento de gari
+:::
+
+::: {.step}
+[Eba]{.chev}
+
+Inchamento, moldabilidade, elasticidade, sabor
+:::
+
+::: {.step}
+[Replantar]{.chev}
+
+A melhor e a pior para plantar de novo
+:::
+
+:::
+
+[A escolha final vem por último, com o alimento já pronto.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+
+::: notes
+Mandioca na Nigéria, 2023 a 2024. Os agricultores classificaram as plantas a 1, 3, 6, 9 e 12 meses após o plantio, depois na colheita, no processamento em gari, como eba fresco e como eba após o armazenamento. Por último, cada família escolheu qual das suas três variedades plantar de novo. No ClimMob, cada um é um momento de coleta de dados com suas próprias perguntas.
 :::
 
 ## 4. Adicionar técnicos de campo {.inset}

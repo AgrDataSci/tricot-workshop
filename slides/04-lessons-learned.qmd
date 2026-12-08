@@ -196,6 +196,44 @@ lower cost than group PVS, same adoption
 Ethiopia, Seeds for Needs. Two farmer varieties characterized with farmers in 2011 and 2012 were released in 2017, which Fadda et al. (2020) call 4 years faster than average. The figure, from Occelli et al. (2024), shows how tricot and group PVS lead to adoption. In a randomized trial with 1,978 bean farmers in Central America, both gave similar diversification and adoption, tricot at 28% lower total cost.
 :::
 
+## From farmer rankings to the national catalogue
+
+::: {.stats}
+
+::: {.stat}
+[120]{.num}
+
+households in six states, 51 women
+:::
+
+::: {.stat}
+[8]{.num}
+
+cassava varieties, with checks and farmer favourites
+:::
+
+::: {.stat}
+[2]{.num}
+
+varieties released in 2024, Biggie and Renewed Hope
+:::
+
+:::
+
+[The release committee followed the trials. Farmers helped name the varieties.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf>]{.cite}
+
+::: notes
+Nigeria, 2023 to 2024. IITA managed 60 farmers in Oyo, Osun and Benue, NRCRI 60 in Abia, Akwa Ibom and Imo. The National Variety Release Committee at NACGRAB in Ibadan visited the trials and released TMS17F1387P0008 as Biggie and TMS14F1036P0007 as Renewed Hope, informed by the tricot results. The names came from farmer feedback. In DR Congo, tricot trials with SENASEM, the national seed authority, test yellow and white cassava separately, one trial per product profile.
+:::
+
+## {background-image="../assets/img/photos/drc-cassava-abcd.jpg" background-size="cover" background-position="center 40%" .photo aria-label="Family with the cassava roots of plots A, B, C and D"}
+
+[Cassava tricot trial with four options, DR Congo]{.band .bottom}
+
+[Photo: François Wembonyama (INERA)]{.credit}
+
 ## More varieties, more diverse farms
 
 ::: {.figside .dw .br}
@@ -468,7 +506,7 @@ Ghana, boiled sweetpotato. Left, Fig. 3A of Moyo et al. (2021), favourability sc
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
-600 consumers in Nigeria. Fig. 6 and Table 6 of Alamu et al. (2023). Preferences split by ethnic group. In the Idoma, Igede and Yoruba group, overall liking rose with cohesive eba and with brighter, redder, less yellow gari. In the Hausa, Ibo, Igbira and Tiv group, only solubility and redness mattered. Estimates are effects on preference, with significance at 5% (*), 1% (**) and 0.1% (***).
+600 consumers in Nigeria. Fig. 6 and Table 6 of Alamu et al. (2023). Preferences split by ethnic group. In the Idoma, Igede and Yoruba group, overall liking rose with cohesive eba and with brighter, redder, less yellow gari. In the Hausa, Ibo, Igbira and Tiv group, only solubility and redness mattered. Estimates are effects on preference, with significance at 5% (*), 1% (**) and 0.1% (***). In tricot consumer tests, prepare all samples from one field that holds every variety, so the comparison reflects the variety and not the field. Each food sample becomes an option.
 :::
 
 ## Concept testing

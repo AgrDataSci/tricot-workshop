@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -151,6 +151,26 @@ Hay planes para escalar tricot a la mayoría de los programas de mejoramiento. L
 
 ::: notes
 Recorra la plantilla hoja por hoja. El resumen suma los costos, y la última hoja prueba escenarios.
+:::
+
+## Semilla por variedad
+
+::: {.callout}
+**Semilla por variedad** = ensayos × 3 ÷ variedades × semilla por parcela, más un margen
+:::
+
+| Paso | Ejemplo |
+|---|---|
+| Ensayos | 200 |
+| Parcelas, tres por ensayo | 600 |
+| Parcelas por variedad, 8 variedades | 75 |
+| Semilla por parcela, 4 surcos de 22 | 88 |
+| Semilla por variedad | 6.600, pedir 7.000 |
+
+[[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Frijol en Tanzania. Las parcelas tenían 4 surcos de 22 plantas, luego reducidos a 4 surcos de 16 para ajustarse a la semilla disponible. La hoja Semilla requerida de la plantilla de costos hace este cálculo para cada variedad.
 :::
 
 ## Principales factores de costo

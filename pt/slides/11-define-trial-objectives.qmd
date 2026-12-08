@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3a40198
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -21,10 +21,10 @@ translation: draft
 
 | Tipo | Opções | Testemunhas | Regra |
 |---|---|---|---|
-| Pré-melhoramento, banco de germoplasma | Muitas | Poucas | 30 testes por opção |
+| Pré-melhoramento, banco de germoplasma | A partir de 25 | 3 variedades locais | 30 testes por opção |
 | Fase final, lançamento | 8 a 14 | 30% | Duas safras, manter metade |
 | Sistema de sementes, promoção | 5 a 10 | 30% | 30 testes por opção |
-| Consumidores, produto | Poucas | Um produto do mercado | Mais testes que um ensaio de campo |
+| Consumidores, produto | Até 8 | Um produto do mercado | 50 testes por opção |
 
 [[Módulo 5. Definir os objetivos do ensaio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
@@ -150,6 +150,67 @@ Substituir por alguém do mesmo grupo e papel
 
 ::: notes
 Exemplo da mandioca na Nigéria. Dez participantes por comunidade, sob um agricultor líder escolhido pelos próprios participantes. Comece um a dois meses antes da entrega do material de plantio.
+:::
+
+## Cada tarefa, seu avaliador
+
+::: {.cards .two}
+
+::: {.card}
+[Campo]{.ch}
+
+O agricultor que conduz a parcela classifica as plantas
+:::
+
+::: {.card}
+[Processamento]{.ch}
+
+Quem processa classifica o produto, mesmo quando é pago pelo trabalho
+:::
+
+::: {.card}
+[Escolha final]{.ch}
+
+A família decide junta qual variedade replantar
+:::
+
+::: {.card}
+[Díades]{.ch}
+
+Uma mulher e um homem classificam cada momento do mesmo ensaio
+:::
+
+:::
+
+[Pergunte a quem faz o trabalho.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+A abordagem de grupo de tarefa, dos ensaios de mandioca do IITA e do NRCRI na Nigéria. As plantas foram classificadas pelo agricultor que conduzia o ensaio, o gari e o eba pela processadora ou pelo processador da família, incluindo pessoas pagas para processar. Depois, a família escolheu junta qual variedade plantar de novo. As díades, uma mulher e um homem por ensaio, comparam as classificações de mulheres e homens nas mesmas parcelas, com a propriedade constante.
+:::
+
+## O agricultor líder {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Capacitação de agricultores líderes"}
+
+[Foto: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Escolhido pelos dez participantes, não pelo projeto
+- Capacitado com outros líderes antes do plantio
+- Características discutidas e traduzidas para a língua local
+- Acompanha cada família com um caderno de perguntas
+:::
+
+[Construa sobre as instituições locais.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Na Nigéria, cada comunidade tinha dez agricultores tricot que, juntos, tinham todas as variedades do bloco incompleto. Eles escolheram um agricultor líder de confiança, pela liderança e pelo lugar na comunidade. Os líderes foram capacitados em grupo, combinaram como dizer cada característica na língua local e ajudaram cada família a classificar plantas e alimentos com quem fazia a tarefa. Um caderno trazia uma pergunta de melhor e uma de pior por característica, com um campo para não observado.
 :::
 
 ## Onde encontrar participantes

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 018da3a
+source-commit: 5002e09
 translation: draft
 ---
 
@@ -27,7 +27,7 @@ translation: draft
 
 ::: {.right}
 - Le nommer culture, lieu, année
-- Projet de formation, à la ferme, modèle SOP
+- Projet de formation, en milieu paysan, modèle SOP
 :::
 
 ::: notes
@@ -66,6 +66,50 @@ Pratique. Les facilitateurs circulent entre les équipes.
 
 ::: notes
 Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## Les moments suivent la culture jusqu'à l'assiette
+
+::: {.flow}
+
+::: {.step}
+[1 à 12 mois]{.chev}
+
+Levée, vigueur, adventices, ravageurs, premières racines
+:::
+
+::: {.step}
+[Récolte]{.chev}
+
+Rendement, taille des racines, pourriture, matière sèche
+:::
+
+::: {.step}
+[Gari]{.chev}
+
+Épluchage, couleur de la pulpe, égouttage, rendement en gari
+:::
+
+::: {.step}
+[Eba]{.chev}
+
+Gonflement, malléabilité, étirabilité, goût
+:::
+
+::: {.step}
+[Replanter]{.chev}
+
+La meilleure et la pire à replanter
+:::
+
+:::
+
+[Le choix final vient en dernier, une fois le produit préparé.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+
+::: notes
+Manioc au Nigeria, 2023 à 2024. Les agriculteurs ont classé les plantes à 1, 3, 6, 9 et 12 mois après la plantation, puis à la récolte, pendant la transformation en gari, en eba frais et en eba après stockage. Enfin, chaque ménage a choisi laquelle de ses trois variétés replanter. Dans ClimMob, chacun de ces moments est un moment de collecte avec ses propres questions.
 :::
 
 ## 4. Ajouter les agents de terrain {.inset}

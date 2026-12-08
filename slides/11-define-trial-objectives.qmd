@@ -149,6 +149,67 @@ Replace with someone of the same group and role
 Example from cassava in Nigeria. Ten participants per community, under a lead farmer the participants chose themselves. Start one to two months before planting material goes out.
 :::
 
+## Each task, its own evaluator
+
+::: {.cards .two}
+
+::: {.card}
+[Field]{.ch}
+
+The farmer who manages the plot ranks the plants
+:::
+
+::: {.card}
+[Processing]{.ch}
+
+The person who processes ranks the food, even when paid for the work
+:::
+
+::: {.card}
+[Final choice]{.ch}
+
+The household decides together which variety to replant
+:::
+
+::: {.card}
+[Dyads]{.ch}
+
+A woman and a man rank each moment of the same trial
+:::
+
+:::
+
+[Ask the person who does the work.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+The task group approach, from the cassava trials of IITA and NRCRI in Nigeria. Plants were ranked by the farmer who managed the trial, gari and eba by the processor in the farmer's household, including people paid to process. The household then chose together which variety to plant again. Dyads, one woman and one man per trial, compare the rankings of women and men on the same plots, with the farm held constant.
+:::
+
+## The lead farmer {.inset}
+
+::: {.pic}
+![](../assets/img/photos/lead-farmer-training.jpg){fig-alt="Lead farmers in training"}
+
+[Photo: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Chosen by the ten participants, not by the project
+- Trained with other lead farmers before planting
+- Traits discussed and translated into the local language
+- Guides each household through a booklet of questions
+:::
+
+[Build on local institutions.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+In Nigeria, each community had ten tricot farmers who together held all the varieties of the incomplete block. They chose one lead farmer they trust, for leadership and standing in the community. Lead farmers were trained in groups, agreed how to say each trait in the local language, and helped each household rank plants and food with whoever did the task. A booklet gave one best and one worst question per trait, with a box for not observed.
+:::
+
 ## Where to find participants
 
 ::: {.cards}
