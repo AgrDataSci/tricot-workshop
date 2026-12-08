@@ -11,7 +11,7 @@ translation: draft
 [Photo : Neil Palmer]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les séances marquées EN ne sont pas encore traduites.
+Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par EN sont en anglais.
 :::
 
 Les équipes apportent leurs propres études de cas portant sur des cultures. Elles vérifient si le problème signalé est le vrai problème, décident où tricot a sa place, et repartent avec un plan d'essai et un plan de gestion des données. Les bases de tricot s'apprennent [avant l'atelier](prepare.qmd), afin de consacrer le temps de travail collectif aux études de cas.

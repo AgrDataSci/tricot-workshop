@@ -248,11 +248,11 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 ## Para aprender más
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variabilidad, validez, repetición y aleatorización]{.muted}
+[Video (EN)]{.kind} **[Módulo 1. Experimentación agrícola](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variabilidad, validez, repetición y aleatorización]{.muted}
 :::
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Experimentos de agricultores, selección varietal participativa, ensayos madre-bebé]{.muted}
+[Video (EN)]{.kind} **[Módulo 2. Participación en el mejoramiento de cultivos](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Experimentos de agricultores, selección varietal participativa, ensayos madre-bebé]{.muted}
 :::
 
 ::: {.res .book}

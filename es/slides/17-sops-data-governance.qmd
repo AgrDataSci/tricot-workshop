@@ -600,11 +600,11 @@ El mapa muestra la densidad de registros de ocurrencia publicados en GBIF, del s
 ## Para aprender más
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentimiento, solo los datos necesarios, flujo de datos en dos sentidos]{.muted}
+[Video (EN)]{.kind} **[Módulo 6. Ética y flujo de datos](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentimiento, solo los datos necesarios, flujo de datos en dos sentidos]{.muted}
 :::
 
 ::: {.res .video}
-[Video (EN)]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadatos, ontologías y SOP]{.muted}
+[Video (EN)]{.kind} **[Módulo 7. Datos FAIR y metadatos](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadatos, ontologías y SOP]{.muted}
 :::
 
 ::: {.res .book}

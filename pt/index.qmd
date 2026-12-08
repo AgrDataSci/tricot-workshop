@@ -11,7 +11,7 @@ translation: draft
 [Foto: Neil Palmer]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Tradução preliminar, em revisão. A versão em inglês é a de referência. As sessões marcadas EN ainda não foram traduzidas.
+Tradução preliminar, em revisão. A versão em inglês é a referência. Os recursos externos marcados EN estão em inglês.
 :::
 
 As equipes trazem seus próprios estudos de caso sobre culturas agrícolas. Elas verificam se o problema relatado é o problema real, decidem onde o tricot se encaixa e saem com um delineamento de ensaio e um plano de gestão de dados. O básico do tricot é aprendido [antes da oficina](prepare.qmd), para que o tempo de trabalho em conjunto seja dedicado aos estudos de caso.

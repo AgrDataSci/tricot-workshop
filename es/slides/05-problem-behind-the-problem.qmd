@@ -263,7 +263,7 @@ Qué evidencia las distingue
 
 :::
 
-[[Guía de sala y hoja de trabajo (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+[[Guía de la sala y hoja de trabajo (PDF)](../../guides/crop-rooms-I.es.pdf)]{.lead}
 
 ## Gracias {.thanks background-color="#ffffff"}
 

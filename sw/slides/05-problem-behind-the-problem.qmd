@@ -263,7 +263,7 @@ Ushahidi gani unayatofautisha
 
 :::
 
-[[Mwongozo wa chumba na karatasi ya kazi (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/crop-rooms-I.sw.pdf)]{.lead}
 
 ## Asanteni {.thanks background-color="#ffffff"}
 

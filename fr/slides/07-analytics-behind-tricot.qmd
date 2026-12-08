@@ -18,7 +18,7 @@ translation: draft
 ::: {.right}
 - Chaque ferme classe trois options
 - Le modèle de Plackett-Luce réunit tous les classements
-- Le worth est la probabilité qu'une option soit préférée
+- Le *worth* mesure la préférence relative pour une option
 :::
 
 [Photo : Mabel Nabateregga]{.credit .left}

@@ -26,7 +26,7 @@ translation: draft
 | Système semencier, promotion | 5 à 10 | 30 % | 30 tests par option |
 | Consommateurs, produit | Peu | Un produit du marché | Plus de tests qu'un essai au champ |
 
-[[Module 5. Définir les objectifs de l'essai (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+[[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Profil de produit cible
 
@@ -227,11 +227,11 @@ Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisati
 ## Pour aller plus loin
 
 ::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, environnements cibles et typologies de fermes]{.muted}
+[Vidéo (EN)]{.kind} **[Module 4. Hétérogénéité en sélection participative](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, environnements cibles et typologies de fermes]{.muted}
 :::
 
 ::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Profils de produit, types d'essais et taille d'échantillon]{.muted}
+[Vidéo (EN)]{.kind} **[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Profils de produit, types d'essais et taille d'échantillon]{.muted}
 :::
 
 ::: {.res .book}

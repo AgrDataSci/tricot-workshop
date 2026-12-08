@@ -18,7 +18,7 @@ translation: draft
 ::: {.right}
 - Cada propriedade ranqueia três opções
 - O modelo de Plackett-Luce junta todos os ranqueamentos
-- O worth é a chance de uma opção ser preferida
+- O *worth* mede a preferência relativa por uma opção
 :::
 
 [Foto: Mabel Nabateregga]{.credit .left}

@@ -35,7 +35,7 @@ As equipes trabalham em salas por cultura, agrupadas por cultura e país. Cada s
 | II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
 | Planejamento | O que fazemos agora? | Delineamento do ensaio, plano de dados, ações |
 
-Imprima o [guia e a folha de trabalho das Salas por cultura I](../guides/crop-rooms-I.pdf) (PDF em inglês, três páginas, com um exemplo preenchido), uma cópia da folha por sala.
+Imprima o [guia e a folha de trabalho das Salas por cultura I](../guides/crop-rooms-I.pt.pdf) (PDF de três páginas, com um exemplo preenchido), uma cópia da folha por sala.
 
 ## Preparar-se como facilitador
 

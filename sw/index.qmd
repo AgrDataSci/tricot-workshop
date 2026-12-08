@@ -11,7 +11,7 @@ translation: draft
 [Picha: Neil Palmer]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo rasmi. Vipindi vilivyowekwa alama EN bado havijatafsiriwa.
+Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza.
 :::
 
 Kila timu huleta mfano wake wa utafiti kuhusu zao. Huhakiki kama tatizo lililoripotiwa ndilo tatizo halisi, huamua tricot inafaa wapi, na huondoka na usanifu wa jaribio na mpango wa data. Misingi ya tricot hujifunzwa [kabla ya warsha](prepare.qmd), ili muda wa kufanya kazi pamoja utumike kuchambua mifano hiyo.

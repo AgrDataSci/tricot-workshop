@@ -263,7 +263,7 @@ Quelles preuves permettent de les départager
 
 :::
 
-[[Guide de salle et fiche de travail (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+[[Guide de salle et fiche de travail (PDF)](../../guides/crop-rooms-I.fr.pdf)]{.lead}
 
 ## Merci {.thanks background-color="#ffffff"}
 

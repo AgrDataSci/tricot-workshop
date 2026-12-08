@@ -227,11 +227,11 @@ Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela exten
 ## Para aprender mais
 
 ::: {.res .video}
-[Vídeo (EN)]{.kind} **[Module 4. Heterogeneity in participatory breeding](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes-alvo e tipologias de propriedades]{.muted}
+[Vídeo (EN)]{.kind} **[Módulo 4. Heterogeneidade no melhoramento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes-alvo e tipologias de propriedades]{.muted}
 :::
 
 ::: {.res .video}
-[Vídeo (EN)]{.kind} **[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfis de produto, tipos de ensaio e tamanho da amostra]{.muted}
+[Vídeo (EN)]{.kind} **[Módulo 5. Definição dos objetivos do ensaio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfis de produto, tipos de ensaio e tamanho da amostra]{.muted}
 :::
 
 ::: {.res .book}

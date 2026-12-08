@@ -18,7 +18,7 @@ translation: draft
 ::: {.right}
 - Cada finca clasifica tres opciones
 - El modelo de Plackett-Luce une todas las clasificaciones
-- El worth es la probabilidad de que una opción sea preferida
+- El *worth* mide la preferencia relativa por una opción
 :::
 
 [Foto: Mabel Nabateregga]{.credit .left}
