@@ -584,9 +584,9 @@ Liste des auteurs de l'article de données en préparation pour Scientific Data.
 [Carte : GBIF.org]{.credit-small}
 :::
 
-- Les écologues partagent leurs données pour une cause plus large
-- Chaque jeu de données garde son DOI, et chaque usage est cité
-- Les données regroupées répondent à des questions qu'aucune étude seule ne peut traiter
+- Les écologues mettent leurs données en commun
+- Chaque jeu garde son DOI, chaque usage est cité
+- Ensemble, elles répondent à ce qu'aucune étude seule ne peut
 :::
 
 [tricot-data fait de même pour les essais à la ferme. Tout le monde y gagne.]{.lead}

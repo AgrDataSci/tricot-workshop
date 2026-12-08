@@ -1,0 +1,46 @@
+---
+title: "Kabla ya warsha"
+source: prepare.qmd
+source-commit: 6b74481
+translation: draft
+---
+
+![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Wakulima nchini Benin"}
+[Picha: Neil Palmer]{.hero-credit}
+
+Ili kunufaika zaidi na warsha, washiriki husoma kitabu cha mwongozo na kutazama kozi ya mtandaoni kabla. Ukumbini tunaeleza dhana na mafunzo yaliyopatikana, na tunatumia muda mwingi kusanifu jaribio la kila timu. Kitabu na kozi viko kwa Kiingereza.
+
+## Kitabu cha mwongozo
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Sura kumi na tatu zinafuata hatua kumi za jaribio la tricot, pamoja na vikokotoo vya ukubwa wa sampuli na mbegu, SOP za mazao na violezo vya gharama.
+
+## Kozi ya mtandaoni
+
+Moduli saba fupi. Video zote ziko katika [folda ya kozi](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD).
+
+| Moduli | Inachoshughulikia | Kabla ya kipindi |
+|---|---|---|
+| [Muhtasari wa kozi](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | Jinsi kozi ilivyopangwa | 01 |
+| [1. Majaribio ya kilimo](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Utofauti, uhalali, urudiaji na unasibu | 02 |
+| [2. Ushiriki katika uboreshaji wa mazao](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Majaribio ya wakulima, PVS, majaribio ya mama na mtoto | 02 |
+| [3. Mbinu ya tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Ulinganishaji wa tatu, vitalu visivyokamilika, ClimMob | 03 |
+| [4. Tofauti katika uzalishaji shirikishi](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, mazingira lengwa, aina za mashamba | 11 |
+| [5. Kuweka malengo ya jaribio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Wasifu wa bidhaa, aina za majaribio, ukubwa wa sampuli | 11 |
+| [6. Maadili na mtiririko wa data](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Ridhaa, data ya kutosha tu, mrejesho kwa wakulima | 17 |
+| [7. Data za FAIR na metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Metadata, ontolojia, SOP | 17 |
+
+## Kesi yenu
+
+Kila timu ya zao na nchi inaleta muhtasari wa ukurasa mmoja.
+
+- Zao na eneo lengwa
+- Watumiaji lengwa
+- Tatizo kama wakulima au washirika walivyoliripoti
+- Kilichokwisha jaribiwa
+- Data na washirika waliopo
+
+## Zana zenu
+
+- Akaunti kwenye [climmob.net](https://climmob.net)
+- Simu ya kukusanya data, yenye ODK Collect kwenye [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) au [FormShare](https://apps.apple.com/app/id6790811013) kwenye iPhone, au kivinjari
+- Kompyuta mpakato kwa vipindi vya ClimMob

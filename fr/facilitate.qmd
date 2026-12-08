@@ -1,0 +1,50 @@
+---
+title: "Organiser un atelier"
+source: facilitate.qmd
+source-commit: ed0acd9
+translation: draft
+---
+
+![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Un groupe d'atelier en cercle, Équateur"}
+[Photo : Kauê de Sousa]{.hero-credit}
+
+## Principes
+
+- **Le cas est le travail.** tricot est l'un des outils. Les équipes travaillent sur leur propre culture et leur propre problème.
+- **Les bases avant, les cas ensemble.** Les participants apprennent les bases de tricot [avant l'atelier](prepare.qmd).
+- **Les agriculteurs dans la salle.** Les séances de groupe mêlent agriculteurs et techniciens, par culture et par pays. Les agriculteurs parlent en premier.
+- **Moins de texte, plus de pratique.** Chaque séance est courte et se termine par une tâche pour les groupes.
+
+## Adapter le programme
+
+| Durée | À garder |
+|---|---|
+| Une demi-journée | 01, 03, 05 et une salle par culture |
+| Deux jours | Comprendre et Cadrer, avec une séance ClimMob |
+| Quatre jours | Toutes les séances en trois jours, et une demi-journée de planification pour les équipes de projet |
+
+Le [programme type](agenda.qmd) montre la version sur quatre jours.
+
+## Séances de groupe
+
+Les équipes travaillent en salles par culture, regroupées par culture et par pays. Chaque salle remplit un bloc du canevas du cas de la séance 01.
+
+| Salle | Question | Résultat |
+|---|---|---|
+| I | Le problème rapporté est-il le vrai problème ? | Problème validé, preuves à collecter |
+| II | Quelles options pourraient le résoudre, et que demandons-nous ? | Espace des solutions, question de recherche |
+| Planification | Que faisons-nous ensuite ? | Dispositif de l'essai, plan de données, actions |
+
+Imprimez le [guide et la fiche de travail Salles par culture I](../guides/crop-rooms-I.pdf) (PDF en anglais, trois pages, avec un exemple rempli), une copie de la fiche par salle.
+
+## Se préparer en tant que facilitateur
+
+- Recueillir les notes de cas une semaine avant
+- Préparer 6 à 8 options codées pour l'exercice de dégustation
+- Créer un projet de formation ClimMob pour les exercices
+- Vérifier que chaque équipe a un téléphone avec ODK Collect
+- Remplacer les données d'exemple par des données du pays hôte, quand elles existent
+
+## Modifier les diapositives
+
+Les diapositives sont des fichiers Quarto dans [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Faites un fork du dépôt, modifiez le markdown et poussez. GitHub Actions publie le site. Les notes de l'orateur vont dans des blocs `::: notes`. Créditez chaque photo sur la diapositive qui la montre, voir les [crédits photo](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

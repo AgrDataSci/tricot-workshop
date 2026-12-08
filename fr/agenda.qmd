@@ -1,0 +1,64 @@
+---
+title: "Programme type"
+subtitle: "Lieu, du JJ/MM au JJ/MM AAAA, Ville, Pays"
+source: agenda.qmd
+source-commit: e6a63f5
+translation: draft
+---
+
+Un programme de quatre jours qui utilise toutes les séances. Prenez-le comme un guide de durée et d'ordre, pas comme un programme figé. Remplacez les marqueurs par votre lieu, vos dates et vos responsables, et voyez [organiser un atelier](facilitate.qmd) pour l'adapter.
+
+::: {.day-head}
+### Jour 1, mardi. Comprendre
+:::
+
+| Heure | Séance | Responsable | Diapositives |
+|---|---|---|---|
+| 09:15 | Ouverture et accueil | OrganisationHôte | |
+| 10:05 | Présentation du projet | ResponsableProjet | |
+| 10:20 | Objectifs de l'atelier et démarche de conception | ResponsableAtelier | [ouvrir](slides/01-workshop-objectives.qmd) |
+| 10:30 | La participation dans l'amélioration des cultures | FacilitateurAtelier | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
+| 11:20 | Introduction à l'approche tricot | FacilitateurAtelier | [ouvrir](slides/03-introduction-to-tricot.qmd) |
+| 11:50 | Leçons tirées de tricot dans le pays hôte et ailleurs | FacilitateurAtelier | [ouvrir](slides/04-lessons-learned.qmd) |
+| 13:30 | Le problème derrière le problème, et Salles par culture I | FacilitateurAtelier, facilitateurs des salles | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
+| 15:10 | tricot en pratique I. Dégustation de chocolat | FacilitateurAtelier | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
+| 16:00 | Clôture | | |
+
+::: {.day-head}
+### Jour 2, mercredi. Cadrer
+:::
+
+| Heure | Séance | Responsable | Diapositives |
+|---|---|---|---|
+| 09:00 | L'analyse derrière les données tricot | FacilitateurAtelier | [ouvrir](slides/07-analytics-behind-tricot.qmd) |
+| 09:15 | Récapitulatif et résultats du chocolat | FacilitateurAtelier | [ouvrir](slides/08-reading-the-results.qmd) |
+| 09:45 | Des résultats aux décisions | FacilitateurAtelier | [ouvrir](slides/09-from-results-to-decisions.qmd) |
+| 10:35 | Ce que tricot peut et ne peut pas tester | FacilitateurAtelier | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| 11:05 | Définir les objectifs de l'essai. Choix des participants et des variétés | FacilitateurAtelier | [ouvrir](slides/11-define-trial-objectives.qmd) |
+| 11:30 | Salles par culture II. Espace des solutions et questions de recherche | FacilitateurAtelier | [ouvrir](slides/12-crop-rooms-II.qmd) |
+| 13:30 | Budgétiser les essais tricot | FacilitateurAtelier | [ouvrir](slides/13-budgeting-for-tricot-trials.qmd) |
+| 14:00 | Leçons tirées de tricot dans le pays hôte | OrganisationHôte | |
+| 15:00 | Visite de la banque de gènes ou du terrain | OrganisationHôte | |
+| 16:00 | Clôture | | |
+
+::: {.day-head}
+### Jour 3, jeudi. Choisir et concevoir
+:::
+
+| Heure | Séance | Responsable | Diapositives |
+|---|---|---|---|
+| 09:00 | Introduction à ClimMob | FacilitateurAtelier | [ouvrir](slides/14-introduction-to-climmob.qmd) |
+| 09:30 | Conception d'essai dans ClimMob | FacilitateurAtelier | [ouvrir](slides/15-trial-design-on-climmob.qmd) |
+| 10:35 | ClimMob avancé, conception et opérations | FacilitateurAtelier | [ouvrir](slides/16-climmob-advanced.qmd) |
+| 11:10 | Normes de données, juste assez de données et gouvernance | FacilitateurAtelier, responsables de projet | [ouvrir](slides/17-sops-data-governance.qmd) |
+| 11:45 | Les biens communs des essais à la ferme | FacilitateurAtelier | [ouvrir](slides/18-on-farm-testing-commons.qmd) |
+| 13:30 | tricot en pratique II. Évaluation de plantes ou de produits alimentaires | FacilitateurAtelier | [ouvrir](slides/19-tricot-in-practice-evaluation.qmd) |
+| 14:50 | Autres cas (outils d'intégration) du pays hôte | OrganisationHôte | |
+| 15:30 | Certificats | OrganisationHôte | |
+| 16:00 | Clôture | | |
+
+::: {.day-head}
+### Jour 4, vendredi. Réunion interne de projet
+:::
+
+Planification du projet et évaluation de l'atelier, réservées aux équipes de projet.

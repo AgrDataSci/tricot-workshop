@@ -432,12 +432,12 @@ licencia
 ::: {.stat}
 [12 meses]{.num}
 
-para publicar un conjunto de datos después de terminar
+para publicar los datos al terminar
 :::
 
 :::
 
-[¿Financiado por una agencia de cooperación, directamente o a través del CGIAR? Siga la política del CGIAR.]{.lead}
+[¿Fondos de cooperación, directos o vía CGIAR? Siga la política del CGIAR.]{.lead}
 
 [[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
 :::
@@ -585,8 +585,8 @@ Lista de autores del artículo de datos en preparación para Scientific Data. Se
 :::
 
 - Los ecólogos comparten sus registros por una causa mayor
-- Cada conjunto de datos conserva su DOI, y cada uso se cita
-- Los registros combinados responden preguntas que ningún estudio solo puede
+- Cada conjunto conserva su DOI y cada uso se cita
+- Juntos responden preguntas que ningún estudio solo puede
 :::
 
 [tricot-data hace lo mismo con los ensayos en finca. Todos ganan.]{.lead}

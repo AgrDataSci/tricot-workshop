@@ -1,0 +1,64 @@
+---
+title: "Ratiba ya mfano"
+subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
+source: agenda.qmd
+source-commit: e6a63f5
+translation: draft
+---
+
+Ratiba ya siku nne inayotumia vipindi vyote. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
+
+::: {.day-head}
+### Siku ya 1, Jumanne. Kuelewa
+:::
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:15 | Ufunguzi na makaribisho | TaasisiMwenyeji | |
+| 10:05 | Muhtasari wa mradi | KiongoziMradi | |
+| 10:20 | Malengo ya warsha na mchakato wa usanifu | KiongoziWarsha | [fungua](slides/01-workshop-objectives.qmd) |
+| 10:30 | Ushiriki katika uboreshaji wa mazao | MwezeshajiWarsha | [fungua](slides/02-participation-in-crop-improvement.qmd) |
+| 11:20 | Utangulizi wa mbinu ya tricot | MwezeshajiWarsha | [fungua](slides/03-introduction-to-tricot.qmd) |
+| 11:50 | Mafunzo kutoka tricot katika nchi mwenyeji na nchi nyingine | MwezeshajiWarsha | [fungua](slides/04-lessons-learned.qmd) |
+| 13:30 | Tatizo lililo nyuma ya tatizo, na Vyumba vya mazao I | MwezeshajiWarsha, wawezeshaji wa vyumba | [fungua](slides/05-problem-behind-the-problem.qmd) |
+| 15:10 | tricot kwa vitendo I. Kuonja chokoleti | MwezeshajiWarsha | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
+| 16:00 | Kufunga | | |
+
+::: {.day-head}
+### Siku ya 2, Jumatano. Kufafanua
+:::
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:00 | Uchambuzi nyuma ya data ya tricot | MwezeshajiWarsha | [fungua](slides/07-analytics-behind-tricot.qmd) |
+| 09:15 | Marudio na matokeo ya chokoleti | MwezeshajiWarsha | [fungua](slides/08-reading-the-results.qmd) |
+| 09:45 | Kutoka matokeo hadi maamuzi | MwezeshajiWarsha | [fungua](slides/09-from-results-to-decisions.qmd) |
+| 10:35 | Kile ambacho tricot inaweza na haiwezi kupima | MwezeshajiWarsha | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| 11:05 | Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina | MwezeshajiWarsha | [fungua](slides/11-define-trial-objectives.qmd) |
+| 11:30 | Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti | MwezeshajiWarsha | [fungua](slides/12-crop-rooms-II.qmd) |
+| 13:30 | Bajeti ya majaribio ya tricot | MwezeshajiWarsha | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
+| 14:00 | Mafunzo kutoka tricot katika nchi mwenyeji | TaasisiMwenyeji | |
+| 15:00 | Ziara ya benki ya jeni au shambani | TaasisiMwenyeji | |
+| 16:00 | Kufunga | | |
+
+::: {.day-head}
+### Siku ya 3, Alhamisi. Kuchagua na kusanifu
+:::
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:00 | Utangulizi wa ClimMob | MwezeshajiWarsha | [fungua](slides/14-introduction-to-climmob.qmd) |
+| 09:30 | Usanifu wa jaribio ndani ya ClimMob | MwezeshajiWarsha | [fungua](slides/15-trial-design-on-climmob.qmd) |
+| 10:35 | ClimMob ya hali ya juu, usanifu na uendeshaji | MwezeshajiWarsha | [fungua](slides/16-climmob-advanced.qmd) |
+| 11:10 | Viwango vya data, data ya kutosha tu na usimamizi | MwezeshajiWarsha, viongozi wa mradi | [fungua](slides/17-sops-data-governance.qmd) |
+| 11:45 | Rasilimali za pamoja za majaribio shambani | MwezeshajiWarsha | [fungua](slides/18-on-farm-testing-commons.qmd) |
+| 13:30 | tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula | MwezeshajiWarsha | [fungua](slides/19-tricot-in-practice-evaluation.qmd) |
+| 14:50 | Kesi nyingine (zana za kuunganisha) za nchi mwenyeji | TaasisiMwenyeji | |
+| 15:30 | Vyeti | TaasisiMwenyeji | |
+| 16:00 | Kufunga | | |
+
+::: {.day-head}
+### Siku ya 4, Ijumaa. Mkutano wa ndani wa mradi
+:::
+
+Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.

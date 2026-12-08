@@ -1,0 +1,50 @@
+---
+title: "Organizar un taller"
+source: facilitate.qmd
+source-commit: ed0acd9
+translation: draft
+---
+
+![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Un grupo del taller en círculo, Ecuador"}
+[Foto: Kauê de Sousa]{.hero-credit}
+
+## Principios
+
+- **El caso es el trabajo.** tricot es una de las herramientas. Los equipos trabajan en su propio cultivo y su propio problema.
+- **Lo básico antes, los casos juntos.** Los participantes aprenden lo básico de tricot [antes del taller](prepare.qmd).
+- **Agricultores en la sala.** Las sesiones de grupo mezclan agricultores y personal técnico, por cultivo y país. Los agricultores hablan primero.
+- **Menos texto, más práctica.** Cada sesión es corta y termina con una tarea para los grupos.
+
+## Adaptar el programa
+
+| Duración | Mantener |
+|---|---|
+| Medio día | 01, 03, 05 y una sala por cultivo |
+| Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
+| Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
+
+La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días.
+
+## Sesiones de grupo
+
+Los equipos trabajan en salas por cultivo, agrupados por cultivo y país. Cada sala llena un bloque del lienzo del caso de la sesión 01.
+
+| Sala | Pregunta | Resultado |
+|---|---|---|
+| I | ¿El problema reportado es el problema real? | Problema validado, evidencia a recolectar |
+| II | ¿Qué opciones podrían resolverlo, y qué preguntamos? | Espacio de soluciones, pregunta de investigación |
+| Planificación | ¿Qué hacemos ahora? | Diseño del ensayo, plan de datos, acciones |
+
+Imprima la [guía y hoja de trabajo de Salas por cultivo I](../guides/crop-rooms-I.pdf) (PDF en inglés, tres páginas, con un ejemplo lleno), una copia de la hoja por sala.
+
+## Prepararse como facilitador
+
+- Recoger los resúmenes de caso una semana antes
+- Preparar 6 a 8 opciones codificadas para el ejercicio de degustación
+- Crear un proyecto de capacitación en ClimMob para los ejercicios
+- Verificar que cada equipo tenga un teléfono con ODK Collect
+- Reemplazar los datos de ejemplo con datos del país anfitrión, donde existan
+
+## Editar las diapositivas
+
+Las diapositivas son archivos Quarto en [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Haga un fork del repositorio, edite el markdown y haga push. GitHub Actions publica el sitio. Las notas del orador van en bloques `::: notes`. Dé crédito a cada foto en la diapositiva que la muestra, vea los [créditos de fotos](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

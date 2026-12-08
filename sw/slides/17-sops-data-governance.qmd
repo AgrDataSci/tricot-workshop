@@ -584,9 +584,9 @@ Orodha ya waandishi wa makala ya data inayoandaliwa kwa Scientific Data. Kila al
 [Ramani: GBIF.org]{.credit-small}
 :::
 
-- Wanaikolojia hushirikisha kumbukumbu zao kwa lengo kubwa zaidi
-- Kila seti ya data hubaki na DOI yake, na kila matumizi hunukuliwa
-- Kumbukumbu zilizounganishwa hujibu maswali ambayo utafiti mmoja hauwezi
+- Wanaikolojia hushirikisha kumbukumbu zao kwa lengo kubwa
+- Kila seti hubaki na DOI yake, kila matumizi hunukuliwa
+- Zikiunganishwa, hujibu maswali ambayo utafiti mmoja hauwezi
 :::
 
 [tricot-data hufanya vivyo hivyo kwa majaribio shambani. Kila mtu ananufaika.]{.lead}

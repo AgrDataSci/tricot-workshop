@@ -10,13 +10,13 @@ project:
     - agenda.qmd
     - facilitate.qmd
     - slides/*.qmd
-    - fr/index.qmd
+    - fr/*.qmd
     - fr/slides/*.qmd
-    - es/index.qmd
+    - es/*.qmd
     - es/slides/*.qmd
-    - pt/index.qmd
+    - pt/*.qmd
     - pt/slides/*.qmd
-    - sw/index.qmd
+    - sw/*.qmd
     - sw/slides/*.qmd
 
 website:

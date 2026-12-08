@@ -1,0 +1,46 @@
+---
+title: "Avant l'atelier"
+source: prepare.qmd
+source-commit: 6b74481
+translation: draft
+---
+
+![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Agriculteurs au Bénin"}
+[Photo : Neil Palmer]{.hero-credit}
+
+Pour tirer le meilleur parti de l'atelier, les participants lisent le manuel et suivent le cours en ligne avant de venir. En salle, nous expliquons les concepts et les leçons apprises, et passons l'essentiel du temps à concevoir l'essai de chaque équipe. Le manuel et le cours sont en anglais.
+
+## Le manuel
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Treize chapitres suivent les dix étapes d'un essai tricot, avec des calculateurs de taille d'échantillon et de semences, des SOP par culture et des modèles de budget.
+
+## Le cours en ligne
+
+Sept modules courts. Toutes les vidéos sont dans le [dossier du cours](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD).
+
+| Module | Contenu | Avant la séance |
+|---|---|---|
+| [Présentation du cours](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | Organisation du cours | 01 |
+| [1. Expérimentation agricole](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Variabilité, validité, répétition et randomisation | 02 |
+| [2. La participation dans l'amélioration des cultures](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Expériences paysannes, PVS, essais mère et bébé | 02 |
+| [3. L'approche tricot](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Comparaisons triadiques, blocs incomplets, ClimMob | 03 |
+| [4. Hétérogénéité dans la sélection participative](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, environnements cibles, typologies de fermes | 11 |
+| [5. Définir les objectifs de l'essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Profils de produit, types d'essais, taille d'échantillon | 11 |
+| [6. Éthique et flux de données](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Consentement, juste assez de données, retour aux agriculteurs | 17 |
+| [7. Données FAIR et métadonnées](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Métadonnées, ontologies, SOP | 17 |
+
+## Votre cas
+
+Chaque équipe culture et pays apporte une note d'une page.
+
+- Culture et zone cible
+- Utilisateurs cibles
+- Le problème tel que les agriculteurs ou partenaires l'ont décrit
+- Ce qui a déjà été essayé
+- Données et partenaires existants
+
+## Vos outils
+
+- Un compte sur [climmob.net](https://climmob.net)
+- Un téléphone pour la collecte des données, avec ODK Collect sur [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) ou [FormShare](https://apps.apple.com/app/id6790811013) sur iPhone, ou un navigateur
+- Un ordinateur portable pour les séances ClimMob

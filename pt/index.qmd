@@ -14,7 +14,7 @@ translation: draft
 Tradução preliminar, em revisão. A versão em inglês é a de referência. As sessões marcadas EN ainda não foram traduzidas.
 :::
 
-As equipes trazem seus próprios casos de cultura. Elas verificam se o problema relatado é o problema real, decidem onde o tricot se encaixa e saem com um delineamento de ensaio e um plano de dados. O básico do tricot é aprendido [antes da oficina](../prepare.qmd) (EN), para que o tempo juntos seja dedicado aos casos.
+As equipes trazem seus próprios casos de cultura. Elas verificam se o problema relatado é o problema real, decidem onde o tricot se encaixa e saem com um delineamento de ensaio e um plano de dados. O básico do tricot é aprendido [antes da oficina](prepare.qmd), para que o tempo juntos seja dedicado aos casos.
 
 ::: {.phases}
 ::: {}
@@ -35,7 +35,7 @@ Ações, papéis e apoio
 :::
 :::
 
-As sessões abaixo são blocos. Escolha e ordene conforme a sua oficina, veja [conduzir uma oficina](../facilitate.qmd) (EN) e a [programação de exemplo](../agenda.qmd) (EN).
+As sessões abaixo são blocos. Escolha e ordene conforme a sua oficina, veja [conduzir uma oficina](facilitate.qmd) e a [programação de exemplo](agenda.qmd).
 
 Os slides abrem no navegador. Pressione `S` para as notas do apresentador, `F` para tela cheia, e `E` e depois imprimir para salvar um PDF.
 
@@ -47,11 +47,11 @@ Por que tricot, como funciona, e o problema por trás do problema.
 | Sessão | Min | Slides |
 |---|---|---|
 | **Objetivos da oficina e o processo de design**<br>[Por que a oficina é um processo de design com o tricot integrado, e com o que cada equipe sai.]{.muted} | 10 | [abrir](slides/01-workshop-objectives.qmd) |
-| **A participação no melhoramento de culturas**<br>[De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados.]{.muted} | 30 | [abrir (EN)](../slides/02-participation-in-crop-improvement.qmd) |
-| **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel do ClimMob.]{.muted} | 30 | [abrir (EN)](../slides/03-introduction-to-tricot.qmd) |
-| **Lições aprendidas com o tricot**<br>[O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países.]{.muted} | 40 | [abrir (EN)](../slides/04-lessons-learned.qmd) |
-| **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa.]{.muted} | 20 | [abrir (EN)](../slides/05-problem-behind-the-problem.qmd) |
-| **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados no ClimMob.]{.muted} | 50 | [abrir (EN)](../slides/06-tricot-in-practice-tasting.qmd) |
+| **A participação no melhoramento de culturas**<br>[De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
+| **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel do ClimMob.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
+| **Lições aprendidas com o tricot**<br>[O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
+| **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados no ClimMob.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Enquadrar
 
@@ -59,13 +59,13 @@ Dos resultados às decisões, objetivos do ensaio e perguntas de pesquisa.
 
 | Sessão | Min | Slides |
 |---|---|---|
-| **A análise por trás dos dados tricot**<br>[Como o modelo de Plackett-Luce transforma ranqueamentos parciais em respostas, com o pacote R gosset.]{.muted} | 15 | [abrir (EN)](../slides/07-analytics-behind-tricot.qmd) |
-| **Lendo os resultados**<br>[Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação.]{.muted} | 30 | [abrir (EN)](../slides/08-reading-the-results.qmd) |
-| **Dos resultados às decisões**<br>[Amendoim na Tanzânia, dos ranqueamentos dos agricultores às decisões de melhoramento, sementes e ampliação de escala.]{.muted} | 30 | [abrir (EN)](../slides/09-from-results-to-decisions.qmd) |
-| **O que o tricot pode e não pode testar**<br>[Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas.]{.muted} | 30 | [abrir (EN)](../slides/10-what-tricot-can-and-cannot-test.qmd) |
-| **Definir os objetivos do ensaio. Seleção de participantes e variedades**<br>[O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa.]{.muted} | 25 | [abrir (EN)](../slides/11-define-trial-objectives.qmd) |
-| **Salas por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro alavancas, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir (EN)](../slides/12-crop-rooms-II.qmd) |
-| **Orçamento de ensaios tricot**<br>[Os fatores de custo de um ensaio tricot e os modelos de orçamento.]{.muted} | 30 | [abrir (EN)](../slides/13-budgeting-for-tricot-trials.qmd) |
+| **A análise por trás dos dados tricot**<br>[Como o modelo de Plackett-Luce transforma ranqueamentos parciais em respostas, com o pacote R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| **Lendo os resultados**<br>[Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
+| **Dos resultados às decisões**<br>[Amendoim na Tanzânia, dos ranqueamentos dos agricultores às decisões de melhoramento, sementes e ampliação de escala.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
+| **O que o tricot pode e não pode testar**<br>[Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **Definir os objetivos do ensaio. Seleção de participantes e variedades**<br>[O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
+| **Salas por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro alavancas, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
+| **Orçamento de ensaios tricot**<br>[Os fatores de custo de um ensaio tricot e os modelos de orçamento.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Delinear
 
@@ -73,12 +73,12 @@ ClimMob, delineamento do ensaio, governança de dados e bens comuns.
 
 | Sessão | Min | Slides |
 |---|---|---|
-| **Introdução ao ClimMob**<br>[O que o ClimMob faz ao longo do ensaio, quem faz o quê, e as três fases de um projeto.]{.muted} | 30 | [abrir (EN)](../slides/14-introduction-to-climmob.qmd) |
-| **Delineamento do ensaio no ClimMob**<br>[Prática. Cada equipe prepara o seu próprio projeto no ClimMob.]{.muted} | 45 | [abrir (EN)](../slides/15-trial-design-on-climmob.qmd) |
-| **ClimMob avançado, delineamento e operação**<br>[Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API.]{.muted} | 35 | [abrir (EN)](../slides/16-climmob-advanced.qmd) |
-| **Padrões de dados, só os dados necessários e governança**<br>[Variáveis padrão, coletar só o necessário, consentimento, retorno e dados abertos.]{.muted} | 35 | [abrir (EN)](../slides/17-sops-data-governance.qmd) |
-| **Os bens comuns dos ensaios em propriedade**<br>[maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual.]{.muted} | 45 | [abrir (EN)](../slides/18-on-farm-testing-commons.qmd) |
-| **tricot na prática II. Avaliação de plantas ou produtos alimentares**<br>[Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto.]{.muted} | 60 | [abrir (EN)](../slides/19-tricot-in-practice-evaluation.qmd) |
+| **Introdução ao ClimMob**<br>[O que o ClimMob faz ao longo do ensaio, quem faz o quê, e as três fases de um projeto.]{.muted} | 30 | [abrir](slides/14-introduction-to-climmob.qmd) |
+| **Delineamento do ensaio no ClimMob**<br>[Prática. Cada equipe prepara o seu próprio projeto no ClimMob.]{.muted} | 45 | [abrir](slides/15-trial-design-on-climmob.qmd) |
+| **ClimMob avançado, delineamento e operação**<br>[Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API.]{.muted} | 35 | [abrir](slides/16-climmob-advanced.qmd) |
+| **Padrões de dados, só os dados necessários e governança**<br>[Variáveis padrão, coletar só o necessário, consentimento, retorno e dados abertos.]{.muted} | 35 | [abrir](slides/17-sops-data-governance.qmd) |
+| **Os bens comuns dos ensaios em propriedade**<br>[maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual.]{.muted} | 45 | [abrir](slides/18-on-farm-testing-commons.qmd) |
+| **tricot na prática II. Avaliação de plantas ou produtos alimentares**<br>[Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto.]{.muted} | 60 | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 
 ## Planejar
 
