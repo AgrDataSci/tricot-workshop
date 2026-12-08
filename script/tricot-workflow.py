@@ -20,6 +20,30 @@ LABELS = {
                     'TRIALS ON\nFARM', 'DATA\nAGGREGATION', 'ANALYSIS', 'FEEDBACK TO\nFARMERS'],
         'randomization': 'BALANCED\nRANDOMIZATION',
     },
+    'fr': {
+        'phases': ['CONCEPTION', 'MISE EN ŒUVRE', 'RAPPORT', 'PARTAGE'],
+        'columns': ['PLAN\nEXPÉRIMENTAL', 'OPTIONS\nTECHNOLOGIQUES', "LOTS D'ESSAI\nÀ L'AVEUGLE", 'INSCRIPTION DES\nAGRICULTEURS',
+                    'ESSAIS À\nLA FERME', 'AGRÉGATION\nDES DONNÉES', 'ANALYSE', 'RETOUR AUX\nAGRICULTEURS'],
+        'randomization': 'RANDOMISATION\nÉQUILIBRÉE',
+    },
+    'es': {
+        'phases': ['DISEÑO', 'IMPLEMENTACIÓN', 'INFORME', 'COMPARTIR'],
+        'columns': ['DISEÑO\nEXPERIMENTAL', 'OPCIONES\nTECNOLÓGICAS', 'PAQUETES DE\nENSAYO A CIEGAS', 'REGISTRO DE\nAGRICULTORES',
+                    'ENSAYOS\nEN FINCA', 'AGREGACIÓN\nDE DATOS', 'ANÁLISIS', 'RETORNO A LOS\nAGRICULTORES'],
+        'randomization': 'ALEATORIZACIÓN\nBALANCEADA',
+    },
+    'pt': {
+        'phases': ['DELINEAMENTO', 'IMPLEMENTAÇÃO', 'RELATÓRIO', 'COMPARTILHAR'],
+        'columns': ['DELINEAMENTO\nEXPERIMENTAL', 'OPÇÕES\nTECNOLÓGICAS', 'PACOTES DE\nENSAIO ÀS CEGAS', 'CADASTRO DOS\nAGRICULTORES',
+                    'ENSAIOS NA\nPROPRIEDADE', 'AGREGAÇÃO\nDOS DADOS', 'ANÁLISE', 'RETORNO AOS\nAGRICULTORES'],
+        'randomization': 'ALEATORIZAÇÃO\nBALANCEADA',
+    },
+    'sw': {
+        'phases': ['USANIFU', 'UTEKELEZAJI', 'RIPOTI', 'KUSHIRIKISHA'],
+        'columns': ['USANIFU WA\nJARIBIO', 'CHAGUO ZA\nTEKNOLOJIA', 'VIFURUSHI\nBILA MAJINA', 'USAJILI WA\nWAKULIMA',
+                    'MAJARIBIO\nSHAMBANI', 'KUKUSANYA\nDATA', 'UCHAMBUZI', 'MREJESHO KWA\nWAKULIMA'],
+        'randomization': 'UGAWAJI NASIBU\nULIOSAWAZISHWA',
+    },
 }
 
 
@@ -74,6 +98,9 @@ def paste(name, cx, cy, w=None, h=None):
     x, y = int(cx - p.width / 2), int(cy - p.height / 2); d.image(p, x, y); return (x, y, x + p.width, y + p.height)
 
 def pill(text, cx, cy, w, h, fill=G, fg='white', outline=D, font=Font(30)):
+    longest = max(len(t) for t in text.split('\n'))
+    if longest * font.size * 0.66 > w - 36:
+        font = Font(int((w - 36) / (longest * 0.66)))
     d.rounded_rectangle((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), radius=h / 2, fill=fill, outline=outline, width=4)
     lines = text.split('\n'); lh = font.size * 1.2
     for i, t in enumerate(lines):

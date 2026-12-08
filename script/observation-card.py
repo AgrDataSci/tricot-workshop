@@ -27,6 +27,18 @@ LABELS = {
         'worst_wind': ['Worst in', 'winding'],
         'example_date': '10 November 2018',
     },
+    'fr': {'step': 'Étape 1', 'when': 'Après 30 jours', 'package': 'Numéro du lot', 'date': 'Date',
+           'best_leaf': ['Meilleur', 'feuillage'], 'worst_leaf': ['Pire', 'feuillage'],
+           'best_wind': ['Meilleur', 'enroulement'], 'worst_wind': ['Pire', 'enroulement'], 'example_date': '10 novembre 2018'},
+    'es': {'step': 'Paso 1', 'when': 'Después de 30 días', 'package': 'Número de paquete', 'date': 'Fecha',
+           'best_leaf': ['Mejor desarrollo', 'de hojas'], 'worst_leaf': ['Peor desarrollo', 'de hojas'],
+           'best_wind': ['Mejor', 'enrollamiento'], 'worst_wind': ['Peor', 'enrollamiento'], 'example_date': '10 de noviembre de 2018'},
+    'pt': {'step': 'Etapa 1', 'when': 'Após 30 dias', 'package': 'Número do pacote', 'date': 'Data',
+           'best_leaf': ['Melhor desenvolvimento', 'das folhas'], 'worst_leaf': ['Pior desenvolvimento', 'das folhas'],
+           'best_wind': ['Melhor', 'enrolamento'], 'worst_wind': ['Pior', 'enrolamento'], 'example_date': '10 de novembro de 2018'},
+    'sw': {'step': 'Hatua ya 1', 'when': 'Baada ya siku 30', 'package': 'Namba ya kifurushi', 'date': 'Tarehe',
+           'best_leaf': ['Ukuaji bora', 'wa majani'], 'worst_leaf': ['Ukuaji duni', 'wa majani'],
+           'best_wind': ['Bora katika', 'kujizungusha'], 'worst_wind': ['Duni katika', 'kujizungusha'], 'example_date': '10 Novemba 2018'},
 }
 
 # filled-in example: package FR-35, C best and A worst for leaf development,
@@ -75,8 +87,9 @@ def panel(key, lab, colour, top, left, plant, answer=None):
     out.append(image(plant, px, top + 288, 300, 320))
     # label
     tx = 585 if left else 1215
-    out.append(text(tx, top + 75, lab[0]))
-    out.append(text(tx, top + 132, lab[1]))
+    size = min(44, int(360 / (max(len(lab[0]), len(lab[1])) * 0.58)))
+    out.append(text(tx, top + 75, lab[0], size=size))
+    out.append(text(tx, top + 132, lab[1], size=size))
     # A B C bar, arrow and answer circle
     bx = 440 if left else 1060
     out.append(f'<rect x="{bx}" y="{cy - 36}" width="300" height="72" rx="18" fill="{fill}" stroke="{stroke}" stroke-width="8"/>')
@@ -107,13 +120,13 @@ def card(lang, filled):
          '<rect x="290" y="45" width="640" height="88" rx="14" fill="#b2d45b"/>',
          '<rect x="290" y="123" width="640" height="10" fill="#94b64a"/>',
          '<rect x="60" y="35" width="250" height="98" rx="16" fill="#f6a53c"/>',
-         text(185, 101, L['step'], size=46),
-         text(330, 104, L['when'], size=46, anchor='start')]
+         text(185, 101, L['step'], size=min(46, int(220 / (len(L['step']) * 0.6)))),
+         text(330, 104, L['when'], size=min(46, int(580 / (len(L['when']) * 0.56))), anchor='start')]
     # package number and date
     o.append(text(990, 98, L['package'], size=42, anchor='start'))
-    o.append('<line x1="1385" y1="104" x2="1700" y2="104" stroke="#111" stroke-width="4"/>')
+    o.append(f'<line x1="{min(1500, 1000 + len(L["package"]) * 24)}" y1="104" x2="1700" y2="104" stroke="#111" stroke-width="4"/>')
     o.append(text(990, 210, L['date'], size=42, anchor='start'))
-    o.append('<line x1="1110" y1="216" x2="1700" y2="216" stroke="#111" stroke-width="4"/>')
+    o.append(f'<line x1="{1010 + len(L["date"]) * 24}" y1="216" x2="1700" y2="216" stroke="#111" stroke-width="4"/>')
     if filled:
         o.append(text(1540, 92, ex['package'], size=60, weight=800, fill=INK))
         o.append(text(1400, 200, L['example_date'], size=56, weight=800, fill=INK))
