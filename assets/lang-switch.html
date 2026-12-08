@@ -1,0 +1,35 @@
+<script>
+// Language switcher in the navbar, styled like the one on the maniva site.
+// Each code links to the same page in that language; the current one is filled.
+(function () {
+  var langs = [
+    ["en", "EN", "English"], ["fr", "FR", "Français"], ["es", "ES", "Español"],
+    ["pt", "PT", "Português"], ["sw", "SW", "Kiswahili"]
+  ];
+  var off = document.querySelector('meta[name="quarto:offset"]');
+  off = off ? off.content : "./";
+  var root = new URL(off, window.location.href).pathname;
+  var rel = window.location.pathname.slice(root.length);
+  var current = "en";
+  langs.forEach(function (l) {
+    if (l[0] !== "en" && rel.indexOf(l[0] + "/") === 0) { current = l[0]; rel = rel.slice(3); }
+  });
+  if (rel === "") rel = "index.html";
+  var nav = document.createElement("nav");
+  nav.className = "lang-switch";
+  nav.setAttribute("aria-label", "Language");
+  langs.forEach(function (l) {
+    var a = document.createElement("a");
+    a.href = root + (l[0] === "en" ? "" : l[0] + "/") + rel + window.location.hash;
+    a.textContent = l[1];
+    a.title = l[2];
+    a.lang = l[0];
+    a.hreflang = l[0];
+    if (l[0] === current) a.setAttribute("aria-current", "true");
+    nav.appendChild(a);
+  });
+  var tools = document.querySelector("#navbarCollapse .navbar-nav.ms-auto") ||
+              document.querySelector(".quarto-navbar-tools");
+  if (tools) tools.parentNode.insertBefore(nav, tools);
+})();
+</script>
