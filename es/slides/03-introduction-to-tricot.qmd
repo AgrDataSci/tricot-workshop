@@ -1,0 +1,437 @@
+---
+title: "Introducción al enfoque tricot"
+description: "Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de ClimMob"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/03-introduction-to-tricot.qmd
+source-commit: 48fe9fd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
+
+[Muchos ensayos pequeños, una visión completa.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Lo mejor de los enfoques existentes
+
+::: {.trio .four}
+::: {}
+![](../../assets/img/photos/citizen-science-kinglet.jpg){fig-alt="Reyezuelo en una ramita, de un curso de ciencia ciudadana"}
+
+[Imagen: Cornell Lab Bird Academy]{.credit-small}
+
+[Ciencia ciudadana]{.cap}
+
+Grandes volúmenes de datos de personas no formadas en el tema
+:::
+::: {}
+![](../../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Vaca Norwegian Red pastando sobre un fiordo"}
+
+[Imagen: Geno, Norwegian Red]{.credit-small}
+
+[Ensayos en finca]{.cap}
+
+Tecnologías probadas en condiciones reales de finca
+:::
+::: {}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="Mujer usando una tableta en el campo"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+
+[Agricultura digital]{.cap}
+
+Herramientas digitales para el diseño, la recolección y el análisis de datos
+:::
+::: {}
+![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agricultores evaluando trigo en un campo en Etiopía"}
+
+[&nbsp;]{.credit-small}
+
+[Investigación participativa]{.cap}
+
+Los agricultores como participantes activos de la investigación
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x>]{.cite}
+
+::: notes
+La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento de cultivos por teléfono móvil, inspirado en la ciencia ciudadana en línea, para que muchos agricultores evalúen y compartan semillas.
+:::
+
+## El flujo de trabajo tricot {.figonly background-color="white"}
+
+![](../../assets/img/figures/03/tricot-workflow.es.svg){.full-fig fig-alt="Flujo de trabajo tricot del diseño a la retroalimentación"}
+
+::: notes
+Diseñe en ClimMob, agregue las opciones y deje que ClimMob asigne tres opciones a cada finca de forma balanceada. Los paquetes a ciegas van a los agricultores registrados, que conducen el ensayo y clasifican las opciones. ClimMob une las clasificaciones con otros datos, y los resultados vuelven a cada agricultor, que descubre qué opción era A, B y C.
+:::
+
+## Diseño de bloques incompletos
+
+::: {.figpair .ibd}
+```
+    var_a   var_b   var_c
+1:  Tech-1  Tech-4  Tech-5
+2:   Check  Tech-2  Tech-3
+3:  Tech-2   Check  Tech-4
+4:  Tech-3  Tech-5  Tech-1
+5:  Tech-5  Tech-1   Check
+6:  Tech-4  Tech-3  Tech-2
+7:  Tech-1  Tech-2  Tech-5
+8:   Check  Tech-3  Tech-4
+9:  Tech-3   Check  Tech-1
+10: Tech-4  Tech-5  Tech-2
+```
+
+::: {}
+![](../../assets/img/figures/03/incomplete-block-farms.svg){fig-alt="Diez agricultores, cada uno con tres parcelas de distintos tonos de verde"}
+
+[¿Qué variedad rindió más?<br>¿Qué variedad rindió menos?]{.ibd-q}
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Tres opciones, la mejor y la peor {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/india-abc.jpg){fig-alt="Tres opciones, la mejor y la peor"}
+
+[Foto: Rashmi Yadav (ICAR)]{.credit-small}
+:::
+
+::: {.right}
+- Cada agricultor recibe 3 opciones, codificadas A, B y C
+- Clasifica la mejor y la peor para cada característica
+- Opinión general, y por qué
+:::
+
+## Balancear las opciones, no el testigo
+
+::: {.figside}
+![](../../assets/img/figures/03/balanced-network.es.svg){fig-alt="Dos redes de opciones comparadas en la misma finca. A la izquierda, nueve opciones cada una en tres fincas. A la derecha, un testigo en las nueve fincas y las demás opciones en dos o tres"}
+
+- Cada opción probada por igual
+- Todas las fincas (bloques incompletos) forman una red (ensayo)
+- El testigo integrado en el diseño
+:::
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+
+::: notes
+Como en una liga, ninguna finca prueba todas las opciones, pero todos los resultados forman una sola tabla. Cada línea une dos opciones en la misma finca. A la izquierda, cada opción se clasifica en tres fincas, así que el modelo las compara en igualdad. A la derecha, un testigo en cada finca se clasifica nueve veces y las demás opciones dos o tres, así que el testigo domina la red y su estimación no es comparable con las otras. Ponga el testigo como una opción más, o como una cuarta parcela fuera del trío.
+:::
+
+## La variedad local como referencia {.localcheck}
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Dos investigadores y seis agricultores. Cada agricultor prueba tres variedades y una cuarta parcela con su propia variedad local, de un color distinto en cada finca"}
+
+- ¿A es mejor o peor que la local?
+- ¿B es mejor o peor que la local?
+- ¿C es mejor o peor que la local?
+:::
+
+```
+        variety_a       variety_b   variety_c best worst  var_a  var_b  var_c
+1     BRT 103-182      SJC 730-79 PM2 Don Rey    C     A  Worse  Worse Better
+2       INTA Rojo INTA Centro Sur INTA Sequia    B     A  Worse Better Better
+3    INTA Ferroso  INTA Matagalpa BRT 103-182    A     C Better  Worse  Worse
+4 INTA Centro Sur       INTA Rojo  ALS 0532-6    B     C Better Better Better
+5     INTA Sequia     PM2 Don Rey  SJC 730-79    B     C Better Better Better
+6      ALS 0532-6  INTA Matagalpa   INTA Rojo    A     C Better Better Better
+```
+
+[¡Registre el nombre de la variedad local!]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## {background-image="../../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
+
+[Los agricultores manejan, observan y clasifican. Toda la temporada (yuca, Nigeria)]{.band .bottom}
+
+[Foto: Abolore Bello]{.credit}
+
+## {background-image="../../assets/img/photos/benin-33.jpg" background-size="cover" background-position="center 40%" .photo}
+
+[Los agricultores manejan, observan y clasifican. Toda la temporada (yute, Benín)]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Tres paquetes de semillas de ClimMob con códigos QR"}
+
+[Foto: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo aria-label="Bolsas de semillas A, B y C con una tarjeta de observación"}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Instalación del ensayo
+
+::: {.figside}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Campo de frijol con tres pequeñas parcelas tricot A, B y C lado a lado, junto a la parcela principal del agricultor"}
+[Foto: Jonathan Steinke]{.credit-small}
+
+- Lado a lado
+- El mismo día
+- Pequeñas, para poder comparar
+- Mismo manejo que la parcela principal (de preferencia)
+:::
+
+## Los agricultores hacen observaciones simples sobre distintos criterios {.figonly}
+
+![](../../assets/img/figures/03/observation-card.es.svg){.full-fig style="max-height: 640px" fig-alt="Tarjeta de observación llena, paso 1 después de 30 días, paquete FR-35. El agricultor marcó C para el mejor desarrollo de hojas, A para el peor, B para el mejor enrollamiento y C para el peor"}
+
+## Recolección de datos
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Mapa del mundo con líneas de ClimMob a grupos de agricultores en Centroamérica, África occidental, África oriental y Asia del Sur"}
+
+- App ODK (Android e iOS)
+- Datos recogidos en papel y enviados por Enketo o una plantilla de Excel
+- Código QR, a cargo del agricultor (probado en Noruega)
+:::
+
+## {background-image="../../assets/img/photos/benin-31.jpg" background-size="cover" background-position="center 30%" .photo}
+
+[Participativo, del diseño del ensayo a la evaluación]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## {.treaty aria-label="tricot y el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos"}
+
+::: {.quote}
+"El enfoque tricot ayuda a implementar el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos al vincular conocimientos, tecnologías y capacidades entre agricultores e investigadores."
+
+[Sognigbé N'Danikou (WorldVeg)]{.who}
+:::
+
+![](../../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="Tratado Internacional sobre los Recursos Fitogenéticos para la Alimentación y la Agricultura"}
+
+::: {.treaty-photos}
+::: {}
+![](../../assets/img/photos/tanzania-31.jpg){fig-alt="Hombre de brazos cruzados entre congeladores de semillas de un banco de germoplasma"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/benin-32.jpg){fig-alt="Cuatro agricultoras sonriendo con manojos de hojas de amaranto en una parcela tricot"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Diseño {.stage}
+
+[Agricultores e investigadores en Cotacachi, Ecuador, indicando sus prioridades de cultivos y características a evaluar en finca]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/ecuador-workshop-01.jpg){fig-alt="Grupo del taller sentado en círculo, Ecuador"}
+[Foto: Kauê de Sousa]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/ecuador-workshop-04.jpg){fig-alt="Agricultores y personal en un círculo de discusión, Ecuador"}
+[Foto: Kauê de Sousa]{.credit-small}
+:::
+:::
+
+## Implementación {.stage}
+
+[Agricultores en Benín y Tanzania implementando y evaluando sus propios pequeños experimentos]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/benin-33.jpg){fig-alt="Dos mujeres desmalezando parcelas de yute, Benín"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/tanzania-05.jpg){fig-alt="Mujer mostrando plantas de amaranto a una investigadora con un cuaderno, Tanzania"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Evaluación {.stage}
+
+[Agricultores e investigadores en Honduras, discutiendo los resultados y las prioridades para las próximas temporadas]{.lead}
+
+::: {.solo}
+![](../../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Agricultores sentados alrededor de una mesa con muestras de frijol, leyendo sus resultados en una reunión en Honduras"}
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+## Informe del ensayo para los agricultores {.figonly}
+
+![](../../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Certificado de participación y un informe de una página para un agricultor, con su clasificación, la de la comunidad, las clasificaciones por característica y recomendaciones"}
+
+[Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
+
+## La retroalimentación a los agricultores, en cifras {.split .wide}
+
+![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Técnico de campo sonriendo mientras habla con un grupo de agricultoras sentadas al aire libre"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[77%]{.num}
+
+de 44 agricultores calificaron útil la hoja de retroalimentación
+:::
+
+::: {.stat}
+[70]{.num}
+
+índice neto de recomendación entre los agricultores
+:::
+
+::: {.stat}
+[~1 de 2]{.num}
+
+íconos de características descritos como se esperaba
+:::
+
+:::
+
+[Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Los agricultores valoran los resultados. Pruebe el diseño antes de imprimir. En Nigeria, con yuca, se probó una hoja de retroalimentación y un diploma rediseñados con 44 agricultores en 10 comunidades. 34 de 44 calificaron la utilidad con 4 o 5 de 5 (las diapositivas de la fuente indican cerca del 70%). En una prueba con 12 agricultores, del 47 al 50% de las descripciones libres de los íconos coincidieron con la característica prevista. Schumann et al. (2024) encontraron que la retroalimentación falla mucho antes de la sesión de devolución.
+:::
+
+## tricot en cifras {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="tricot en cifras"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[150k]{.num}
+
+parcelas probadas con agricultores
+:::
+
+::: {.stat}
+[27%]{.num}
+
+menos costo por unidad que bloques completos, Ruanda
+:::
+
+::: {.stat}
+[~30]{.num}
+
+repeticiones por opción dan medias confiables
+:::
+
+::: {.stat}
+[511]{.num}
+
+ensayos abiertos en tricot&#8209;data
+:::
+
+:::
+
+
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+::: notes
+Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unidad experimental equivalente en un solo estudio de caso en Ruanda, así que tómelo como ejemplo, no como regla. Repeticiones a partir de simulaciones y cuatro conjuntos de datos. Número de ensayos al momento de escribir.
+:::
+
+## Valores de referencia para planificar {.split}
+
+![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Valores de referencia para planificar"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[8 a 12]{.num}
+
+opciones
+:::
+
+::: {.stat}
+[3]{.num}
+
+por agricultor
+:::
+
+::: {.stat}
+[30+]{.num}
+
+repeticiones por opción
+:::
+
+::: {.stat}
+[≤ 10]{.num}
+
+características
+:::
+
+:::
+
+
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Estos valores describen un ensayo completo. La siguiente diapositiva es para equipos que nunca han hecho tricot ni ningún ensayo en finca.
+:::
+
+## ¿Primera vez? Empiece con un piloto {.split}
+
+![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="¿Primera vez? Empiece con un piloto"}
+
+::: {.right}
+- Unos 50 agricultores, incluso con 10 a 15 variedades
+- El año piloto prueba el enfoque y la logística
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Pase al diseño completo en la segunda temporada, cuando el equipo y los agricultores conozcan la rutina.
+:::
+
+## Para aprender más
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 3. The tricot approach](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Comparaciones triádicas, bloques incompletos y ClimMob]{.muted}
+:::
+
+::: {.res .book}
+[Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 1 a 7]{.muted}
+:::
+
+::: {.res .paper}
+[Artículo (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[El enfoque tricot, un marco ágil]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

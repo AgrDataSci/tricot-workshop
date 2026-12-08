@@ -1,0 +1,276 @@
+---
+title: "Tatizo lililo nyuma ya tatizo"
+description: "Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-07.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/05-problem-behind-the-problem.qmd
+source-commit: 983e6b9
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+
+[“Je, tunashughulikia tatizo sahihi?”]{.band .center}
+
+[Picha: Neil Palmer]{.credit}
+
+::: notes
+Hatari ya kwanza anayoitaja Erika Hall katika Just Enough Research (2013). Waombe washiriki mfano mmoja.
+:::
+
+## Hadithi 1. Ulezi, Uganda {.split}
+
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Hadithi 1. Ulezi, Uganda"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kilichoripotiwa]{.chev}
+
+Nafaka huanguka. Wakulima huomba vichwa vilivyoshikamana.
+:::
+
+::: {.step}
+[Kilichogunduliwa]{.chev}
+
+Vichwa hukaushwa juu ya udongo mtupu.
+:::
+
+::: {.step}
+[Nyenzo]{.chev}
+
+Turubai la kukaushia, si mpango wa uzalishaji wa mbegu bora.
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+::: notes
+Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inatoa muktadha na haionyeshi zao la hadithi.
+:::
+
+## Hadithi 2. Fonio, Nigeria na Benin {.split}
+
+![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Hadithi 2. Fonio, Nigeria na Benin"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kilichoripotiwa]{.chev}
+
+Mimea huanguka. Wakulima huomba aina zinazostahimili.
+:::
+
+::: {.step}
+[Kilichogunduliwa]{.chev}
+
+Upepo mkali.
+:::
+
+::: {.step}
+[Nyenzo]{.chev}
+
+Miti ya kuzuia upepo, yenye faida nyingine.
+:::
+
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Jibu la uzalishaji wa mbegu si baya, ila si nyenzo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
+:::
+
+## Hadithi 3. Mchikichi wa pichi, Kolombia {.split}
+
+![](../../assets/img/photos/benin-28.jpg){.half fig-alt="Hadithi 3. Mchikichi wa pichi, Kolombia"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kilichoripotiwa]{.chev}
+
+Wadudu na magonjwa.
+:::
+
+::: {.step}
+[Kilichogunduliwa]{.chev}
+
+Mimea yenye lishe duni katika udongo hafifu, msongamano mkubwa.
+:::
+
+::: {.step}
+[Nyenzo]{.chev}
+
+Rutuba ya udongo na nafasi kati ya mimea.
+:::
+
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+::: notes
+Viuatilifu vya asili hutibu dalili. Picha inatoa muktadha na haionyeshi zao la hadithi.
+:::
+
+## Uliza kwa nini, mara tano
+
+| Kwa nini | Jibu |
+|---|---|
+| Kwa nini wakulima hupoteza nafaka? | Nafaka huanguka kabla ya ghala |
+| Kwa nini huanguka? | Hudondoka kutoka vichwani vikikauka |
+| Kwa nini hupotea? | Vichwa hukauka juu ya udongo |
+| Kwa nini juu ya udongo? | Hakuna turubai karibu |
+| Kwa nini hakuna? | Hakuna aliyejaribu njia za kukausha na wakulima |
+
+[Mnyororo wa mfano uliojengwa juu ya hadithi ya ulezi]{.cite}
+
+## Chora mti wa matatizo
+
+::: {.tree}
+::: {.row}
+[Mapato kidogo]{.leaf} [Chakula kidogo]{.leaf} [Wakulima wachache]{.leaf}
+:::
+
+[▲ athari]{.muted}
+
+[Tatizo kama wakulima wanavyolieleza]{.trunk}
+
+[▲ visababishi]{.muted}
+
+::: {.row}
+[Jenetiki]{.root} [Usimamizi]{.root} [Baada ya mavuno]{.root} [Masoko]{.root}
+:::
+:::
+
+## Kitenzi unachoweza kukamilisha
+
+::: {.cards}
+
+::: {.card}
+[Tumia]{.ch}
+
+- kueleza
+- kutathmini
+- kubaini
+- kulinganisha
+:::
+
+::: {.card .alt}
+[Epuka]{.ch}
+
+- kuelewa
+- kuchunguza
+- kuboresha
+:::
+
+:::
+
+[Hall (2013) Just Enough Research]{.cite}
+
+## Hoji tatizo lililoripotiwa {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
+
+::: {.right}
+- Ni tatizo la nani?
+- Hutokea lini na wapi?
+- Kiasi gani kinapotea?
+- Wakulima wamejaribu nini?
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
+:::
+
+## Mbinu huamua tatizo unalopata
+
+::: {.cards}
+
+::: {.card}
+[Nani anaendesha mchakato]{.ch}
+
+- Wakulima au wanasayansi
+:::
+
+::: {.card .alt}
+[Mtazamo wa nani unahesabiwa]{.ch}
+
+- Wa wakulima au wa wanasayansi
+:::
+
+:::
+
+[Majadiliano ya vikundi, dodoso na data za shambani zilitaja vikwazo tofauti katika maeneo yaleyale. Chagua mbinu kwa makusudi, na tumia zaidi ya moja.]{.lead}
+
+[Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
+
+::: notes
+Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vyumba vya mazao, uliza kila maelezo yalipatikanaje.
+:::
+
+## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Wakulima huzungumza kwanza.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+::: notes
+Chumba cha zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
+:::
+
+## Vyumba vya mazao I (dak 60)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Eleza tatizo lililoripotiwa
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Wakulima wanaeleza lini, wapi, vipi
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Maelezo mbadala matatu
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Ushahidi gani unayatofautisha
+:::
+
+:::
+
+[[Mwongozo wa chumba na karatasi ya kazi (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

@@ -1,0 +1,270 @@
+---
+title: "A participação no melhoramento de culturas"
+description: "De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/02-participation-in-crop-improvement.qmd
+source-commit: 68691bd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Os agricultores sempre experimentaram]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## O que os agricultores fazem na pesquisa
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/maize-farmer.jpg){fig-alt="Experimentar individualmente"}
+
+[Experimentar individualmente]{.cap}
+
+[Foto: Anne Wangalachi (CIMMYT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Julgar juntos"}
+
+[Julgar juntos]{.cap}
+
+[Foto: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmer-weeding.jpg){fig-alt="Manejar ao longo da safra"}
+
+[Manejar ao longo da safra]{.cap}
+
+[Foto: Miguel Mamon]{.credit-small}
+:::
+:::
+
+## Duas raízes do delineamento experimental
+
+::: {.cards}
+
+::: {.card}
+[Ronald Fisher, Rothamsted]{.ch}
+
+- Aleatorizar as variedades dentro dos blocos
+- Controla a variabilidade do campo (GxE)
+- Flexível para muitas variedades e características
+- Difícil de implementar na propriedade
+:::
+
+::: {.card .alt}
+[William Gosset, Guinness]{.ch}
+
+- Faixas pareadas (ABBA) para controlar as tendências do campo
+- Arranjo simples e rápido de instalar
+- Boa precisão com menos parcelas
+- Menos variedades
+:::
+
+:::
+
+::: {.card-figs}
+![](../../assets/img/figures/02/rcbd.svg){fig-alt="Blocos completos casualizados, três blocos de quatro parcelas com os tratamentos A, B, C e D em ordem aleatória diferente em cada bloco"}
+
+![](../../assets/img/figures/02/gosset-abba.svg){fig-alt="Arranjo ABBA de Gosset, oito faixas na ordem A B B A A B B A"}
+:::
+
+[Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+::: notes
+O pacote R gosset leva o nome dele. De Fisher tiramos as comparações justas, de Gosset o foco nos usuários e em muitas propriedades.
+:::
+
+## Agricultura experimental {.split}
+
+![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agricultura experimental"}
+
+::: {.right}
+- Conhecimento que melhora a prática agrícola
+- Produtos como uma nova variedade ou um novo manejo
+- Os agricultores e consumidores são os usuários
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## Desafio 1: a renovação de variedades
+
+::: {.figside}
+![](../../assets/img/figures/02/variety-age-adoption.svg){fig-alt="Gráfico de dispersão da idade média das variedades em anos contra a adoção de variedades modernas em porcentagem, para culturas da África subsaariana. A batata fica perto de 35 por cento de adoção com variedades de cerca de 19 anos"}
+
+::::: {.right}
+- ~17 anos para 30% de adoção de novas variedades de sorgo
+
+:::: {.phones}
+::: {}
+![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
+
+[iPhone 3G<br>2008]{.phone-cap}
+:::
+
+::: {}
+![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
+
+[iPhone 17 Pro<br>2025]{.phone-cap}
+:::
+::::
+:::::
+:::
+
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+
+## Desafio 2: a participação ativa dos agricultores
+
+::: {.figside}
+![](../../assets/img/figures/02/participation-by-gender.svg){fig-alt="Gráfico de linhas de quantas vezes mulheres e homens participaram de cada etapa da cultura em três locais de ensaios participativos no oeste do Quênia. A participação fica abaixo de 100 do planejamento à colheita e sobe para cerca de 300 no dia de campo"}
+
+- Os agricultores não participam de todas as etapas
+- Avaliações pontuais
+- Problemas logísticos
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Misiko (2013) Agricultural Systems <https://doi.org/10.1016/j.agsy.2013.04.004>]{.cite}
+
+## Desafio 3: a adaptação às mudanças climáticas {.figonly}
+
+![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Mapa do mundo cercado por três fotos, uma espiga de milho sadia no campo com um ícone de busca de pragas, uma cultura murcha em solo seco e uma espiga danificada por pragas e mofo"}
+
+[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+
+## Experimentação na estação
+
+::: {.figside}
+![](../../assets/img/figures/02/conventional-trial.svg){fig-alt="Um pesquisador com uma prancheta sobre dois blocos de 16 parcelas cada, um ensaio centralizado na estação"}
+
+- Poucos locais, manejados por pesquisadores
+- Blocos e repetições em um só campo
+- Alta validade interna
+- G×E como fator de ruído
+- Preciso, mas longe das condições dos agricultores
+:::
+
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+## Do agricultor de volta ao agricultor
+
+::: {.figside}
+![](../../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Ciclo do agricultor de volta ao agricultor. 1 Diagnóstico do problema dos agricultores, 2 pesquisa de uma equipe interdisciplinar para resolvê-lo, 3 teste e adaptação na estação, 4 avaliação pelos agricultores, que leva à aceitação ou rejeição e a uma solução mais adaptada"}
+
+- Levou 60 anos para formalizar a participação no melhoramento
+- Um novo desenho em batata devolveu os agricultores a cada etapa
+- A ideia de produtividade dos agricultores difere da dos melhoristas
+
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+
+## Ensaios descentralizados na propriedade
+
+::: {.figside}
+![](../../assets/img/figures/02/tricot-trial.svg){fig-alt="Dois pesquisadores e seis agricultores. Cada agricultor testa três de seis variedades na própria propriedade"}
+
+- Ensaios mãe-bebê, melhoramento muito orientado ao cliente
+- Experimentos simples
+- Observações ao longo do ciclo
+:::
+
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+
+::: notes
+Sumberg, Okali e Reece defendem que a pesquisa formal entregue aos agricultores tecnologias parcialmente especificadas o quanto antes, e deixe que eles terminem a especificação nas próprias propriedades. O tipo de tecnologia decide quando e como os agricultores participam.
+:::
+
+## Validade interna e externa
+
+::: {.figside}
+![](../../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Os ensaios na estação (a) dão um mapa de recomendação grosseiro para duas variedades. Os ensaios descentralizados na propriedade (b), combinados com genômica, clima e manejo, dão um mapa detalhado para quatro variedades"}
+
+- As estações controlam o ruído. Alta validade interna, baixa validade externa
+- Nas propriedades, o clima e o manejo explicam o desempenho
+- Recomendações que valem nos campos dos agricultores
+:::
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+
+::: notes
+Suppe, filósofo da ciência que também era agricultor, explicou em 1987 por que mesmo a melhor pesquisa na estação muitas vezes não se aplica nas propriedades reais. Os ensaios na estação em blocos completos casualizados controlam a variação, então a comparação é sólida dentro da estação. Isso é validade interna. Mas poucas estações não representam a diversidade das propriedades, então a recomendação viaja mal e tem resolução espacial grosseira, como o mapa de duas variedades do painel a. Os ensaios descentralizados na propriedade espalham pequenos conjuntos às cegas por muitas propriedades. As diferenças de clima, solo e manejo deixam de ser ruído. Elas viram variáveis explicativas, o que eleva a validade externa e dá o mapa mais fino de quatro variedades do painel b.
+:::
+
+## Foco na validade externa {.figonly}
+
+![](../../assets/img/figures/02/reliability-validity-dartboards.pt.svg){.full-fig style="max-height: 540px" fig-alt="Quatro alvos. Alta confiabilidade e baixa validade, baixa confiabilidade e alta validade (circulado), baixa confiabilidade e baixa validade, alta confiabilidade e alta validade"}
+
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+
+## A sabedoria das multidões {.figtext .crowd}
+
+::: {.fig}
+<!-- Ox engraving: source and credit to confirm -->
+![](../../assets/img/figures/02/ox.png){fig-alt="Gravura de um boi em pé, visto de perfil, voltado para a direita"}
+:::
+
+::: {.right}
+![](../../assets/img/figures/02/wisdom-of-crowds-curve.svg){fig-alt="Curva em sino dos pesos estimados, de cerca de 1.050 a 1.350 libras. Uma linha tracejada marca a estimativa média e uma linha contínua o peso real. As duas linhas quase se tocam"}
+
+:::: {.stats}
+
+::: {.stat}
+[1,197]{.num}
+
+média de 800 palpites
+:::
+
+::: {.stat}
+[1,198]{.num}
+
+peso real do boi
+:::
+
+::::
+:::
+
+[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
+
+::: notes
+A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos ranqueamentos parciais.
+:::
+
+## Cada abordagem responde a uma pergunta diferente
+
+| Abordagem | Onde | Quem decide | Força | Limite |
+|---|---|---|---|---|
+| Na estação (DBC) | Poucas estações | Pesquisadores | Validade interna | Baixa validade externa |
+| Do agricultor ao agricultor, SVP | Poucos locais | Agricultores em uma visita | Agricultores no desenho | Um retrato da safra |
+| Descentralizado (mãe-bebê, tricot) | Muitas propriedades | Agricultores a safra toda | Condições reais | Muitas parcelas pequenas e ruidosas |
+
+[Baixa confiabilidade por propriedade, alta confiabilidade no conjunto.]{.lead}
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+
+## Para aprender mais
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variabilidade, validade, repetição e casualização]{.muted}
+:::
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Experimentos dos agricultores, seleção varietal participativa, ensaios mãe-bebê]{.muted}
+:::
+
+::: {.res .book}
+[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulo 1]{.muted}
+:::
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa, Rachel Chase, Béla Teeken e Jacob van Etten]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

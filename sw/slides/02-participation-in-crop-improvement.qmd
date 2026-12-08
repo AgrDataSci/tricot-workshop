@@ -1,0 +1,270 @@
+---
+title: "Ushiriki katika uboreshaji wa mazao"
+description: "Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/02-participation-in-crop-improvement.qmd
+source-commit: 68691bd
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Wakulima wamekuwa wakifanya majaribio siku zote]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Wakulima wanachofanya katika utafiti
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/maize-farmer.jpg){fig-alt="Kufanya majaribio binafsi"}
+
+[Kufanya majaribio binafsi]{.cap}
+
+[Picha: Anne Wangalachi (CIMMYT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Kutathmini pamoja"}
+
+[Kutathmini pamoja]{.cap}
+
+[Picha: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmer-weeding.jpg){fig-alt="Kusimamia msimu mzima"}
+
+[Kusimamia msimu mzima]{.cap}
+
+[Picha: Miguel Mamon]{.credit-small}
+:::
+:::
+
+## Mizizi miwili ya usanifu wa majaribio
+
+::: {.cards}
+
+::: {.card}
+[Ronald Fisher, Rothamsted]{.ch}
+
+- Kugawa aina kinasibu ndani ya vitalu
+- Hudhibiti tofauti za shamba (GxE)
+- Hufaa aina na sifa nyingi
+- Ni vigumu kutekeleza shambani
+:::
+
+::: {.card .alt}
+[William Gosset, Guinness]{.ch}
+
+- Vipande vilivyooanishwa (ABBA) kudhibiti mwelekeo wa shamba
+- Mpangilio rahisi na wa haraka kuandaa
+- Usahihi mzuri kwa vipande vichache
+- Aina chache
+:::
+
+:::
+
+::: {.card-figs}
+![](../../assets/img/figures/02/rcbd.svg){fig-alt="Usanifu wa vitalu kamili kinasibu, vitalu vitatu vya vipande vinne vyenye matibabu A, B, C na D kwa mpangilio tofauti katika kila kitalu"}
+
+![](../../assets/img/figures/02/gosset-abba.svg){fig-alt="Mpangilio wa ABBA wa Gosset, vipande vinane kwa mpangilio A B B A A B B A"}
+:::
+
+[Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+::: notes
+Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulinganisho wa haki, kutoka kwa Gosset mkazo kwa watumiaji na mashamba mengi.
+:::
+
+## Kilimo cha majaribio {.split}
+
+![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Kilimo cha majaribio"}
+
+::: {.right}
+- Maarifa yanayoboresha kilimo
+- Bidhaa kama aina mpya au mbinu mpya ya usimamizi
+- Wakulima na walaji ndio watumiaji
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+## Changamoto 1: kubadilisha aina
+
+::: {.figside}
+![](../../assets/img/figures/02/variety-age-adoption.svg){fig-alt="Mchoro wa umri wa wastani wa aina kwa miaka dhidi ya asilimia ya matumizi ya aina za kisasa, kwa mazao ya Afrika kusini mwa Sahara. Viazi viko karibu asilimia 35 kwa aina zenye umri wa miaka 19 hivi"}
+
+::::: {.right}
+- ~Miaka 17 kufikia asilimia 30 ya matumizi ya aina mpya za mtama
+
+:::: {.phones}
+::: {}
+![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
+
+[iPhone 3G<br>2008]{.phone-cap}
+:::
+
+::: {}
+![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
+
+[iPhone 17 Pro<br>2025]{.phone-cap}
+:::
+::::
+:::::
+:::
+
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+
+## Changamoto 2: ushiriki hai wa wakulima
+
+::: {.figside}
+![](../../assets/img/figures/02/participation-by-gender.svg){fig-alt="Mchoro wa mistari wa mara ngapi wanawake na wanaume walishiriki katika kila hatua ya zao katika maeneo matatu ya majaribio magharibi mwa Kenya. Ushiriki unabaki chini ya 100 kutoka kupanga hadi kuvuna na kupanda hadi takriban 300 siku ya shamba darasa"}
+
+- Wakulima hawashiriki katika hatua zote za zao
+- Tathmini za mara moja tu
+- Changamoto za usafiri na mipango
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Misiko (2013) Agricultural Systems <https://doi.org/10.1016/j.agsy.2013.04.004>]{.cite}
+
+## Changamoto 3: kukabiliana na mabadiliko ya tabianchi {.figonly}
+
+![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Ramani ya dunia ikizungukwa na picha tatu, gunzi la mahindi lenye afya shambani na alama ya kutafuta wadudu, zao linalonyauka katika udongo mkavu, na gunzi lililoharibiwa na wadudu na ukungu"}
+
+[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+
+## Majaribio kituoni
+
+::: {.figside}
+![](../../assets/img/figures/02/conventional-trial.svg){fig-alt="Mtafiti mwenye ubao wa kuandikia juu ya vitalu viwili vya vipande 16 kila kimoja, jaribio la kituoni"}
+
+- Maeneo machache, yanayosimamiwa na watafiti
+- Vitalu na marudio katika shamba moja
+- Uhalali wa ndani wa juu
+- G×E huonekana kama usumbufu
+- Sahihi, lakini mbali na hali za wakulima
+:::
+
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+## Kutoka kwa wakulima kurudi kwa wakulima
+
+::: {.figside}
+![](../../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Mzunguko wa kutoka kwa mkulima kurudi kwa mkulima. 1 Kubaini tatizo la wakulima, 2 utafiti wa timu ya fani mbalimbali kulitatua, 3 kujaribu na kurekebisha kituoni, 4 tathmini ya wakulima, inayopelekea kukubali au kukataa na suluhisho linalofaa zaidi"}
+
+- Ilichukua miaka 60 kurasimisha ushiriki katika uzalishaji wa mbegu bora
+- Usanifu mpya katika viazi uliwarudisha wakulima katika kila hatua
+- Wakulima huelewa mavuno tofauti na wazalishaji wa mbegu
+
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+
+## Majaribio yaliyotawanyika shambani
+
+::: {.figside}
+![](../../assets/img/figures/02/tricot-trial.svg){fig-alt="Watafiti wawili na wakulima sita. Kila mkulima anajaribu aina tatu kati ya sita shambani kwake"}
+
+- Majaribio ya mama na mtoto, uzalishaji unaolenga mteja
+- Majaribio rahisi
+- Uchunguzi katika mzunguko mzima wa zao
+:::
+
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+
+::: notes
+Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknolojia zilizokamilika kwa sehemu mapema iwezekanavyo, na kuwaacha wakulima wazikamilishe katika mashamba yao. Aina ya teknolojia huamua lini na jinsi wakulima wanavyoshiriki.
+:::
+
+## Uhalali wa ndani na wa nje
+
+::: {.figside}
+![](../../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Majaribio ya kituoni (a) yanatoa ramani ya mapendekezo isiyo na undani kwa aina mbili. Majaribio yaliyotawanyika shambani (b), pamoja na jenomu, hali ya hewa na usimamizi, yanatoa ramani ya kina kwa aina nne"}
+
+- Vituo hudhibiti kelele. Uhalali wa ndani wa juu, uhalali wa nje mdogo
+- Shambani, hali ya hewa na usimamizi huelezea utendaji
+- Mapendekezo yanayofanya kazi katika mashamba ya wakulima
+:::
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+
+::: notes
+Suppe, mwanafalsafa wa sayansi ambaye pia alikuwa mkulima, alieleza mwaka 1987 kwa nini hata utafiti bora wa kituoni mara nyingi haufanyi kazi katika mashamba halisi. Majaribio ya kituoni kwa vitalu kamili kinasibu hudhibiti tofauti, hivyo ulinganisho ni imara ndani ya kituo. Huo ndio uhalali wa ndani. Lakini vituo vichache haviwezi kuwakilisha aina zote za mashamba, hivyo pendekezo halisafiri vizuri na lina undani mdogo wa kijiografia, kama ramani ya aina mbili katika sehemu a. Majaribio yaliyotawanyika shambani husambaza seti ndogo zisizo na majina katika mashamba mengi. Tofauti za hali ya hewa, udongo na usimamizi si kelele tena. Zinakuwa vigezo vinavyoelezea, jambo linaloongeza uhalali wa nje na kutoa ramani ya kina ya aina nne katika sehemu b.
+:::
+
+## Mkazo kwenye uhalali wa nje {.figonly}
+
+![](../../assets/img/figures/02/reliability-validity-dartboards.sw.svg){.full-fig style="max-height: 540px" fig-alt="Shabaha nne. Uthabiti wa juu na uhalali mdogo, uthabiti mdogo na uhalali wa juu (imezungushiwa), uthabiti mdogo na uhalali mdogo, uthabiti wa juu na uhalali wa juu"}
+
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+
+## Hekima ya umati {.figtext .crowd}
+
+::: {.fig}
+<!-- Ox engraving: source and credit to confirm -->
+![](../../assets/img/figures/02/ox.png){fig-alt="Mchoro wa ng'ombe dume amesimama, akionekana kwa ubavu, akitazama kulia"}
+:::
+
+::: {.right}
+![](../../assets/img/figures/02/wisdom-of-crowds-curve.svg){fig-alt="Mkunjo wa kengele wa uzito uliokadiriwa, kutoka takriban ratili 1,050 hadi 1,350. Mstari wa vitone unaonyesha makadirio ya wastani na mstari kamili uzito halisi. Mistari hiyo miwili karibu inagusana"}
+
+:::: {.stats}
+
+::: {.stat}
+[1,197]{.num}
+
+wastani wa makadirio 800
+:::
+
+::: {.stat}
+[1,198]{.num}
+
+uzito halisi wa ng'ombe
+:::
+
+::::
+:::
+
+[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
+
+::: notes
+Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusanya majibu ya watu wengi, inakadiria uwezo wa kila mmoja, na inapata jibu la pamoja bila kulijua mapema. tricot hufanya vivyo hivyo kwa upangaji mwingi wa daraja usio kamili.
+:::
+
+## Kila mbinu hujibu swali tofauti
+
+| Mbinu | Wapi | Nani anaamua | Nguvu | Kikomo |
+|---|---|---|---|---|
+| Kituoni (RCBD) | Vituo vichache | Watafiti | Uhalali wa ndani | Uhalali mdogo wa nje |
+| Mkulima kwa mkulima, PVS | Maeneo machache | Wakulima wakati wa ziara | Wakulima katika usanifu | Picha ya muda mfupi ya msimu |
+| Iliyotawanyika (mama-mtoto, tricot) | Mashamba mengi | Wakulima msimu mzima | Hali halisi | Vipande vingi vidogo vyenye kelele |
+
+[Uthabiti mdogo kwa kila shamba, uthabiti wa juu kwa jumla.]{.lead}
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 1. Agricultural experimentation](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Tofauti, uhalali, marudio na ugawaji nasibu]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Module 2. Participation in crop improvement](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Majaribio ya wakulima, uteuzi shirikishi wa aina, majaribio ya mama na mtoto]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 1]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa, Rachel Chase, Béla Teeken na Jacob van Etten]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

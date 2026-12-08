@@ -1,0 +1,276 @@
+---
+title: "O problema por trás do problema"
+description: "Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-07.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/05-problem-behind-the-problem.qmd
+source-commit: 983e6b9
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+
+[“Estamos trabalhando no problema certo?”]{.band .center}
+
+[Foto: Neil Palmer]{.credit}
+
+::: notes
+O primeiro risco que Erika Hall lista em Just Enough Research (2013). Peça um exemplo à sala.
+:::
+
+## História 1. Eleusine (finger millet), Uganda {.split}
+
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Eleusine (finger millet), Uganda"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Relatado]{.chev}
+
+O grão cai. Os agricultores pedem espigas compactas.
+:::
+
+::: {.step}
+[Encontrado]{.chev}
+
+As espigas secam no chão.
+:::
+
+::: {.step}
+[Alavanca]{.chev}
+
+Uma lona para secagem, não um programa de melhoramento.
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+A demanda pela característica era real. A causa estava depois da colheita. A foto dá o contexto e não mostra a cultura da história.
+:::
+
+## História 2. Fonio, Nigéria e Benin {.split}
+
+![](../../assets/img/photos/benin-24.jpg){.half fig-alt="História 2. Fonio, Nigéria e Benin"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Relatado]{.chev}
+
+As plantas acamam. Os agricultores pedem materiais resistentes.
+:::
+
+::: {.step}
+[Encontrado]{.chev}
+
+Ventos fortes.
+:::
+
+::: {.step}
+[Alavanca]{.chev}
+
+Árvores como quebra-ventos, com outros benefícios.
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+A resposta do melhoramento não está errada, só não é a alavanca mais barata. A foto dá o contexto e não mostra a cultura da história.
+:::
+
+## História 3. Pupunha, Colômbia {.split}
+
+![](../../assets/img/photos/benin-28.jpg){.half fig-alt="História 3. Pupunha, Colômbia"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Relatado]{.chev}
+
+Pragas e doenças.
+:::
+
+::: {.step}
+[Encontrado]{.chev}
+
+Plantas malnutridas em solos pobres, alta densidade.
+:::
+
+::: {.step}
+[Alavanca]{.chev}
+
+Fertilidade do solo e espaçamento.
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Os biopesticidas tratam o sintoma. A foto dá o contexto e não mostra a cultura da história.
+:::
+
+## Perguntar por quê, cinco vezes
+
+| Por quê | Resposta |
+|---|---|
+| Por que os agricultores perdem grão? | O grão cai antes do armazém |
+| Por que cai? | Ele se solta das espigas durante a secagem |
+| Por que se perde? | As espigas secam no chão |
+| Por que no chão? | Não há lona à mão |
+| Por que não? | Ninguém testou opções de secagem com os agricultores |
+
+[Cadeia ilustrativa baseada na história da eleusine]{.cite}
+
+## Desenhar a árvore de problemas
+
+::: {.tree}
+::: {.row}
+[Menos renda]{.leaf} [Menos alimento]{.leaf} [Menos produtores]{.leaf}
+:::
+
+[▲ efeitos]{.muted}
+
+[O problema como os agricultores o descrevem]{.trunk}
+
+[▲ causas]{.muted}
+
+::: {.row}
+[Genética]{.root} [Manejo]{.root} [Pós-colheita]{.root} [Mercados]{.root}
+:::
+:::
+
+## Um verbo que dá para concluir
+
+::: {.cards}
+
+::: {.card}
+[Usar]{.ch}
+
+- descrever
+- avaliar
+- identificar
+- comparar
+:::
+
+::: {.card .alt}
+[Evitar]{.ch}
+
+- entender
+- explorar
+- melhorar
+:::
+
+:::
+
+[Hall (2013) Just Enough Research]{.cite}
+
+## Questionar o problema relatado {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionar o problema relatado"}
+
+::: {.right}
+- De quem é o problema?
+- Quando e onde acontece?
+- Quanto se perde?
+- O que os agricultores já tentaram?
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Os agricultores respondem primeiro, a equipe técnica depois. van Asten e colegas mostram três razões pelas quais as observações de agricultores e pesquisadores diferem. Nenhum lado vê o sistema inteiro, eles usam referências diferentes, e o jeito de perguntar pode levar os agricultores a dar a resposta que acham que trará um benefício.
+:::
+
+## O método molda o problema que se encontra
+
+::: {.cards}
+
+::: {.card}
+[Quem conduz o processo]{.ch}
+
+- Agricultores ou cientistas
+:::
+
+::: {.card .alt}
+[Qual visão conta]{.ch}
+
+- A dos agricultores ou a dos cientistas
+:::
+
+:::
+
+[Grupos focais, questionários e dados de campo apontaram restrições diferentes nos mesmos lugares. Escolha o método de propósito, e use mais de um.]{.lead}
+
+[Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
+
+::: notes
+Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram ranqueamentos parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nas salas por cultura, pergunte como cada explicação foi encontrada.
+:::
+
+## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Os agricultores falam primeiro.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+Sala por cultura no Equador. Grupos por cultura e país, agricultores e equipe técnica juntos.
+:::
+
+## Salas por cultura I (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Apresentar o problema relatado
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Os agricultores explicam quando, onde, como
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Três explicações alternativas
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Que evidência as diferencia
+:::
+
+:::
+
+[[Guia da sala e ficha de trabalho (PDF, EN)](../../guides/crop-rooms-I.pdf)]{.lead}
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}

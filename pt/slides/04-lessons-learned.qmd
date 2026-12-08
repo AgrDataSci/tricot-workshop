@@ -1,0 +1,532 @@
+---
+title: "Lições aprendidas com o tricot"
+description: "O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-35.jpg
+  data-background-size: cover
+  data-background-position: "center 100%"
+  data-credit: "Foto: Neil Palmer"
+source: slides/04-lessons-learned.qmd
+source-commit: 8cbef80
+translation: draft
+---
+
+## {background-image="../../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Mapa dos locais de ensaios tricot por grupo de culturas"}
+
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Cada ponto é uma propriedade. O mapa vem do tricot-data e é atualizado a cada versão.
+:::
+
+## {background-image="../../assets/img/maps/tricot-sites-cumulative.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Número acumulado de locais tricot por ano de início"}
+
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+## Exemplo. Tanzânia
+
+::: {.stats}
+
+::: {.stat}
+[1,203]{.num}
+
+produtores de amendoim
+:::
+
+::: {.stat}
+[372]{.num}
+
+produtores de feijão
+:::
+
+::: {.stat}
+[300]{.num}
+
+produtores de amaranto
+:::
+
+::: {.stat}
+[2]{.num}
+
+variedades de amendoim lançadas
+:::
+
+:::
+
+[As características de mercado guiam a escolha. As preferências variam por zona, gênero e segmento.]{.lead}
+
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Substitua pelo país da oficina, se houver dados.
+:::
+
+## Amaranto no Benin, no Mali e na Tanzânia
+
+::: {.figtab}
+![](../../assets/img/figures/04/voss-map.png){fig-alt="Mapa dos locais de ensaio"}
+
+|  | Benin | Mali | Tanzânia |
+|---|---|---|---|
+| Agricultores | 794 | 969 | 300 |
+| Mulheres | 33% | 83% | 30% |
+| Tamanho da família | 16,7 | 18,4 | 3,9 |
+| Amaranto vendido | 81% | 40% | 55% |
+| Renda do amaranto | 22% | 24% | 34% |
+| Contato com a extensão | 86% | 45% | 80% |
+:::
+
+[14 variedades de banco de germoplasma, 2.063 agricultores.]{.lead}
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figura 1 e tabela 2 de Voss et al. (2025). As proporções de amaranto vendido e de renda do amaranto referem-se às famílias que vendem.
+:::
+
+## Cada segmento prefere variedades diferentes
+
+::: {.figpair}
+![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Estimativas Plackett-Luce por segmento de agricultores"}
+
+![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Mulheres jovens especializadas"}
+:::
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figura 4 de Voss et al. (2025), com o painel b ampliado. As mulheres jovens especializadas preferem Poli, AM-NKGN e AVAM1939, e a escolha geral delas segue o sabor, a produtividade e o tamanho da folha na quarta colheita.
+:::
+
+## Quatro segmentos de agricultores {.wide-table}
+
+|  | Mulheres mais velhas generalistas | Mulheres jovens especializadas | Homens mais velhos generalistas | Homens jovens especializados |
+|---|---|---|---|---|
+| Idade média | 43 | 35 | 45 | 34 |
+| Controla venda e produção | Mulheres | Mulheres | Homens | Homens |
+| Parte da renda do amaranto | 22% | 35% | 14% | 29% |
+| Anos cultivando amaranto | 1,2 | 6,2 | 5,5 | 9,0 |
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+## {background-image="../../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
+
+[O que mais o tricot nos ensinou]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+
+## Muitos agricultores, resultados precisos
+
+::: {.figside .wide}
+![](../../assets/img/figures/04/steinke-fig2.png){fig-alt="Variedades distinguíveis da melhor, pelo número de observadores"}
+
+- O ranqueamento de um agricultor é ruidoso
+- Juntos, eles coincidem com o agrônomo
+:::
+
+[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+
+::: notes
+Honduras, feijão comum, 35 agricultores contra um agrônomo experiente. A concordância entre agricultores foi baixa, mas os ranqueamentos combinados recuperaram a ordem do agrônomo nas quatro características. A simulação mostra que mais observadores separam mais variedades da melhor, em azul, e que uma característica difícil como a resistência a doenças precisa de cerca de quatro vezes mais observadores que o vigor.
+:::
+
+## Por que os agricultores participam {.gslide}
+
+![](../../assets/img/figures/04/beza-motivation.png){.gfig fig-alt="Por que os agricultores participam"}
+
+[Contribuir e compartilhar informação é o que mais motiva.]{.lead}
+
+[Beza et al. (2017) PLOS ONE <https://doi.org/10.1371/journal.pone.0175700>]{.cite}
+
+::: notes
+426 agricultores tricot na Índia, Etiópia e Honduras. O passatempo foi o que menos motivou. Quem queria retorno pedia orientação, capacitação ou sementes.
+:::
+
+## Custo
+
+| Rwanda | tricot | RCBD |
+|---|---|---|
+| Propriedades | 155 | 50 |
+| Variedades | 11 | 6 |
+| Unidades experimentais equivalentes | 341 | 300 |
+| Custo total (USD) | 1.517 | 1.829 |
+| Custo por unidade equivalente (USD) | 4,45 | 6,10 |
+
+[O tricot custou 27% menos que o ensaio em blocos completos.]{.lead}
+
+[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Os custos de semente são menores porque as parcelas tricot são menores. Na América Central, o tricot foi cerca de 40% mais barato que os blocos completos (Occelli et al. 2024).
+:::
+
+## Mais rápido aos agricultores
+
+::: {.figside .dw .br}
+![](../../assets/img/figures/04/occelli-mechanisms.png){fig-alt="Como o tricot e a seleção participativa em grupo levam à adoção"}
+
+::: {.stats}
+
+::: {.stat}
+[5 anos]{.num}
+
+do teste com agricultores ao lançamento, trigo duro
+:::
+
+::: {.stat}
+[~4 anos]{.num}
+
+mais rápido que o lançamento médio
+:::
+
+::: {.stat}
+[28%]{.num}
+
+menor custo que a seleção participativa em grupo, mesma adoção
+:::
+
+:::
+:::
+
+[Testar com agricultores acelera a adoção de variedades.]{.lead}
+
+[Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+
+::: notes
+Etiópia, Seeds for Needs. Duas variedades de agricultores caracterizadas com eles em 2011 e 2012 foram lançadas em 2017, o que Fadda et al. (2020) chamam de 4 anos mais rápido que a média. A figura, de Occelli et al. (2024), mostra como o tricot e a seleção participativa em grupo levam à adoção. Em um ensaio aleatorizado com 1.978 produtores de feijão na América Central, ambos deram diversificação e adoção semelhantes, o tricot com custo total 28% menor.
+:::
+
+## Mais variedades, propriedades mais diversas
+
+::: {.figside .dw .br}
+![](../../assets/img/figures/04/gotor-fig3.png){fig-alt="Diversidade varietal pelo número de variedades introduzidas adotadas"}
+
+::: {.stats}
+
+::: {.stat}
+[+11%]{.num}
+
+diversidade varietal do trigo
+:::
+
+::: {.stat}
+[+5%]{.num}
+
+diversidade varietal do arroz
+:::
+
+::: {.stat}
+[+7%]{.num}
+
+recuperação após choques
+:::
+
+:::
+:::
+
+[A diversidade elevou a produtividade percebida e a capacidade de recuperação.]{.lead}
+
+[Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
+
+::: notes
+Bihar, Índia, Seeds for Needs, 600 famílias. Fig. 3 de Gotor et al. (2021), índice de diversidade de Simpson pelo número de variedades introduzidas de arroz e trigo que uma família adotou. Os participantes ganharam 5% em diversidade de arroz e 11% em trigo, e cerca de 7% em capacidade de recuperação após choques. Sem linha de base nem aleatorização, os autores usaram um estimador duplamente robusto.
+:::
+
+## Risco climático
+
+::: {.trio-fig}
+![](../../assets/img/figures/04/vanetten-pltree.png){fig-alt="Árvore Plackett-Luce dividida pela temperatura noturna"}
+
+| Variedade | Probabilidade de vencer | Pior arrependimento |
+|---|---|---|
+| Variedade local | **0.130** | 0.023 |
+| INTA Fuerte Sequía | 0.125 | **0.021** |
+| INTA Centro Sur | 0.098 | 0.057 |
+| BRT 103-182 | 0.092 | 0.068 |
+| INTA Rojo | 0.088 | 0.082 |
+| INTA Matagalpa | 0.087 | 0.057 |
+
+![](../../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="As duas melhores variedades por área, Nicarágua"}
+:::
+
+::: {.flow .mini}
+
+::: {.step}
+[Identificar cenários]{.chev}
+
+O desempenho das variedades muda acima de 18,7 °C à noite
+:::
+
+::: {.step}
+[Avaliar o risco]{.chev}
+
+O menor pior arrependimento, INTA Fuerte Sequía
+:::
+
+::: {.step}
+[Recomendar]{.chev}
+
+As duas melhores variedades por área
+:::
+
+:::
+
+[van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Feijão comum na Nicarágua. Fig. 2, parte da tabela 3 e fig. 3A de van Etten et al. (2019). A variedade local tem a maior probabilidade de vencer, mas INTA Fuerte Sequía tem o menor pior arrependimento, a maior perda frente à melhor variedade em qualquer safra. O mapa estende a recomendação a áreas sem ensaios, usando a safra média.
+:::
+
+## Síntese de dados
+
+::: {.figpair .synth}
+![](../../assets/img/figures/04/brown-network.png){fig-alt="Rede de genótipos de feijão em 14 ensaios"}
+
+![](../../assets/img/figures/04/brown-fig5a.png){fig-alt="Os três melhores genótipos por área, safra Postrera"}
+:::
+
+[Os ranqueamentos compartilham uma escala, então os ensaios se juntam facilmente.]{.lead}
+
+[Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
+
+::: notes
+Catorze ensaios de feijão comum na Costa Rica, El Salvador, Honduras e Nicarágua. À esquerda, fig. 2, cada seta é uma vitória entre dois genótipos na mesma propriedade, e os ensaios combinados formam uma rede. À direita, fig. 5a, os três melhores genótipos por área na safra Postrera. Os ranqueamentos não exigem tamanho de parcela, unidade ou escala em comum, e as características e metadados padrão tornam os ensaios comparáveis. O calor foi o principal fator.
+:::
+
+## Trigo duro adaptado localmente
+
+::: {.figside .dw}
+![](../../assets/img/figures/04/desousa-3dbreeding.png){fig-alt="Seleção de genótipos de trigo duro com melhoramento 3D"}
+
+::: {.stats}
+
+::: {.stat}
+[41]{.num}
+
+genótipos
+:::
+
+::: {.stat}
+[3]{.num}
+
+safras
+:::
+
+::: {.stat}
+[~1.100]{.num}
+
+agricultores
+:::
+
+:::
+:::
+
+[Os dados de propriedade quase dobraram a acurácia da predição genômica.]{.lead}
+
+[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+
+::: notes
+Etiópia. Fig. 2 de de Sousa et al. (2021). a, diversidade genética, com os melhores genótipos para áreas frias e quentes. b, probabilidade de superar a variedade recomendada. c, ganho de produtividade esperado em 15 safras.
+:::
+
+## Medição da produtividade pelos agricultores
+
+::: {.figside .photo3}
+![](../../assets/img/photos/tanzania-farmer-26.jpg){fig-alt="Agricultora com sua colheita e uma lata"}
+
+![](../../assets/img/figures/04/nabateregga-fig3a.png){fig-alt="Contagens de latas do agricultor e do técnico contra a produtividade pesada"}
+
+- Contar latas de volume conhecido
+- As latas do agricultor acompanham a produtividade pesada, r = 0,95
+- Mais robusto que a balança
+:::
+
+[Foto: Kauê de Sousa]{.credit}
+
+[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+
+::: notes
+Tanzânia, feijão comum. Fig. 3A de Nabateregga et al. (2025). Contagens de latas do agricultor (vermelho) e do técnico (azul) contra a produtividade pesada pelos pesquisadores, r = 0,954 e 0,991. As duas contagens concordam com r = 0,96. Em Gana, a lata foi o método mais preciso, e pesar com balança teve erros mesmo após capacitação.
+:::
+
+## A estação não prevê a propriedade
+
+::: {.figside .photo3 .tab}
+![](../../assets/img/photos/station-trial-groundnut.jpg){fig-alt="Ensaio na estação"}
+
+| Variedade | Lançada | Estimativa | quasiSE |  |
+|---|---|---|---|---|
+| *Kirundo* | 1989 | 0.000 | 0.173 | a |
+| *Cruza* | 1985 | −0.381 | 0.166 | ab |
+| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
+| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
+| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
+| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
+| *Seka* | 2020 | −0.710 | 0.175 | bcd |
+| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
+| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
+| *Ndeze* | 2019 | −1.064 | 0.175 | de |
+| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+
+- Batata em Ruanda, 460 agricultores, 11 variedades
+- Duas variedades de antes de 1990 ficaram em primeiro
+- Os valores da estação não previram os ranqueamentos na propriedade
+:::
+
+[Foto: Kauê de Sousa]{.credit}
+
+[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+Desempenho geral, parte da tabela 3 de Kang et al. (2025), ordenado pela estimativa. Log-worth relativo a Kirundo. Variedades que compartilham uma letra não diferem significativamente. Os ranqueamentos de produtividade mudaram com a temperatura, e a comercialização com a renda da cultura. A foto mostra um ensaio na estação, não o ensaio de Ruanda.
+:::
+
+## Os ranqueamentos dos agricultores são dados de melhoramento
+
+::: {.figside .dw .br}
+![](../../assets/img/figures/04/dorado-means.png){fig-alt="Médias genotípicas verdadeiras contra estimadas"}
+
+::: {.stats}
+
+::: {.stat}
+[~30]{.num}
+
+repetições por genótipo dão médias confiáveis
+:::
+
+::: {.stat}
+[0.96+]{.num}
+
+correlação entre efeitos de ranqueamento e de produtividade
+:::
+
+::: {.stat}
+[0.45]{.num}
+
+herdabilidade da apreciação dos agricultores, trigo duro
+:::
+
+:::
+:::
+
+[Os melhoristas podem selecionar com ranqueamentos, como com produtividade.]{.lead}
+
+[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
+
+::: notes
+Fig. 2 de Dorado-Betancourt et al. (2026), produtividade simulada de grãos de milho. Com 30 repetições, as estimativas dos ranqueamentos acompanham as médias genotípicas verdadeiras (Th, modelo thurstoniano; PL, Plackett-Luce; a linha preta é 1 para 1). Os ranqueamentos precisam de cerca de 30% mais repetições que a produtividade medida para a mesma precisão. Em trigo duro, a apreciação dos agricultores previu a produtividade entre painéis melhor que a própria produtividade na seleção genômica (Gesesse et al. 2023).
+:::
+
+## Testes com consumidores, batata-doce {.gslide}
+
+![](../../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Testes com consumidores, batata-doce"}
+
+[As degustações em casa e centrais deram o mesmo melhor genótipo em cada país.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+::: notes
+1.433 consumidores de batata-doce cozida em Gana e Uganda. O sabor guiou a preferência em Uganda.
+:::
+
+## A degustação em casa e a central concordam
+
+::: {.figpair .moyo}
+![](../../assets/img/figures/04/moyo-fig3a.png){fig-alt="Escores de preferência, Gana"}
+
+![](../../assets/img/figures/04/moyo-fig4ab.png){fig-alt="Log-worth, degustação central e em casa, Gana"}
+:::
+
+[PG17136-N1 lidera em Gana, na degustação central e em casa.]{.lead}
+
+[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+::: notes
+Gana, batata-doce cozida. À esquerda, fig. 3A de Moyo et al. (2021), escores de preferência nas duas degustações. À direita, fig. 4A e B, estimativas Plackett-Luce da degustação central (A) e em casa (B). A degustação em casa tem intervalos mais largos, mas o melhor genótipo é o mesmo.
+:::
+
+## Testes com consumidores, gari e eba
+
+::: {.figtab .eba}
+![](../../assets/img/figures/04/alamu-pltree.png){fig-alt="Árvore Plackett-Luce da preferência de eba por grupo étnico"}
+
+| Propriedade | Hausa, Ibo, Igbira, Tiv | Idoma, Igede, Yoruba |
+|---|---|---|
+| Solubilidade | −16.16 &ast;&ast; | −3.61 &ast; |
+| L&ast; gari | 0.34 | 1.04 &ast;&ast;&ast; |
+| a&ast; gari | 1.48 &ast; | 1.70 &ast;&ast;&ast; |
+| b&ast; gari | 0.08 | −0.10 &ast;&ast;&ast; |
+| Coesividade | −43.12 | 31.82 &ast;&ast;&ast; |
+| Gomosidade | 0.10 | −0.07 |
+| Mastigabilidade | 0.13 | −0.09 |
+| Dureza | −0.08 | 0.03 &ast; |
+| Adesividade | −0.02 | −0.03 |
+:::
+
+[A árvore mostra quem prefere o quê. A tabela mostra por quê.]{.lead}
+
+[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+600 consumidores na Nigéria. Fig. 6 e tabela 6 de Alamu et al. (2023). As preferências se dividem por grupo étnico. No grupo Idoma, Igede e Yoruba, a aceitação geral subiu com eba coeso e gari mais claro, mais vermelho e menos amarelo. No grupo Hausa, Ibo, Igbira e Tiv, só a solubilidade e o vermelho importaram. As estimativas são efeitos sobre a preferência, com significância a 5% (*), 1% (**) e 0,1% (***).
+:::
+
+## Testes de conceitos
+
+::: {.figside .photo3 .tab .concept}
+![](../../assets/img/photos/maize-seed-shop.jpg){fig-alt="Vendedor de sementes apresentando uma variedade de milho resiliente em um vídeo"}
+
+| Conceito | Requisito principal |
+|---|---|
+| Resiliência | Resiste à seca, a doenças e à baixa fertilidade do solo |
+| Escape da seca | Colheita precoce, menor risco de produção |
+| Alimento e forragem | Alimento da família e forragem para o gado |
+| Uso doméstico | Sabor, rendimento em farinha, armazenamento |
+| Milho verde | Sabor doce e espigas grandes para o mercado in natura |
+| Ração animal | Ração confiável para galinhas, porcos e outros animais |
+| Consórcio | Produtividade em fileiras alternadas com feijão |
+| Nutrição familiar | Provitamina A para crianças pequenas |
+
+- Cada agricultor assiste a três vídeos e os ranqueia
+- 2.400 agricultores no Quênia e em Uganda
+:::
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Testes de conceitos de produto com vídeo. Oito conceitos para futuros milhos híbridos, cada um apresentado em um vídeo curto, aqui por um vendedor de sementes. Produtos que ainda não existem podem ser testados antes do início do melhoramento.
+:::
+
+## Quais conceitos os agricultores preferem {.gslide}
+
+![](../../assets/img/figures/04/donovan-tree.png){.gfig fig-alt="Quais conceitos os agricultores preferem"}
+
+[O consórcio lidera no Quênia, o escape da seca em Uganda.]{.lead}
+
+[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
+
+::: notes
+Fig. 3 de Donovan et al. (2025). Árvore Plackett-Luce dividida por país, gênero e tamanho da propriedade. A linha cinza é a referência resiliente, fixada em zero. As letras marcam diferenças significativas. A ração animal e o milho verde ficam por último em todo lugar.
+:::
+
+## Para aprender mais
+
+::: {.res .book}
+[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 1 a 7]{.muted}
+:::
+
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}
