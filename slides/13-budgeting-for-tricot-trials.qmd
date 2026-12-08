@@ -150,6 +150,26 @@ Plans exist to scale tricot across most breeding programmes. Cost estimation is 
 Walk through the template sheet by sheet. The overview sums the costs, and the last sheet tests scenarios.
 :::
 
+## Seed per variety
+
+::: {.callout}
+**Seed per variety** = trials × 3 ÷ varieties × seed per plot, plus a margin
+:::
+
+| Step | Example |
+|---|---|
+| Trials | 200 |
+| Plots, three per trial | 600 |
+| Plots per variety, 8 varieties | 75 |
+| Seed per plot, 4 rows of 22 | 88 |
+| Seed per variety | 6,600, order 7,000 |
+
+[[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Beans in Tanzania. Plots had 4 rows of 22 plants, later cut to 4 rows of 16 to match the seed available. The Seed required sheet of the costing template runs this calculation for each variety.
+:::
+
 ## Main cost drivers
 
 | Component | Trial cost (USD) | Share | Per farmer (USD) |
