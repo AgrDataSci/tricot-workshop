@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -338,20 +338,6 @@ Hauser et ses collègues montrent que les agriculteurs qui rejoignent une recher
 C'est un échantillon stratifié. Cherchez d'abord qui compose le segment de marché, par exemple à partir d'une enquête ou du profil de produit. Si 70 % des personnes qui cultivent et transforment la culture pour ce segment sont des femmes, environ 70 % des agriculteurs de l'essai doivent être des femmes. Un taux fixe de 50-50 surreprésente un groupe et sous-représente l'autre, et les résultats décrivent alors une population qui n'existe pas. Appliquez la même logique aux autres groupes importants, comme l'âge ou la tâche, et notez le groupe de chaque agriculteur pour que l'analyse puisse les comparer.
 :::
 
-## Pour aller plus loin
-
-::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 4. Hétérogénéité en sélection participative](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, environnements cibles et typologies de fermes]{.muted}
-:::
-
-::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Profils de produit, types d'essais et taille d'échantillon]{.muted}
-:::
-
-::: {.res .book}
-[Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitres 2 et 3, avec les calculateurs]{.muted}
-:::
-
 ## Demandez à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -366,6 +352,20 @@ C'est un échantillon stratifié. Cherchez d'abord qui compose le segment de mar
 
 ::: notes
 maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
+:::
+
+## Pour aller plus loin
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 4. Hétérogénéité en sélection participative](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, environnements cibles et typologies de fermes]{.muted}
+:::
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Profils de produit, types d'essais et taille d'échantillon]{.muted}
+:::
+
+::: {.res .book}
+[Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitres 2 et 3, avec les calculateurs]{.muted}
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

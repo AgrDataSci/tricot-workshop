@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -597,20 +597,6 @@ Liste des auteurs de l'article de données en préparation pour Scientific Data.
 La carte montre la densité des données d'occurrence publiées via GBIF, d'après le site de GBIF. Les chercheurs publient des données via GBIF et sont crédités quand d'autres les téléchargent et les citent. tricot-data fonctionne de la même façon pour les données d'essais, donc chaque équipe est créditée et les données regroupées apportent des enseignements qu'aucun essai seul ne peut donner.
 :::
 
-## Pour aller plus loin
-
-::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 6. Éthique et circulation des données](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentement, juste assez de données, flux de données dans les deux sens]{.muted}
-:::
-
-::: {.res .video}
-[Vidéo (EN)]{.kind} **[Module 7. Données FAIR et métadonnées](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, métadonnées, ontologies et SOP]{.muted}
-:::
-
-::: {.res .book}
-[Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitre 3]{.muted}
-:::
-
 ## Demandez à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -625,6 +611,20 @@ La carte montre la densité des données d'occurrence publiées via GBIF, d'apr�
 
 ::: notes
 maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
+:::
+
+## Pour aller plus loin
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 6. Éthique et circulation des données](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentement, juste assez de données, flux de données dans les deux sens]{.muted}
+:::
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Module 7. Données FAIR et métadonnées](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, métadonnées, ontologies et SOP]{.muted}
+:::
+
+::: {.res .book}
+[Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitre 3]{.muted}
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

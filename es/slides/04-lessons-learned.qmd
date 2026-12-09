@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: be848f0
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -24,99 +24,6 @@ Cada punto es una finca. El mapa viene de tricot-data y se actualiza con cada ve
 
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
-
-## Ejemplo. Tanzania
-
-::: {.stats}
-
-::: {.stat}
-[1,203]{.num}
-
-productores de maní
-:::
-
-::: {.stat}
-[372]{.num}
-
-productores de frijol
-:::
-
-::: {.stat}
-[300]{.num}
-
-productores de amaranto
-:::
-
-::: {.stat}
-[2]{.num}
-
-variedades de maní liberadas
-:::
-
-:::
-
-[Las características de mercado guían la elección. Las preferencias varían por zona, género y segmento.]{.lead}
-
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Reemplace por el país del taller donde haya datos.
-:::
-
-## Amaranto en Benín, Malí y Tanzania
-
-::: {.figtab}
-![](../../assets/img/figures/04/voss-map.png){fig-alt="Mapa de los sitios de ensayo"}
-
-|  | Benín | Malí | Tanzania |
-|---|---|---|---|
-| Agricultores | 794 | 969 | 300 |
-| Mujeres | 33% | 83% | 30% |
-| Tamaño del hogar | 16,7 | 18,4 | 3,9 |
-| Amaranto vendido | 81% | 40% | 55% |
-| Ingreso del amaranto | 22% | 24% | 34% |
-| Contacto con extensión | 86% | 45% | 80% |
-:::
-
-[14 variedades de banco de germoplasma, 2.063 agricultores.]{.lead}
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Figura 1 y cuadro 2 de Voss et al. (2025). Las proporciones de amaranto vendido y de ingreso del amaranto son entre los hogares que venden.
-:::
-
-## Cada segmento prefiere variedades distintas
-
-::: {.figpair}
-![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Estimaciones Plackett-Luce por segmento de agricultores"}
-
-![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Mujeres jóvenes especializadas"}
-:::
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Figura 4 de Voss et al. (2025), con el panel b ampliado. Las mujeres jóvenes especializadas prefieren Poli, AM-NKGN y AVAM1939, y su elección general sigue el sabor, el rendimiento y el tamaño de hoja en la cuarta cosecha.
-:::
-
-## Cuatro segmentos de agricultores {.wide-table}
-
-|  | Mujeres mayores generalistas | Mujeres jóvenes especializadas | Hombres mayores generalistas | Hombres jóvenes especializados |
-|---|---|---|---|---|
-| Edad media | 43 | 35 | 45 | 34 |
-| Controla venta y producción | Mujeres | Mujeres | Hombres | Hombres |
-| Parte del ingreso del amaranto | 22% | 35% | 14% | 29% |
-| Años cultivando amaranto | 1,2 | 6,2 | 5,5 | 9,0 |
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-## {background-image="../../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
-
-[Qué más nos ha enseñado tricot]{.band .bottom}
-
-[Foto: Neil Palmer]{.credit}
-
 
 ## Muchos agricultores, resultados precisos
 
@@ -272,6 +179,92 @@ recuperación ante choques
 ::: notes
 Bihar, India, Seeds for Needs, 600 hogares. Fig. 3 de Gotor et al. (2021), índice de diversidad de Simpson según el número de variedades introducidas de arroz y trigo que adoptó un hogar. Los participantes ganaron 5% en diversidad de arroz y 11% en trigo, y cerca de 7% en capacidad de recuperación ante choques. Sin línea de base ni aleatorización, los autores usaron un estimador doblemente robusto.
 :::
+
+## Las características de mercado guían la elección
+
+::: {.stats}
+
+::: {.stat}
+[1,203]{.num}
+
+productores de maní
+:::
+
+::: {.stat}
+[372]{.num}
+
+productores de frijol
+:::
+
+::: {.stat}
+[300]{.num}
+
+productores de amaranto
+:::
+
+::: {.stat}
+[2]{.num}
+
+variedades de maní liberadas
+:::
+
+:::
+
+[Las preferencias varían por zona, género y segmento.]{.lead}
+
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Ensayos de maní, frijol y amaranto en Tanzania. Sustitúyalos por datos del país del taller si existen.
+:::
+
+## Amaranto en Benín, Malí y Tanzania
+
+::: {.figtab}
+![](../../assets/img/figures/04/voss-map.png){fig-alt="Mapa de los sitios de ensayo"}
+
+|  | Benín | Malí | Tanzania |
+|---|---|---|---|
+| Agricultores | 794 | 969 | 300 |
+| Mujeres | 33% | 83% | 30% |
+| Tamaño del hogar | 16,7 | 18,4 | 3,9 |
+| Amaranto vendido | 81% | 40% | 55% |
+| Ingreso del amaranto | 22% | 24% | 34% |
+| Contacto con extensión | 86% | 45% | 80% |
+:::
+
+[14 variedades de banco de germoplasma, 2.063 agricultores.]{.lead}
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figura 1 y cuadro 2 de Voss et al. (2025). Las proporciones de amaranto vendido y de ingreso del amaranto son entre los hogares que venden.
+:::
+
+## Cada segmento prefiere variedades distintas
+
+::: {.figpair}
+![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Estimaciones Plackett-Luce por segmento de agricultores"}
+
+![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Mujeres jóvenes especializadas"}
+:::
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figura 4 de Voss et al. (2025), con el panel b ampliado. Las mujeres jóvenes especializadas prefieren Poli, AM-NKGN y AVAM1939, y su elección general sigue el sabor, el rendimiento y el tamaño de hoja en la cuarta cosecha.
+:::
+
+## Cuatro segmentos de agricultores {.wide-table}
+
+|  | Mujeres mayores generalistas | Mujeres jóvenes especializadas | Hombres mayores generalistas | Hombres jóvenes especializados |
+|---|---|---|---|---|
+| Edad media | 43 | 35 | 45 | 34 |
+| Controla venta y producción | Mujeres | Mujeres | Hombres | Hombres |
+| Parte del ingreso del amaranto | 22% | 35% | 14% | 29% |
+| Años cultivando amaranto | 1,2 | 6,2 | 5,5 | 9,0 |
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ## Riesgo climático
 
