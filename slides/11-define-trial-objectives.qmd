@@ -107,7 +107,7 @@ Start from the target product profile. Its benchmarks are the varieties a new pr
 
 ## How the analysis uses the checks {.gslide}
 
-![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="From the farmer's answers to one ranking of three and three pairs with Local, joined in one model. The result plots the log-worth of every option and of Local, with the check set to zero"}
+![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="One farm of 300 shown in front. Each farm gives one ranking of three and three pairs with Local, and all farms join one model. The result plots the log-worth of every option and of Local, with the check set to zero"}
 
 [Both checks join one model. Local is one more item, so every option is compared with the check and with what farmers grow.]{.lead}
 

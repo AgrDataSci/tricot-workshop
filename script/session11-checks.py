@@ -16,7 +16,7 @@ OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 T = {
- 'en': dict(k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+ 'en': dict(of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
             k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
             pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
             new='New', from_tpp='Checks come from the TPP benchmarks',
@@ -24,7 +24,7 @@ T = {
             best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
             ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
             illus='Illustrative numbers'),
- 'fr': dict(k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+ 'fr': dict(of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
             k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
             pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
             new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
@@ -32,7 +32,7 @@ T = {
             best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
             ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
             illus='Chiffres d’illustration'),
- 'es': dict(k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+ 'es': dict(of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
             k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
             pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
             new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
@@ -40,7 +40,7 @@ T = {
             best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
             ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
             illus='Números ilustrativos'),
- 'pt': dict(k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+ 'pt': dict(of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
             k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
             pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
             new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
@@ -48,7 +48,7 @@ T = {
             best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
             ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
             illus='Números ilustrativos'),
- 'sw': dict(k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+ 'sw': dict(of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
             k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
             pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
             new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
@@ -125,32 +125,41 @@ def choosing(L):
 
 def analysis(L):
     b = ''
-    cols = [(20, L['c1']), (360, L['c2']), (700, L['c3'])]
+    # farm cards stacked behind the first panel, to show it is one farm of many
+    for dx, shade in ((24, '#c9d6c4'), (12, '#d7e2d3')):
+        b += f'<rect x="{20 + dx}" y="{20 + dx}" width="310" height="470" rx="16" fill="{shade}"/>'
+    cols = [(20, L['c1']), (360, L['c2']), (700, L['c3b'])]
     for x, t in cols:
         b += f'<rect x="{x}" y="20" width="310" height="470" rx="16" fill="{LT}"/>'
         b += txt(x + 155, 58, t, min(23, 23 * 22 / len(t)), GRN, 800, 'middle')
     for x in (338, 678):
         b += f'<path d="M{x} 255 l14 0 m-7 -8 l8 8 l-8 8" fill="none" stroke="{GRN}" stroke-width="4"/>'
     ck = L['check']
-    # farmer
-    for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (L.get('check_plot', ck), BUR)]):
-        b += plot(48 + j * 88, 84, o, c, size=72, fsize=min(16, 104 / len(o)) if c == BUR else 24)
-    b += txt(40, 198, f"{L['best']}{L.get('colon', ': ')}B", 22, INK, 700)
-    b += txt(40, 228, f"{L['worst']}{L.get('colon', ': ')}{ck}", 22, INK, 700)
+    ckp = L.get('check_plot', ck)
+    # farmer, farm 1 of many
+    b += txt(175, 88, f"{L['farm']} 1 {L['of']} 300", 18, GRY, 700, 'middle')
+    for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (ckp, BUR)]):
+        b += plot(48 + j * 88, 102, o, c, size=72, fsize=min(16, 104 / len(o)) if c == BUR else 24)
+    b += txt(40, 212, f"{L['best']}{L.get('colon', ': ')}B", 21, INK, 700)
+    b += txt(40, 240, f"{L['worst']}{L.get('colon', ': ')}{ck}", 21, INK, 700)
     for k, (o, v) in enumerate([('A', L['bt']), ('B', L['bt']), (ck, L['wo'])]):
         line = f"{o}{L.get('colon', ': ')}{v} {L['mine']}"
-        b += txt(40, 284 + k * 34, line, min(20, 20 * 24 / len(line)), INK)
-    b += plot(118, 386, L['own'].replace(' ', '\n', 1), OWN[0], size=86, dashed=True, fsize=15)
-    # climmob
-    b += txt(380, 110, L['ranking'], 21, GRY, 700)
-    b += txt(380, 148, f"B > A > {ck}", 25, INK, 700)
-    b += txt(380, 230, L['pairs'], 21, GRY, 700)
-    for k, s in enumerate(['A > Local', 'B > Local', f'Local > {ck}']):
-        b += txt(380, 268 + k * 36, s, 25, INK, 700)
-    b += f'<line x1="380" y1="388" x2="650" y2="388" stroke="{GRY}" stroke-width="1.5"/>'
-    k4 = L['k4']
-    b += txt(380, 420, k4.split(', ')[0], min(19, 19 * 26 / len(k4.split(', ')[0])), INK, 700)
-    b += txt(380, 448, k4.split(', ')[1] + ', PlackettLuce', 18, GRY)
+        b += txt(40, 290 + k * 32, line, min(19, 19 * 24 / len(line)), INK)
+    b += plot(124, 392, L['own'].replace(' ', '\n', 1), OWN[0], size=80, dashed=True, fsize=15)
+    # climmob, one row per farm
+    def farm(y, n, r):
+        out = txt(380, y, f"{L['farm']} {n}", 16, GRY, 700)
+        return out + txt(380, y + 28, r, min(23, 23 * 14 / len(r)), INK, 700)
+    b += farm(100, 1, f"B > A > {ckp}")
+    for k, pr in enumerate(['A > Local, B > Local,', f'Local > {ckp}']):
+        b += txt(380, 154 + k * 22, pr, 18, GRY)
+    b += farm(212, 2, f"{ckp} > C > D")
+    b += txt(380, 262, L['plus3'], min(18, 18 * 25 / len(L['plus3'])), GRY)
+    b += farm(296, 3, "A > D > C")
+    b += txt(515, 362, '⋮', 26, GRY, 700, 'middle')
+    b += f'<line x1="380" y1="380" x2="650" y2="380" stroke="{GRY}" stroke-width="1.5"/>'
+    b += txt(380, 412, L['tot1'], min(19, 19 * 24 / len(L['tot1'])), INK, 700)
+    b += txt(380, 440, L['tot2'], min(18, 18 * 27 / len(L['tot2'])), GRY)
     # results: worth of every item on one scale, Local and the check included
     b += txt(716, 100, L['worth'], min(19, 19 * 27 / len(L['worth'])), GRY, 700)
     # log-worth with the check as reference, as plotted by gosset for a PlackettLuce model
@@ -171,7 +180,7 @@ def analysis(L):
             b += f'<line x1="{sx(v - se):.1f}" y1="{yy}" x2="{sx(v + se):.1f}" y2="{yy}" stroke="{INK}" stroke-width="2.5"/>'
         b += f'<circle cx="{sx(v):.1f}" cy="{yy}" r="9" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
     b += txt(855, 478, L['illus'], 17, GRY, 400, 'middle')
-    return svg(1030, 510, b)
+    return svg(1030, 524, b)
 
 
 for lang, L in T.items():
