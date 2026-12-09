@@ -90,7 +90,7 @@ Kigezo ni aina inayojulikana tayari, inayotumika kama kipimo cha chaguo mpya. tr
 Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapaswa kulingana nazo au kuzishinda, kwa hiyo ndizo vigezo vya asili. Kwa vyovyote vile, jumuisha angalau aina tatu. Kigezo cha soko, aina ya kibiashara inayoongoza katika kundi, huonyesha kama chaguo jipya linaweza kushindana mahali mbegu zinapouzwa. Aina ya kienyeji inayopendwa huonyesha kama linashinda kile ambacho wakulima huhifadhi na kukiamini. Aina iliyoidhinishwa katika miaka iliyopita, ikiwepo, huonyesha maendeleo tangu uidhinishaji uliopita, faida ya kijenetiki. Andika aina ya kila kigezo, kwa mfano kigezo cha kibiashara, cha mkulima au cha kihistoria, ili uchambuzi ujue kipi ni kipi.
 :::
 
-## Aina ya kienyeji kama kipande cha nne {.inset}
+## Aina ya kienyeji kama kipimo {.inset}
 
 ::: {.pic}
 ![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Shamba la maharage nchini Honduras lenye vipande A, B na C kando ya shamba kuu la mkulima"}
@@ -299,12 +299,24 @@ Mitandao inayoaminika hujenga umiliki
 
 :::
 
-[Wanawake na wanaume kwa uwiano sawa. Waalike wakulima tena kila msimu.]{.lead}
+[Waalike wakulima tena kila msimu.]{.lead}
 
 [[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi huchukua majukumu mapya katika kaya na jamii, na kwamba maafisa ugani wanaoelewa mabadiliko hayo ya majukumu huwaweka wakulima wakishiriki. Vikundi vya utafiti vya wanawake, kila kimoja kikisimamia vipande kadhaa, huongeza idadi ya wanawake. Wakulima wenye uzoefu huwasaidia wapya katika mzunguko unaofuata. Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na ugani na mgawanyo wa mashamba 2,040 ya mahindi yaliyohojiwa. Wenyeji walilingana na aina za mashamba, lakini walizalisha mahindi zaidi kuliko wengine, takriban asilimia 20 hadi 30. Voss et al. (2023), mradi wa mahindi wa CIMMYT nchini Kenya uliohamisha majaribio shambani kwenda tricot na wanasayansi wa jamii, ulifikia zaidi ya nusu ya wenyeji kuwa wanawake.
+:::
+
+## Chagua sampuli kwa uwiano wa kundi {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.sw.svg){.gfig fig-alt="Kundi la soko la wakulima 20, wanawake 14 na wanaume 6. Kumi wanachaguliwa, wanawake 7 na wanaume 3, wanawake 70% kama katika kundi"}
+
+[Sawazisha wanawake na wanaume kama katika kundi la soko, si 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Hii ni sampuli ya matabaka. Kwanza tafuta nani wanaunda kundi la soko, kwa mfano kwa utafiti au wasifu wa bidhaa. Ikiwa 70% ya wanaolima na kusindika zao kwa kundi hili ni wanawake, takriban 70% ya wakulima wa jaribio wanapaswa kuwa wanawake. Uwiano wa kudumu wa 50-50 huwakilisha kundi moja kupita kiasi na jingine chini ya kiasi, na matokeo huelezea jamii isiyokuwepo. Tumia mantiki ileile kwa makundi mengine muhimu, kama umri au kazi, na andika kundi la kila mkulima ili uchambuzi uweze kuyalinganisha.
 :::
 
 ## Kujifunza zaidi
