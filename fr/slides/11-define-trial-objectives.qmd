@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 5002e09
+source-commit: 3825a87
 translation: draft
 ---
 
@@ -245,44 +245,10 @@ Des réseaux de confiance créent l'appropriation
 
 [Femmes et hommes à parts égales. Réinvitez les agriculteurs chaque saison.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Hauser et ses collègues montrent que les agriculteurs qui rejoignent une recherche participative prennent de nouveaux rôles dans le ménage et la communauté, et que les vulgarisateurs qui comprennent ces transitions de rôle gardent les agriculteurs engagés. Des groupes de recherche de femmes, chacun responsable de plusieurs parcelles, augmentent la part des femmes. Les agriculteurs expérimentés aident les nouveaux au cycle suivant.
-:::
-
-## Qui a participé, en chiffres
-
-::: {.numbers}
-:::
-::: {.stats}
-
-::: {.stat}
-[2,040]{.num}
-
-fermes enquêtées pour construire une typologie, Zimbabwe
-:::
-
-::: {.stat}
-[32.5%]{.num}
-
-de ménages dirigés par une femme parmi les hôtes, contre 31,7 % dans la population
-:::
-
-::: {.stat}
-[56%]{.num}
-
-de femmes parmi 1 380 agriculteurs tricot, Kenya 2023
-:::
-
-:::
-
-[Les agents de vulgarisation peuvent recruter des hôtes représentatifs de la population.]{.lead}
-
-[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
-
-::: notes
-Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais en milieu paysan à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
+Hauser et ses collègues montrent que les agriculteurs qui rejoignent une recherche participative prennent de nouveaux rôles dans le ménage et la communauté, et que les vulgarisateurs qui comprennent ces transitions de rôle gardent les agriculteurs engagés. Des groupes de recherche de femmes, chacun responsable de plusieurs parcelles, augmentent la part des femmes. Les agriculteurs expérimentés aident les nouveaux au cycle suivant. Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais en milieu paysan à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
 :::
 
 ## Pour aller plus loin
