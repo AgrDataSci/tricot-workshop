@@ -57,11 +57,45 @@ title-slide-attributes:
 
 [The benchmark is the market leader of the segment. It goes in the trial as a check.]{.lead}
 
-## The local variety as a fourth plot
+## Two kinds of checks {.gslide}
+
+![](../assets/img/figures/11/checks-two-kinds.svg){.gfig fig-alt="Three farms. Each ranks three options, one of them sometimes the embedded check, and compares them with its own variety in a fourth plot"}
+
+[A check is the yardstick. Embedded checks answer "better than what the market offers?" The local check answers "better than what I grow?"]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+A check is a variety we already know, used as a yardstick for the new options. tricot uses two kinds. Embedded checks are part of the set of options. The farmer does not know which plot holds the check, and ranks it with the other two, so every farm adds evidence about how the new options compare with the same check. The local check is the farmer's own variety, planted as a fourth plot beside the three. It differs from farm to farm, so it is not ranked with A, B and C. Instead the farmer says, for each option, whether it was better or worse than the local variety. The handbook asks not to treat the local variety as a fourth option D in the ranking.
+:::
+
+## Choosing the embedded checks
 
 ::: {.figside}
-![](../assets/img/figures/03/tricot-local-check.svg){fig-alt="Two researchers and six farmers. Each farmer tests three varieties and a fourth plot of their own local variety, shown in a different colour on each farm"}
+![](../assets/img/figures/11/checks-choosing.svg){fig-alt="Ten options in a grid. Seven new options in green, and a market check, a popular landrace and a 2022 release in burgundy"}
 
+- From the TPP benchmarks, when a TPP exists
+- Always a market check and a popular landrace
+- And the latest release, if there is one
+:::
+
+[About 30% of the options are checks. They enter the design like any other option.]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Start from the target product profile. Its benchmarks are the varieties a new product has to match or beat, so they are the natural checks. Whatever the case, include at least three kinds. A market check, the leading commercial variety of the segment, shows whether a new option can compete where seed is sold. A popular landrace shows whether it beats what farmers keep and trust. The variety released in the previous years, when there is one, shows progress since the last release, the genetic gain. Record the entry type of each check, for example commercial, farmer or historical check, so the analysis knows which is which.
+:::
+
+## The local variety as a fourth plot {.inset}
+
+::: {.pic}
+![](../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bean field in Honduras with plots A, B and C marked next to the farmer's main plot"}
+
+[Photo: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - Is A better or worse than the local?
 - Is B better or worse than the local?
 - Is C better or worse than the local?
@@ -70,6 +104,18 @@ title-slide-attributes:
 [Record the name of the local variety.]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## How the analysis uses the checks {.gslide}
+
+![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="One farm of 300 shown in front. Each farm gives one ranking of three and three pairs with Local, and all farms join one model. The result plots the log-worth of every option and of Local, with the check set to zero"}
+
+[Both checks join one model. Local is one more item, so every option is compared with the check and with what farmers grow.]{.lead}
+
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
+
+::: notes
+This follows the beans example in the PlackettLuce vignette by Heather Turner. Each farmer gives one ranking of three, best to worst, and three comparisons with the local variety. Each comparison becomes a ranking of two, the option against an item called Local, and all four rankings join the same rankings object. Local is then estimated like any variety, on the same worth scale as the options and the embedded checks, and can be set as the reference. To model the effect of the environment with a Plackett-Luce tree, group the four rankings by farmer, so the tree splits farmers and not single comparisons. gosset::rank_tricot() does this preparation through its additional.rank argument, and gosset::reliability() then gives the probability that an option is preferred over the check or over Local, where 0.5 means equal. Because Local is a different variety on each farm, it stands for what farmers grow now, not for one named variety. In the example, B ranks highest, Local sits above the market check, and C falls below both. The plot shows log-worth with the check set to zero. Options to the right of the line are preferred over the check, and the bars show the uncertainty.
+:::
 
 ## How many
 

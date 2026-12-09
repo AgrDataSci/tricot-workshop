@@ -199,6 +199,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 /* figures from the gosset vignettes */
 .reveal .slides section.gslide { text-align: center; }
+.reveal .slides section.gslide .cite { text-align: left; }
 .reveal .slides section.gslide img.gfig { max-height: 590px; width: auto; margin: 0 auto; display: block; }
 .reveal .func { display: block; margin-top: 8px; font-size: .7em; color: $dkg; }
 .reveal .func code { background: $ltg; border-radius: 8px; padding: 4px 14px; color: $dkg; }

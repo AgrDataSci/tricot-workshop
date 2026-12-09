@@ -1,0 +1,190 @@
+"""Draw the session 11 figures on checks, as SVG with text kept as text.
+
+    checks-two-kinds.svg   three farms, an embedded check inside the triads, the farmer's own variety as a fourth plot
+    checks-choosing.svg    a pool of ten options, three of them checks
+    checks-analysis.svg    from the farmer's answers to the ClimMob results, with illustrative numbers
+
+Run from the repository root:
+    python3 script/session11-checks.py
+Writes assets/img/figures/11/<name>.svg and <name>.<lang>.svg for fr, es, pt and sw.
+"""
+from xml.sax.saxutils import escape
+
+OUT = 'assets/img/figures/11'
+GRN, BUR, LT, MID, INK, GRY = '#34512f', '#6b4044', '#e6ede3', '#5f7f58', '#18231a', '#4b5a4e'
+OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
+FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
+
+T = {
+ 'en': dict(of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+            k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
+            pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
+            new='New', from_tpp='Checks come from the TPP benchmarks',
+            c1='What the farmer says', c2='What ClimMob builds', c3='What you read',
+            best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
+            ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
+            illus='Illustrative numbers'),
+ 'fr': dict(of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+            k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
+            pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
+            new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
+            c1='Ce que dit l’agriculteur', c2='Ce que construit ClimMob', c3='Ce que vous lisez',
+            best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
+            ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
+            illus='Chiffres d’illustration'),
+ 'es': dict(of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+            k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
+            pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
+            new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
+            c1='Lo que dice el agricultor', c2='Lo que construye ClimMob', c3='Lo que usted lee',
+            best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
+            ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
+            illus='Números ilustrativos'),
+ 'pt': dict(of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+            k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
+            pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
+            new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
+            c1='O que o agricultor diz', c2='O que o ClimMob monta', c3='O que você lê',
+            best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
+            ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
+            illus='Números ilustrativos'),
+ 'sw': dict(of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+            k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
+            pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
+            new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
+            c1='Anachosema mkulima', c2='Anachojenga ClimMob', c3='Unachosoma',
+            best='Bora', worst='Mbaya', mine='kuliko yangu', bt='bora', wo='mbaya',
+            ranking='Upangaji', pairs='Jozi na Local', p1='Uwezekano wa kushinda kigezo', p2='Bora kuliko aina yake',
+            illus='Namba za mfano'),
+}
+
+
+def txt(x, y, s, size=18, fill=INK, weight=400, anchor='start'):
+    return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" font-weight="{weight}" '
+            f'text-anchor="{anchor}" {FONT}>{escape(s)}</text>')
+
+
+def plot(x, y, label, fill, size=78, dashed=False, fsize=20):
+    dash = ' stroke-dasharray="7 5"' if dashed else ''
+    stroke = INK if dashed else 'white'
+    out = f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="8" fill="{fill}" stroke="{stroke}" stroke-width="2.5"{dash}/>'
+    lines = label.split('\n')
+    for i, ln in enumerate(lines):
+        yy = y + size / 2 + 7 + (i - (len(lines) - 1) / 2) * (fsize + 2)
+        out += txt(x + size / 2, yy, ln, fsize, 'white', 700, 'middle')
+    return out
+
+
+def svg(w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
+            f'<rect width="{w}" height="{h}" fill="white"/>{body}</svg>\n')
+
+
+def two_kinds(L):
+    ckp = L.get('check_plot', L['check'])
+    farms = [['A', 'B', ckp], [ckp, 'C', 'D'], ['A', 'C', 'D']]
+    b = ''
+    for k, opts in enumerate(farms):
+        x0 = 30 + k * 330
+        b += f'<rect x="{x0}" y="20" width="300" height="420" rx="16" fill="{LT}"/>'
+        b += txt(x0 + 150, 58, f"{L['farm']} {k + 1}", 22, GRN, 800, 'middle')
+        for j, o in enumerate(opts):
+            b += plot(x0 + 18 + j * 92, 80, o, BUR if o == ckp else GRN, fsize=min(17, 112 / len(o)) if o == ckp else 26)
+        b += f'<path d="M{x0 + 22} 172 v10 h256 v-10" fill="none" stroke="{GRY}" stroke-width="2"/>'
+        b += txt(x0 + 150, 208, L['ranked'], min(20, 20 * 25 / len(L['ranked'])), GRY, 400, 'middle')
+        b += f'<line x1="{x0 + 150}" y1="222" x2="{x0 + 150}" y2="300" stroke="{GRY}" stroke-width="2" stroke-dasharray="4 4"/>'
+        b += txt(x0 + 158, 268, L['better'], min(20, 20 * 16 / len(L['better'])), GRY, 400, 'start')
+        b += plot(x0 + 102, 310, L['own'].replace(' ', '\n', 1), OWN[k], size=96, dashed=True, fsize=17)
+    y = 480
+    keys = [(GRN, L['k_new'], False), (BUR, L['k_check'], False), ('#b8863b', L['k_own'], True)]
+    x = 40
+    for c, s, d in keys:
+        dash = ' stroke-dasharray="5 4" stroke="#18231a" stroke-width="2"' if d else ''
+        b += f'<rect x="{x}" y="{y}" width="26" height="26" rx="5" fill="{c}"{dash}/>'
+        b += txt(x + 36, y + 21, s, 22, INK)
+        x += 64 + len(s) * 12
+    return svg(1020, 530, b)
+
+
+def choosing(L):
+    b = txt(30, 40, L['pool'], 24, INK, 800)
+    labels = [(f"{L['new']} {i}", GRN) for i in range(1, 8)]
+    labels[1:1] = [(L['market'], BUR)]
+    labels[5:5] = [(L['landrace'], BUR)]
+    labels.append((L['release'], BUR))
+    for i, (s, c) in enumerate(labels):
+        x, y = 30 + (i % 5) * 190, 70 + (i // 5) * 130
+        b += f'<rect x="{x}" y="{y}" width="172" height="110" rx="12" fill="{c}"/>'
+        words = s.split(' ')
+        lines = [s] if len(s) <= 13 or len(words) == 1 else [' '.join(words[:len(words) // 2 + len(words) % 2]), ' '.join(words[len(words) // 2 + len(words) % 2:])]
+        for k, ln in enumerate(lines):
+            b += txt(x + 86, y + 62 + (k - (len(lines) - 1) / 2) * 26, ln, 21, 'white', 700, 'middle')
+    b += txt(30, 360, L['from_tpp'], 20, GRY)
+    return svg(980, 380, b)
+
+
+def analysis(L):
+    b = ''
+    # farm cards stacked behind the first panel, to show it is one farm of many
+    for dx, shade in ((24, '#c9d6c4'), (12, '#d7e2d3')):
+        b += f'<rect x="{20 + dx}" y="{20 + dx}" width="310" height="470" rx="16" fill="{shade}"/>'
+    cols = [(20, L['c1']), (360, L['c2']), (700, L['c3b'])]
+    for x, t in cols:
+        b += f'<rect x="{x}" y="20" width="310" height="470" rx="16" fill="{LT}"/>'
+        b += txt(x + 155, 58, t, min(23, 23 * 22 / len(t)), GRN, 800, 'middle')
+    for x in (338, 678):
+        b += f'<path d="M{x} 255 l14 0 m-7 -8 l8 8 l-8 8" fill="none" stroke="{GRN}" stroke-width="4"/>'
+    ck = L['check']
+    ckp = L.get('check_plot', ck)
+    # farmer, farm 1 of many
+    b += txt(175, 88, f"{L['farm']} 1 {L['of']} 300", 18, GRY, 700, 'middle')
+    for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (ckp, BUR)]):
+        b += plot(48 + j * 88, 102, o, c, size=72, fsize=min(16, 104 / len(o)) if c == BUR else 24)
+    b += txt(40, 212, f"{L['best']}{L.get('colon', ': ')}B", 21, INK, 700)
+    b += txt(40, 240, f"{L['worst']}{L.get('colon', ': ')}{ck}", 21, INK, 700)
+    for k, (o, v) in enumerate([('A', L['bt']), ('B', L['bt']), (ck, L['wo'])]):
+        line = f"{o}{L.get('colon', ': ')}{v} {L['mine']}"
+        b += txt(40, 290 + k * 32, line, min(19, 19 * 24 / len(line)), INK)
+    b += plot(124, 392, L['own'].replace(' ', '\n', 1), OWN[0], size=80, dashed=True, fsize=15)
+    # climmob, one row per farm
+    def farm(y, n, r):
+        out = txt(380, y, f"{L['farm']} {n}", 16, GRY, 700)
+        return out + txt(380, y + 28, r, min(23, 23 * 14 / len(r)), INK, 700)
+    b += farm(100, 1, f"B > A > {ckp}")
+    for k, pr in enumerate(['A > Local, B > Local,', f'Local > {ckp}']):
+        b += txt(380, 154 + k * 22, pr, 18, GRY)
+    b += farm(212, 2, f"{ckp} > C > D")
+    b += txt(380, 262, L['plus3'], min(18, 18 * 25 / len(L['plus3'])), GRY)
+    b += farm(296, 3, "A > D > C")
+    b += txt(515, 362, '⋮', 26, GRY, 700, 'middle')
+    b += f'<line x1="380" y1="380" x2="650" y2="380" stroke="{GRY}" stroke-width="1.5"/>'
+    b += txt(380, 412, L['tot1'], min(19, 19 * 24 / len(L['tot1'])), INK, 700)
+    b += txt(380, 440, L['tot2'], min(18, 18 * 27 / len(L['tot2'])), GRY)
+    # results: worth of every item on one scale, Local and the check included
+    b += txt(716, 100, L['worth'], min(19, 19 * 27 / len(L['worth'])), GRY, 700)
+    # log-worth with the check as reference, as plotted by gosset for a PlackettLuce model
+    items = [('B', 0.63, 0.20, GRN), ('A', 0.41, 0.22, GRN), ('Local', 0.22, 0.12, OWN[0]),
+             (L.get('check_plot', ck), 0.0, 0.0, BUR), ('C', -0.47, 0.24, GRN)]
+    x0, x1, lo, hi = 812, 995, -0.9, 1.0
+    sx = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
+    top, bot = 120, 410
+    b += f'<rect x="{x0}" y="{top}" width="{x1 - x0}" height="{bot - top}" fill="white" stroke="{INK}" stroke-width="1.5"/>'
+    b += f'<line x1="{sx(0):.1f}" y1="{top}" x2="{sx(0):.1f}" y2="{bot}" stroke="#bbbbbb" stroke-width="2"/>'
+    for t in (-0.5, 0, 0.5):
+        b += f'<line x1="{sx(t):.1f}" y1="{bot}" x2="{sx(t):.1f}" y2="{bot + 6}" stroke="{INK}" stroke-width="1.5"/>'
+        b += txt(sx(t), bot + 28, f'{t:g}', 18, INK, 400, 'middle')
+    for k, (o, v, se, c) in enumerate(items):
+        yy = top + 32 + k * 56
+        b += txt(x0 - 10, yy + 7, o, min(19, 19 * 7 / len(o)), INK, 700, 'end')
+        if se:
+            b += f'<line x1="{sx(v - se):.1f}" y1="{yy}" x2="{sx(v + se):.1f}" y2="{yy}" stroke="{INK}" stroke-width="2.5"/>'
+        b += f'<circle cx="{sx(v):.1f}" cy="{yy}" r="9" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
+    b += txt(855, 478, L['illus'], 17, GRY, 400, 'middle')
+    return svg(1030, 524, b)
+
+
+for lang, L in T.items():
+    sfx = '' if lang == 'en' else '.' + lang
+    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis)):
+        open(f'{OUT}/{name}{sfx}.svg', 'w').write(fn(L))
+print('wrote checks-two-kinds, checks-choosing and checks-analysis in five languages')

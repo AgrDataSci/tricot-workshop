@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 08b27f0
+source-commit: fd38f8b
 translation: draft
 ---
 
@@ -60,11 +60,45 @@ translation: draft
 
 [A referência é a líder de mercado do segmento. Ela entra no ensaio como testemunha.]{.lead}
 
-## A variedade local como quarta parcela
+## Dois tipos de testemunhas {.gslide}
+
+![](../../assets/img/figures/11/checks-two-kinds.pt.svg){.gfig fig-alt="Três propriedades. Cada uma classifica três opções, às vezes com a testemunha integrada, e as compara com a sua variedade numa quarta parcela"}
+
+[A testemunha é a régua. As integradas respondem «melhor que o que o mercado oferece?», a local «melhor que o que eu planto?»]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Uma testemunha é uma variedade já conhecida, que serve de régua para as novas opções. O tricot usa dois tipos. As testemunhas integradas fazem parte das opções. O agricultor não sabe qual parcela tem a testemunha e a classifica junto com as outras duas, então cada propriedade traz evidência de como as novas opções se comparam com a mesma testemunha. A testemunha local é a variedade do agricultor, plantada como quarta parcela ao lado das três. Ela muda de uma propriedade para outra, por isso não é classificada com A, B e C. Em vez disso, o agricultor diz, para cada opção, se foi melhor ou pior que a variedade local. O manual pede para não tratar a variedade local como uma quarta opção D na classificação.
+:::
+
+## Escolher as testemunhas integradas
 
 ::: {.figside}
-![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Dois pesquisadores e seis agricultores. Cada agricultor testa três variedades e uma quarta parcela com a própria variedade local, de cor diferente em cada propriedade"}
+![](../../assets/img/figures/11/checks-choosing.pt.svg){fig-alt="Dez opções em grade. Sete novas em verde, e uma testemunha de mercado, uma crioula popular e uma lançada em 2022 em bordô"}
 
+- Das referências do TPP, quando existe
+- Sempre uma testemunha de mercado e uma crioula popular
+- E a última lançada, se houver
+:::
+
+[Cerca de 30% das opções são testemunhas. Elas entram no delineamento como qualquer outra opção.]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Parta do perfil de produto-alvo. Suas referências são as variedades que um novo produto precisa igualar ou superar, por isso são as testemunhas naturais. Em todo caso, inclua pelo menos três tipos. Uma testemunha de mercado, a variedade comercial líder do segmento, mostra se uma nova opção compete onde a semente é vendida. Uma variedade crioula popular mostra se ela supera o que os agricultores guardam e valorizam. A variedade lançada nos anos anteriores, quando existe, mostra o avanço desde o último lançamento, o ganho genético. Registre o tipo de entrada de cada testemunha, por exemplo testemunha comercial, do agricultor ou histórica, para que a análise saiba qual é qual.
+:::
+
+## A variedade local como quarta parcela {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Lavoura de feijão em Honduras com as parcelas A, B e C marcadas ao lado da área principal do agricultor"}
+
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - A é melhor ou pior que a local?
 - B é melhor ou pior que a local?
 - C é melhor ou pior que a local?
@@ -73,6 +107,18 @@ translation: draft
 [Registre o nome da variedade local.]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Como a análise usa as testemunhas {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Uma propriedade de 300 em destaque. Cada propriedade dá uma classificação de três e três pares com Local, e todas entram num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
+
+[As duas testemunhas entram num só modelo. Local é mais um item, então cada opção é comparada com a testemunha e com o que os agricultores plantam.]{.lead}
+
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
+
+::: notes
+Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá uma classificação de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira uma classificação de dois, a opção contra um item chamado Local, e as quatro classificações entram no mesmo objeto de classificações. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe as quatro classificações por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas. O gráfico mostra o log-valor com a testemunha fixada em zero. As opções à direita da linha são preferidas à testemunha, e as barras mostram a incerteza.
+:::
 
 ## Quantos
 
