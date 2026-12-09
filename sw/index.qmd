@@ -3,7 +3,7 @@ title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
 subtitle: "Warsha ya vitendo kwa kutumia mbinu ya tricot"
 toc: false
 source: index.qmd
-source-commit: e6a63f5
+source-commit: 73ff42d
 translation: draft
 ---
 
@@ -50,7 +50,7 @@ Kwa nini tricot, inavyofanya kazi, na tatizo lililo nyuma ya tatizo.
 | **Ushiriki katika uboreshaji wa mazao**<br>[Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika.]{.muted} | 30 | [fungua](slides/02-participation-in-crop-improvement.qmd) |
 | **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa chaguo tatu, vitalu pungufu, wakulima kama washiriki katika sayansi shirikishi na nafasi ya ClimMob.]{.muted} | 30 | [fungua](slides/03-introduction-to-tricot.qmd) |
 | **Mafunzo kutoka tricot**<br>[Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine.]{.muted} | 40 | [fungua](slides/04-lessons-learned.qmd) |
-| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
+| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo. Kinamalizika na Vyumba vya mazao I.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
 | **tricot kwa vitendo I. Zoezi la kuonja**<br>[Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob.]{.muted} | 50 | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Kufafanua
@@ -64,7 +64,7 @@ Kutoka matokeo hadi maamuzi, malengo ya jaribio na maswali ya utafiti.
 | **Kutoka matokeo hadi maamuzi**<br>[Karanga nchini Tanzania, kutoka kwenye mpangilio wa chaguo kulingana na upendeleo wa wakulima hadi maamuzi kuhusu uboreshaji wa mazao, mfumo wa mbegu na upanuzi.]{.muted} | 30 | [fungua](slides/09-from-results-to-decisions.qmd) |
 | **Kile ambacho tricot inaweza na haiwezi kupima**<br>[Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala.]{.muted} | 30 | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina**<br>[Nini, kwa ajili ya nani, wapi. Aina za majaribio, aina za mazao za kulinganisha, sifa, ukubwa wa sampuli na nani anashiriki.]{.muted} | 25 | [fungua](slides/11-define-trial-objectives.qmd) |
-| **Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye nyenzo nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua](slides/12-crop-rooms-II.qmd) |
+| **Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua](slides/12-crop-rooms-II.qmd) |
 | **Bajeti ya majaribio ya tricot**<br>[Sababu zinazoathiri gharama za jaribio la tricot na violezo vya bajeti.]{.muted} | 30 | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Kusanifu

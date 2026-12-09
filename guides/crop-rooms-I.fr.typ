@@ -95,7 +95,7 @@
 ]
 
 #step("20 min", "Trouver trois autres explications")[
-  Dessinez l’arbre du problème. Placez le problème sur le tronc, ses effets au-dessus et les causes possibles en dessous, avec une racine par levier : *génétique*, *pratiques culturales*, *après-récolte*, *marchés*. Demandez cinq fois « pourquoi ? » en partant de la cause la plus plausible. La sélection variétale est un levier parmi quatre.
+  Dessinez l’arbre du problème. Placez le problème sur le tronc, ses effets au-dessus et les causes possibles en dessous, avec une racine par catégorie : *génétique*, *pratiques culturales*, *après-récolte*, *marchés*. Demandez cinq fois « pourquoi ? » en partant de la cause la plus plausible. La sélection variétale est une catégorie parmi quatre.
   #v(0.1em)
   #card[
     #text(size: 8.5pt)[*Exemple, éleusine en Ouganda.* Les agriculteurs signalent des pertes de grains et demandent des épis aux doigts serrés. Ils font sécher les épis à même le sol. Une bâche de séchage peut répondre au problème.]

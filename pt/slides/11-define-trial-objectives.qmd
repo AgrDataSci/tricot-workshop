@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -338,20 +338,6 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 É uma amostra estratificada. Primeiro descubra quem forma o segmento de mercado, por exemplo com uma pesquisa ou o perfil de produto. Se 70% de quem planta e processa a cultura para esse segmento são mulheres, cerca de 70% dos agricultores do ensaio devem ser mulheres. Uma taxa fixa de 50-50 sobrerrepresenta um grupo e sub-representa o outro, e os resultados descrevem uma população que não existe. Use a mesma lógica para outros grupos que importam, como idade ou tarefa, e registre o grupo de cada agricultor para que a análise possa compará-los.
 :::
 
-## Para aprender mais
-
-::: {.res .video}
-[Vídeo (EN)]{.kind} **[Módulo 4. Heterogeneidade no melhoramento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes-alvo e tipologias de propriedades]{.muted}
-:::
-
-::: {.res .video}
-[Vídeo (EN)]{.kind} **[Módulo 5. Definição dos objetivos do ensaio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfis de produto, tipos de ensaio e tamanho da amostra]{.muted}
-:::
-
-::: {.res .book}
-[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 e 3, com as calculadoras]{.muted}
-:::
-
 ## Pergunte ao maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -366,6 +352,20 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 
 ::: notes
 O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+:::
+
+## Para aprender mais
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Módulo 4. Heterogeneidade no melhoramento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes-alvo e tipologias de propriedades]{.muted}
+:::
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Módulo 5. Definição dos objetivos do ensaio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfis de produto, tipos de ensaio e tamanho da amostra]{.muted}
+:::
+
+::: {.res .book}
+[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 e 3, com as calculadoras]{.muted}
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

@@ -61,7 +61,7 @@
   column-gutter: 0.4cm,
   card[
     #text(weight: "bold", fill: dkg)[You leave with]
-    - Options ranked across four levers
+    - Options ranked across four categories
     - A draft product profile and one research question
   ],
   card(fill: ltg2)[
@@ -82,7 +82,7 @@
 ]
 
 #step("20 min", "Map and rank options")[
-  List options for each lever: *varieties*, *management*, *post-harvest*, *markets*. Rank the best three by expected effect, cost and how soon farmers could use them. Mark the ones tricot can test, options farmers can compare side by side on their own farms or plates.
+  List options for each category: *varieties*, *management*, *post-harvest*, *markets*. Rank the best three by expected effect, cost and how soon farmers could use them. Mark the ones tricot can test, options farmers can compare side by side on their own farms or plates.
 ]
 
 #step("15 min", "Choose traits farmers can judge")[
@@ -111,7 +111,7 @@
 
 #pagebreak()
 
-#let levers = ("Varieties", "Management", "Post-harvest", "Markets")
+#let categories = ("Varieties", "Management", "Post-harvest", "Markets")
 #let sheet(kicker, title, ex: (:), note: none) = [
   #let sc = if ex.len() == 0 { 1.15 } else { 1 }
   #text(size: 8.5pt, fill: mdg, weight: "bold")[#kicker]
@@ -132,17 +132,17 @@
 
   #field("1. The validated problem, from Crop rooms I", 1.0cm * sc, body: ex.at("problem", default: none))
 
-  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options by lever. Rank the best three]
+  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options by category. Rank the best three]
   #v(-0.2em)
   #table(
     columns: (2.5cm, 1fr, 1.4cm, 2.4cm),
     stroke: 0.6pt + mdg,
     inset: 5pt,
     fill: (_, y) => if y == 0 { dkg },
-    head[Lever], head[Options], head[Rank], head[tricot can test?],
+    head[Category], head[Options], head[Rank], head[tricot can test?],
     ..range(4).map(i => {
       let r = ex.at("options", default: ((none, none, none), (none, none, none), (none, none, none), (none, none, none))).at(i)
-      (text(weight: "bold", fill: dkg, size: 9pt)[#levers.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
+      (text(weight: "bold", fill: dkg, size: 9pt)[#categories.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
     }).flatten(),
   )
 

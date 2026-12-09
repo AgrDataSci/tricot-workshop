@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -338,20 +338,6 @@ Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi 
 Hii ni sampuli ya matabaka. Kwanza tafuta nani wanaunda kundi la soko, kwa mfano kwa utafiti au wasifu wa bidhaa. Ikiwa 70% ya wanaolima na kusindika zao kwa kundi hili ni wanawake, takriban 70% ya wakulima wa jaribio wanapaswa kuwa wanawake. Uwiano wa kudumu wa 50-50 huwakilisha kundi moja kupita kiasi na jingine chini ya kiasi, na matokeo huelezea jamii isiyokuwepo. Tumia mantiki ileile kwa makundi mengine muhimu, kama umri au kazi, na andika kundi la kila mkulima ili uchambuzi uweze kuyalinganisha.
 :::
 
-## Kujifunza zaidi
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Moduli 4. Tofauti katika uboreshaji shirikishi wa mazao](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, mazingira lengwa na mgawanyo wa mashamba]{.muted}
-:::
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Moduli 5. Kuweka malengo ya jaribio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Wasifu wa bidhaa, aina za majaribio na ukubwa wa sampuli]{.muted}
-:::
-
-::: {.res .book}
-[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 2 na 3, pamoja na vikokotoo]{.muted}
-:::
-
 ## Uliza maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -366,6 +352,20 @@ Hii ni sampuli ya matabaka. Kwanza tafuta nani wanaunda kundi la soko, kwa mfano
 
 ::: notes
 maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Moduli 4. Tofauti katika uboreshaji shirikishi wa mazao](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, mazingira lengwa na mgawanyo wa mashamba]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Moduli 5. Kuweka malengo ya jaribio](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Wasifu wa bidhaa, aina za majaribio na ukubwa wa sampuli]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 2 na 3, pamoja na vikokotoo]{.muted}
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

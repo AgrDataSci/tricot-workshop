@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -597,20 +597,6 @@ Lista de autores do artigo de dados em preparação para a Scientific Data. Entr
 O mapa mostra a densidade de registros de ocorrência publicados pelo GBIF, do site do GBIF. Os pesquisadores publicam registros pelo GBIF e recebem crédito quando outros os baixam e citam. O tricot-data funciona do mesmo jeito para dados de ensaios, então cada equipe é creditada e os dados combinados dão percepções que nenhum ensaio sozinho dá.
 :::
 
-## Para aprender mais
-
-::: {.res .video}
-[Vídeo (EN)]{.kind} **[Módulo 6. Ética e fluxo de dados](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentimento, só os dados necessários, fluxo de dados nos dois sentidos]{.muted}
-:::
-
-::: {.res .video}
-[Vídeo (EN)]{.kind} **[Módulo 7. Dados FAIR e metadados](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadados, ontologias e SOPs]{.muted}
-:::
-
-::: {.res .book}
-[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulo 3]{.muted}
-:::
-
 ## Pergunte ao maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -625,6 +611,20 @@ O mapa mostra a densidade de registros de ocorrência publicados pelo GBIF, do s
 
 ::: notes
 O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+:::
+
+## Para aprender mais
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Módulo 6. Ética e fluxo de dados](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consentimento, só os dados necessários, fluxo de dados nos dois sentidos]{.muted}
+:::
+
+::: {.res .video}
+[Vídeo (EN)]{.kind} **[Módulo 7. Dados FAIR e metadados](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadados, ontologias e SOPs]{.muted}
+:::
+
+::: {.res .book}
+[Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulo 3]{.muted}
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

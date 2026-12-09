@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Photo : Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: be848f0
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -24,99 +24,6 @@ Chaque point est une ferme. La carte vient de tricot-data et se met à jour à c
 
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
-
-## Exemple. Tanzanie
-
-::: {.stats}
-
-::: {.stat}
-[1,203]{.num}
-
-producteurs d'arachide
-:::
-
-::: {.stat}
-[372]{.num}
-
-producteurs de haricot
-:::
-
-::: {.stat}
-[300]{.num}
-
-producteurs d'amarante
-:::
-
-::: {.stat}
-[2]{.num}
-
-variétés d'arachide homologuées
-:::
-
-:::
-
-[Les caractères de marché guident le choix. Les préférences varient selon la zone, le genre et le segment.]{.lead}
-
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Remplacez par le pays de l'atelier si des données existent.
-:::
-
-## L'amarante au Bénin, au Mali et en Tanzanie
-
-::: {.figtab}
-![](../../assets/img/figures/04/voss-map.png){fig-alt="Carte des sites d'essais"}
-
-|  | Bénin | Mali | Tanzanie |
-|---|---|---|---|
-| Agriculteurs | 794 | 969 | 300 |
-| Femmes | 33 % | 83 % | 30 % |
-| Taille du ménage | 16,7 | 18,4 | 3,9 |
-| Amarante vendue | 81 % | 40 % | 55 % |
-| Revenu tiré de l'amarante | 22 % | 24 % | 34 % |
-| Contact avec la vulgarisation | 86 % | 45 % | 80 % |
-:::
-
-[14 variétés de banque de gènes, 2 063 agriculteurs.]{.lead}
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Figure 1 et tableau 2 de Voss et al. (2025). Les parts d'amarante vendue et de revenu tiré de l'amarante portent sur les ménages qui vendent.
-:::
-
-## Chaque segment préfère des variétés différentes
-
-::: {.figpair}
-![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Estimations Plackett-Luce par segment d'agriculteurs"}
-
-![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Jeunes femmes spécialisées"}
-:::
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Figure 4 de Voss et al. (2025), avec le panneau b agrandi. Les jeunes femmes spécialisées préfèrent Poli, AM-NKGN et AVAM1939, et leur choix global suit le goût, le rendement et la taille des feuilles à la quatrième récolte.
-:::
-
-## Quatre segments d'agriculteurs {.wide-table}
-
-|  | Femmes âgées généralistes | Jeunes femmes spécialisées | Hommes âgés généralistes | Jeunes hommes spécialisés |
-|---|---|---|---|---|
-| Âge moyen | 43 | 35 | 45 | 34 |
-| Contrôle la vente et la production | Femmes | Femmes | Hommes | Hommes |
-| Part du revenu tirée de l'amarante | 22 % | 35 % | 14 % | 29 % |
-| Années de culture de l'amarante | 1,2 | 6,2 | 5,5 | 9,0 |
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-## {background-image="../../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
-
-[Ce que tricot nous a appris d'autre]{.band .bottom}
-
-[Photo : Neil Palmer]{.credit}
-
 
 ## Beaucoup d'agriculteurs, des résultats exacts
 
@@ -272,6 +179,92 @@ de capacité à se relever des chocs
 ::: notes
 Bihar, Inde, Seeds for Needs, 600 ménages. Fig. 3 de Gotor et al. (2021), indice de diversité de Simpson selon le nombre de variétés introduites de riz et de blé adoptées par un ménage. Les participants ont gagné 5 % en diversité du riz et 11 % pour le blé, et environ 7 % en capacité à se relever des chocs. Sans situation de référence ni randomisation, les auteurs ont utilisé un estimateur doublement robuste.
 :::
+
+## Les caractères de marché guident le choix
+
+::: {.stats}
+
+::: {.stat}
+[1,203]{.num}
+
+producteurs d'arachide
+:::
+
+::: {.stat}
+[372]{.num}
+
+producteurs de haricot
+:::
+
+::: {.stat}
+[300]{.num}
+
+producteurs d'amarante
+:::
+
+::: {.stat}
+[2]{.num}
+
+variétés d'arachide homologuées
+:::
+
+:::
+
+[Les préférences varient selon la zone, le genre et le segment.]{.lead}
+
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Essais d'arachide, de haricot et d'amarante en Tanzanie. Remplacez par les données du pays de l'atelier si elles existent.
+:::
+
+## L'amarante au Bénin, au Mali et en Tanzanie
+
+::: {.figtab}
+![](../../assets/img/figures/04/voss-map.png){fig-alt="Carte des sites d'essais"}
+
+|  | Bénin | Mali | Tanzanie |
+|---|---|---|---|
+| Agriculteurs | 794 | 969 | 300 |
+| Femmes | 33 % | 83 % | 30 % |
+| Taille du ménage | 16,7 | 18,4 | 3,9 |
+| Amarante vendue | 81 % | 40 % | 55 % |
+| Revenu tiré de l'amarante | 22 % | 24 % | 34 % |
+| Contact avec la vulgarisation | 86 % | 45 % | 80 % |
+:::
+
+[14 variétés de banque de gènes, 2 063 agriculteurs.]{.lead}
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figure 1 et tableau 2 de Voss et al. (2025). Les parts d'amarante vendue et de revenu tiré de l'amarante portent sur les ménages qui vendent.
+:::
+
+## Chaque segment préfère des variétés différentes
+
+::: {.figpair}
+![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Estimations Plackett-Luce par segment d'agriculteurs"}
+
+![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Jeunes femmes spécialisées"}
+:::
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Figure 4 de Voss et al. (2025), avec le panneau b agrandi. Les jeunes femmes spécialisées préfèrent Poli, AM-NKGN et AVAM1939, et leur choix global suit le goût, le rendement et la taille des feuilles à la quatrième récolte.
+:::
+
+## Quatre segments d'agriculteurs {.wide-table}
+
+|  | Femmes âgées généralistes | Jeunes femmes spécialisées | Hommes âgés généralistes | Jeunes hommes spécialisés |
+|---|---|---|---|---|
+| Âge moyen | 43 | 35 | 45 | 34 |
+| Contrôle la vente et la production | Femmes | Femmes | Hommes | Hommes |
+| Part du revenu tirée de l'amarante | 22 % | 35 % | 14 % | 29 % |
+| Années de culture de l'amarante | 1,2 | 6,2 | 5,5 | 9,0 |
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ## Risque climatique
 

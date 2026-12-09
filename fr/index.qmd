@@ -1,9 +1,9 @@
 ---
-title: "Conception d'expérimentations agricoles et alimentaires avec les agriculteurs et les consommateurs"
+title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs"
 subtitle: "Un atelier pratique fondé sur l'approche tricot"
 toc: false
 source: index.qmd
-source-commit: e6a63f5
+source-commit: 73ff42d
 translation: draft
 ---
 
@@ -50,7 +50,7 @@ L'intérêt de tricot, son fonctionnement et le problème derrière le problème
 | **La participation à l'amélioration des plantes**<br>[De Fisher et Gosset à la participation des agriculteurs et à l'expérimentation décentralisée.]{.muted} | 30 | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction à l'approche tricot**<br>[Comparaisons triadiques, blocs incomplets, agriculteurs acteurs de la science participative, et rôle de ClimMob.]{.muted} | 30 | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | **Enseignements tirés des essais tricot**<br>[Ce que dix ans d'essais tricot ont montré, avec des exemples en Tanzanie et dans d'autres pays.]{.muted} | 40 | [ouvrir](slides/04-lessons-learned.qmd) |
-| **Le problème derrière le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause.]{.muted} | 20 | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
+| **Le problème derrière le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause. Se termine par Salles par culture I.]{.muted} | 20 | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot en pratique I : exercice de dégustation**<br>[Une dégustation à l'aveugle avec trois options par participant, de la préparation des lots à la saisie des données dans ClimMob.]{.muted} | 50 | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Cadrer
@@ -64,7 +64,7 @@ Passer des résultats aux décisions, puis définir les objectifs de l'essai et 
 | **Des résultats aux décisions**<br>[L'arachide en Tanzanie : des classements des agriculteurs aux décisions en matière d'amélioration variétale, de systèmes semenciers et de changement d'échelle.]{.muted} | 30 | [ouvrir](slides/09-from-results-to-decisions.qmd) |
 | **Ce que tricot permet de tester, et ses limites**<br>[Variétés, pratiques, produits alimentaires et concepts ; vérifier l'adéquation de tricot ; les autres approches possibles.]{.muted} | 30 | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Objectifs de l'essai, choix des participants et des variétés**<br>[Quoi, pour qui, où : types d'essais, témoins, caractères, taille de l'échantillon et participants.]{.muted} | 25 | [ouvrir](slides/11-define-trial-objectives.qmd) |
-| **Groupes par culture II : espace des solutions et questions de recherche**<br>[Situer les options sur quatre leviers, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-crop-rooms-II.qmd) |
+| **Groupes par culture II : espace des solutions et questions de recherche**<br>[Situer les options sur quatre catégories, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-crop-rooms-II.qmd) |
 | **Budgétiser un essai tricot**<br>[Les principaux postes de dépenses d'un essai tricot et les modèles de budget.]{.muted} | 30 | [ouvrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Concevoir

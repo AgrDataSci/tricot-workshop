@@ -5,7 +5,7 @@ description: Use when a user plans, adapts or runs a tricot workshop or training
 
 # Experimental Design Workshop
 
-Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
 
 Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva), in its protocols layer, and maniva sends workshop and training questions here. The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
 
@@ -30,6 +30,7 @@ The tricot basics are self-study before the workshop, from the [handbook](https:
 2. **Adapt a session.** Edit the `.qmd` in `slides/`. Replace example data with data from the host country where they exist.
 3. **Write a new session.** Copy the structure of an existing deck and add it to `index.qmd`.
 4. **Prepare participants.** Point them to `prepare.qmd` and ask each team for a one-page case brief.
+5. **Make certificates.** Follow `certificates/README.md`. Course details, participant lists and signatures stay local and never go in the repository.
 
 ## Slide patterns
 
@@ -68,6 +69,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Show full DOIs.** Cite a paper as its short reference followed by the full DOI or handle as a link, not hidden behind the text. Put each citation on its own line, separated by `<br>` inside the `.cite` span.
 - **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit. The Reports column says which photos other maniva materials may use, yes, no (these materials only) or ask. Add it for every new photo, yes only when the photographer or centre has cleared it.
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
+- **Author order.** In `CITATION.cff` and `.zenodo.json`, Kauê de Sousa first, Rachel Chase second, the other authors in alphabetical order by family name, and Jacob van Etten last.
 - **Keep unpublished data out.** Ask before adding results from trials that are not yet public.
 - **Stay generic.** Keep place and date in `agenda.qmd`.
 - **Keep the map current.** Replace `assets/img/maps/` with the files from the latest tricot-data release, and update the numbers on the tricot-data slide.
@@ -92,6 +94,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the crop rooms |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
+| [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo by its description, credit and size |

@@ -21,7 +21,7 @@ project:
 
 website:
   title: "Experimental Design Workshop"
-  description: "Design of agricultural and food experiments with farmers and consumers. Open workshop materials using the tricot approach, part of maniva"
+  description: "Design of agrifood experiments with farmers and consumers. Open workshop materials using the tricot approach, part of maniva"
   site-url: https://agrdatasci.github.io/tricot-workshop/
   repo-url: https://github.com/AgrDataSci/tricot-workshop
   repo-actions: [edit, issue]

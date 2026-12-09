@@ -61,7 +61,7 @@
   column-gutter: 0.4cm,
   card[
     #text(weight: "bold", fill: dkg)[Résultats attendus]
-    - Des options classées selon quatre leviers
+    - Des options classées selon quatre catégories
     - Une ébauche de profil de produit et une question de recherche
   ],
   card(fill: ltg2)[
@@ -82,7 +82,7 @@
 ]
 
 #step("20 min", "Lister et classer les options")[
-  Listez les options pour chaque levier : *variétés*, *gestion*, *post-récolte*, *marchés*. Classez les trois meilleures selon l'effet attendu, le coût et le délai avant que les agriculteurs puissent les utiliser. Marquez celles que tricot peut tester, des options que les agriculteurs comparent côte à côte dans leur champ ou dans leur assiette.
+  Listez les options pour chaque catégorie : *variétés*, *gestion*, *post-récolte*, *marchés*. Classez les trois meilleures selon l'effet attendu, le coût et le délai avant que les agriculteurs puissent les utiliser. Marquez celles que tricot peut tester, des options que les agriculteurs comparent côte à côte dans leur champ ou dans leur assiette.
 ]
 
 #step("15 min", "Choisir des caractères que les agriculteurs peuvent juger")[
@@ -111,7 +111,7 @@
 
 #pagebreak()
 
-#let levers = ("Variétés", "Gestion", "Post-récolte", "Marchés")
+#let categories = ("Variétés", "Gestion", "Post-récolte", "Marchés")
 #let sheet(kicker, title, ex: (:), note: none) = [
   #let sc = if ex.len() == 0 { 1.15 } else { 1 }
   #text(size: 8.5pt, fill: mdg, weight: "bold")[#kicker]
@@ -132,17 +132,17 @@
 
   #field("1. Le problème validé, issu de Salles par culture I", 1.0cm * sc, body: ex.at("problem", default: none))
 
-  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options par levier. Classez les trois meilleures]
+  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options par catégorie. Classez les trois meilleures]
   #v(-0.2em)
   #table(
     columns: (2.5cm, 1fr, 1.4cm, 2.4cm),
     stroke: 0.6pt + mdg,
     inset: 5pt,
     fill: (_, y) => if y == 0 { dkg },
-    head[Levier], head[Options], head[Rang], head[Testable avec tricot ?],
+    head[Catégorie], head[Options], head[Rang], head[Testable avec tricot ?],
     ..range(4).map(i => {
       let r = ex.at("options", default: ((none, none, none), (none, none, none), (none, none, none), (none, none, none))).at(i)
-      (text(weight: "bold", fill: dkg, size: 9pt)[#levers.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
+      (text(weight: "bold", fill: dkg, size: 9pt)[#categories.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
     }).flatten(),
   )
 

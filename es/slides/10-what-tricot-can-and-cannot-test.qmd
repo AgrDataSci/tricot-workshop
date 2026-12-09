@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 0a80b33
+source-commit: fd53965
 translation: draft
 ---
 
@@ -103,11 +103,11 @@ Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto represe
 
 ## Volvamos a las tres historias
 
-| Caso | Palanca | Ajuste |
-|---|---|---|
-| Mijo africano | Secado en lonas | Sí |
-| Fonio | Árboles cortavientos | No solo, toma años |
-| Chontaduro | Fertilidad y densidad | En parte |
+| Caso | Categoría | Opción | Ajuste |
+|---|---|---|---|
+| Mijo africano | Poscosecha | Secado en lonas | Sí |
+| Fonio | Manejo | Árboles cortavientos | No solo, toma años |
+| Chontaduro | Manejo | Fertilidad y densidad | En parte |
 
 ## Cuando no es tricot
 

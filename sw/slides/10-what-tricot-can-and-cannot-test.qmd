@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 0a80b33
+source-commit: fd53965
 translation: draft
 ---
 
@@ -103,11 +103,11 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 
 ## Turudi kwenye hadithi tatu
 
-| Kesi | Nyenzo | Inafaa |
-|---|---|---|
-| Ulezi | Kukausha juu ya turubai | Ndiyo |
-| Fonio | Miti ya kuzuia upepo | Si peke yake, huchukua miaka |
-| Mchikichi wa pichi | Rutuba na msongamano | Kwa sehemu |
+| Kesi | Kategoria | Chaguo | Inafaa |
+|---|---|---|---|
+| Ulezi | Baada ya mavuno | Kukausha juu ya turubai | Ndiyo |
+| Fonio | Usimamizi | Miti ya kuzuia upepo | Si peke yake, huchukua miaka |
+| Mchikichi wa pichi | Usimamizi | Rutuba na msongamano | Kwa sehemu |
 
 ## Wakati si tricot
 

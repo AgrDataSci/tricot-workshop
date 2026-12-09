@@ -11,7 +11,7 @@
 
 # Experimental Design Workshop
 
-Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
 
 Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
 
@@ -33,6 +33,7 @@ Open materials for a workshop that treats product testing with users as a design
 | `assets/img/figures/` | Figures by session. Figures with words are SVG drawn by the scripts in `script/` |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
 | `assets/img/maniva/` | The maniva logo, CC BY 4.0, rights held by IPGRI (Bioversity International) |
+| `certificates/` | Blank certificate of completion and the script that fills it, see its [README](certificates/README.md) |
 | `decisions/` | Why the workshop is built the way it is |
 
 ## Use it for your workshop

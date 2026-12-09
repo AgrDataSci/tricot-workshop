@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: be848f0
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -24,99 +24,6 @@ Kila nukta ni shamba. Ramani inatoka tricot-data na husasishwa kila toleo.
 
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
-
-## Mfano. Tanzania
-
-::: {.stats}
-
-::: {.stat}
-[1,203]{.num}
-
-wakulima wa karanga
-:::
-
-::: {.stat}
-[372]{.num}
-
-wakulima wa maharage
-:::
-
-::: {.stat}
-[300]{.num}
-
-wakulima wa mchicha
-:::
-
-::: {.stat}
-[2]{.num}
-
-aina za karanga zilizoidhinishwa
-:::
-
-:::
-
-[Sifa za soko huongoza uchaguzi. Mapendeleo hutofautiana kwa eneo, jinsia na kundi.]{.lead}
-
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Badilisha kwa nchi ya warsha ikiwa data zipo.
-:::
-
-## Mchicha nchini Benin, Mali na Tanzania
-
-::: {.figtab}
-![](../../assets/img/figures/04/voss-map.png){fig-alt="Ramani ya maeneo ya majaribio"}
-
-|  | Benin | Mali | Tanzania |
-|---|---|---|---|
-| Wakulima | 794 | 969 | 300 |
-| Wanawake | 33% | 83% | 30% |
-| Ukubwa wa kaya | 16.7 | 18.4 | 3.9 |
-| Mchicha unaouzwa | 81% | 40% | 55% |
-| Mapato kutoka mchicha | 22% | 24% | 34% |
-| Mawasiliano na ugani | 86% | 45% | 80% |
-:::
-
-[Aina 14 kutoka benki ya jeni, wakulima 2,063.]{.lead}
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Kielelezo 1 na Jedwali 2 la Voss et al. (2025). Viwango vya mchicha unaouzwa na mapato kutoka mchicha ni kwa kaya zinazouza.
-:::
-
-## Kila kundi hupendelea aina tofauti
-
-::: {.figpair}
-![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Makadirio ya Plackett-Luce kwa kundi la wakulima"}
-
-![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Wanawake vijana waliobobea"}
-:::
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Kielelezo 4 cha Voss et al. (2025), sehemu b imekuzwa. Wanawake vijana waliobobea hupendelea Poli, AM-NKGN na AVAM1939, na uchaguzi wao wa jumla hufuata ladha, mavuno na ukubwa wa majani katika mavuno ya nne.
-:::
-
-## Makundi manne ya wakulima {.wide-table}
-
-|  | Wanawake wazee wa jumla | Wanawake vijana waliobobea | Wanaume wazee wa jumla | Wanaume vijana waliobobea |
-|---|---|---|---|---|
-| Umri wa wastani | 43 | 35 | 45 | 34 |
-| Hudhibiti uuzaji na uzalishaji | Wanawake | Wanawake | Wanaume | Wanaume |
-| Sehemu ya mapato kutoka mchicha | 22% | 35% | 14% | 29% |
-| Miaka ya kulima mchicha | 1.2 | 6.2 | 5.5 | 9.0 |
-
-[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-## {background-image="../../assets/img/photos/tanzania-21.jpg" background-size="cover" background-position="center" .photo}
-
-[Mengine ambayo tricot imetufundisha]{.band .bottom}
-
-[Picha: Neil Palmer]{.credit}
-
 
 ## Wakulima wengi, matokeo sahihi
 
@@ -272,6 +179,92 @@ uwezo wa kupona baada ya majanga
 ::: notes
 Bihar, India, Seeds for Needs, kaya 600. Kielelezo 3 cha Gotor et al. (2021), kipimo cha utofauti cha Simpson kwa idadi ya aina mpya za mpunga na ngano ambazo kaya ilitumia. Washiriki waliongeza asilimia 5 ya utofauti wa mpunga na 11 wa ngano, na takriban asilimia 7 ya uwezo wa kupona baada ya majanga. Hakukuwa na takwimu za msingi wala ugawaji nasibu, hivyo waandishi walitumia kikadiriaji imara mara mbili.
 :::
+
+## Sifa za soko huongoza uchaguzi
+
+::: {.stats}
+
+::: {.stat}
+[1,203]{.num}
+
+wakulima wa karanga
+:::
+
+::: {.stat}
+[372]{.num}
+
+wakulima wa maharage
+:::
+
+::: {.stat}
+[300]{.num}
+
+wakulima wa mchicha
+:::
+
+::: {.stat}
+[2]{.num}
+
+aina za karanga zilizoidhinishwa
+:::
+
+:::
+
+[Mapendeleo hutofautiana kwa eneo, jinsia na kundi.]{.lead}
+
+[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Majaribio ya karanga, maharage na mchicha nchini Tanzania. Badilisha kwa data ya nchi ya warsha pale zilipo.
+:::
+
+## Mchicha nchini Benin, Mali na Tanzania
+
+::: {.figtab}
+![](../../assets/img/figures/04/voss-map.png){fig-alt="Ramani ya maeneo ya majaribio"}
+
+|  | Benin | Mali | Tanzania |
+|---|---|---|---|
+| Wakulima | 794 | 969 | 300 |
+| Wanawake | 33% | 83% | 30% |
+| Ukubwa wa kaya | 16.7 | 18.4 | 3.9 |
+| Mchicha unaouzwa | 81% | 40% | 55% |
+| Mapato kutoka mchicha | 22% | 24% | 34% |
+| Mawasiliano na ugani | 86% | 45% | 80% |
+:::
+
+[Aina 14 kutoka benki ya jeni, wakulima 2,063.]{.lead}
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Kielelezo 1 na Jedwali 2 la Voss et al. (2025). Viwango vya mchicha unaouzwa na mapato kutoka mchicha ni kwa kaya zinazouza.
+:::
+
+## Kila kundi hupendelea aina tofauti
+
+::: {.figpair}
+![](../../assets/img/figures/04/voss-fig4.png){fig-alt="Makadirio ya Plackett-Luce kwa kundi la wakulima"}
+
+![](../../assets/img/figures/04/voss-fig4b.png){fig-alt="Wanawake vijana waliobobea"}
+:::
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Kielelezo 4 cha Voss et al. (2025), sehemu b imekuzwa. Wanawake vijana waliobobea hupendelea Poli, AM-NKGN na AVAM1939, na uchaguzi wao wa jumla hufuata ladha, mavuno na ukubwa wa majani katika mavuno ya nne.
+:::
+
+## Makundi manne ya wakulima {.wide-table}
+
+|  | Wanawake wazee wa jumla | Wanawake vijana waliobobea | Wanaume wazee wa jumla | Wanaume vijana waliobobea |
+|---|---|---|---|---|
+| Umri wa wastani | 43 | 35 | 45 | 34 |
+| Hudhibiti uuzaji na uzalishaji | Wanawake | Wanawake | Wanaume | Wanaume |
+| Sehemu ya mapato kutoka mchicha | 22% | 35% | 14% | 29% |
+| Miaka ya kulima mchicha | 1.2 | 6.2 | 5.5 | 9.0 |
+
+[Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
 ## Hatari ya tabianchi
 

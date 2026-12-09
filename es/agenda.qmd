@@ -51,7 +51,7 @@ Una agenda de cuatro días que usa todas las sesiones. Tómela como guía de tie
 | 09:30 | Diseño del ensayo en ClimMob | FacilitadorTaller | [abrir](slides/15-trial-design-on-climmob.qmd) |
 | 10:35 | ClimMob avanzado, diseño y operación | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
 | 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-sops-data-governance.qmd) |
-| 11:45 | Los bienes comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
+| 11:45 | Los comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot en la práctica II. Evaluación de plantas o productos alimentarios | FacilitadorTaller | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Otros casos (herramientas de integración) del país anfitrión | OrganizaciónAnfitriona | |
 | 15:30 | Certificados | OrganizaciónAnfitriona | |

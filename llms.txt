@@ -1,6 +1,6 @@
 # Experimental Design Workshop
 
-Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
 
 > Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. Slides are Quarto reveal.js files published on GitHub Pages. Part of maniva, the AgrDataSci open commons for on-farm testing.
 
@@ -22,6 +22,7 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 - [agenda.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/agenda.qmd): example agenda to adapt, with timing and order of the sessions
 - [decisions/01-workshop-as-a-design-process.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/01-workshop-as-a-design-process.md): why the workshop is built this way
 - [decisions/02-workshop-name.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/02-workshop-name.md): why the workshop has its name
+- [certificates/README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/certificates/README.md): make certificates of completion for the participants
 - [CITATION.cff](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/CITATION.cff): how to cite the materials
 - [Handbook](https://learn.climmob.net): Product testing with users in agriculture and food
 - [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories. This workshop sits in its protocols layer

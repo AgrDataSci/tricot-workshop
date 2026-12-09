@@ -1,0 +1,6 @@
+# Real course details, participant lists and signatures stay local
+course.yml
+participants.csv
+signatures/
+output/
+.cache/

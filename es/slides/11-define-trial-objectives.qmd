@@ -1,19 +1,19 @@
 ---
 title: "Definir los objetivos del ensayo. Selección de participantes y variedades"
-description: "Qué, para quién, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
+description: "Qué, quiénes, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-08.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
 ## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
 
-[¿Qué estamos probando, para quién y dónde?]{.band .bottom}
+[¿Qué estamos probando, con quiénes y dónde?]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
 
@@ -338,20 +338,6 @@ Hauser y sus colegas muestran que los agricultores que se suman a la investigaci
 Es una muestra estratificada. Primero averigüe quién forma el segmento de mercado, por ejemplo con una encuesta o el perfil de producto. Si el 70% de quienes siembran y procesan el cultivo para este segmento son mujeres, cerca del 70% de los agricultores del ensayo deben ser mujeres. Una tasa fija de 50-50 sobrerrepresenta a un grupo y subrepresenta al otro, y los resultados describen una población que no existe. Use la misma lógica para otros grupos que importan, como la edad o la tarea, y registre el grupo de cada agricultor para que el análisis pueda compararlos.
 :::
 
-## Para aprender más
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Módulo 4. Heterogeneidad en el mejoramiento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes objetivo y tipologías de fincas]{.muted}
-:::
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Módulo 5. Definición de los objetivos del ensayo](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfiles de producto, tipos de ensayo y tamaño de muestra]{.muted}
-:::
-
-::: {.res .book}
-[Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 y 3, con las calculadoras]{.muted}
-:::
-
 ## Pregunte a maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -366,6 +352,20 @@ Es una muestra estratificada. Primero averigüe quién forma el segmento de merc
 
 ::: notes
 maniva responde a partir de sus protocolos, los datos abiertos de ensayos, su base de conocimiento y sus flujos de análisis. Muéstrelo en vivo si hay conexión.
+:::
+
+## Para aprender más
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Módulo 4. Heterogeneidad en el mejoramiento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes objetivo y tipologías de fincas]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Módulo 5. Definición de los objetivos del ensayo](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfiles de producto, tipos de ensayo y tamaño de muestra]{.muted}
+:::
+
+::: {.res .book}
+[Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 y 3, con las calculadoras]{.muted}
 :::
 
 ## Gracias {.thanks background-color="#ffffff"}

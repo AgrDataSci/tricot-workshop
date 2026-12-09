@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: 0a80b33
+source-commit: 17f1590
 translation: draft
 ---
 
@@ -597,20 +597,6 @@ Orodha ya waandishi wa makala ya data inayoandaliwa kwa Scientific Data. Kila al
 Ramani inaonyesha wingi wa kumbukumbu za matukio zilizochapishwa kupitia GBIF, kutoka tovuti ya GBIF. Watafiti huchapisha kumbukumbu kupitia GBIF na hutambuliwa wengine wanapozipakua na kuzinukuu. tricot-data hufanya kazi kwa njia hiyohiyo kwa data za majaribio, hivyo kila timu inatambuliwa na data zilizounganishwa hutoa maarifa ambayo jaribio moja haliwezi.
 :::
 
-## Kujifunza zaidi
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Moduli 6. Maadili na mtiririko wa data](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Ridhaa, data ya kutosha tu, mtiririko wa data pande mbili]{.muted}
-:::
-
-::: {.res .video}
-[Video (EN)]{.kind} **[Moduli 7. Data za FAIR na metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontolojia na SOP]{.muted}
-:::
-
-::: {.res .book}
-[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 3]{.muted}
-:::
-
 ## Uliza maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -625,6 +611,20 @@ Ramani inaonyesha wingi wa kumbukumbu za matukio zilizochapishwa kupitia GBIF, k
 
 ::: notes
 maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Moduli 6. Maadili na mtiririko wa data](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Ridhaa, data ya kutosha tu, mtiririko wa data pande mbili]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Moduli 7. Data za FAIR na metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontolojia na SOP]{.muted}
+:::
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 3]{.muted}
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

@@ -1,9 +1,9 @@
 ---
-title: "Delineamento de experimentos agrícolas e alimentares com agricultores e consumidores"
+title: "Delineamento de experimentos agroalimentares com agricultores e consumidores"
 subtitle: "Uma oficina prática com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: e6a63f5
+source-commit: 73ff42d
 translation: draft
 ---
 
@@ -50,7 +50,7 @@ Por que tricot, como funciona, e o problema por trás do problema.
 | **A participação no melhoramento de plantas**<br>[De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel do ClimMob.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
 | **Lições aprendidas com o tricot**<br>[O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
-| **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa. Termina com Salas por cultura I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados no ClimMob.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Enquadrar
@@ -64,7 +64,7 @@ Dos resultados às decisões, objetivos do ensaio e perguntas de pesquisa.
 | **Dos resultados às decisões**<br>[Amendoim na Tanzânia, dos ranqueamentos dos agricultores às decisões sobre melhoramento genético, sistemas de sementes e ampliação de escala.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **O que o tricot pode e não pode testar**<br>[Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Definir os objetivos do ensaio. Seleção de participantes e variedades**<br>[O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
-| **Salas por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro alavancas, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
+| **Salas por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro categorias, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
 | **Orçamento de ensaios tricot**<br>[Os fatores de custo de um ensaio tricot e os modelos de orçamento.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Delinear

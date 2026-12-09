@@ -61,7 +61,7 @@
   column-gutter: 0.4cm,
   card[
     #text(weight: "bold", fill: dkg)[Matokeo yanayotarajiwa]
-    - Chaguo zilizopangwa kwa daraja katika nyenzo nne
+    - Chaguo zilizopangwa kwa daraja katika kategoria nne
     - Rasimu ya wasifu wa bidhaa na swali moja la utafiti
   ],
   card(fill: ltg2)[
@@ -82,7 +82,7 @@
 ]
 
 #step("20 min", "Orodhesheni na pangeni chaguo")[
-  Orodhesheni chaguo kwa kila nyenzo: *aina*, *usimamizi*, *baada ya mavuno*, *masoko*. Pangeni chaguo tatu bora kwa matokeo yanayotarajiwa, gharama na jinsi wakulima wanavyoweza kuzitumia mapema. Wekeni alama kwenye zile ambazo tricot inaweza kupima, chaguo ambazo wakulima hulinganisha bega kwa bega shambani au sahanini.
+  Orodhesheni chaguo kwa kila kategoria: *aina*, *usimamizi*, *baada ya mavuno*, *masoko*. Pangeni chaguo tatu bora kwa matokeo yanayotarajiwa, gharama na jinsi wakulima wanavyoweza kuzitumia mapema. Wekeni alama kwenye zile ambazo tricot inaweza kupima, chaguo ambazo wakulima hulinganisha bega kwa bega shambani au sahanini.
 ]
 
 #step("15 min", "Chagueni sifa ambazo wakulima wanaweza kuzipima")[
@@ -111,7 +111,7 @@
 
 #pagebreak()
 
-#let levers = ("Aina", "Usimamizi", "Baada ya mavuno", "Masoko")
+#let categories = ("Aina", "Usimamizi", "Baada ya mavuno", "Masoko")
 #let sheet(kicker, title, ex: (:), note: none) = [
   #let sc = if ex.len() == 0 { 1.15 } else { 1 }
   #text(size: 8.5pt, fill: mdg, weight: "bold")[#kicker]
@@ -132,17 +132,17 @@
 
   #field("1. Tatizo lililothibitishwa, kutoka Vyumba vya mazao I", 1.0cm * sc, body: ex.at("problem", default: none))
 
-  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Chaguo kwa kila nyenzo. Pangeni tatu bora]
+  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Chaguo kwa kila kategoria. Pangeni tatu bora]
   #v(-0.2em)
   #table(
     columns: (2.5cm, 1fr, 1.4cm, 2.4cm),
     stroke: 0.6pt + mdg,
     inset: 5pt,
     fill: (_, y) => if y == 0 { dkg },
-    head[Nyenzo], head[Chaguo], head[Daraja], head[Tricot inaweza kupima?],
+    head[Kategoria], head[Chaguo], head[Daraja], head[tricot inaweza kupima?],
     ..range(4).map(i => {
       let r = ex.at("options", default: ((none, none, none), (none, none, none), (none, none, none), (none, none, none))).at(i)
-      (text(weight: "bold", fill: dkg, size: 9pt)[#levers.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
+      (text(weight: "bold", fill: dkg, size: 9pt)[#categories.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
     }).flatten(),
   )
 

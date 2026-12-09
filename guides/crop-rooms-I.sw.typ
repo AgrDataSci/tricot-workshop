@@ -95,7 +95,7 @@
 ]
 
 #step("20 min", "Tafuteni maelezo matatu mbadala")[
-  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila eneo: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uzalishaji wa mbegu bora ni njia moja kati ya nne.
+  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila kategoria: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uzalishaji wa mbegu bora ni kategoria moja kati ya nne.
   #v(0.1em)
   #card[
     #text(size: 8.5pt)[*Mfano, ulezi nchini Uganda.* Nafaka huanguka, na wakulima wanaomba masuke yenye vidole vilivyokaribiana. Masuke hukaushwa kwenye udongo wazi. Turubai ya kukaushia inaweza kusaidia.]
