@@ -33,6 +33,7 @@ Open materials for a workshop that treats product testing with users as a design
 | `assets/img/figures/` | Figures by session. Figures with words are SVG drawn by the scripts in `script/` |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
 | `assets/img/maniva/` | The maniva logo, CC BY 4.0, rights held by IPGRI (Bioversity International) |
+| `certificates/` | Blank certificate of completion and the script that fills it, see its [README](certificates/README.md) |
 | `decisions/` | Why the workshop is built the way it is |
 
 ## Use it for your workshop

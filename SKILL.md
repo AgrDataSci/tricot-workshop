@@ -30,6 +30,7 @@ The tricot basics are self-study before the workshop, from the [handbook](https:
 2. **Adapt a session.** Edit the `.qmd` in `slides/`. Replace example data with data from the host country where they exist.
 3. **Write a new session.** Copy the structure of an existing deck and add it to `index.qmd`.
 4. **Prepare participants.** Point them to `prepare.qmd` and ask each team for a one-page case brief.
+5. **Make certificates.** Follow `certificates/README.md`. Course details, participant lists and signatures stay local and never go in the repository.
 
 ## Slide patterns
 
@@ -92,6 +93,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the crop rooms |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
+| [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo by its description, credit and size |

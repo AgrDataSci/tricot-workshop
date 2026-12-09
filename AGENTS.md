@@ -13,4 +13,6 @@ This repository holds open materials for the Experimental Design Workshop, "Desi
 9. Translations live in `fr/`, `es/`, `pt/` and `sw/`. English is the source. Follow the Languages section of `SKILL.md` and the glossary in `translations/glossary.csv`.
 10. AgrDataSci team members load the maniva suite skills (`ai-ready-suite` in AgrDataSci/ai-ready-documentation-skills) before any change. They set the branch and pull request rules for this repo.
 
+11. For certificates of completion, follow `certificates/README.md`. Never commit participant names, course details or signature images.
+
 For evidence, protocols, trial data and the team's analytical approaches, follow the links in the "Rules for the assistant" section of `SKILL.md`.
