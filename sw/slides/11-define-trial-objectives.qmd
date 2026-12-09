@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3825a87
+source-commit: 08b27f0
 translation: draft
 ---
 
@@ -19,12 +19,22 @@ translation: draft
 
 ## Aina nne za majaribio
 
+:::: {.columns}
+
+::: {.column width="58%"}
 | Aina | Chaguo | Vigezo | Kanuni |
 |---|---|---|---|
 | Uboreshaji wa awali, benki ya jeni | Kuanzia 25 | Aina 3 za kienyeji | Majaribio 30 kwa kila chaguo |
 | Hatua ya mwisho, kuidhinisha | 8 hadi 14 | 30% | Misimu miwili, baki na nusu |
 | Mfumo wa mbegu, uhamasishaji | 5 hadi 10 | 30% | Majaribio 30 kwa kila chaguo |
 | Walaji, bidhaa | Hadi 8 | Bidhaa ya sokoni | Majaribio 50 kwa kila chaguo |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.sw.svg){fig-alt="Mtandao wa chaguo tisa, kila moja katika mashamba matatu. Vitatu ni vigezo, kwa rangi ya divai"}
+:::
+
+::::
 
 [[Moduli 5. Kuweka malengo ya jaribio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 

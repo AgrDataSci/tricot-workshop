@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3825a87
+source-commit: 08b27f0
 translation: draft
 ---
 
@@ -19,12 +19,22 @@ translation: draft
 
 ## Cuatro tipos de ensayos
 
+:::: {.columns}
+
+::: {.column width="58%"}
 | Tipo | Opciones | Testigos | Regla |
 |---|---|---|---|
 | Premejoramiento, banco de germoplasma | Desde 25 | 3 variedades locales | 30 pruebas por opción |
 | Etapa final, liberación | 8 a 14 | 30% | Dos temporadas, quedarse con la mitad |
 | Sistema de semillas, promoción | 5 a 10 | 30% | 30 pruebas por opción |
 | Consumidores, producto | Hasta 8 | Un producto del mercado | 50 pruebas por opción |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.es.svg){fig-alt="Red de nueve opciones, cada una en tres fincas. Tres son testigos, en burdeos"}
+:::
+
+::::
 
 [[Módulo 5. Definir los objetivos del ensayo (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 

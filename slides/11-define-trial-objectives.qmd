@@ -16,12 +16,22 @@ title-slide-attributes:
 
 ## Four types of trials
 
+:::: {.columns}
+
+::: {.column width="58%"}
 | Type | Options | Checks | Rule |
 |---|---|---|---|
 | Pre-breeding, genebank | From 25 | 3 local varieties | 30 tests per option |
 | Late-stage, release | 8 to 14 | 30% | Two seasons, keep half |
 | Seed system, promotion | 5 to 10 | 30% | 30 tests per option |
 | Consumer, product | Up to 8 | A market product | 50 tests per option |
+:::
+
+::: {.column width="42%"}
+![](../assets/img/figures/11/check-embedded.svg){fig-alt="Network of nine options, each on three farms. Three of them are checks, shown in burgundy"}
+:::
+
+::::
 
 [[Module 5. Defining trial objectives](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
