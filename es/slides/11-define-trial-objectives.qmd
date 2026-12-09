@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 12df60c
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Perfil de producto objetivo
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Requisito | ID | Tipo | Característica |
+|:--|:--|:--|:--|
+| [Esencial: mantener]{.req .m} | TR-00275 | Biótico - plagas | Daño por milpiés |
+| [Esencial: mejorar]{.req .i} | TR-00274 | Fisiológico | Índice de supervivencia |
+| [Esencial: mantener]{.req .m} | TR-00273 | Fenológico | Madurez |
+| [Esencial: mantener]{.req .m} | TR-00271 | Biótico - plagas | Reacción al gorgojo del camote |
+| [Esencial: mantener]{.req .m} | TR-00270 | Biótico - enfermedades | Síntomas de virus |
+| [Deseable]{.req .n} | TR-00268 | Morfológico | Hábito de crecimiento |
+| [Esencial: mantener]{.req .m} | TR-00267 | Agronómico | Vigor de las guías |
+| [Esencial: mejorar]{.req .i} | TR-00266 | Agronómico | Rendimiento total de follaje |
+| [Esencial: mantener]{.req .m} | TR-00264 | Calidad - visual | Forma principal de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00263 | Calidad - visual | Tamaño de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00262 | Morfológico | Número de raíces reservantes por planta cosechada |
+| [Esencial: mejorar]{.req .i} | TR-00261 | Agronómico | Rendimiento total de raíces reservantes |
+
+[Camote, África oriental y austral. 12 de 23 características. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [La referencia es el líder del mercado en el segmento. Entra al ensayo como testigo.]{.lead}
 

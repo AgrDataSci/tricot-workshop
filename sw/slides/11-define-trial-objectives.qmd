@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 12df60c
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Wasifu wa bidhaa lengwa
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Hitaji | ID | Aina | Sifa |
+|:--|:--|:--|:--|
+| [Muhimu: dumisha]{.req .m} | TR-00275 | Kibiolojia - wadudu | Uharibifu wa majongoo |
+| [Muhimu: boresha]{.req .i} | TR-00274 | Kifiziolojia | Kiwango cha kuishi |
+| [Muhimu: dumisha]{.req .m} | TR-00273 | Kifenolojia | Kukomaa |
+| [Muhimu: dumisha]{.req .m} | TR-00271 | Kibiolojia - wadudu | Mwitikio kwa fukusi wa viazi vitamu |
+| [Muhimu: dumisha]{.req .m} | TR-00270 | Kibiolojia - magonjwa | Dalili za virusi |
+| [Inapendeza kuwa nayo]{.req .n} | TR-00268 | Kimofolojia | Mtindo wa ukuaji wa mmea |
+| [Muhimu: dumisha]{.req .m} | TR-00267 | Kiagronomia | Nguvu ya marando |
+| [Muhimu: boresha]{.req .i} | TR-00266 | Kiagronomia | Mavuno ya majani kwa jumla |
+| [Muhimu: dumisha]{.req .m} | TR-00264 | Ubora - wa kuona | Umbo kuu la viazi |
+| [Muhimu: dumisha]{.req .m} | TR-00263 | Ubora - wa kuona | Ukubwa wa viazi |
+| [Muhimu: dumisha]{.req .m} | TR-00262 | Kimofolojia | Idadi ya viazi kwa kila mmea uliovunwa |
+| [Muhimu: boresha]{.req .i} | TR-00261 | Kiagronomia | Mavuno ya viazi kwa jumla |
+
+[Viazi vitamu, Afrika Mashariki na Kusini. Sifa 12 kati ya 23. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [Kipimo ni kiongozi wa soko katika kundi hilo. Huingia katika jaribio kama kigezo.]{.lead}
 

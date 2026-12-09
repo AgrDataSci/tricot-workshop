@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 12df60c
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Perfil de produto-alvo
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Requisito | ID | Tipo | Característica |
+|:--|:--|:--|:--|
+| [Essencial: manter]{.req .m} | TR-00275 | Biótico - pragas | Dano por milípedes |
+| [Essencial: melhorar]{.req .i} | TR-00274 | Fisiológico | Índice de sobrevivência |
+| [Essencial: manter]{.req .m} | TR-00273 | Fenológico | Maturidade |
+| [Essencial: manter]{.req .m} | TR-00271 | Biótico - pragas | Reação ao gorgulho-da-batata-doce |
+| [Essencial: manter]{.req .m} | TR-00270 | Biótico - doenças | Sintomas de vírus |
+| [Desejável]{.req .n} | TR-00268 | Morfológico | Hábito de crescimento |
+| [Essencial: manter]{.req .m} | TR-00267 | Agronômico | Vigor das ramas |
+| [Essencial: melhorar]{.req .i} | TR-00266 | Agronômico | Produtividade total de folhagem |
+| [Essencial: manter]{.req .m} | TR-00264 | Qualidade - visual | Formato principal da raiz tuberosa |
+| [Essencial: manter]{.req .m} | TR-00263 | Qualidade - visual | Tamanho da raiz tuberosa |
+| [Essencial: manter]{.req .m} | TR-00262 | Morfológico | Número de raízes tuberosas por planta colhida |
+| [Essencial: melhorar]{.req .i} | TR-00261 | Agronômico | Produtividade total de raízes tuberosas |
+
+[Batata-doce, África Oriental e Austral. 12 de 23 características. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [A referência é a líder de mercado do segmento. Ela entra no ensaio como testemunha.]{.lead}
 

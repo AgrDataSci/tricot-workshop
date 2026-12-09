@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 12df60c
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Profil de produit cible
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Exigence | ID | Type | Caractère |
+|:--|:--|:--|:--|
+| [Essentiel : maintenir]{.req .m} | TR-00275 | Biotique - ravageurs | Dégâts de mille-pattes |
+| [Essentiel : améliorer]{.req .i} | TR-00274 | Physiologique | Indice de survie |
+| [Essentiel : maintenir]{.req .m} | TR-00273 | Phénologique | Maturité |
+| [Essentiel : maintenir]{.req .m} | TR-00271 | Biotique - ravageurs | Réaction au charançon de la patate douce |
+| [Essentiel : maintenir]{.req .m} | TR-00270 | Biotique - maladies | Symptômes viraux |
+| [Souhaitable]{.req .n} | TR-00268 | Morphologique | Port de la plante |
+| [Essentiel : maintenir]{.req .m} | TR-00267 | Agronomique | Vigueur des lianes |
+| [Essentiel : améliorer]{.req .i} | TR-00266 | Agronomique | Rendement total en feuillage |
+| [Essentiel : maintenir]{.req .m} | TR-00264 | Qualité - visuelle | Forme principale des racines tubéreuses |
+| [Essentiel : maintenir]{.req .m} | TR-00263 | Qualité - visuelle | Taille des racines tubéreuses |
+| [Essentiel : maintenir]{.req .m} | TR-00262 | Morphologique | Nombre de racines tubéreuses par plante récoltée |
+| [Essentiel : améliorer]{.req .i} | TR-00261 | Agronomique | Rendement total en racines tubéreuses |
+
+[Patate douce, Afrique de l'Est et australe. 12 caractères sur 23. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [La référence est le leader du marché dans le segment. Elle entre dans l'essai comme témoin.]{.lead}
 
