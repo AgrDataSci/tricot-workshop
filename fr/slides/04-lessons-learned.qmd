@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Photo : Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5bca9fe
+source-commit: be848f0
 translation: draft
 ---
 
@@ -472,14 +472,14 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. 
 
 ## Dégustation à domicile et centrale concordent {.gslide}
 
-![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, dégustation centrale et à domicile, Ghana"}
+![](../../assets/img/figures/04/moyo-fig4ab.fr.svg){.gfig fig-alt="Log-worth, dégustation centrale et à domicile, Ghana"}
 
 [PG17136-N1 arrive en tête au Ghana, en dégustation centrale comme à domicile.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Plackett-Luce de la dégustation centrale (A) et à domicile (B). La dégustation à domicile a des intervalles plus larges, mais le meilleur génotype est le même.
+Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Plackett-Luce de la dégustation centrale (A) et à domicile (B). La dégustation à domicile a des intervalles plus larges, mais le meilleur génotype est le même. Figure redessinée à partir de la figure publiée, avec un texte plus grand, valeurs lues sur celle-ci.
 :::
 
 ## Tests consommateurs, gari et eba

@@ -53,7 +53,7 @@ zone_n = zone.reindex(sites).value_counts()
 
 # ---- style, as the earlier slide figures ------------------------------------
 # Text at 22 pt reads at about the size of the session 07 figures on a slide.
-# The two long entry lists keep their names at 15 pt so 30 rows still fit.
+# The two long entry lists keep their names at 16 pt so 30 rows still fit.
 # Colour-blind safe colours. ColorBrewer Dark2 for one or two series, Okabe-Ito
 # for four zones, ColorBrewer RdBu for passes and fails.
 DARK2 = ['#1b9e77', '#d95f02', '#7570b3', '#e7298a']
@@ -93,13 +93,13 @@ def side(r, s):
 # 4. Entries ranked by fewer than 50 farmers are left out.
 # 5. Bars are 1 quasi standard error; blue clearly above 0.5, red clearly below.
 d = rel[(rel.season == 'pooled') & (rel.genotype != CHECK) & (rel.n >= N_MIN)].sort_values('reliability')
-fig, ax = plt.subplots(figsize=(7, 7.6))
+fig, ax = plt.subplots(figsize=(7, 8.2))
 y = range(len(d))
 ax.errorbar(d.reliability, y, xerr=d.se, fmt='none', ecolor=GREY, capsize=3, lw=1)
-ax.scatter(d.reliability, y, c=[side(r, s) for r, s in zip(d.reliability, d.se)], s=45, zorder=3)
+ax.scatter(d.reliability, y, c=[side(r, s) for r, s in zip(d.reliability, d.se)], s=70, zorder=3)
 ax.axvline(0.5, color='#4d4d4d', lw=1.5)
 ax.set_yticks(list(y))
-ax.set_yticklabels(d.genotype, fontsize=15)
+ax.set_yticklabels(d.genotype, fontsize=16)
 ax.set_xlabel(f'Probability of being preferred\nover {CHECK}')
 save(fig, 'reliability-pooled')
 
@@ -134,7 +134,7 @@ ax.set_yticklabels(show)
 ax.invert_yaxis()
 ax.set_xlabel(f'Probability of being preferred over {CHECK}')
 ax.set_xticks([0.3, 0.5, 0.7, 0.9])
-ax.legend(frameon=False, loc='upper center', bbox_to_anchor=(0.45, -0.22), ncol=2, fontsize=17)
+ax.legend(frameon=False, loc='upper center', bbox_to_anchor=(0.45, -0.22), ncol=2, fontsize=21, markerscale=1.3)
 save(fig, 'zones')
 
 # ---- Step 5, profile gate and selection index -------------------------------
@@ -145,20 +145,26 @@ save(fig, 'zones')
 # 4. Entries ranked for overall preference by fewer than 50 farmers are left out.
 n_ov = rel[rel.season == 'pooled'].set_index('genotype').n
 g1 = gate[(gate.tpp_id == 'TPP00420') & (gate.genotype.map(n_ov) >= N_MIN)].sort_values('index_farmer')
-fig, ax = plt.subplots(figsize=(7, 7.6))
+fig, ax = plt.subplots(figsize=(7, 8.6))
 y = range(len(g1))
 for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
     ax.plot([a, b], [i, i], color='#bababa', lw=1, zorder=1)
-ax.scatter(g1.index_profile, y, marker='s', s=40, color=DARK2[2], label='Profile weights', zorder=3)
-ax.scatter(g1.index_farmer, y, marker='o', s=45, zorder=3,
+ax.scatter(g1.index_profile, y, marker='s', s=60, color=DARK2[2], label='Profile weights', zorder=3)
+ax.scatter(g1.index_farmer, y, marker='o', s=70, zorder=3,
            color=[{'passes': RDBU['pos'], 'fails': RDBU['neg']}.get(v, '#bababa') for v in g1.verdict],
            label='Farmer weights\nblue no flag\nred flagged\ngrey too few farmers')
 ax.axvline(0.5, color='#4d4d4d', lw=1)
 ax.set_yticks(list(y))
-ax.set_yticklabels(g1.genotype, fontsize=15)
+ax.set_yticklabels(g1.genotype, fontsize=16)
 ax.set_xlabel(f'Selection index (0.5 = {CHECK})', fontsize=19)
 ax.set_xticks([0.40, 0.45, 0.50, 0.55])
-ax.legend(frameon=False, loc='upper left', fontsize=15)
+from matplotlib.lines import Line2D
+keys = [Line2D([], [], marker='s', ls='', ms=9, color=DARK2[2], label='Profile weights'),
+        Line2D([], [], marker='o', ls='', ms=10, color=RDBU['pos'], label='Farmer, no flag'),
+        Line2D([], [], marker='o', ls='', ms=10, color=RDBU['neg'], label='Farmer, flagged'),
+        Line2D([], [], marker='o', ls='', ms=10, color='#bababa', label='Too few farmers')]
+ax.legend(handles=keys, frameon=False, loc='upper center', bbox_to_anchor=(0.32, -0.12), ncol=2, fontsize=17,
+          columnspacing=0.8, handletextpad=0.2)
 save(fig, 'index')
 
 print('wrote reliability-pooled.svg, kendall-tau.svg, zones.svg, index.svg')

@@ -67,7 +67,7 @@ def graph(blocks):
     return g, count
 
 
-def draw(ax, blocks, title, sub, center=None, checks=(), big=1.0):
+def draw(ax, blocks, title, sub, center=None, checks=(), big=1.0, tsize=28, ssize=20, wrap=60):
     g, count = graph(blocks)
     if center:
         others = [n for n in g.nodes if n != center]
@@ -77,32 +77,37 @@ def draw(ax, blocks, title, sub, center=None, checks=(), big=1.0):
     nx.draw_networkx_edges(g, pos, ax=ax, edge_color=LINE,
                            width=[2.2 * g[u][v]['weight'] for u, v in g.edges])
     colors = [BURGUNDY if n == center or n in checks else GREEN for n in g.nodes]
-    sizes = [700 + 330 * count[n] for n in g.nodes]
+    sizes = [(1100 + 520 * count[n]) * big ** 2 for n in g.nodes]
     nx.draw_networkx_nodes(g, pos, ax=ax, node_color=colors, node_size=sizes, edgecolors='white', linewidths=2)
     nx.draw_networkx_labels(g, pos, ax=ax, labels={n: f'{n}\n×{count[n]}' for n in g.nodes},
-                            font_color='white', font_size=11 * big, font_weight='bold', font_family='Inter')
-    ax.text(0, 1.10, title, transform=ax.transAxes, fontsize=20 * big, fontweight='bold', color=INK, va='bottom')
-    ax.text(0, 1.04, sub, transform=ax.transAxes, fontsize=13 * big, color='#4b5a4e', va='bottom')
+                            font_color='white', font_size=18 * big, font_weight='bold', font_family='Inter')
+    import textwrap
+    sub = '\n'.join(textwrap.wrap(sub, wrap))
+    n = sub.count('\n') + 1
+    ax.annotate(sub, (0, 1), xycoords='axes fraction', xytext=(0, 14), textcoords='offset points',
+                fontsize=ssize, color='#4b5a4e', va='bottom', linespacing=1.15)
+    ax.annotate(title, (0, 1), xycoords='axes fraction', xytext=(0, 14 + n * ssize * 1.2 + 8), textcoords='offset points',
+                fontsize=tsize, fontweight='bold', color=INK, va='bottom')
     ax.set_axis_off()
-    ax.margins(0.12)
+    ax.margins(0.09)
 
 
 for lang, L in LABELS.items():
     check_every = [[L['check'], a, b] for a, b in pairs]
-    fig, axes = plt.subplots(1, 2, figsize=(14, 6.6), dpi=200)
-    draw(axes[0], balanced, L['balanced'], L['balanced_sub'])
-    draw(axes[1], check_every, L['every'], L['every_sub'], center=L['check'])
-    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.03, top=0.82, wspace=0.2)
+    fig, axes = plt.subplots(1, 2, figsize=(14, 7.2), dpi=200)
+    draw(axes[0], balanced, L['balanced'], L['balanced_sub'], wrap=34, big=1.3)
+    draw(axes[1], check_every, L['every'], L['every_sub'], center=L['check'], wrap=34, big=1.3)
+    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.03, top=0.74, wspace=0.2)
     suffix = '' if lang == 'en' else '.' + lang
     fig.savefig(f'assets/img/figures/03/balanced-network{suffix}.svg', facecolor='white', metadata={'Date': None})
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(7.4, 7.4), dpi=200)
-    draw(ax, balanced, L['embedded'], L['embedded_sub'], checks=('C', 'E', 'G'), big=1.35)
+    draw(ax, balanced, L['embedded'], L['embedded_sub'], checks=('C', 'E', 'G'), big=1.2, tsize=26, ssize=20, wrap=38)
     from matplotlib.lines import Line2D
-    keys = [Line2D([], [], marker='o', ls='', ms=16, color=c, label=t) for c, t in ((GREEN, L['option']), (BURGUNDY, L['check']))]
-    ax.legend(handles=keys, loc='upper left', bbox_to_anchor=(0, 1.02), ncol=2, frameon=False, fontsize=16,
-              handletextpad=0.3, columnspacing=1.2, prop={'family': 'Inter', 'size': 16})
-    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.03, top=0.80)
+    keys = [Line2D([], [], marker='o', ls='', ms=20, color=c, label=t) for c, t in ((GREEN, L['option']), (BURGUNDY, L['check']))]
+    ax.legend(handles=keys, loc='upper left', bbox_to_anchor=(0, -0.01), ncol=2, frameon=False, fontsize=20,
+              handletextpad=0.3, columnspacing=1.2, prop={'family': 'Inter', 'size': 20})
+    fig.subplots_adjust(left=0.03, right=0.97, bottom=0.10, top=0.76)
     fig.savefig(f'assets/img/figures/11/check-embedded{suffix}.svg', facecolor='white', metadata={'Date': None})
     plt.close(fig)

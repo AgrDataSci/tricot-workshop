@@ -469,14 +469,14 @@ Fig. 2 of Dorado-Betancourt et al. (2026), simulated maize grain yield. With 30 
 
 ## Home and central tasting agree {.gslide}
 
-![](../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, central and home tasting, Ghana"}
+![](../assets/img/figures/04/moyo-fig4ab.svg){.gfig fig-alt="Log-worth, central and home tasting, Ghana"}
 
 [PG17136-N1 leads in Ghana, in central and in home tasting.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, boiled sweetpotato. Fig. 4A and B of Moyo et al. (2021), Plackett-Luce estimates from central tasting (A) and home tasting (B). Home tasting has wider intervals, but the top genotype is the same.
+Ghana, boiled sweetpotato. Fig. 4A and B of Moyo et al. (2021), Plackett-Luce estimates from central tasting (A) and home tasting (B). Home tasting has wider intervals, but the top genotype is the same. Redrawn from the published figure with larger text, values read from it.
 :::
 
 ## Consumer testing, gari and eba

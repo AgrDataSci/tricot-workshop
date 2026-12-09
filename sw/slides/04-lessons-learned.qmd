@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5bca9fe
+source-commit: be848f0
 translation: draft
 ---
 
@@ -472,14 +472,14 @@ Walaji 1,433 wa viazi vitamu vilivyochemshwa nchini Ghana na Uganda. Ladha ilion
 
 ## Uonjaji nyumbani na wa pamoja unakubaliana {.gslide}
 
-![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, uonjaji wa pamoja na nyumbani, Ghana"}
+![](../../assets/img/figures/04/moyo-fig4ab.sw.svg){.gfig fig-alt="Log-worth, uonjaji wa pamoja na nyumbani, Ghana"}
 
 [PG17136-N1 inaongoza Ghana, katika uonjaji wa pamoja na nyumbani.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, viazi vitamu vilivyochemshwa. Kielelezo 4A na B cha Moyo et al. (2021), makadirio ya Plackett-Luce kutoka uonjaji wa pamoja (A) na nyumbani (B). Uonjaji wa nyumbani una vipindi vipana zaidi, lakini aina bora ni ileile.
+Ghana, viazi vitamu vilivyochemshwa. Kielelezo 4A na B cha Moyo et al. (2021), makadirio ya Plackett-Luce kutoka uonjaji wa pamoja (A) na nyumbani (B). Uonjaji wa nyumbani una vipindi vipana zaidi, lakini aina bora ni ileile. Imechorwa upya kutoka kielelezo kilichochapishwa, kwa maandishi makubwa, thamani zimesomwa kutoka humo.
 :::
 
 ## Majaribio na walaji, gari na eba
