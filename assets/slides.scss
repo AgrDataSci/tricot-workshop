@@ -417,3 +417,18 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.iconcards.dense .ico img { width: 72px !important; height: 72px !important; }
 .reveal .slides section.suite table td:last-child { white-space: nowrap; }
 .reveal .slides section.suite .lead a { color: inherit; text-decoration: underline; }
+
+/* TPP slide: cards stacked left, trait table right */
+.tpp { display: grid; grid-template-columns: 30% 1fr; gap: 32px; align-items: start; margin-top: .2em; }
+.tpp .cards { grid-template-columns: 1fr; gap: 18px; margin-top: 0; }
+.reveal .tpp .card { font-size: .66em; padding: 18px 24px; }
+.reveal .tpp table { font-size: .46em; width: 100%; margin: 0; table-layout: auto; }
+.reveal .tpp table col { width: auto !important; }
+.reveal .tpp table th { background: $dkg; color: white; border: 0; padding: 6px 10px; }
+.reveal .tpp table td { padding: 4px 10px; border-bottom: 1px solid #dfe5dc; vertical-align: middle; }
+.reveal .tpp table td:nth-child(2) { white-space: nowrap; }
+.req { display: inline-block; border-radius: 6px; padding: 1px 8px; font-weight: 700; font-size: .9em; white-space: nowrap; }
+.req.m { background: #f4c84f; color: #2b2410; }
+.req.i { background: $dkg; color: white; }
+.req.n { background: #3f7dbf; color: white; }
+.tpp .src { font-size: .38em; color: #4b5a4e; margin-top: .4em; text-align: left; }

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 9dcf7f7
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Wasifu wa bidhaa lengwa
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Hitaji | ID | Aina | Sifa |
+|:--|:--|:--|:--|
+| [Muhimu: dumisha]{.req .m} | TR-00275 | Kibiolojia - wadudu | Uharibifu wa majongoo |
+| [Muhimu: boresha]{.req .i} | TR-00274 | Kifiziolojia | Kiwango cha kuishi |
+| [Muhimu: dumisha]{.req .m} | TR-00273 | Kifenolojia | Kukomaa |
+| [Muhimu: dumisha]{.req .m} | TR-00271 | Kibiolojia - wadudu | Mwitikio kwa fukusi wa viazi vitamu |
+| [Muhimu: dumisha]{.req .m} | TR-00270 | Kibiolojia - magonjwa | Dalili za virusi |
+| [Inapendeza kuwa nayo]{.req .n} | TR-00268 | Kimofolojia | Mtindo wa ukuaji wa mmea |
+| [Muhimu: dumisha]{.req .m} | TR-00267 | Kiagronomia | Nguvu ya marando |
+| [Muhimu: boresha]{.req .i} | TR-00266 | Kiagronomia | Mavuno ya majani kwa jumla |
+| [Muhimu: dumisha]{.req .m} | TR-00264 | Ubora - wa kuona | Umbo kuu la viazi |
+| [Muhimu: dumisha]{.req .m} | TR-00263 | Ubora - wa kuona | Ukubwa wa viazi |
+| [Muhimu: dumisha]{.req .m} | TR-00262 | Kimofolojia | Idadi ya viazi kwa kila mmea uliovunwa |
+| [Muhimu: boresha]{.req .i} | TR-00261 | Kiagronomia | Mavuno ya viazi kwa jumla |
+
+[Viazi vitamu, Afrika Mashariki na Kusini. Sifa 12 kati ya 23. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [Kipimo ni kiongozi wa soko katika kundi hilo. Huingia katika jaribio kama kigezo.]{.lead}
 
@@ -119,40 +142,6 @@ Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapas
 ::: notes
 Hii inafuata mfano wa maharage katika maelezo ya PlackettLuce ya Heather Turner. Kila mkulima hutoa upangaji mmoja wa vitatu, kutoka bora hadi mbaya, na ulinganisho mitatu na aina ya kienyeji. Kila ulinganisho huwa upangaji wa viwili, chaguo dhidi ya kipengele kiitwacho Local, na upangaji wote minne huingia katika kitu kimoja cha upangaji. Local hukadiriwa kama aina yoyote, kwa kipimo kimoja cha thamani pamoja na chaguo na vigezo ndani ya usanifu, na kinaweza kuwekwa kama rejea. Ili kuonyesha athari ya mazingira kwa mti wa Plackett-Luce, panga upangaji minne kwa kila mkulima, ili mti utenganishe wakulima na si ulinganisho mmoja mmoja. gosset::rank_tricot() hufanya maandalizi haya kupitia hoja ya additional.rank, na gosset::reliability() kisha hutoa uwezekano kwamba chaguo linapendelewa kuliko kigezo au Local, ambapo 0.5 ni sawa. Kwa kuwa Local ni aina tofauti katika kila shamba, kinawakilisha kile wakulima wanachopanda sasa, si aina moja yenye jina. Katika mfano, B ni ya kwanza, Local iko juu ya kigezo cha soko, na C iko chini ya vyote viwili. Chati inaonyesha log ya thamani, kigezo kikiwekwa sifuri. Chaguo zilizo kulia mwa mstari zinapendelewa kuliko kigezo, na mistari inaonyesha kutokuwa na uhakika.
 :::
-
-## Ngapi
-
-::: {.stats}
-
-::: {.stat}
-[30+]{.num}
-
-majaribio kwa kila chaguo
-:::
-
-::: {.stat}
-[3]{.num}
-
-chaguo kwa kila shamba
-:::
-
-::: {.stat}
-[100]{.num}
-
-mashamba kwa chaguo 10
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-vigezo
-:::
-
-:::
-
-[Mara ya kwanza na tricot? Fanya majaribio ya awali na takriban wakulima 50 kupima mbinu na mipango.]{.lead}
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Chagua mazingira
 

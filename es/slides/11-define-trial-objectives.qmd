@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 9dcf7f7
+source-commit: 4c75086
 translation: draft
 ---
 
@@ -40,6 +40,8 @@ translation: draft
 
 ## Perfil de producto objetivo
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -57,6 +59,27 @@ translation: draft
 :::
 
 :::
+
+::: {}
+| Requisito | ID | Tipo | Característica |
+|:--|:--|:--|:--|
+| [Esencial: mantener]{.req .m} | TR-00275 | Biótico - plagas | Daño por milpiés |
+| [Esencial: mejorar]{.req .i} | TR-00274 | Fisiológico | Índice de supervivencia |
+| [Esencial: mantener]{.req .m} | TR-00273 | Fenológico | Madurez |
+| [Esencial: mantener]{.req .m} | TR-00271 | Biótico - plagas | Reacción al gorgojo del camote |
+| [Esencial: mantener]{.req .m} | TR-00270 | Biótico - enfermedades | Síntomas de virus |
+| [Deseable]{.req .n} | TR-00268 | Morfológico | Hábito de crecimiento |
+| [Esencial: mantener]{.req .m} | TR-00267 | Agronómico | Vigor de las guías |
+| [Esencial: mejorar]{.req .i} | TR-00266 | Agronómico | Rendimiento total de follaje |
+| [Esencial: mantener]{.req .m} | TR-00264 | Calidad - visual | Forma principal de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00263 | Calidad - visual | Tamaño de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00262 | Morfológico | Número de raíces reservantes por planta cosechada |
+| [Esencial: mejorar]{.req .i} | TR-00261 | Agronómico | Rendimiento total de raíces reservantes |
+
+[Camote, África oriental y austral. 12 de 23 características. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [La referencia es el líder del mercado en el segmento. Entra al ensayo como testigo.]{.lead}
 
@@ -119,40 +142,6 @@ Parta del perfil de producto objetivo. Sus referencias son las variedades que un
 ::: notes
 Esto sigue el ejemplo de frijol de la viñeta de PlackettLuce de Heather Turner. Cada agricultor da una clasificación de tres, de mejor a peor, y tres comparaciones con la variedad local. Cada comparación se convierte en una clasificación de dos, la opción contra un ítem llamado Local, y las cuatro clasificaciones se unen en el mismo objeto de clasificaciones. Local se estima entonces como cualquier variedad, en la misma escala de valor que las opciones y los testigos integrados, y puede usarse como referencia. Para modelar el efecto del ambiente con un árbol de Plackett-Luce, agrupe las cuatro clasificaciones por agricultor, para que el árbol divida agricultores y no comparaciones sueltas. gosset::rank_tricot() hace esta preparación con el argumento additional.rank, y gosset::reliability() da luego la probabilidad de que una opción sea preferida al testigo o a Local, donde 0,5 significa igualdad. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. En el ejemplo, B queda primera, Local queda por encima del testigo de mercado y C queda por debajo de ambos. El gráfico muestra el log-valor con el testigo fijado en cero. Las opciones a la derecha de la línea son preferidas al testigo, y las barras muestran la incertidumbre.
 :::
-
-## Cuántos
-
-::: {.stats}
-
-::: {.stat}
-[30+]{.num}
-
-pruebas por opción
-:::
-
-::: {.stat}
-[3]{.num}
-
-opciones por finca
-:::
-
-::: {.stat}
-[100]{.num}
-
-fincas para 10 opciones
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-criterios
-:::
-
-:::
-
-[¿Primera vez con tricot? Haga un piloto con unos 50 agricultores para probar el enfoque y la logística.]{.lead}
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Elegir los ambientes
 
