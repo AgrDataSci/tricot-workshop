@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 38615ef
+source-commit: 6799f15
 translation: draft
 ---
 
@@ -60,27 +60,9 @@ translation: draft
 
 [La referencia es el líder del mercado en el segmento. Entra al ensayo como testigo.]{.lead}
 
-## Dos tipos de testigos
+## Dos tipos de testigos {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Testigos integrados]{.ch}
-
-- Dentro del diseño, una opción entre A, B y C
-- Se clasifican como cualquier otra opción
-- El mismo testigo en muchas fincas
-:::
-
-::: {.card}
-[Testigo local]{.ch}
-
-- Una cuarta parcela, junto al ensayo
-- La variedad del agricultor, distinta en cada finca
-- No se clasifica, se compara una por una
-:::
-
-:::
+![](../../assets/img/figures/11/checks-two-kinds.es.svg){.gfig fig-alt="Tres fincas. Cada una clasifica tres opciones, a veces con el testigo integrado, y las compara con su propia variedad en una cuarta parcela"}
 
 [Un testigo es la vara de medir. Los testigos integrados responden «¿mejor que lo que ofrece el mercado?», el testigo local «¿mejor que lo que yo siembro?»]{.lead}
 
@@ -92,22 +74,12 @@ Un testigo es una variedad conocida que sirve de vara de medir para las nuevas o
 
 ## Elegir los testigos integrados
 
-::: {.cards .two}
+::: {.figside}
+![](../../assets/img/figures/11/checks-choosing.es.svg){fig-alt="Diez opciones en cuadrícula. Siete nuevas en verde, y un testigo de mercado, una criolla popular y una liberada en 2022 en burdeos"}
 
-::: {.card}
-[Del TPP]{.ch}
-
-- Cuando existe un perfil de producto objetivo, tome los testigos de sus referencias
-:::
-
-::: {.card}
-[Incluya siempre]{.ch}
-
-- Un testigo de mercado, la variedad líder que compran los agricultores
-- Una variedad criolla popular
-- La última liberada, si se liberaron variedades en los últimos años
-:::
-
+- De las referencias del TPP, cuando existe
+- Siempre un testigo de mercado y una criolla popular
+- Y la última liberada, si la hay
 :::
 
 [Cerca del 30% de las opciones son testigos. Entran en el diseño como cualquier otra opción.]{.lead}
@@ -118,11 +90,15 @@ Un testigo es una variedad conocida que sirve de vara de medir para las nuevas o
 Parta del perfil de producto objetivo. Sus referencias son las variedades que un nuevo producto debe igualar o superar, por eso son los testigos naturales. En cualquier caso, incluya al menos tres tipos. Un testigo de mercado, la variedad comercial líder del segmento, muestra si una nueva opción puede competir donde se vende la semilla. Una variedad criolla popular muestra si supera lo que los agricultores guardan y aprecian. La variedad liberada en los años anteriores, cuando la hay, muestra el avance desde la última liberación, la ganancia genética. Registre el tipo de entrada de cada testigo, por ejemplo testigo comercial, del agricultor o histórico, para que el análisis sepa cuál es cuál.
 :::
 
-## La variedad local como cuarta parcela
+## La variedad local como cuarta parcela {.inset}
 
-::: {.figside}
-![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Dos investigadores y seis agricultores. Cada agricultor prueba tres variedades y una cuarta parcela con su propia variedad local, de un color distinto en cada finca"}
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Campo de frijol en Honduras con las parcelas A, B y C marcadas junto a la parcela principal del agricultor"}
 
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - ¿A es mejor o peor que la local?
 - ¿B es mejor o peor que la local?
 - ¿C es mejor o peor que la local?
@@ -132,34 +108,16 @@ Parta del perfil de producto objetivo. Sus referencias son las variedades que un
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## Cómo usa el análisis los testigos
+## Cómo usa el análisis los testigos {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Testigos integrados]{.ch}
-
-- El testigo es un ítem del modelo de Plackett-Luce
-- Úselo como referencia
-- Lea cada opción como la probabilidad de superar al testigo
-:::
-
-::: {.card}
-[Testigo local]{.ch}
-
-- Cada respuesta mejor o peor se vuelve un par con un ítem llamado Local
-- Local agrupa muchas variedades de los agricultores
-- Léalo como mejor que lo que los agricultores siembran hoy
-:::
-
-:::
+![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="De las respuestas del agricultor a una clasificación y pares con Local, y luego a barras de la probabilidad de superar al testigo y la proporción mejor que la variedad del agricultor"}
 
 [El mismo modelo, dos preguntas. Reporte ambas sin mezclarlas.]{.lead}
 
 [[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Los testigos integrados son ítems del modelo como cualquier opción. Con el testigo como referencia, el valor de cada opción se mide frente a él, y gosset::reliability() da la probabilidad de que la opción sea preferida al testigo, donde 0,5 significa igualdad. El testigo local se trata de otra forma. gosset::rank_tricot() recibe las respuestas mejor o peor por el argumento additional.rank y añade cada una como una clasificación de dos, la opción contra un ítem llamado Local. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. Ejemplo, la opción A es preferida al testigo de mercado en el 60% de las comparaciones, y el 70% de los agricultores dice que A superó a su propia variedad.
+Los testigos integrados son ítems del modelo como cualquier opción. Con el testigo como referencia, el valor de cada opción se mide frente a él, y gosset::reliability() da la probabilidad de que la opción sea preferida al testigo, donde 0,5 significa igualdad. El testigo local se trata de otra forma. gosset::rank_tricot() recibe las respuestas mejor o peor por el argumento additional.rank y añade cada una como una clasificación de dos, la opción contra un ítem llamado Local. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. Ejemplo, la opción A es preferida al testigo de mercado en el 62% de las comparaciones, y el 70% de los agricultores dice que A superó a su propia variedad.
 :::
 
 ## Cuántos

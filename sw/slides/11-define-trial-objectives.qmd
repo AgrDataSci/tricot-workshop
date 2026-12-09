@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 38615ef
+source-commit: 6799f15
 translation: draft
 ---
 
@@ -60,27 +60,9 @@ translation: draft
 
 [Kipimo ni kiongozi wa soko katika kundi hilo. Huingia katika jaribio kama kigezo.]{.lead}
 
-## Aina mbili za vigezo
+## Aina mbili za vigezo {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Vigezo ndani ya usanifu]{.ch}
-
-- Ndani ya usanifu, chaguo moja kati ya A, B na C
-- Hupangwa kama chaguo lingine lolote
-- Kigezo kilekile katika mashamba mengi
-:::
-
-::: {.card}
-[Kigezo cha kienyeji]{.ch}
-
-- Kipande cha nne, kando ya jaribio
-- Aina ya mkulima mwenyewe, tofauti katika kila shamba
-- Hakipangwi, hulinganishwa moja moja
-:::
-
-:::
+![](../../assets/img/figures/11/checks-two-kinds.sw.svg){.gfig fig-alt="Mashamba matatu. Kila moja hupanga chaguo tatu, wakati mwingine pamoja na kigezo, na kuzilinganisha na aina yake katika kipande cha nne"}
 
 [Kigezo ni kipimo. Vigezo ndani ya usanifu hujibu «bora kuliko kilichopo sokoni?», kigezo cha kienyeji hujibu «bora kuliko ninachopanda?»]{.lead}
 
@@ -92,22 +74,12 @@ Kigezo ni aina inayojulikana tayari, inayotumika kama kipimo cha chaguo mpya. tr
 
 ## Kuchagua vigezo ndani ya usanifu
 
-::: {.cards .two}
+::: {.figside}
+![](../../assets/img/figures/11/checks-choosing.sw.svg){fig-alt="Chaguo kumi katika gridi. Saba mpya kwa kijani, na kigezo cha soko, aina ya kienyeji inayopendwa na iliyoidhinishwa 2022 kwa rangi ya divai"}
 
-::: {.card}
-[Kutoka TPP]{.ch}
-
-- Wasifu wa bidhaa lengwa ukiwepo, chukua vigezo kutoka kwa viwango vyake
-:::
-
-::: {.card}
-[Jumuisha kila mara]{.ch}
-
-- Kigezo cha soko, aina inayoongoza ambayo wakulima hununua
-- Aina ya kienyeji inayopendwa
-- Aina iliyoidhinishwa karibuni, kama aina ziliidhinishwa miaka iliyopita
-:::
-
+- Kutoka viwango vya TPP, ikiwepo
+- Kila mara kigezo cha soko na aina ya kienyeji inayopendwa
+- Na iliyoidhinishwa karibuni, ikiwepo
 :::
 
 [Takriban 30% ya chaguo ni vigezo. Huingia katika usanifu kama chaguo lingine lolote.]{.lead}
@@ -118,11 +90,15 @@ Kigezo ni aina inayojulikana tayari, inayotumika kama kipimo cha chaguo mpya. tr
 Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapaswa kulingana nazo au kuzishinda, kwa hiyo ndizo vigezo vya asili. Kwa vyovyote vile, jumuisha angalau aina tatu. Kigezo cha soko, aina ya kibiashara inayoongoza katika kundi, huonyesha kama chaguo jipya linaweza kushindana mahali mbegu zinapouzwa. Aina ya kienyeji inayopendwa huonyesha kama linashinda kile ambacho wakulima huhifadhi na kukiamini. Aina iliyoidhinishwa katika miaka iliyopita, ikiwepo, huonyesha maendeleo tangu uidhinishaji uliopita, faida ya kijenetiki. Andika aina ya kila kigezo, kwa mfano kigezo cha kibiashara, cha mkulima au cha kihistoria, ili uchambuzi ujue kipi ni kipi.
 :::
 
-## Aina ya kienyeji kama kipande cha nne
+## Aina ya kienyeji kama kipande cha nne {.inset}
 
-::: {.figside}
-![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Watafiti wawili na wakulima sita. Kila mkulima anajaribu aina tatu na kipande cha nne cha aina yake ya kienyeji, chenye rangi tofauti katika kila shamba"}
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Shamba la maharage nchini Honduras lenye vipande A, B na C kando ya shamba kuu la mkulima"}
 
+[Picha: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - Je, A ni bora au duni kuliko ya kienyeji?
 - Je, B ni bora au duni kuliko ya kienyeji?
 - Je, C ni bora au duni kuliko ya kienyeji?
@@ -132,34 +108,16 @@ Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapas
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## Jinsi uchambuzi unavyotumia vigezo
+## Jinsi uchambuzi unavyotumia vigezo {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Vigezo ndani ya usanifu]{.ch}
-
-- Kigezo ni kipengele kimoja katika modeli ya Plackett-Luce
-- Kiweke kama rejea
-- Soma kila chaguo kama uwezekano wa kushinda kigezo
-:::
-
-::: {.card}
-[Kigezo cha kienyeji]{.ch}
-
-- Kila jibu la bora au baya huwa jozi na kipengele kiitwacho Local
-- Local hujumuisha aina nyingi za wakulima
-- Kisome kama bora kuliko wanachopanda wakulima sasa
-:::
-
-:::
+![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Kutoka majibu ya mkulima hadi upangaji na jozi na Local, kisha hadi chati za uwezekano wa kushinda kigezo na sehemu iliyo bora kuliko aina ya mkulima"}
 
 [Modeli moja, maswali mawili. Ripoti yote mawili bila kuyachanganya.]{.lead}
 
 [[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Vigezo ndani ya usanifu ni vipengele vya modeli kama chaguo lolote. Kigezo kikiwa rejea, thamani ya kila chaguo hupimwa dhidi yake, na gosset::reliability() hutoa uwezekano kwamba chaguo linapendelewa kuliko kigezo, ambapo 0.5 ni sawa. Kigezo cha kienyeji hushughulikiwa tofauti. gosset::rank_tricot() hupokea majibu ya bora au baya kupitia hoja ya additional.rank na kuongeza kila moja kama upangaji wa viwili, chaguo dhidi ya kipengele kiitwacho Local. Kwa kuwa Local ni aina tofauti katika kila shamba, kinawakilisha kile ambacho wakulima hupanda sasa, si aina moja yenye jina. Mfano, chaguo A linapendelewa kuliko kigezo cha soko katika 60% ya ulinganisho, na 70% ya wakulima husema A ilishinda aina yao.
+Vigezo ndani ya usanifu ni vipengele vya modeli kama chaguo lolote. Kigezo kikiwa rejea, thamani ya kila chaguo hupimwa dhidi yake, na gosset::reliability() hutoa uwezekano kwamba chaguo linapendelewa kuliko kigezo, ambapo 0.5 ni sawa. Kigezo cha kienyeji hushughulikiwa tofauti. gosset::rank_tricot() hupokea majibu ya bora au baya kupitia hoja ya additional.rank na kuongeza kila moja kama upangaji wa viwili, chaguo dhidi ya kipengele kiitwacho Local. Kwa kuwa Local ni aina tofauti katika kila shamba, kinawakilisha kile ambacho wakulima hupanda sasa, si aina moja yenye jina. Mfano, chaguo A linapendelewa kuliko kigezo cha soko katika 62% ya ulinganisho, na 70% ya wakulima husema A ilishinda aina yao.
 :::
 
 ## Ngapi

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 38615ef
+source-commit: 6799f15
 translation: draft
 ---
 
@@ -60,27 +60,9 @@ translation: draft
 
 [A referência é a líder de mercado do segmento. Ela entra no ensaio como testemunha.]{.lead}
 
-## Dois tipos de testemunhas
+## Dois tipos de testemunhas {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Testemunhas integradas]{.ch}
-
-- Dentro do delineamento, uma opção entre A, B e C
-- Classificadas como qualquer outra opção
-- A mesma testemunha em muitas propriedades
-:::
-
-::: {.card}
-[Testemunha local]{.ch}
-
-- Uma quarta parcela, ao lado do ensaio
-- A variedade do agricultor, diferente em cada propriedade
-- Não é classificada, é comparada uma a uma
-:::
-
-:::
+![](../../assets/img/figures/11/checks-two-kinds.pt.svg){.gfig fig-alt="Três propriedades. Cada uma classifica três opções, às vezes com a testemunha integrada, e as compara com a sua variedade numa quarta parcela"}
 
 [A testemunha é a régua. As integradas respondem «melhor que o que o mercado oferece?», a local «melhor que o que eu planto?»]{.lead}
 
@@ -92,22 +74,12 @@ Uma testemunha é uma variedade já conhecida, que serve de régua para as novas
 
 ## Escolher as testemunhas integradas
 
-::: {.cards .two}
+::: {.figside}
+![](../../assets/img/figures/11/checks-choosing.pt.svg){fig-alt="Dez opções em grade. Sete novas em verde, e uma testemunha de mercado, uma crioula popular e uma lançada em 2022 em bordô"}
 
-::: {.card}
-[Do TPP]{.ch}
-
-- Quando existe um perfil de produto-alvo, tire as testemunhas das suas referências
-:::
-
-::: {.card}
-[Inclua sempre]{.ch}
-
-- Uma testemunha de mercado, a variedade líder que os agricultores compram
-- Uma variedade crioula popular
-- A última lançada, se houve lançamentos nos últimos anos
-:::
-
+- Das referências do TPP, quando existe
+- Sempre uma testemunha de mercado e uma crioula popular
+- E a última lançada, se houver
 :::
 
 [Cerca de 30% das opções são testemunhas. Elas entram no delineamento como qualquer outra opção.]{.lead}
@@ -118,11 +90,15 @@ Uma testemunha é uma variedade já conhecida, que serve de régua para as novas
 Parta do perfil de produto-alvo. Suas referências são as variedades que um novo produto precisa igualar ou superar, por isso são as testemunhas naturais. Em todo caso, inclua pelo menos três tipos. Uma testemunha de mercado, a variedade comercial líder do segmento, mostra se uma nova opção compete onde a semente é vendida. Uma variedade crioula popular mostra se ela supera o que os agricultores guardam e valorizam. A variedade lançada nos anos anteriores, quando existe, mostra o avanço desde o último lançamento, o ganho genético. Registre o tipo de entrada de cada testemunha, por exemplo testemunha comercial, do agricultor ou histórica, para que a análise saiba qual é qual.
 :::
 
-## A variedade local como quarta parcela
+## A variedade local como quarta parcela {.inset}
 
-::: {.figside}
-![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="Dois pesquisadores e seis agricultores. Cada agricultor testa três variedades e uma quarta parcela com a própria variedade local, de cor diferente em cada propriedade"}
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Lavoura de feijão em Honduras com as parcelas A, B e C marcadas ao lado da área principal do agricultor"}
 
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - A é melhor ou pior que a local?
 - B é melhor ou pior que a local?
 - C é melhor ou pior que a local?
@@ -132,34 +108,16 @@ Parta do perfil de produto-alvo. Suas referências são as variedades que um nov
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## Como a análise usa as testemunhas
+## Como a análise usa as testemunhas {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Testemunhas integradas]{.ch}
-
-- A testemunha é um item do modelo de Plackett-Luce
-- Use-a como referência
-- Leia cada opção como a chance de superar a testemunha
-:::
-
-::: {.card}
-[Testemunha local]{.ch}
-
-- Cada resposta melhor ou pior vira um par com um item chamado Local
-- Local reúne muitas variedades dos agricultores
-- Leia como melhor que o que os agricultores plantam hoje
-:::
-
-:::
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação e pares com Local, e depois a barras da chance de superar a testemunha e da parcela melhor que a variedade do agricultor"}
 
 [O mesmo modelo, duas perguntas. Relate as duas, sem misturar.]{.lead}
 
 [[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-As testemunhas integradas são itens do modelo como qualquer opção. Com a testemunha como referência, o valor de cada opção é medido em relação a ela, e gosset::reliability() dá a probabilidade de a opção ser preferida à testemunha, sendo 0,5 empate. A testemunha local é tratada de outra forma. gosset::rank_tricot() recebe as respostas melhor ou pior pelo argumento additional.rank e adiciona cada uma como uma classificação de dois, a opção contra um item chamado Local. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. Exemplo, a opção A é preferida à testemunha de mercado em 60% das comparações, e 70% dos agricultores dizem que A superou a sua própria variedade.
+As testemunhas integradas são itens do modelo como qualquer opção. Com a testemunha como referência, o valor de cada opção é medido em relação a ela, e gosset::reliability() dá a probabilidade de a opção ser preferida à testemunha, sendo 0,5 empate. A testemunha local é tratada de outra forma. gosset::rank_tricot() recebe as respostas melhor ou pior pelo argumento additional.rank e adiciona cada uma como uma classificação de dois, a opção contra um item chamado Local. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. Exemplo, a opção A é preferida à testemunha de mercado em 62% das comparações, e 70% dos agricultores dizem que A superou a sua própria variedade.
 :::
 
 ## Quantos
