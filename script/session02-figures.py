@@ -67,23 +67,23 @@ fig.tight_layout()
 save(fig, 'variety-age-adoption')
 
 # ---- participation by gender -------------------------------------------------
-stages = ['Planning/\ndesigning', 'Digging', 'Planting', 'Weeding', 'Flowering',
-          'Maturity\n(full podding)', 'Harvesting', 'Field day']
+stages = ['Planning', 'Digging', 'Planting', 'Weeding', 'Flowering',
+          'Maturity', 'Harvest', 'Field day']
 women = [90, 38, 50, 37, 78, 65, 35, 335]
 men = [80, 53, 70, 32, 100, 75, 45, 305]
-fig, ax = plt.subplots(figsize=(15, 6.4))
+fig, ax = plt.subplots(figsize=(14, 6.2))
 x = range(len(stages))
-ax.plot(x, women, '-o', color='black', lw=2.5, ms=12, mfc='white', label='Women')
-ax.plot(x, men, '-s', color='black', lw=2.5, ms=11, mfc='white', label='Men')
+ax.plot(x, women, '-o', color=RED, lw=3, ms=13, mec='white', label='Women')
+ax.plot(x, men, '-s', color=BLUE, lw=3, ms=12, mec='white', label='Men')
 ax.set_xticks(list(x))
 ax.set_xticklabels(stages)
 ax.set_ylim(0, 400)
 ax.set_yticks(range(0, 401, 100))
 ax.tick_params(labelsize=24)
 ax.tick_params(axis='x', labelsize=21)
-ax.set_xlabel('Participation stages', fontsize=26)
-ax.set_ylabel('Frequency of participation', fontsize=26)
-ax.legend(loc='upper center', ncol=2, fontsize=24, frameon=True)
+ax.set_xlabel('Participation stages', fontsize=27)
+ax.set_ylabel('Participation', fontsize=27)
+ax.legend(loc='upper center', ncol=2, fontsize=25, frameon=False)
 fig.tight_layout()
 save(fig, 'participation-by-gender')
 

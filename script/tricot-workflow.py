@@ -9,7 +9,7 @@ import base64, io, math
 from PIL import Image
 
 PARTS = 'assets/img/figures/03/workflow-parts/'
-W, H = 3600, 1700
+W, H = 3600, 1800
 G, D, O, L = (118, 170, 104), (61, 104, 58), (227, 153, 106), (205, 220, 190)
 FONT = 'Inter, Helvetica Neue, Arial, sans-serif'
 
@@ -88,7 +88,7 @@ class Canvas:
         self.out.append(f'<image x="{x}" y="{y}" width="{p.width}" height="{p.height}" href="data:image/jpeg;base64,{data}"/>')
 
 cols = [W * (i + .5) / 8 for i in range(8)]
-top, bot = 300, H - 40
+top, bot = 420, H - 40
 rows = [top + (bot - top) * (r + .5) / 4 for r in range(4)]
 
 def paste(name, cx, cy, w=None, h=None):
@@ -124,12 +124,12 @@ def draw(T):
     phases = [(n, a, b, O) for n, (a, b) in zip(T['phases'], [(0, 1), (2, 4), (5, 6), (7, 7)])]
     for name, a, b, c in phases:
         x0, x1 = W * a / 8 + 25, W * (b + 1) / 8 - 25
-        d.line((x0, 95, x1, 95), fill=D, width=4); d.line((x0, 95, x0, 120), fill=D, width=4); d.line((x1, 95, x1, 120), fill=D, width=4)
-        pill(name, (x0 + x1) / 2, 95, max(260, len(name) * 26 + 80), 64, fill=c, outline=(150, 85, 45), font=Font(34))
+        d.line((x0, 80, x1, 80), fill=D, width=5); d.line((x0, 80, x0, 115), fill=D, width=5); d.line((x1, 80, x1, 115), fill=D, width=5)
+        pill(name, (x0 + x1) / 2, 80, max(340, len(name) * 40 + 110), 92, fill=c, outline=(150, 85, 45), font=Font(56))
     # column pills
     labels = T['columns']
     for i, t in enumerate(labels):
-        pill(t, cols[i], 200, 380, 96)
+        pill(t, cols[i], 255, 420, 150, font=Font(50))
 
     # col 0 and col 6 laptops
     lap = paste('laptop', cols[0], (top + bot) / 2, w=340)
@@ -146,7 +146,7 @@ def draw(T):
             dotted((sk[s][2] + 10, sy[s]), (pk[r][0] + 30, rows[r]))
     for s in range(5):
         d.ellipse((sk[s][2] + 2, sy[s] - 9, sk[s][2] + 20, sy[s] + 9), fill=G, outline=D, width=2)
-    pill(T['randomization'], (sk[0][2] + pk[0][0]) / 2 + 10, (top + bot) / 2, 300, 96, fill='white', fg=D, font=Font(26))
+    pill(T['randomization'], (sk[0][2] + pk[0][0]) / 2 + 10, (top + bot) / 2, 380, 130, fill='white', fg=D, font=Font(44))
     # forms, trials
     for r, y in enumerate(rows):
         fm = paste(f'form{r}', cols[3], y, h=230)

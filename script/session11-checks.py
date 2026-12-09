@@ -89,27 +89,37 @@ def svg(w, h, body):
 def two_kinds(L):
     ckp = L.get('check_plot', L['check'])
     farms = [['A', 'B', ckp], [ckp, 'C', 'D'], ['A', 'C', 'D']]
+    import textwrap
+    rk = textwrap.wrap(L['ranked'], 22)
+    e = 25 * (len(rk) - 1)
     b = ''
     for k, opts in enumerate(farms):
         x0 = 30 + k * 330
-        b += f'<rect x="{x0}" y="20" width="300" height="420" rx="16" fill="{LT}"/>'
-        b += txt(x0 + 150, 58, f"{L['farm']} {k + 1}", 22, GRN, 800, 'middle')
+        b += f'<rect x="{x0}" y="20" width="300" height="{420 + e}" rx="16" fill="{LT}"/>'
+        b += txt(x0 + 150, 60, f"{L['farm']} {k + 1}", 28, GRN, 800, 'middle')
         for j, o in enumerate(opts):
-            b += plot(x0 + 18 + j * 92, 80, o, CHK if o == ckp else OPT, fsize=min(17, 112 / len(o)) if o == ckp else 26)
+            b += plot(x0 + 18 + j * 92, 80, o, CHK if o == ckp else OPT, fsize=min(21, 128 / len(o)) if o == ckp else 30)
         b += f'<path d="M{x0 + 22} 172 v10 h256 v-10" fill="none" stroke="{GRY}" stroke-width="2"/>'
-        b += txt(x0 + 150, 208, L['ranked'], min(20, 20 * 25 / len(L['ranked'])), GRY, 400, 'middle')
-        b += f'<line x1="{x0 + 150}" y1="222" x2="{x0 + 150}" y2="300" stroke="{GRY}" stroke-width="2" stroke-dasharray="4 4"/>'
-        b += txt(x0 + 158, 268, L['better'], min(20, 20 * 16 / len(L['better'])), GRY, 400, 'start')
-        b += plot(x0 + 102, 310, L['own'].replace(' ', '\n', 1), OWN[k], size=96, dashed=True, fsize=17)
-    y = 480
+        for i, t in enumerate(rk):
+            b += txt(x0 + 150, 210 + i * 25, t, min(23, 270 / (0.52 * len(t))), GRY, 400, 'middle')
+        y1 = 222 + e
+        b += f'<line x1="{x0 + 150}" y1="{y1}" x2="{x0 + 150}" y2="{300 + e}" stroke="{GRY}" stroke-width="2" stroke-dasharray="4 4"/>'
+        bt = textwrap.wrap(L['better'], 10)
+        for i, t in enumerate(bt):
+            b += txt(x0 + 160, 262 + e - 12 * (len(bt) - 1) + i * 25, t, min(22, 138 / (0.52 * len(t))), GRY, 400, 'start')
+        b += plot(x0 + 96, 308 + e, L['own'].replace(' ', '\n', 1), OWN[k], size=108, dashed=True, fsize=21)
+    y = 480 + e
     keys = [(OPT, L['k_new'], False), (CHK, L['k_check'], False), (LOC, L['k_own'], True)]
     x = 40
     for c, s, d in keys:
         dash = ' stroke-dasharray="5 4" stroke="#18231a" stroke-width="2"' if d else ''
         b += f'<rect x="{x}" y="{y}" width="26" height="26" rx="5" fill="{c}"{dash}/>'
-        b += txt(x + 36, y + 21, s, 22, INK)
-        x += 64 + len(s) * 12
-    return svg(1020, 530, b)
+        if x + 40 + len(s) * 13 > 1000:
+            x, y = 40, y + 40
+            b = b[:b.rindex('<rect')] + f'<rect x="{x}" y="{y}" width="26" height="26" rx="5" fill="{c}"{dash}/>'
+        b += txt(x + 36, y + 22, s, 24, INK)
+        x += 70 + len(s) * 13
+    return svg(1020, y + 50, b)
 
 
 def choosing(L):
