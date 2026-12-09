@@ -3,7 +3,7 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller práctico con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: fd53965
+source-commit: 73ff42d
 translation: draft
 ---
 
