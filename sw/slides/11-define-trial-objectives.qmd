@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 16ad76b
+source-commit: 9dcf7f7
 translation: draft
 ---
 
@@ -170,6 +170,18 @@ vigezo
 
 ::: notes
 Kutoka ukurasa wa ukubwa wa jaribio katika kitabu cha mwongozo, wa Joost van Heerwaarden na Marie-Angélique Laporte. Makadirio kwa eneo moja hayaaminiki yakiwa na mashamba chini ya 10 hadi 20, kwa hiyo panga angalau idadi hiyo kwa kila eneo ukitaka kulinganisha maeneo. Ukiwa na idadi sawa ya mashamba katika kila eneo, usanifu wa ClimMob hubaki na uwiano ndani ya kila eneo, na kila jozi ya chaguo hulinganishwa karibu mara sawa kila mahali. Chagua maeneo kadhaa ndani ya kila kanda badala ya moja, na pima ufikiaji dhidi ya gharama ya safari. Katika mfano wao, chaguo 20 katika maeneo 7 zinahitaji mashamba 467, takriban 67 kwa kila eneo. Ikiwa chaguo zinatarajiwa kuitikia mazingira kwa njia tofauti, idadi ya wakulima huongezeka kwa uwiano.
+:::
+
+## Kanuni ileile kwa kanda tofauti za kilimo {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.sw.svg){.gfig fig-alt="Kanda mbili za kilimo kando kwa kando, Kanda ya Kati yenye ukame kiasi na Kanda ya Ziwa yenye unyevu wa wastani, kila moja na maeneo matatu ya mashamba 12"}
+
+[Kanda zozote mbili hufanya kazi kwa njia ileile. Idadi sawa ya mashamba katika kila eneo.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Baadhi ya washiriki huona mfano wa mwinuko kuwa mgumu kuelewa. Tumia kanda mbili wanazozijua, kama Kanda ya Kati yenye ukame kiasi na Kanda ya Ziwa yenye unyevu wa wastani nchini Tanzania. Kila kanda inapata maeneo kadhaa, yaliyosambaa ndani ya kanda, na idadi sawa ya mashamba katika kila moja. Usanifu hubaki na uwiano ndani ya kila kanda, hivyo matokeo yanaelezea kila kanda na yanalinganishwa kati ya kanda. Ikiwa chaguo zinatarajiwa kuitikia tofauti katika kanda hizo mbili, panga mashamba 10 hadi 20 kwa kila eneo na mashamba zaidi kwa jumla.
 :::
 
 ## Nani anashiriki {.split}

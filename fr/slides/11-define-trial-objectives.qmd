@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 16ad76b
+source-commit: 9dcf7f7
 translation: draft
 ---
 
@@ -170,6 +170,18 @@ critères
 
 ::: notes
 D'après la page sur la taille de l'essai du manuel, de Joost van Heerwaarden et Marie-Angélique Laporte. Les estimations pour une zone deviennent peu fiables avec moins de 10 à 20 fermes, prévoyez donc au moins ce nombre par site si vous voulez comparer les sites. Avec le même nombre de fermes dans chaque site, le dispositif de ClimMob reste équilibré dans chaque site, et chaque paire d'options est comparée à peu près aussi souvent partout. Échantillonnez plusieurs sites par zone plutôt qu'un seul, et pesez la couverture contre le coût des déplacements. Dans leur exemple, 20 options dans 7 sites demandent 467 fermes, environ 67 par site. Si les options doivent réagir différemment selon les environnements, le nombre d'agriculteurs augmente en proportion.
+:::
+
+## La même règle entre agroécologies {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.fr.svg){.gfig fig-alt="Deux agroécologies côte à côte, la zone centrale semi-aride et la zone des lacs subhumide, chacune avec trois sites de 12 fermes"}
+
+[Deux agroécologies se traitent de la même façon. Le même nombre de fermes dans chaque site.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Certains participants trouvent l'exemple de l'altitude abstrait. Prenez deux agroécologies qu'ils connaissent, comme la zone centrale semi-aride et la zone des lacs subhumide en Tanzanie. Chaque zone reçoit plusieurs sites, répartis dans la zone, avec le même nombre de fermes dans chacun. Le dispositif reste équilibré dans chaque zone, les résultats décrivent chaque zone et se comparent d'une zone à l'autre. Si les options doivent réagir différemment dans les deux zones, prévoyez 10 à 20 fermes par site et plus de fermes au total.
 :::
 
 ## Qui participe {.split}

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 16ad76b
+source-commit: 9dcf7f7
 translation: draft
 ---
 
@@ -170,6 +170,18 @@ critérios
 
 ::: notes
 Da página sobre o tamanho do ensaio do manual, de Joost van Heerwaarden e Marie-Angélique Laporte. As estimativas para uma área ficam pouco confiáveis com menos de 10 a 20 propriedades, então planeje pelo menos esse número por local se quiser comparar locais. Com o mesmo número de propriedades em cada local, o delineamento do ClimMob fica balanceado dentro de cada local, e cada par de opções é comparado mais ou menos igual em toda parte. Amostre vários locais por zona em vez de um, e pese a cobertura contra o custo das viagens. No exemplo deles, 20 opções em 7 locais exigem 467 propriedades, cerca de 67 por local. Se as opções devem responder de forma diferente aos ambientes, o número de agricultores cresce na mesma proporção.
+:::
+
+## A mesma regra entre agroecologias {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.pt.svg){.gfig fig-alt="Duas agroecologias lado a lado, a zona central semiárida e a zona do lago subúmida, cada uma com três locais de 12 propriedades"}
+
+[Quaisquer duas agroecologias funcionam igual. O mesmo número de propriedades em cada local.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Alguns participantes acham o exemplo da altitude abstrato. Use duas agroecologias que eles conhecem, como a zona central semiárida e a zona do lago subúmida da Tanzânia. Cada zona recebe vários locais, espalhados pela zona, com o mesmo número de propriedades em cada um. O delineamento fica balanceado dentro de cada zona, então os resultados descrevem cada zona e podem ser comparados entre zonas. Se as opções devem responder de forma diferente nas duas zonas, planeje 10 a 20 propriedades por local e mais propriedades no total.
 :::
 
 ## Quem participa {.split}
