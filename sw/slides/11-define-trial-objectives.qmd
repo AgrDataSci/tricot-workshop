@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fdc4979
+source-commit: 16ad76b
 translation: draft
 ---
 
@@ -153,6 +153,24 @@ vigezo
 [Mara ya kwanza na tricot? Fanya majaribio ya awali na takriban wakulima 50 kupima mbinu na mipango.]{.lead}
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Chagua mazingira
+
+::: {.figside}
+![](../../assets/img/figures/11/environments.sw.svg){fig-alt="Eneo lengwa lenye kanda tatu, nyanda za chini, za kati na za juu, maeneo mawili kwa kila kanda na mashamba 12 katika kila moja, yakiunganishwa na njia fupi zaidi"}
+
+- Fikia kanda ambako bidhaa itapandwa
+- Maeneo kadhaa kwa kila kanda, mashamba 10 hadi 20 kila moja
+- Idadi sawa ya mashamba katika kila eneo
+:::
+
+[Mazingira mengi, mashamba mengi. Pima ufikiaji dhidi ya safari.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Kutoka ukurasa wa ukubwa wa jaribio katika kitabu cha mwongozo, wa Joost van Heerwaarden na Marie-Angélique Laporte. Makadirio kwa eneo moja hayaaminiki yakiwa na mashamba chini ya 10 hadi 20, kwa hiyo panga angalau idadi hiyo kwa kila eneo ukitaka kulinganisha maeneo. Ukiwa na idadi sawa ya mashamba katika kila eneo, usanifu wa ClimMob hubaki na uwiano ndani ya kila eneo, na kila jozi ya chaguo hulinganishwa karibu mara sawa kila mahali. Chagua maeneo kadhaa ndani ya kila kanda badala ya moja, na pima ufikiaji dhidi ya gharama ya safari. Katika mfano wao, chaguo 20 katika maeneo 7 zinahitaji mashamba 467, takriban 67 kwa kila eneo. Ikiwa chaguo zinatarajiwa kuitikia mazingira kwa njia tofauti, idadi ya wakulima huongezeka kwa uwiano.
+:::
 
 ## Nani anashiriki {.split}
 

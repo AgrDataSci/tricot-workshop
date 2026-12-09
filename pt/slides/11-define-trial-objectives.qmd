@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fdc4979
+source-commit: 16ad76b
 translation: draft
 ---
 
@@ -153,6 +153,24 @@ critérios
 [Primeira vez com tricot? Faça um piloto com cerca de 50 agricultores para testar a abordagem e a logística.]{.lead}
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Escolher os ambientes
+
+::: {.figside}
+![](../../assets/img/figures/11/environments.pt.svg){fig-alt="Uma região-alvo em três zonas, baixada, altitude média e terras altas, com dois locais por zona e 12 propriedades em cada, ligados pela rota mais curta"}
+
+- Cubra as zonas onde o produto será plantado
+- Vários locais por zona, 10 a 20 propriedades em cada
+- O mesmo número de propriedades em cada local
+:::
+
+[Mais ambientes, mais propriedades. Pese a cobertura contra as viagens.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Da página sobre o tamanho do ensaio do manual, de Joost van Heerwaarden e Marie-Angélique Laporte. As estimativas para uma área ficam pouco confiáveis com menos de 10 a 20 propriedades, então planeje pelo menos esse número por local se quiser comparar locais. Com o mesmo número de propriedades em cada local, o delineamento do ClimMob fica balanceado dentro de cada local, e cada par de opções é comparado mais ou menos igual em toda parte. Amostre vários locais por zona em vez de um, e pese a cobertura contra o custo das viagens. No exemplo deles, 20 opções em 7 locais exigem 467 propriedades, cerca de 67 por local. Se as opções devem responder de forma diferente aos ambientes, o número de agricultores cresce na mesma proporção.
+:::
 
 ## Quem participa {.split}
 

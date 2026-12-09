@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fdc4979
+source-commit: 16ad76b
 translation: draft
 ---
 
@@ -153,6 +153,24 @@ critères
 [Première fois avec tricot ? Faites un pilote avec environ 50 agriculteurs pour tester l'approche et la logistique.]{.lead}
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Choisir les environnements
+
+::: {.figside}
+![](../../assets/img/figures/11/environments.fr.svg){fig-alt="Une région cible en trois zones, basse, moyenne et haute altitude, avec deux sites par zone et 12 fermes dans chacun, reliés par l'itinéraire le plus court"}
+
+- Couvrez les zones où le produit sera cultivé
+- Plusieurs sites par zone, 10 à 20 fermes chacun
+- Le même nombre de fermes dans chaque site
+:::
+
+[Plus d'environnements, plus de fermes. Pesez la couverture contre les déplacements.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+D'après la page sur la taille de l'essai du manuel, de Joost van Heerwaarden et Marie-Angélique Laporte. Les estimations pour une zone deviennent peu fiables avec moins de 10 à 20 fermes, prévoyez donc au moins ce nombre par site si vous voulez comparer les sites. Avec le même nombre de fermes dans chaque site, le dispositif de ClimMob reste équilibré dans chaque site, et chaque paire d'options est comparée à peu près aussi souvent partout. Échantillonnez plusieurs sites par zone plutôt qu'un seul, et pesez la couverture contre le coût des déplacements. Dans leur exemple, 20 options dans 7 sites demandent 467 fermes, environ 67 par site. Si les options doivent réagir différemment selon les environnements, le nombre d'agriculteurs augmente en proportion.
+:::
 
 ## Qui participe {.split}
 

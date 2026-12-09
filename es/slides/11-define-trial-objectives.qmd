@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fdc4979
+source-commit: 16ad76b
 translation: draft
 ---
 
@@ -153,6 +153,24 @@ criterios
 [¿Primera vez con tricot? Haga un piloto con unos 50 agricultores para probar el enfoque y la logística.]{.lead}
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Elegir los ambientes
+
+::: {.figside}
+![](../../assets/img/figures/11/environments.es.svg){fig-alt="Una región objetivo en tres zonas, tierras bajas, zona media y tierras altas, con dos sitios por zona y 12 fincas en cada uno, unidos por la ruta más corta"}
+
+- Cubra las zonas donde se sembrará el producto
+- Varios sitios por zona, 10 a 20 fincas en cada uno
+- El mismo número de fincas en cada sitio
+:::
+
+[Más ambientes, más fincas. Equilibre la cobertura con los viajes.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+De la página sobre el tamaño del ensayo del manual, de Joost van Heerwaarden y Marie-Angélique Laporte. Las estimaciones para un área se vuelven poco fiables con menos de 10 a 20 fincas, así que planifique al menos ese número por sitio si quiere comparar sitios. Con el mismo número de fincas en cada sitio, el diseño de ClimMob queda balanceado dentro de cada sitio, y cada par de opciones se compara más o menos igual en todas partes. Muestree varios sitios por zona en lugar de uno, y equilibre la cobertura con el costo de los viajes. En su ejemplo, 20 opciones en 7 sitios requieren 467 fincas, unas 67 por sitio. Si se espera que las opciones respondan distinto según el ambiente, el número de agricultores crece en proporción.
+:::
 
 ## Quién participa {.split}
 
