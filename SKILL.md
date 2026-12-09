@@ -69,6 +69,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Show full DOIs.** Cite a paper as its short reference followed by the full DOI or handle as a link, not hidden behind the text. Put each citation on its own line, separated by `<br>` inside the `.cite` span.
 - **Credit photos.** Every photo shown carries its credit on the slide, as listed in `assets/img/photos/CREDITS.md`. Do not add a photo without a known credit. The Reports column says which photos other maniva materials may use, yes, no (these materials only) or ask. Add it for every new photo, yes only when the photographer or centre has cleared it.
 - **Do not invent metadata.** Never guess a DOI, ORCID, licence, funder or date. Ask the user, or leave it out and say so.
+- **Author order.** In `CITATION.cff` and `.zenodo.json`, Kauê de Sousa first, Rachel Chase second, the other authors in alphabetical order by family name, and Jacob van Etten last.
 - **Keep unpublished data out.** Ask before adding results from trials that are not yet public.
 - **Stay generic.** Keep place and date in `agenda.qmd`.
 - **Keep the map current.** Replace `assets/img/maps/` with the files from the latest tricot-data release, and update the numbers on the tricot-data slide.
