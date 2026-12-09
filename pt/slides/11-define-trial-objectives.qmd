@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 83a934e
+source-commit: bd837df
 translation: draft
 ---
 
@@ -110,14 +110,14 @@ Parta do perfil de produto-alvo. Suas referências são as variedades que um nov
 
 ## Como a análise usa as testemunhas {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação de três e três pares com Local, reunidos num só modelo. O resultado mostra o valor de cada opção, da testemunha e de Local numa só escala"}
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação de três e três pares com Local, reunidos num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
 
 [As duas testemunhas entram num só modelo. Local é mais um item, então cada opção é comparada com a testemunha e com o que os agricultores plantam.]{.lead}
 
 [[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá uma classificação de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira uma classificação de dois, a opção contra um item chamado Local, e as quatro classificações entram no mesmo objeto de classificações. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe as quatro classificações por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas.
+Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá uma classificação de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira uma classificação de dois, a opção contra um item chamado Local, e as quatro classificações entram no mesmo objeto de classificações. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe as quatro classificações por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas. O gráfico mostra o log-valor com a testemunha fixada em zero. As opções à direita da linha são preferidas à testemunha, e as barras mostram a incerteza.
 :::
 
 ## Quantos

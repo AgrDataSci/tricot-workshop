@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 83a934e
+source-commit: bd837df
 translation: draft
 ---
 
@@ -110,14 +110,14 @@ Partez du profil de produit cible. Ses références sont les variétés qu'un no
 
 ## Comment l'analyse utilise les témoins {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.fr.svg){.gfig fig-alt="Des réponses de l'agriculteur à un classement de trois et trois paires avec Local, réunis dans un seul modèle. Le résultat montre la valeur de chaque option, du témoin et de Local sur une seule échelle"}
+![](../../assets/img/figures/11/checks-analysis.fr.svg){.gfig fig-alt="Des réponses de l'agriculteur à un classement de trois et trois paires avec Local, réunis dans un seul modèle. Le résultat montre la log-valeur de chaque option et de Local, avec le témoin fixé à zéro"}
 
 [Les deux témoins entrent dans un seul modèle. Local est un élément de plus, chaque option se compare donc au témoin et à ce que cultivent les agriculteurs.]{.lead}
 
 [[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Cela suit l'exemple des haricots de la vignette PlackettLuce de Heather Turner. Chaque agriculteur donne un classement de trois, de la meilleure à la pire, et trois comparaisons avec la variété locale. Chaque comparaison devient un classement de deux, l'option contre un élément appelé Local, et les quatre classements rejoignent le même objet de classements. Local est alors estimé comme toute variété, sur la même échelle de valeur que les options et les témoins intégrés, et peut servir de référence. Pour modéliser l'effet du milieu avec un arbre de Plackett-Luce, regroupez les quatre classements par agriculteur, pour que l'arbre sépare des agriculteurs et non des comparaisons isolées. gosset::rank_tricot() fait cette préparation avec l'argument additional.rank, et gosset::reliability() donne ensuite la probabilité qu'une option soit préférée au témoin ou à Local, 0,5 signifiant l'égalité. Comme Local est une variété différente dans chaque ferme, il représente ce que les agriculteurs cultivent aujourd'hui, pas une variété précise. Dans l'exemple, B est en tête, Local se place au-dessus du témoin du marché et C tombe sous les deux.
+Cela suit l'exemple des haricots de la vignette PlackettLuce de Heather Turner. Chaque agriculteur donne un classement de trois, de la meilleure à la pire, et trois comparaisons avec la variété locale. Chaque comparaison devient un classement de deux, l'option contre un élément appelé Local, et les quatre classements rejoignent le même objet de classements. Local est alors estimé comme toute variété, sur la même échelle de valeur que les options et les témoins intégrés, et peut servir de référence. Pour modéliser l'effet du milieu avec un arbre de Plackett-Luce, regroupez les quatre classements par agriculteur, pour que l'arbre sépare des agriculteurs et non des comparaisons isolées. gosset::rank_tricot() fait cette préparation avec l'argument additional.rank, et gosset::reliability() donne ensuite la probabilité qu'une option soit préférée au témoin ou à Local, 0,5 signifiant l'égalité. Comme Local est une variété différente dans chaque ferme, il représente ce que les agriculteurs cultivent aujourd'hui, pas une variété précise. Dans l'exemple, B est en tête, Local se place au-dessus du témoin du marché et C tombe sous les deux. Le graphique montre la log-valeur avec le témoin fixé à zéro. Les options à droite de la ligne sont préférées au témoin, et les barres montrent l'incertitude.
 :::
 
 ## Combien
