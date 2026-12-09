@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 4c75086
+source-commit: 0e22497
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ translation: draft
 :::
 
 ::: {.column width="42%"}
-![](../../assets/img/figures/11/check-embedded.sw.svg){fig-alt="Mtandao wa chaguo tisa, kila moja katika mashamba matatu. Vitatu ni vigezo, kwa rangi ya divai"}
+![](../../assets/img/figures/11/check-embedded.sw.svg){fig-alt="Mtandao wa chaguo tisa, kila moja katika mashamba matatu. Vitatu ni vigezo, kwa rangi ya chungwa"}
 :::
 
 ::::
@@ -98,7 +98,7 @@ Kigezo ni aina inayojulikana tayari, inayotumika kama kipimo cha chaguo mpya. tr
 ## Kuchagua vigezo ndani ya usanifu
 
 ::: {.figside}
-![](../../assets/img/figures/11/checks-choosing.sw.svg){fig-alt="Chaguo kumi katika gridi. Saba mpya kwa kijani, na kigezo cha soko, aina ya kienyeji inayopendwa na iliyoidhinishwa 2022 kwa rangi ya divai"}
+![](../../assets/img/figures/11/checks-choosing.sw.svg){fig-alt="Chaguo kumi katika gridi. Saba mpya kwa rangi ya kijani-samawati, na kigezo cha soko, aina ya kienyeji inayopendwa na iliyoidhinishwa 2022 kwa rangi ya chungwa"}
 
 - Kutoka viwango vya TPP, ikiwepo
 - Kila mara kigezo cha soko na aina ya kienyeji inayopendwa

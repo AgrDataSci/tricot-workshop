@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 4c75086
+source-commit: 0e22497
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ translation: draft
 :::
 
 ::: {.column width="42%"}
-![](../../assets/img/figures/11/check-embedded.pt.svg){fig-alt="Rede de nove opções, cada uma em três propriedades. Três são testemunhas, em bordô"}
+![](../../assets/img/figures/11/check-embedded.pt.svg){fig-alt="Rede de nove opções, cada uma em três propriedades. Três são testemunhas, em laranja"}
 :::
 
 ::::
@@ -98,7 +98,7 @@ Uma testemunha é uma variedade já conhecida, que serve de régua para as novas
 ## Escolher as testemunhas integradas
 
 ::: {.figside}
-![](../../assets/img/figures/11/checks-choosing.pt.svg){fig-alt="Dez opções em grade. Sete novas em verde, e uma testemunha de mercado, uma crioula popular e uma lançada em 2022 em bordô"}
+![](../../assets/img/figures/11/checks-choosing.pt.svg){fig-alt="Dez opções em grade. Sete novas em verde-azulado, e uma testemunha de mercado, uma crioula popular e uma lançada em 2022 em laranja"}
 
 - Das referências do TPP, quando existe
 - Sempre uma testemunha de mercado e uma crioula popular

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 4c75086
+source-commit: 0e22497
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ translation: draft
 :::
 
 ::: {.column width="42%"}
-![](../../assets/img/figures/11/check-embedded.fr.svg){fig-alt="Réseau de neuf options, chacune dans trois fermes. Trois sont des témoins, en bordeaux"}
+![](../../assets/img/figures/11/check-embedded.fr.svg){fig-alt="Réseau de neuf options, chacune dans trois fermes. Trois sont des témoins, en orange"}
 :::
 
 ::::
@@ -98,7 +98,7 @@ Un témoin est une variété déjà connue, qui sert d'étalon pour les nouvelle
 ## Choisir les témoins intégrés
 
 ::: {.figside}
-![](../../assets/img/figures/11/checks-choosing.fr.svg){fig-alt="Dix options en grille. Sept nouvelles en vert, et un témoin du marché, une variété locale populaire et une variété homologuée en 2022 en bordeaux"}
+![](../../assets/img/figures/11/checks-choosing.fr.svg){fig-alt="Dix options en grille. Sept nouvelles en bleu-vert, et un témoin du marché, une variété locale populaire et une variété homologuée en 2022 en orange"}
 
 - D'après les références du TPP, quand il existe
 - Toujours un témoin du marché et une variété locale populaire
