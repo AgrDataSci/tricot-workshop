@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3825a87
+source-commit: 08b27f0
 translation: draft
 ---
 
@@ -19,12 +19,22 @@ translation: draft
 
 ## Quatre types d'essais
 
+:::: {.columns}
+
+::: {.column width="58%"}
 | Type | Options | Témoins | Règle |
 |---|---|---|---|
 | Pré-sélection, banque de gènes | À partir de 25 | 3 variétés locales | 30 tests par option |
 | Stade avancé, homologation | 8 à 14 | 30 % | Deux saisons, garder la moitié |
 | Système semencier, promotion | 5 à 10 | 30 % | 30 tests par option |
 | Consommateurs, produit | Jusqu'à 8 | Un produit du marché | 50 tests par option |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.fr.svg){fig-alt="Réseau de neuf options, chacune dans trois fermes. Trois sont des témoins, en bordeaux"}
+:::
+
+::::
 
 [[Module 5. Définition des objectifs de l’essai](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 

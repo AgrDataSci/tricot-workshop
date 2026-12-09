@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 3825a87
+source-commit: 08b27f0
 translation: draft
 ---
 
@@ -19,12 +19,22 @@ translation: draft
 
 ## Quatro tipos de ensaios
 
+:::: {.columns}
+
+::: {.column width="58%"}
 | Tipo | Opções | Testemunhas | Regra |
 |---|---|---|---|
 | Pré-melhoramento, banco de germoplasma | A partir de 25 | 3 variedades locais | 30 testes por opção |
 | Fase final, lançamento | 8 a 14 | 30% | Duas safras, manter metade |
 | Sistema de sementes, promoção | 5 a 10 | 30% | 30 testes por opção |
 | Consumidores, produto | Até 8 | Um produto do mercado | 50 testes por opção |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.pt.svg){fig-alt="Rede de nove opções, cada uma em três propriedades. Três são testemunhas, em bordô"}
+:::
+
+::::
 
 [[Módulo 5. Definir os objetivos do ensaio (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
