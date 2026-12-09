@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 5002e09
+source-commit: 3825a87
 translation: draft
 ---
 
@@ -245,44 +245,10 @@ Redes de confianza generan apropiación
 
 [Mujeres y hombres en partes iguales. Vuelva a invitar a los agricultores cada temporada.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Hauser y sus colegas muestran que los agricultores que se suman a la investigación participativa asumen nuevos roles en el hogar y la comunidad, y que los extensionistas que entienden esas transiciones mantienen a los agricultores comprometidos. Los grupos de investigación de mujeres, cada uno a cargo de varias parcelas, aumentan la proporción de mujeres. Los agricultores con experiencia ayudan a los nuevos en el siguiente ciclo.
-:::
-
-## Quién participó, en cifras
-
-::: {.numbers}
-:::
-::: {.stats}
-
-::: {.stat}
-[2,040]{.num}
-
-fincas encuestadas para construir una tipología, Zimbabue
-:::
-
-::: {.stat}
-[32.5%]{.num}
-
-de hogares con jefa mujer entre los anfitriones, frente a 31,7% en la población
-:::
-
-::: {.stat}
-[56%]{.num}
-
-de mujeres entre 1.380 agricultores tricot, Kenia 2023
-:::
-
-:::
-
-[El personal de extensión puede reclutar anfitriones que representen a la población.]{.lead}
-
-[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
-
-::: notes
-Cairns et al. (2025) compararon 191 anfitriones de ensayos elegidos por extensión con una tipología de 2.040 fincas de maíz encuestadas. Los anfitriones coincidían con los tipos de finca, pero producían más maíz que el resto, cerca de 20 a 30%. Voss et al. (2023), un proyecto de maíz del CIMMYT en Kenia que pasó los ensayos en finca a tricot y a científicos sociales, alcanzó más de la mitad de mujeres como anfitrionas.
+Hauser y sus colegas muestran que los agricultores que se suman a la investigación participativa asumen nuevos roles en el hogar y la comunidad, y que los extensionistas que entienden esas transiciones mantienen a los agricultores comprometidos. Los grupos de investigación de mujeres, cada uno a cargo de varias parcelas, aumentan la proporción de mujeres. Los agricultores con experiencia ayudan a los nuevos en el siguiente ciclo. Cairns et al. (2025) compararon 191 anfitriones de ensayos elegidos por extensión con una tipología de 2.040 fincas de maíz encuestadas. Los anfitriones coincidían con los tipos de finca, pero producían más maíz que el resto, cerca de 20 a 30%. Voss et al. (2023), un proyecto de maíz del CIMMYT en Kenia que pasó los ensayos en finca a tricot y a científicos sociales, alcanzó más de la mitad de mujeres como anfitrionas.
 :::
 
 ## Para aprender más

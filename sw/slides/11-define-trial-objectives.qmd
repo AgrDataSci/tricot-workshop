@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 5002e09
+source-commit: 3825a87
 translation: draft
 ---
 
@@ -245,44 +245,10 @@ Mitandao inayoaminika hujenga umiliki
 
 [Wanawake na wanaume kwa uwiano sawa. Waalike wakulima tena kila msimu.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi huchukua majukumu mapya katika kaya na jamii, na kwamba maafisa ugani wanaoelewa mabadiliko hayo ya majukumu huwaweka wakulima wakishiriki. Vikundi vya utafiti vya wanawake, kila kimoja kikisimamia vipande kadhaa, huongeza idadi ya wanawake. Wakulima wenye uzoefu huwasaidia wapya katika mzunguko unaofuata.
-:::
-
-## Nani alishiriki, kwa takwimu
-
-::: {.numbers}
-:::
-::: {.stats}
-
-::: {.stat}
-[2,040]{.num}
-
-mashamba yaliyohojiwa kujenga mgawanyo, Zimbabwe
-:::
-
-::: {.stat}
-[32.5%]{.num}
-
-ya kaya zinazoongozwa na wanawake miongoni mwa wenyeji, dhidi ya 31.7% katika jamii
-:::
-
-::: {.stat}
-[56%]{.num}
-
-ya wanawake kati ya wakulima 1,380 wa tricot, Kenya 2023
-:::
-
-:::
-
-[Maafisa ugani wanaweza kuajiri wenyeji wanaowakilisha jamii.]{.lead}
-
-[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
-
-::: notes
-Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na ugani na mgawanyo wa mashamba 2,040 ya mahindi yaliyohojiwa. Wenyeji walilingana na aina za mashamba, lakini walizalisha mahindi zaidi kuliko wengine, takriban asilimia 20 hadi 30. Voss et al. (2023), mradi wa mahindi wa CIMMYT nchini Kenya uliohamisha majaribio shambani kwenda tricot na wanasayansi wa jamii, ulifikia zaidi ya nusu ya wenyeji kuwa wanawake.
+Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi huchukua majukumu mapya katika kaya na jamii, na kwamba maafisa ugani wanaoelewa mabadiliko hayo ya majukumu huwaweka wakulima wakishiriki. Vikundi vya utafiti vya wanawake, kila kimoja kikisimamia vipande kadhaa, huongeza idadi ya wanawake. Wakulima wenye uzoefu huwasaidia wapya katika mzunguko unaofuata. Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na ugani na mgawanyo wa mashamba 2,040 ya mahindi yaliyohojiwa. Wenyeji walilingana na aina za mashamba, lakini walizalisha mahindi zaidi kuliko wengine, takriban asilimia 20 hadi 30. Voss et al. (2023), mradi wa mahindi wa CIMMYT nchini Kenya uliohamisha majaribio shambani kwenda tricot na wanasayansi wa jamii, ulifikia zaidi ya nusu ya wenyeji kuwa wanawake.
 :::
 
 ## Kujifunza zaidi

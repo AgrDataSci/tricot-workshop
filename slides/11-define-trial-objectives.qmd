@@ -242,44 +242,10 @@ Trusted networks build ownership
 
 [Women and men at an even ratio. Invite farmers back every season.]{.lead}
 
-[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Hauser and colleagues show that farmers who join participatory research take on new roles in the household and the community, and that extension workers who understand these role transitions keep farmers engaged. Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle.
-:::
-
-## Who took part, in numbers
-
-::: {.numbers}
-:::
-::: {.stats}
-
-::: {.stat}
-[2,040]{.num}
-
-farms surveyed to build a typology, Zimbabwe
-:::
-
-::: {.stat}
-[32.5%]{.num}
-
-women-headed among hosts, vs 31.7% in the population
-:::
-
-::: {.stat}
-[56%]{.num}
-
-women among 1,380 tricot farmers, Kenya 2023
-:::
-
-:::
-
-[Extension staff can recruit hosts who represent the population.]{.lead}
-
-[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
-
-::: notes
-Cairns et al. (2025) compared 191 extension-selected trial hosts with a typology of 2,040 surveyed maize farms. Hosts matched the farm types, but produced more maize than the rest, about 20 to 30%. Voss et al. (2023), a CIMMYT maize project in Kenya that moved on-farm trials to tricot and social scientists, reached more than half women as hosts.
+Hauser and colleagues show that farmers who join participatory research take on new roles in the household and the community, and that extension workers who understand these role transitions keep farmers engaged. Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle. Cairns et al. (2025) compared 191 extension-selected trial hosts with a typology of 2,040 surveyed maize farms. Hosts matched the farm types, but produced more maize than the rest, about 20 to 30%. Voss et al. (2023), a CIMMYT maize project in Kenya that moved on-farm trials to tricot and social scientists, reached more than half women as hosts.
 :::
 
 ## Further learning

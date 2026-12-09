@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 5002e09
+source-commit: 3825a87
 translation: draft
 ---
 
@@ -245,44 +245,10 @@ Redes de confiança criam apropriação
 
 [Mulheres e homens em proporção igual. Convide os agricultores de volta a cada safra.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
-Hauser e colegas mostram que os agricultores que entram na pesquisa participativa assumem novos papéis na família e na comunidade, e que os extensionistas que entendem essas transições mantêm os agricultores engajados. Grupos de pesquisa de mulheres, cada um responsável por várias parcelas, aumentam a participação das mulheres. Agricultores experientes ajudam os novatos no ciclo seguinte.
-:::
-
-## Quem participou, em números
-
-::: {.numbers}
-:::
-::: {.stats}
-
-::: {.stat}
-[2,040]{.num}
-
-propriedades levantadas para construir uma tipologia, Zimbábue
-:::
-
-::: {.stat}
-[32.5%]{.num}
-
-de famílias chefiadas por mulheres entre os anfitriões, contra 31,7% na população
-:::
-
-::: {.stat}
-[56%]{.num}
-
-de mulheres entre 1.380 agricultores tricot, Quênia 2023
-:::
-
-:::
-
-[A equipe de extensão consegue recrutar anfitriões que representam a população.]{.lead}
-
-[Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
-
-::: notes
-Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela extensão com uma tipologia de 2.040 propriedades de milho levantadas. Os anfitriões correspondiam aos tipos de propriedade, mas produziam mais milho que os demais, cerca de 20 a 30%. Voss et al. (2023), um projeto de milho do CIMMYT no Quênia que passou os ensaios na propriedade para o tricot e para cientistas sociais, chegou a mais da metade de mulheres como anfitriãs.
+Hauser e colegas mostram que os agricultores que entram na pesquisa participativa assumem novos papéis na família e na comunidade, e que os extensionistas que entendem essas transições mantêm os agricultores engajados. Grupos de pesquisa de mulheres, cada um responsável por várias parcelas, aumentam a participação das mulheres. Agricultores experientes ajudam os novatos no ciclo seguinte. Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela extensão com uma tipologia de 2.040 propriedades de milho levantadas. Os anfitriões correspondiam aos tipos de propriedade, mas produziam mais milho que os demais, cerca de 20 a 30%. Voss et al. (2023), um projeto de milho do CIMMYT no Quênia que passou os ensaios na propriedade para o tricot e para cientistas sociais, chegou a mais da metade de mulheres como anfitriãs.
 :::
 
 ## Para aprender mais
