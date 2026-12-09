@@ -11,7 +11,7 @@
 
 # Experimental Design Workshop
 
-Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach.
 
 Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
 
@@ -45,7 +45,7 @@ Open materials for a workshop that treats product testing with users as a design
 
 ## Cite and archive
 
-> de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+> de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
 
 Citation metadata are in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). A GitHub release archived on Zenodo gives the materials a DOI.
 

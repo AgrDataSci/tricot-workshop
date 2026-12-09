@@ -1,6 +1,6 @@
 ---
 title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs"
-subtitle: "Un atelier pratique fondé sur l'approche tricot"
+subtitle: "Un atelier fondé sur l'approche tricot"
 toc: false
 source: index.qmd
 source-commit: b397078
@@ -126,5 +126,5 @@ Ou consultez le [site de maniva](https://agrdatasci.github.io/maniva/).
 Citez l'édition anglaise. Le DOI couvre toutes les versions, la citation reste donc valable quand les supports évoluent.
 
 ```{=html}
-<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Copié">Copier</button></div>
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Copié">Copier</button></div>
 ```

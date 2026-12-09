@@ -5,7 +5,7 @@ description: Use when a user plans, adapts or runs a tricot workshop or training
 
 # Experimental Design Workshop
 
-Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach.
 
 Open materials from the AgrDataSci team for a workshop where teams work on their own crop cases and tricot is one of the tools, not the topic. It is part of [maniva](https://github.com/AgrDataSci/maniva), in its protocols layer, and maniva sends workshop and training questions here. The site is [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/).
 
