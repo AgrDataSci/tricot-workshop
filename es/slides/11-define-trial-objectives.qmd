@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fd38f8b
+source-commit: 9dcf7f7
 translation: draft
 ---
 
@@ -90,7 +90,7 @@ Un testigo es una variedad conocida que sirve de vara de medir para las nuevas o
 Parta del perfil de producto objetivo. Sus referencias son las variedades que un nuevo producto debe igualar o superar, por eso son los testigos naturales. En cualquier caso, incluya al menos tres tipos. Un testigo de mercado, la variedad comercial líder del segmento, muestra si una nueva opción puede competir donde se vende la semilla. Una variedad criolla popular muestra si supera lo que los agricultores guardan y aprecian. La variedad liberada en los años anteriores, cuando la hay, muestra el avance desde la última liberación, la ganancia genética. Registre el tipo de entrada de cada testigo, por ejemplo testigo comercial, del agricultor o histórico, para que el análisis sepa cuál es cuál.
 :::
 
-## La variedad local como cuarta parcela {.inset}
+## La variedad local como referencia {.inset}
 
 ::: {.pic}
 ![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Campo de frijol en Honduras con las parcelas A, B y C marcadas junto a la parcela principal del agricultor"}
@@ -153,6 +153,36 @@ criterios
 [¿Primera vez con tricot? Haga un piloto con unos 50 agricultores para probar el enfoque y la logística.]{.lead}
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Elegir los ambientes
+
+::: {.figside}
+![](../../assets/img/figures/11/environments.es.svg){fig-alt="Una región objetivo en tres zonas, tierras bajas, zona media y tierras altas, con dos sitios por zona y 12 fincas en cada uno, unidos por la ruta más corta"}
+
+- Cubra las zonas donde se sembrará el producto
+- Varios sitios por zona, 10 a 20 fincas en cada uno
+- El mismo número de fincas en cada sitio
+:::
+
+[Más ambientes, más fincas. Equilibre la cobertura con los viajes.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+De la página sobre el tamaño del ensayo del manual, de Joost van Heerwaarden y Marie-Angélique Laporte. Las estimaciones para un área se vuelven poco fiables con menos de 10 a 20 fincas, así que planifique al menos ese número por sitio si quiere comparar sitios. Con el mismo número de fincas en cada sitio, el diseño de ClimMob queda balanceado dentro de cada sitio, y cada par de opciones se compara más o menos igual en todas partes. Muestree varios sitios por zona en lugar de uno, y equilibre la cobertura con el costo de los viajes. En su ejemplo, 20 opciones en 7 sitios requieren 467 fincas, unas 67 por sitio. Si se espera que las opciones respondan distinto según el ambiente, el número de agricultores crece en proporción.
+:::
+
+## La misma regla entre agroecologías {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.es.svg){.gfig fig-alt="Dos agroecologías lado a lado, la zona central semiárida y la zona del lago subhúmeda, cada una con tres sitios de 12 fincas"}
+
+[Dos agroecologías cualesquiera funcionan igual. El mismo número de fincas en cada sitio.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+A algunos participantes el ejemplo de la altitud les resulta abstracto. Use dos agroecologías que conozcan, como la zona central semiárida y la zona del lago subhúmeda de Tanzania. Cada zona recibe varios sitios, repartidos en la zona, con el mismo número de fincas en cada uno. El diseño queda balanceado dentro de cada zona, así los resultados describen cada zona y se comparan entre zonas. Si se espera que las opciones respondan distinto en las dos zonas, planifique 10 a 20 fincas por sitio y más fincas en total.
+:::
 
 ## Quién participa {.split}
 
@@ -299,12 +329,24 @@ Redes de confianza generan apropiación
 
 :::
 
-[Mujeres y hombres en partes iguales. Vuelva a invitar a los agricultores cada temporada.]{.lead}
+[Vuelva a invitar a los agricultores cada temporada.]{.lead}
 
 [[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser y sus colegas muestran que los agricultores que se suman a la investigación participativa asumen nuevos roles en el hogar y la comunidad, y que los extensionistas que entienden esas transiciones mantienen a los agricultores comprometidos. Los grupos de investigación de mujeres, cada uno a cargo de varias parcelas, aumentan la proporción de mujeres. Los agricultores con experiencia ayudan a los nuevos en el siguiente ciclo. Cairns et al. (2025) compararon 191 anfitriones de ensayos elegidos por extensión con una tipología de 2.040 fincas de maíz encuestadas. Los anfitriones coincidían con los tipos de finca, pero producían más maíz que el resto, cerca de 20 a 30%. Voss et al. (2023), un proyecto de maíz del CIMMYT en Kenia que pasó los ensayos en finca a tricot y a científicos sociales, alcanzó más de la mitad de mujeres como anfitrionas.
+:::
+
+## Muestrear en proporción al segmento {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.es.svg){.gfig fig-alt="Un segmento de mercado de 20 agricultores, 14 mujeres y 6 hombres. Se eligen diez, 7 mujeres y 3 hombres, con 70% de mujeres como en el segmento"}
+
+[Equilibre mujeres y hombres como en el segmento de mercado, no 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Es una muestra estratificada. Primero averigüe quién forma el segmento de mercado, por ejemplo con una encuesta o el perfil de producto. Si el 70% de quienes siembran y procesan el cultivo para este segmento son mujeres, cerca del 70% de los agricultores del ensayo deben ser mujeres. Una tasa fija de 50-50 sobrerrepresenta a un grupo y subrepresenta al otro, y los resultados describen una población que no existe. Use la misma lógica para otros grupos que importan, como la edad o la tarea, y registre el grupo de cada agricultor para que el análisis pueda compararlos.
 :::
 
 ## Para aprender más

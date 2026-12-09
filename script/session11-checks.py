@@ -3,6 +3,9 @@
     checks-two-kinds.svg   three farms, an embedded check inside the triads, the farmer's own variety as a fourth plot
     checks-choosing.svg    a pool of ten options, three of them checks
     checks-analysis.svg    from the farmer's answers to the ClimMob results, with illustrative numbers
+    sampling-segment.svg   a stratified sample that keeps the share of women and men of the market segment
+    agroecologies.svg      two agroecologies side by side, three locations each, the same number of farms in each
+    environments.svg       an altitudinal gradient in three zones, two locations per zone, the same number of farms in each
 
 Run from the repository root:
     python3 script/session11-checks.py
@@ -16,7 +19,7 @@ OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 T = {
- 'en': dict(of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+ 'en': dict(agro=(('Central zone', 'Semi-arid'), ('Lake zone', 'Sub-humid')), loc='Location', farm1='Farm', zones=('Lowland', 'Midland', 'Highland'), route='Shortest route between locations', nfarms='{n} farms', seg='Market segment', seg_sub='70% women', samp='Sample', samp_sub='70% women, as in the segment', women='Women', men='Men', of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
             k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
             pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
             new='New', from_tpp='Checks come from the TPP benchmarks',
@@ -24,7 +27,7 @@ T = {
             best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
             ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
             illus='Illustrative numbers'),
- 'fr': dict(of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+ 'fr': dict(agro=(('Zone centrale', 'Semi-aride'), ('Zone des lacs', 'Subhumide')), loc='Site', farm1='Ferme', zones=('Basse altitude', 'Altitude moyenne', 'Haute altitude'), route='Itinéraire le plus court entre les sites', nfarms='{n} fermes', seg='Segment de marché', seg_sub='70 % de femmes', samp='Échantillon', samp_sub='70 % de femmes, comme dans le segment', women='Femmes', men='Hommes', of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
             k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
             pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
             new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
@@ -32,7 +35,7 @@ T = {
             best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
             ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
             illus='Chiffres d’illustration'),
- 'es': dict(of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+ 'es': dict(agro=(('Zona central', 'Semiárida'), ('Zona del lago', 'Subhúmeda')), loc='Sitio', farm1='Finca', zones=('Tierras bajas', 'Zona media', 'Tierras altas'), route='Ruta más corta entre los sitios', nfarms='{n} fincas', seg='Segmento de mercado', seg_sub='70% mujeres', samp='Muestra', samp_sub='70% mujeres, como en el segmento', women='Mujeres', men='Hombres', of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
             k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
             pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
             new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
@@ -40,7 +43,7 @@ T = {
             best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
             ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
             illus='Números ilustrativos'),
- 'pt': dict(of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+ 'pt': dict(agro=(('Zona central', 'Semiárida'), ('Zona do lago', 'Subúmida')), loc='Local', farm1='Propriedade', zones=('Baixada', 'Altitude média', 'Terras altas'), route='Rota mais curta entre os locais', nfarms='{n} propriedades', seg='Segmento de mercado', seg_sub='70% mulheres', samp='Amostra', samp_sub='70% mulheres, como no segmento', women='Mulheres', men='Homens', of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
             k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
             pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
             new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
@@ -48,7 +51,7 @@ T = {
             best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
             ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
             illus='Números ilustrativos'),
- 'sw': dict(of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+ 'sw': dict(agro=(('Kanda ya Kati', 'Nusu kame'), ('Kanda ya Ziwa', 'Unyevu wa wastani')), loc='Eneo', farm1='Shamba', zones=('Nyanda za chini', 'Nyanda za kati', 'Nyanda za juu'), route='Njia fupi zaidi kati ya maeneo', nfarms='mashamba {n}', seg='Kundi la soko', seg_sub='Wanawake 70%', samp='Sampuli', samp_sub='Wanawake 70%, kama katika kundi', women='Wanawake', men='Wanaume', of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
             k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
             pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
             new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
@@ -183,8 +186,149 @@ def analysis(L):
     return svg(1030, 524, b)
 
 
+def person(x, y, c, ring=False):
+    out = ''
+    if ring:
+        out += f'<rect x="{x - 26}" y="{y - 30}" width="52" height="78" rx="12" fill="none" stroke="{INK}" stroke-width="2.5"/>'
+    out += f'<circle cx="{x}" cy="{y - 6}" r="13" fill="{c}"/>'
+    out += f'<rect x="{x - 17}" y="{y + 10}" width="34" height="32" rx="10" fill="{c}"/>'
+    return out
+
+
+def sampling(L):
+    W, M = OWN[0], GRN
+    b = f'<rect x="20" y="20" width="440" height="430" rx="16" fill="{LT}"/>'
+    b += txt(240, 62, L['seg'], 24, GRN, 800, 'middle')
+    b += txt(240, 92, L['seg_sub'], 19, GRY, 700, 'middle')
+    # 20 people, 14 women and 6 men, mixed; the ringed ones are sampled, 7 women and 3 men
+    men = {2, 6, 9, 11, 14, 18}
+    sexes = ''.join('M' if i in men else 'W' for i in range(20))
+    picked = {1, 3, 8, 10, 12, 15, 17, 6, 14, 18}
+    for i, sx in enumerate(sexes):
+        x, y = 80 + (i % 5) * 80, 140 + (i // 5) * 78
+        b += person(x, y, W if sx == 'W' else M, ring=i in picked)
+    b += f'<path d="M470 235 h70 m-12 -10 l12 10 l-12 10" fill="none" stroke="{GRN}" stroke-width="4"/>'
+    b += f'<rect x="555" y="20" width="430" height="430" rx="16" fill="{LT}"/>'
+    b += txt(770, 62, L['samp'], 24, GRN, 800, 'middle')
+    b += txt(770, 92, L['samp_sub'], min(19, 19 * 30 / len(L['samp_sub'])), GRY, 700, 'middle')
+    for i in range(7):
+        b += person(615 + (i % 4) * 75, 150 + (i // 4) * 90, W)
+    for i in range(3):
+        b += person(615 + i * 75, 350, M)
+    for k, (c, t) in enumerate(((W, L['women']), (M, L['men']))):
+        b += f'<rect x="{40 + k * 220}" y="472" width="26" height="26" rx="6" fill="{c}"/>'
+        b += txt(76 + k * 220, 492, t, 20, INK)
+    return svg(1000, 510, b)
+
+
+def environments(L):
+    import math
+    W, H, X0, X1, BASE = 1000, 560, 20, 980, 500
+    Y0, PX = 480, 360 / 2400            # y of 200 m, pixels per metre
+
+    def ya(alt):
+        return Y0 - (alt - 200) * PX
+
+    def ground(x):
+        u = (x - X0) / (X1 - X0)
+        return Y0 - 20 - 330 * u ** 1.25 + 34 * math.sin(u * 15) * (0.25 + u) - 14 * math.sin(u * 37)
+
+    xs = list(range(X0, X1 + 1, 3))
+    terrain = f'M{X0} {BASE} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f' L{X1} {BASE} Z'
+    b = '<defs><clipPath id="terr"><path d="' + terrain + '"/></clipPath></defs>'
+    b += f'<rect x="{X0}" y="20" width="{X1 - X0}" height="{BASE - 20}" fill="#f4f7f3"/>'
+    cuts = (900, 1700)
+    bands = ((ya(cuts[0]), BASE, '#a9c39f'), (ya(cuts[1]), ya(cuts[0]), '#7fa274'), (20, ya(cuts[1]), '#55784d'))
+    for top, bot, c in bands:
+        b += f'<rect x="{X0}" y="{top:.1f}" width="{X1 - X0}" height="{bot - top:.1f}" fill="{c}" clip-path="url(#terr)"/>'
+    for alt in cuts:
+        y = ya(alt)
+        b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="#9aa898" stroke-width="1.5" stroke-dasharray="3 5"/>'
+        b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="white" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 5" clip-path="url(#terr)"/>'
+        lab = f'{alt:,} m'.replace(',', ' ')
+        b += txt(X0 + 8, y - 8, lab, 16, GRY) if alt > 1000 else txt(X1 - 8, y - 8, lab, 16, 'white', 600, 'end')
+    b += f'<path d="M{X0} {ground(X0):.1f} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f'" fill="none" stroke="{GRN}" stroke-width="2"/>'
+    labs = ((300, BASE - 22), (640, ya(cuts[0]) - 18), (860, ya(cuts[1]) - 18))
+    for z, (lx, ly) in zip(L['zones'], labs):
+        b += txt(lx, ly, z, min(22, 22 * 14 / len(z)), 'white', 800, 'middle')
+    sites = [100, 240, 440, 580, 760, 905]
+    route = ' '.join(f'L{x} {ground(x) - 4:.1f}' for x in xs if sites[0] <= x <= sites[-1])
+    b += f'<path d="M{route[1:]}" fill="none" stroke="{INK}" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    for x in sites:
+        y = ground(x)
+        top = y - 132
+        b += f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="86" rx="8" fill="white" stroke="#d5ddd2"/>'
+        b += txt(x, top + 24, L['nfarms'].format(n=12), 17, INK, 700, 'middle')
+        for k in range(12):
+            fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
+            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{GRN}"/>'
+        b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{BUR}" stroke="white" stroke-width="3"/>'
+    ly = BASE + 38
+    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{BUR}"/>'
+    b += txt(58, ly, L['loc'], 19, INK)
+    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{GRN}"/>'
+    b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
+    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
+    b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    b += txt(x + 62, ly, L['route'], 19, GRY)
+    return svg(W, H, b)
+
+def agroecologies(L):
+    import math
+    W, H, BASE = 1000, 560, 500
+    b = ''
+    fills = (('#f6f1e4', '#d8c39a', '#b49a66'), ('#eef4ef', '#8fb283', '#5a7d52'))
+    sites_all = []
+    for k, ((name, sub), (sky, land, edge)) in enumerate(zip(L['agro'], fills)):
+        a = 20 + k * 490
+        e = a + 470
+
+        def ground(x, a=a, k=k):
+            u = (x - a) / 470
+            return 380 + 16 * math.sin(u * 7 + k * 2) + 8 * math.sin(u * 19)
+
+        xs = list(range(a, e + 1, 3))
+        b += f'<rect x="{a}" y="20" width="470" height="{BASE - 20}" fill="{sky}"/>'
+        b += f'<path d="M{a} {BASE} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f' L{e} {BASE} Z" fill="{land}"/>'
+        b += f'<path d="M{a} {ground(a):.1f} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f'" fill="none" stroke="{edge}" stroke-width="2"/>'
+        b += txt(a + 235, 62, name, 24, GRN, 800, 'middle')
+        b += txt(a + 235, 90, sub, 19, GRY, 400, 'middle')
+        if k == 1:
+            b += f'<ellipse cx="{a + 330}" cy="465" rx="110" ry="18" fill="#7fa9c4"/>'
+        else:
+            for tx in (a + 160, a + 315):
+                ty = ground(tx) + 50
+                b += f'<line x1="{tx}" y1="{ty}" x2="{tx}" y2="{ty - 62}" stroke="#6e5a38" stroke-width="4"/>'
+                b += f'<line x1="{tx}" y1="{ty - 40}" x2="{tx - 14}" y2="{ty - 60}" stroke="#6e5a38" stroke-width="3"/>'
+                b += f'<ellipse cx="{tx}" cy="{ty - 66}" rx="34" ry="9" fill="#7d8443"/>'
+        sites = [a + 85, a + 235, a + 385]
+        for x in sites:
+            sites_all.append((x, ground(x)))
+    path = ' '.join(('M' if i == 0 else 'L') + f'{x} {y - 4:.1f}' for i, (x, y) in enumerate(sites_all))
+    b += f'<path d="{path}" fill="none" stroke="{INK}" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    for x, y in sites_all:
+        top = y - 190
+        b += f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="86" rx="8" fill="white" stroke="#d5ddd2"/>'
+        b += txt(x, top + 24, L['nfarms'].format(n=12), min(17, 17 * 15 / len(L['nfarms'].format(n=12))), INK, 700, 'middle')
+        for k in range(12):
+            fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
+            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{GRN}"/>'
+        b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{BUR}" stroke="white" stroke-width="3"/>'
+    ly = BASE + 38
+    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{BUR}"/>'
+    b += txt(58, ly, L['loc'], 19, INK)
+    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{GRN}"/>'
+    b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
+    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
+    b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    b += txt(x + 62, ly, L['route'], 19, GRY)
+    return svg(W, H, b)
+
 for lang, L in T.items():
     sfx = '' if lang == 'en' else '.' + lang
-    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis)):
+    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis),
+                     ('sampling-segment', sampling), ('environments', environments), ('agroecologies', agroecologies)):
         open(f'{OUT}/{name}{sfx}.svg', 'w').write(fn(L))
-print('wrote checks-two-kinds, checks-choosing and checks-analysis in five languages')
+print('wrote checks-two-kinds, checks-choosing, checks-analysis, sampling-segment, environments and agroecologies in five languages')
