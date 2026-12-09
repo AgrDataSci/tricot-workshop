@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 48fe9fd
+source-commit: 242e2fc
 translation: draft
 ---
 
@@ -353,50 +353,6 @@ essais ouverts dans tricot&#8209;data
 Parcelles au moment de de Sousa et al. (2024). Les 27 % comparent le coût par unité expérimentale équivalente dans une seule étude de cas au Rwanda, à prendre comme un exemple, pas une règle. Répétitions d'après des simulations et quatre jeux de données. Nombre d'essais au moment de la rédaction.
 :::
 
-## Repères de planification {.split}
-
-![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Repères de planification"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[8 à 12]{.num}
-
-options
-:::
-
-::: {.stat}
-[3]{.num}
-
-par agriculteur
-:::
-
-::: {.stat}
-[30+]{.num}
-
-répétitions par option
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-caractères
-:::
-
-:::
-
-
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
-:::
-
-[Photo : Neil Palmer]{.credit .left}
-
-::: notes
-Ces repères décrivent un essai complet. La diapositive suivante s'adresse aux équipes qui n'ont jamais conduit d'essai tricot ni d'essai en milieu paysan.
-:::
-
 ## Première fois ? Commencez par un pilote {.split}
 
 ![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Première fois ? Commencez par un pilote"}
@@ -404,12 +360,22 @@ Ces repères décrivent un essai complet. La diapositive suivante s'adresse aux 
 ::: {.right}
 - Environ 50 agriculteurs, même avec 10 à 15 variétés
 - L'année pilote teste l'approche et la logistique
+
+::: {.askmaniva}
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Besoin d'aide pour définir votre dispositif expérimental ? Demandez à maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
+```
+:::
 :::
 
 [Photo : Neil Palmer]{.credit .left}
 
 ::: notes
-Passez au dispositif complet à la deuxième saison, une fois que l'équipe et les agriculteurs connaissent la routine.
+Passez au dispositif complet à la deuxième saison, une fois que l'équipe et les agriculteurs connaissent la routine. Collez le lien dans n'importe quel assistant d'IA avec accès au web et décrivez votre essai. Il répond à partir des protocoles, des données et des flux d'analyse de maniva.
 :::
 
 ## Pour aller plus loin

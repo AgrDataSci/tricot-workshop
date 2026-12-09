@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 13a0d43
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -350,6 +350,22 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 
 ::: {.res .book}
 [Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 e 3, com as calculadoras]{.muted}
+:::
+
+## Pergunte ao maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Quer apoio para escolher testemunhas, locais e participantes? Pergunte ao maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
+
+::: notes
+O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

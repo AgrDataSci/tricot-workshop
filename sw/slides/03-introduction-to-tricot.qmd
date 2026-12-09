@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 48fe9fd
+source-commit: 242e2fc
 translation: draft
 ---
 
@@ -353,50 +353,6 @@ majaribio huria katika tricot&#8209;data
 Vipande wakati wa de Sousa et al. (2024). Asilimia 27 inalinganisha gharama kwa kila kipimo sawa cha jaribio katika kesi moja nchini Rwanda, hivyo ichukue kama mfano, si kanuni. Marudio kutoka kwa uigaji na seti nne za data. Idadi ya majaribio wakati wa kuandika.
 :::
 
-## Viwango vya kawaida vya kupanga {.split}
-
-![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Viwango vya kawaida vya kupanga"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[8 hadi 12]{.num}
-
-chaguo
-:::
-
-::: {.stat}
-[3]{.num}
-
-kwa kila mkulima
-:::
-
-::: {.stat}
-[30+]{.num}
-
-marudio kwa kila chaguo
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-sifa
-:::
-
-:::
-
-
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
-:::
-
-[Picha: Neil Palmer]{.credit .left}
-
-::: notes
-Viwango hivi vinaelezea jaribio kamili. Slaidi inayofuata ni kwa timu ambazo hazijawahi kuendesha tricot wala jaribio lolote shambani.
-:::
-
 ## Mara ya kwanza? Anza na majaribio ya awali {.split}
 
 ![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Mara ya kwanza? Anza na majaribio ya awali"}
@@ -404,12 +360,22 @@ Viwango hivi vinaelezea jaribio kamili. Slaidi inayofuata ni kwa timu ambazo haz
 ::: {.right}
 - Takriban wakulima 50, hata kwa aina 10 hadi 15
 - Mwaka wa awali hujaribu mbinu na mipango
+
+::: {.askmaniva}
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Unahitaji msaada kufafanua usanifu wa jaribio lako? Uliza maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+:::
 :::
 
 [Picha: Neil Palmer]{.credit .left}
 
 ::: notes
-Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
+Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu. Bandika kiungo kwenye msaidizi wowote wa AI wenye mtandao na eleza jaribio lako. Hujibu kutoka itifaki, data na mtiririko wa uchambuzi wa maniva.
 :::
 
 ## Kujifunza zaidi

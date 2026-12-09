@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: dcbb2f8
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -609,6 +609,22 @@ O mapa mostra a densidade de registros de ocorrência publicados pelo GBIF, do s
 
 ::: {.res .book}
 [Livro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulo 3]{.muted}
+:::
+
+## Pergunte ao maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Quer apoio para planejar os seus dados e o consentimento? Pergunte ao maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
+
+::: notes
+O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

@@ -164,6 +164,22 @@ Field agents register farmers before planting, with no seed in hand. Once regist
 Hands-on. Facilitators circulate between teams.
 :::
 
+## Ask maniva {.askslide}
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Want support to set up your ClimMob project? Ask maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
+
+[Paste the link into any AI assistant with web access, then describe your trial.]{.paste}
+
+::: notes
+maniva answers from its protocols, open trial data, knowledge base and analysis workflows. Show it live if there is a connection.
+:::
+
 ## Thank you {.thanks background-color="#ffffff"}
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}

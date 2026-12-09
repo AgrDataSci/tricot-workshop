@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 13a0d43
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -350,6 +350,22 @@ Es una muestra estratificada. Primero averigüe quién forma el segmento de merc
 
 ::: {.res .book}
 [Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 y 3, con las calculadoras]{.muted}
+:::
+
+## Pregunte a maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[¿Quiere apoyo para elegir testigos, sitios y participantes? Pregunte a maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Pegue el enlace en un asistente de IA con acceso a la web y describa su ensayo.]{.paste}
+
+::: notes
+maniva responde a partir de sus protocolos, los datos abiertos de ensayos, su base de conocimiento y sus flujos de análisis. Muéstrelo en vivo si hay conexión.
 :::
 
 ## Gracias {.thanks background-color="#ffffff"}

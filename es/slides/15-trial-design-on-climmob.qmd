@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: c1dbe84
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -165,6 +165,22 @@ Los técnicos de campo registran a los agricultores antes de la siembra, sin sem
 
 ::: notes
 Práctica. Los facilitadores circulan entre los equipos.
+:::
+
+## Pregunte a maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[¿Quiere apoyo para armar su proyecto en ClimMob? Pregunte a maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Pegue el enlace en un asistente de IA con acceso a la web y describa su ensayo.]{.paste}
+
+::: notes
+maniva responde a partir de sus protocolos, los datos abiertos de ensayos, su base de conocimiento y sus flujos de análisis. Muéstrelo en vivo si hay conexión.
 :::
 
 ## Gracias {.thanks background-color="#ffffff"}
