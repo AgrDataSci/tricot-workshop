@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Photo : Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5002e09
+source-commit: 5bca9fe
 translation: draft
 ---
 
@@ -470,20 +470,16 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. 
 1 433 consommateurs de patate douce bouillie au Ghana et en Ouganda. Le goût guidait la préférence en Ouganda.
 :::
 
-## Dégustation à domicile et centrale concordent
+## Dégustation à domicile et centrale concordent {.gslide}
 
-::: {.figpair .moyo}
-![](../../assets/img/figures/04/moyo-fig3a.png){fig-alt="Scores de préférence, Ghana"}
-
-![](../../assets/img/figures/04/moyo-fig4ab.png){fig-alt="Log-worth, dégustation centrale et à domicile, Ghana"}
-:::
+![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, dégustation centrale et à domicile, Ghana"}
 
 [PG17136-N1 arrive en tête au Ghana, en dégustation centrale comme à domicile.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, patate douce bouillie. À gauche, fig. 3A de Moyo et al. (2021), scores de préférence sur les deux dégustations. À droite, fig. 4A et B, estimations Plackett-Luce de la dégustation centrale (A) et à domicile (B). La dégustation à domicile a des intervalles plus larges, mais le meilleur génotype est le même.
+Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Plackett-Luce de la dégustation centrale (A) et à domicile (B). La dégustation à domicile a des intervalles plus larges, mais le meilleur génotype est le même.
 :::
 
 ## Tests consommateurs, gari et eba
