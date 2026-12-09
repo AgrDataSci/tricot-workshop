@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5bca9fe
+source-commit: be848f0
 translation: draft
 ---
 
@@ -472,14 +472,14 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendimiento simulado de grano de maí
 
 ## La degustación en casa y la central coinciden {.gslide}
 
-![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, degustación central y en casa, Ghana"}
+![](../../assets/img/figures/04/moyo-fig4ab.es.svg){.gfig fig-alt="Log-worth, degustación central y en casa, Ghana"}
 
 [PG17136-N1 lidera en Ghana, en la degustación central y en casa.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, camote cocido. Fig. 4A y B de Moyo et al. (2021), estimaciones Plackett-Luce de la degustación central (A) y en casa (B). La degustación en casa tiene intervalos más amplios, pero el mejor genotipo es el mismo.
+Ghana, camote cocido. Fig. 4A y B de Moyo et al. (2021), estimaciones Plackett-Luce de la degustación central (A) y en casa (B). La degustación en casa tiene intervalos más amplios, pero el mejor genotipo es el mismo. Redibujada a partir de la figura publicada, con texto más grande, valores leídos de ella.
 :::
 
 ## Pruebas con consumidores, gari y eba

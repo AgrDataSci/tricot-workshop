@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5bca9fe
+source-commit: be848f0
 translation: draft
 ---
 
@@ -472,14 +472,14 @@ Fig. 2 de Dorado-Betancourt et al. (2026), produtividade simulada de grãos de m
 
 ## A degustação em casa e a central concordam {.gslide}
 
-![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, degustação central e em casa, Gana"}
+![](../../assets/img/figures/04/moyo-fig4ab.pt.svg){.gfig fig-alt="Log-worth, degustação central e em casa, Gana"}
 
 [PG17136-N1 lidera em Gana, na degustação central e em casa.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Gana, batata-doce cozida. Fig. 4A e B de Moyo et al. (2021), estimativas Plackett-Luce da degustação central (A) e em casa (B). A degustação em casa tem intervalos mais largos, mas o melhor genótipo é o mesmo.
+Gana, batata-doce cozida. Fig. 4A e B de Moyo et al. (2021), estimativas Plackett-Luce da degustação central (A) e em casa (B). A degustação em casa tem intervalos mais largos, mas o melhor genótipo é o mesmo. Redesenhada a partir da figura publicada, com texto maior, valores lidos dela.
 :::
 
 ## Testes com consumidores, gari e eba
