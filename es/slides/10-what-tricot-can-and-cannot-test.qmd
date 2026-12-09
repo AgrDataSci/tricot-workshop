@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 0a80b33
+source-commit: fd53965
 translation: draft
 ---
 

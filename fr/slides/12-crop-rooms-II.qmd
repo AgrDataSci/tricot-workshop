@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: 0a80b33
+source-commit: fd53965
 translation: draft
 ---
 
