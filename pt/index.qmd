@@ -1,9 +1,9 @@
 ---
 title: "Delineamento de experimentos agroalimentares com agricultores e consumidores"
-subtitle: "Uma oficina prática com a abordagem tricot"
+subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: 73ff42d
+source-commit: f671cb3
 translation: draft
 ---
 
@@ -120,3 +120,11 @@ Cole isto em qualquer assistente de IA com acesso à web e depois faça a sua pe
 ```
 
 Ou visite o [site do maniva](https://agrdatasci.github.io/maniva/).
+
+## Como citar estes materiais
+
+Cite a edição em inglês. O DOI cobre todas as versões, então a citação continua válida quando os materiais mudam.
+
+```{=html}
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Copiado">Copiar</button></div>
+```

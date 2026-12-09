@@ -38,6 +38,9 @@ table td, table th { vertical-align: top; }
   padding: .6rem .6rem .6rem 1.1rem; max-width: 36rem; margin: .5rem 0 1rem; font-size: 1.05rem; }
 .copylink code { background: none; color: #18231a; font-size: 1rem; padding: 0; }
 .copylink .btn-copy { background: #6b4044; color: #fff; border: 0; border-radius: 8px; padding: .35rem 1.1rem; font-weight: 700; cursor: pointer; }
+.citebox { display: flex; gap: 1rem; align-items: flex-start; background: #e6ede3; border-radius: 10px; padding: .9rem 1rem .9rem 1.1rem; margin: .5rem 0 1rem; }
+.citebox p { margin: 0; flex: 1; }
+.citebox .btn-copy { background: #6b4044; color: #fff; border: 0; border-radius: 8px; padding: .35rem 1.1rem; font-weight: 700; cursor: pointer; flex-shrink: 0; }
 .manifoot { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; }
 .manifoot img { height: 54px; }
 @media (max-width: 700px) { .phases, .layers { grid-template-columns: 1fr 1fr; } }

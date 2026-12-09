@@ -1,9 +1,9 @@
 ---
 title: "Diseño de experimentos agroalimentarios con agricultores y consumidores"
-subtitle: "Un taller práctico con el enfoque tricot"
+subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: 73ff42d
+source-commit: f671cb3
 translation: draft
 ---
 
@@ -120,3 +120,11 @@ Pegue esto en cualquier asistente de IA con acceso a la web y luego haga su preg
 ```
 
 O visite el [sitio de maniva](https://agrdatasci.github.io/maniva/).
+
+## Cómo citar estos materiales
+
+Cite la edición en inglés. El DOI cubre todas las versiones, así que la cita sigue siendo válida cuando los materiales cambian.
+
+```{=html}
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Copiado">Copiar</button></div>
+```
