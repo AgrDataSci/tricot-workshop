@@ -20,7 +20,8 @@ X0, X1 = 1030, 1370
 
 W, H = 560, 330
 LEFT, RIGHT, TOP, BOTTOM = 20, 20, 70, 60
-DKG, LTG, BUR, INK = "#34512f", "#cfdcca", "#6b4044", "#18231a"
+# Data colours from ColorBrewer Dark2, colour-blind safe: guesses teal, actual weight orange
+DKG, LTG, BUR, INK = "#1b9e77", "#cfe9e0", "#d95f02", "#18231a"
 FONT = "Inter, Helvetica Neue, Arial, sans-serif"
 
 

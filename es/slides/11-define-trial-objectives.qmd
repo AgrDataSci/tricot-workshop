@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 4c75086
+source-commit: 0e22497
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ translation: draft
 :::
 
 ::: {.column width="42%"}
-![](../../assets/img/figures/11/check-embedded.es.svg){fig-alt="Red de nueve opciones, cada una en tres fincas. Tres son testigos, en burdeos"}
+![](../../assets/img/figures/11/check-embedded.es.svg){fig-alt="Red de nueve opciones, cada una en tres fincas. Tres son testigos, en naranja"}
 :::
 
 ::::
@@ -98,7 +98,7 @@ Un testigo es una variedad conocida que sirve de vara de medir para las nuevas o
 ## Elegir los testigos integrados
 
 ::: {.figside}
-![](../../assets/img/figures/11/checks-choosing.es.svg){fig-alt="Diez opciones en cuadrícula. Siete nuevas en verde, y un testigo de mercado, una criolla popular y una liberada en 2022 en burdeos"}
+![](../../assets/img/figures/11/checks-choosing.es.svg){fig-alt="Diez opciones en cuadrícula. Siete nuevas en verde azulado, y un testigo de mercado, una criolla popular y una liberada en 2022 en naranja"}
 
 - De las referencias del TPP, cuando existe
 - Siempre un testigo de mercado y una criolla popular

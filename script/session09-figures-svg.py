@@ -54,8 +54,10 @@ zone_n = zone.reindex(sites).value_counts()
 # ---- style, as the earlier slide figures ------------------------------------
 # Text at 22 pt reads at about the size of the session 07 figures on a slide.
 # The two long entry lists keep their names at 15 pt so 30 rows still fit.
-# Set1 and RdBu from ColorBrewer
-SET1 = ['#E41A1C', '#377EB8', '#4DAF4A', '#984EA3', '#FF7F00']
+# Colour-blind safe colours. ColorBrewer Dark2 for one or two series, Okabe-Ito
+# for four zones, ColorBrewer RdBu for passes and fails.
+DARK2 = ['#1b9e77', '#d95f02', '#7570b3', '#e7298a']
+OKABE = ['#0072b2', '#e69f00', '#009e73', '#cc79a7', '#d55e00', '#56b4e9']
 RDBU = {'neg': '#B2182B', 'pos': '#2166AC'}
 GREY = '#878787'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 22, 'axes.spines.top': False,
@@ -107,7 +109,7 @@ save(fig, 'reliability-pooled')
 # 2. Kendall tau per farmer, averaged over farmers, pygosset.kendallTau().
 k = kt.sort_values('kendall_tau')
 fig, ax = plt.subplots(figsize=(7, 6))
-ax.barh(k.trait.str.replace('_rank', '').str.replace('_', ' '), k.kendall_tau, color=SET1[1], height=0.65)
+ax.barh(k.trait.str.replace('_rank', '').str.replace('_', ' '), k.kendall_tau, color=DARK2[0], height=0.65)
 ax.tick_params(axis='y', labelsize=19)
 ax.set_xlabel('Kendall tau with\noverall preference')
 save(fig, 'kendall-tau')
@@ -124,7 +126,7 @@ for i, z in enumerate(ZONES):
     for j, g in enumerate(show):
         if g not in sub.index:
             continue
-        ax.errorbar(sub.reliability[g], j + (i - 1.5) * 0.17, xerr=sub.se[g], fmt='o', color=SET1[i],
+        ax.errorbar(sub.reliability[g], j + (i - 1.5) * 0.17, xerr=sub.se[g], fmt='o', color=OKABE[i],
                     ms=11, capsize=4, label=f'{z} ({zone_n[z]} farmers)' if j == 0 else None)
 ax.axvline(0.5, color='#4d4d4d', lw=1.5)
 ax.set_yticks(range(len(show)))
@@ -147,7 +149,7 @@ fig, ax = plt.subplots(figsize=(7, 7.6))
 y = range(len(g1))
 for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
     ax.plot([a, b], [i, i], color='#bababa', lw=1, zorder=1)
-ax.scatter(g1.index_profile, y, marker='s', s=40, color=SET1[3], label='Profile weights', zorder=3)
+ax.scatter(g1.index_profile, y, marker='s', s=40, color=DARK2[2], label='Profile weights', zorder=3)
 ax.scatter(g1.index_farmer, y, marker='o', s=45, zorder=3,
            color=[{'passes': RDBU['pos'], 'fails': RDBU['neg']}.get(v, '#bababa') for v in g1.verdict],
            label='Farmer weights\nblue no flag\nred flagged\ngrey too few farmers')

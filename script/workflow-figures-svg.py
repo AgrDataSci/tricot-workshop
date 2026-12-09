@@ -26,6 +26,7 @@ uc = os.path.join(taw, 'use-cases/does-this-variety-fit-the-product-profile')
 FIGS = ['map-zones']
 
 _save = Figure.savefig
+SEASONS = {'#E41A1C': '#d55e00', '#377EB8': '#0072b2', '#4DAF4A': '#009e73', '#984EA3': '#cc79a7', '#FF7F00': '#e69f00'}
 
 
 def savefig(self, fname, *args, **kwargs):
@@ -36,6 +37,12 @@ def savefig(self, fname, *args, **kwargs):
         kwargs['metadata'] = {'Date': None}
         with matplotlib.rc_context({'svg.fonttype': 'none', 'svg.hashsalt': 'tricot-workshop'}):
             _save(self, fname[:-4] + '.svg', *args, **kwargs)
+        # seasons in Okabe-Ito instead of Set1, colour-blind safe, without changing the source script
+        svg = fname[:-4] + '.svg'
+        txt = open(svg).read()
+        for a, b in SEASONS.items():
+            txt = re.sub(a, b, txt, flags=re.I)
+        open(svg, 'w').write(txt)
 
 
 Figure.savefig = savefig

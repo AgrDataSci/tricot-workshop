@@ -18,8 +18,9 @@ import matplotlib.pyplot as plt
 
 out = 'assets/img/figures/02'
 INK = '#222222'
-BLUE = '#3986df'
-RED = '#e32929'
+# Data colours from ColorBrewer Dark2, colour-blind safe
+BLUE = '#1b9e77'
+RED = '#d95f02'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'svg.fonttype': 'none',
                      'svg.hashsalt': 'tricot-workshop', 'axes.edgecolor': '#111111'})
 

@@ -12,7 +12,8 @@ import itertools
 import matplotlib.pyplot as plt
 import networkx as nx
 
-GREEN, BURGUNDY, INK, LINE = '#34512f', '#6b4044', '#18231a', '#9db596'
+# Data colours from ColorBrewer Dark2, colour-blind safe: options teal, checks orange
+GREEN, BURGUNDY, INK, LINE = '#1b9e77', '#d95f02', '#18231a', '#bdbdbd'
 plt.rcParams['font.family'] = 'Inter'
 plt.rcParams['svg.fonttype'] = 'none'
 plt.rcParams['svg.hashsalt'] = 'tricot-workshop'

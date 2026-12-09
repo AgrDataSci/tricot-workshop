@@ -116,8 +116,8 @@ drivers = function(R) {
 
 }
 
-# Two panels, on its own and with the others. ColorBrewer Set1 green for
-# traits kept, Set1 grey for traits dropped
+# Two panels, on its own and with the others. ColorBrewer Dark2 teal for
+# traits kept, grey for traits dropped (colour-blind safe)
 plot_drivers = function(res, labels, file, width = 7) {
 
   assoc = res$assoc
@@ -145,7 +145,7 @@ plot_drivers = function(res, labels, file, width = 7) {
     geom_text(data = drop, aes(x = 0.02, y = trait, label = "dropped"),
               colour = "#999999", hjust = 0, size = 6.3, inherit.aes = FALSE) +
     facet_wrap(~ panel, scales = "free_x") +
-    scale_colour_manual(values = c(`TRUE` = "#4DAF4A", `FALSE` = "#999999"), guide = "none") +
+    scale_colour_manual(values = c(`TRUE` = "#1b9e77", `FALSE` = "#999999"), guide = "none") +
     scale_x_continuous(limits = c(0, 0.85), breaks = c(0, 0.4),
                        expand = expansion(add = c(0.01, 0.02))) +
     labs(x = "Association with overall performance", y = NULL) +
