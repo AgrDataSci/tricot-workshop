@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 08b27f0
+source-commit: 38615ef
 translation: draft
 ---
 
@@ -60,6 +60,64 @@ translation: draft
 
 [La référence est le leader du marché dans le segment. Elle entre dans l'essai comme témoin.]{.lead}
 
+## Deux types de témoins
+
+::: {.cards .two}
+
+::: {.card}
+[Témoins intégrés]{.ch}
+
+- Dans le dispositif, une option parmi A, B et C
+- Classés comme toute autre option
+- Le même témoin dans de nombreuses fermes
+:::
+
+::: {.card}
+[Témoin local]{.ch}
+
+- Une quatrième parcelle, à côté de l'essai
+- La variété de l'agriculteur, différente dans chaque ferme
+- Pas classé, comparé une option à la fois
+:::
+
+:::
+
+[Un témoin sert d'étalon. Les témoins intégrés répondent à « mieux que ce que propose le marché ? », le témoin local à « mieux que ce que je cultive ? »]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Un témoin est une variété déjà connue, qui sert d'étalon pour les nouvelles options. tricot en utilise deux types. Les témoins intégrés font partie des options. L'agriculteur ne sait pas quelle parcelle contient le témoin et le classe avec les deux autres, si bien que chaque ferme apporte une preuve de la comparaison des nouvelles options avec le même témoin. Le témoin local est la variété de l'agriculteur, semée en quatrième parcelle à côté des trois. Il change d'une ferme à l'autre, il n'est donc pas classé avec A, B et C. L'agriculteur dit plutôt, pour chaque option, si elle a été meilleure ou pire que la variété locale. Le manuel demande de ne pas traiter la variété locale comme une quatrième option D dans le classement.
+:::
+
+## Choisir les témoins intégrés
+
+::: {.cards .two}
+
+::: {.card}
+[D'après le TPP]{.ch}
+
+- Quand un profil de produit cible existe, prenez les témoins parmi ses références
+:::
+
+::: {.card}
+[Toujours inclure]{.ch}
+
+- Un témoin du marché, la variété leader que les agriculteurs achètent
+- Une variété locale populaire
+- La dernière variété homologuée, s'il y en a eu ces dernières années
+:::
+
+:::
+
+[Environ 30 % des options sont des témoins. Ils entrent dans le dispositif comme toute autre option.]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Partez du profil de produit cible. Ses références sont les variétés qu'un nouveau produit doit égaler ou dépasser, ce sont donc les témoins naturels. Dans tous les cas, incluez au moins trois types. Un témoin du marché, la variété commerciale leader du segment, montre si une nouvelle option peut rivaliser là où les semences se vendent. Une variété locale populaire montre si elle bat ce que les agriculteurs gardent et apprécient. La variété homologuée ces dernières années, quand il y en a une, montre le progrès depuis la dernière homologation, le gain génétique. Notez le type d'entrée de chaque témoin, par exemple témoin commercial, paysan ou historique, pour que l'analyse sache lequel est lequel.
+:::
+
 ## La variété locale comme quatrième parcelle
 
 ::: {.figside}
@@ -73,6 +131,36 @@ translation: draft
 [Notez le nom de la variété locale.]{.lead}
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Comment l'analyse utilise les témoins
+
+::: {.cards .two}
+
+::: {.card}
+[Témoins intégrés]{.ch}
+
+- Le témoin est un élément du modèle de Plackett-Luce
+- Prenez-le comme référence
+- Lisez chaque option comme la probabilité de battre le témoin
+:::
+
+::: {.card}
+[Témoin local]{.ch}
+
+- Chaque réponse meilleure ou pire devient une paire avec un élément appelé Local
+- Local regroupe de nombreuses variétés paysannes
+- Lisez-le comme mieux que ce que les agriculteurs cultivent aujourd'hui
+:::
+
+:::
+
+[Un même modèle, deux questions. Présentez les deux, sans les confondre.]{.lead}
+
+[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Les témoins intégrés sont des éléments du modèle comme toute option. Avec le témoin comme référence, la valeur de chaque option se mesure par rapport à lui, et gosset::reliability() donne la probabilité que l'option soit préférée au témoin, 0,5 signifiant l'égalité. Le témoin local est traité autrement. gosset::rank_tricot() reçoit les réponses meilleure ou pire par l'argument additional.rank et ajoute chacune comme un classement de deux, l'option contre un élément appelé Local. Comme Local est une variété différente dans chaque ferme, il représente ce que les agriculteurs cultivent aujourd'hui, pas une variété précise. Exemple, l'option A est préférée au témoin du marché dans 60 % des comparaisons, et 70 % des agriculteurs disent que A a battu leur propre variété.
+:::
 
 ## Combien
 
