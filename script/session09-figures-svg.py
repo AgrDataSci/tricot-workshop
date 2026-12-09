@@ -52,11 +52,13 @@ sites = dat.loc[dat.trait == 'overall_performance', 'site_id'].unique()
 zone_n = zone.reindex(sites).value_counts()
 
 # ---- style, as the earlier slide figures ------------------------------------
+# Text at 22 pt reads at about the size of the session 07 figures on a slide.
+# The two long entry lists keep their names at 15 pt so 30 rows still fit.
 # Set1 and RdBu from ColorBrewer
 SET1 = ['#E41A1C', '#377EB8', '#4DAF4A', '#984EA3', '#FF7F00']
 RDBU = {'neg': '#B2182B', 'pos': '#2166AC'}
 GREY = '#878787'
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 14, 'axes.spines.top': False,
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 22, 'axes.spines.top': False,
                      'axes.spines.right': False, 'svg.fonttype': 'none',
                      'svg.hashsalt': 'tricot-workshop'})
 
@@ -95,8 +97,8 @@ ax.errorbar(d.reliability, y, xerr=d.se, fmt='none', ecolor=GREY, capsize=3, lw=
 ax.scatter(d.reliability, y, c=[side(r, s) for r, s in zip(d.reliability, d.se)], s=45, zorder=3)
 ax.axvline(0.5, color='#4d4d4d', lw=1.5)
 ax.set_yticks(list(y))
-ax.set_yticklabels(d.genotype)
-ax.set_xlabel(f'Probability of being preferred over {CHECK}')
+ax.set_yticklabels(d.genotype, fontsize=15)
+ax.set_xlabel(f'Probability of being preferred\nover {CHECK}')
 save(fig, 'reliability-pooled')
 
 # ---- Step 3, what drives the overall choice ---------------------------------
@@ -106,7 +108,8 @@ save(fig, 'reliability-pooled')
 k = kt.sort_values('kendall_tau')
 fig, ax = plt.subplots(figsize=(7, 6))
 ax.barh(k.trait.str.replace('_rank', '').str.replace('_', ' '), k.kendall_tau, color=SET1[1], height=0.65)
-ax.set_xlabel('Kendall tau with overall preference')
+ax.tick_params(axis='y', labelsize=19)
+ax.set_xlabel('Kendall tau with\noverall preference')
 save(fig, 'kendall-tau')
 
 # ---- Step 4, each variety has its zone --------------------------------------
@@ -115,20 +118,21 @@ save(fig, 'kendall-tau')
 # 2. One Plackett-Luce model per zone, all five seasons.
 # 3. Probability of being preferred over Mnanje 2009, with 1 quasi standard error.
 show = ['Naliendele 2016', 'TARIKA 2', 'Tanzanut 2016', 'Mangaka 2009', 'TARIKA 1']
-fig, ax = plt.subplots(figsize=(11, 5.6))
+fig, ax = plt.subplots(figsize=(11, 6.6))
 for i, z in enumerate(ZONES):
     sub = grp[(grp.grouping == 'zone') & (grp.group == z)].set_index('genotype')
     for j, g in enumerate(show):
         if g not in sub.index:
             continue
         ax.errorbar(sub.reliability[g], j + (i - 1.5) * 0.17, xerr=sub.se[g], fmt='o', color=SET1[i],
-                    ms=8, capsize=3, label=f'{z} ({zone_n[z]} farmers)' if j == 0 else None)
+                    ms=11, capsize=4, label=f'{z} ({zone_n[z]} farmers)' if j == 0 else None)
 ax.axvline(0.5, color='#4d4d4d', lw=1.5)
 ax.set_yticks(range(len(show)))
 ax.set_yticklabels(show)
 ax.invert_yaxis()
 ax.set_xlabel(f'Probability of being preferred over {CHECK}')
-ax.legend(frameon=False, loc='center left', bbox_to_anchor=(1, 0.5))
+ax.set_xticks([0.3, 0.5, 0.7, 0.9])
+ax.legend(frameon=False, loc='upper center', bbox_to_anchor=(0.45, -0.22), ncol=2, fontsize=17)
 save(fig, 'zones')
 
 # ---- Step 5, profile gate and selection index -------------------------------
@@ -146,13 +150,13 @@ for i, (a, b) in enumerate(zip(g1.index_profile, g1.index_farmer)):
 ax.scatter(g1.index_profile, y, marker='s', s=40, color=SET1[3], label='Profile weights', zorder=3)
 ax.scatter(g1.index_farmer, y, marker='o', s=45, zorder=3,
            color=[{'passes': RDBU['pos'], 'fails': RDBU['neg']}.get(v, '#bababa') for v in g1.verdict],
-           label='Farmer weights (blue no flag, red flagged, grey too few farmers)')
+           label='Farmer weights\nblue no flag\nred flagged\ngrey too few farmers')
 ax.axvline(0.5, color='#4d4d4d', lw=1)
 ax.set_yticks(list(y))
-ax.set_yticklabels(g1.genotype)
-ax.set_xlabel(f'Selection index (0.5 = {CHECK})')
+ax.set_yticklabels(g1.genotype, fontsize=15)
+ax.set_xlabel(f'Selection index (0.5 = {CHECK})', fontsize=19)
 ax.set_xticks([0.40, 0.45, 0.50, 0.55])
-ax.legend(frameon=False, loc='upper center', bbox_to_anchor=(0.35, -0.1), ncol=1, fontsize=11)
+ax.legend(frameon=False, loc='upper left', fontsize=15)
 save(fig, 'index')
 
 print('wrote reliability-pooled.svg, kendall-tau.svg, zones.svg, index.svg')

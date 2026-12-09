@@ -48,17 +48,17 @@ parts = [
 ]
 for t in range(1050, 1351, 100):
     parts.append(f'<line x1="{sx(t):.1f}" y1="{sy(0)}" x2="{sx(t):.1f}" y2="{sy(0) + 6}" stroke="{INK}" stroke-width="1.5"/>')
-    parts.append(f'<text x="{sx(t):.1f}" y="{sy(0) + 26}" font-size="17" text-anchor="middle" fill="{INK}">{t:,}</text>')
-parts.append(f'<text x="{W / 2}" y="{H - 6}" font-size="17" text-anchor="middle" fill="{INK}">Guessed weight (lb)</text>')
+    parts.append(f'<text x="{sx(t):.1f}" y="{sy(0) + 26}" font-size="21" text-anchor="middle" fill="{INK}">{t:,}</text>')
+parts.append(f'<text x="{W / 2}" y="{H - 6}" font-size="21" text-anchor="middle" fill="{INK}">Guessed weight (lb)</text>')
 
 # average guess, dashed, label to the left
 ax = sx(MEAN)
 parts.append(f'<line x1="{ax:.1f}" y1="{sy(1.08):.1f}" x2="{ax:.1f}" y2="{sy(0)}" stroke="{DKG}" stroke-width="3" stroke-dasharray="7 5"/>')
-parts.append(f'<text x="{ax - 10:.1f}" y="{sy(1.08) - 8:.1f}" font-size="18" font-weight="700" text-anchor="end" fill="{DKG}">Average guess</text>')
+parts.append(f'<text x="{ax - 10:.1f}" y="{sy(1.08) - 8:.1f}" font-size="21" font-weight="700" text-anchor="end" fill="{DKG}">Average guess</text>')
 # actual weight, solid, label to the right
 rx = sx(ACTUAL) + 4
 parts.append(f'<line x1="{rx:.1f}" y1="{sy(1.08):.1f}" x2="{rx:.1f}" y2="{sy(0)}" stroke="{BUR}" stroke-width="3"/>')
-parts.append(f'<text x="{rx + 10:.1f}" y="{sy(1.08) - 8:.1f}" font-size="18" font-weight="700" text-anchor="start" fill="{BUR}">Actual weight</text>')
+parts.append(f'<text x="{rx + 10:.1f}" y="{sy(1.08) - 8:.1f}" font-size="21" font-weight="700" text-anchor="start" fill="{BUR}">Actual weight</text>')
 parts.append("</svg>")
 
 with open("assets/img/figures/02/wisdom-of-crowds-curve.svg", "w") as f:
