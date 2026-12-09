@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5002e09
+source-commit: 5bca9fe
 translation: draft
 ---
 
@@ -470,20 +470,16 @@ Kielelezo 2 cha Dorado-Betancourt et al. (2026), mavuno ya mahindi yaliyoigwa. K
 Walaji 1,433 wa viazi vitamu vilivyochemshwa nchini Ghana na Uganda. Ladha iliongoza mapendeleo nchini Uganda.
 :::
 
-## Uonjaji nyumbani na wa pamoja unakubaliana
+## Uonjaji nyumbani na wa pamoja unakubaliana {.gslide}
 
-::: {.figpair .moyo}
-![](../../assets/img/figures/04/moyo-fig3a.png){fig-alt="Alama za kupendwa, Ghana"}
-
-![](../../assets/img/figures/04/moyo-fig4ab.png){fig-alt="Log-worth, uonjaji wa pamoja na nyumbani, Ghana"}
-:::
+![](../../assets/img/figures/04/moyo-fig4ab.png){.gfig fig-alt="Log-worth, uonjaji wa pamoja na nyumbani, Ghana"}
 
 [PG17136-N1 inaongoza Ghana, katika uonjaji wa pamoja na nyumbani.]{.lead}
 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-Ghana, viazi vitamu vilivyochemshwa. Kushoto, Kielelezo 3A cha Moyo et al. (2021), alama za kupendwa katika uonjaji wote. Kulia, Kielelezo 4A na B, makadirio ya Plackett-Luce kutoka uonjaji wa pamoja (A) na nyumbani (B). Uonjaji wa nyumbani una vipindi vipana zaidi, lakini aina bora ni ileile.
+Ghana, viazi vitamu vilivyochemshwa. Kielelezo 4A na B cha Moyo et al. (2021), makadirio ya Plackett-Luce kutoka uonjaji wa pamoja (A) na nyumbani (B). Uonjaji wa nyumbani una vipindi vipana zaidi, lakini aina bora ni ileile.
 :::
 
 ## Majaribio na walaji, gari na eba
