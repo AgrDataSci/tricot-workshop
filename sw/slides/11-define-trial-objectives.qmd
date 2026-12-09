@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fd38f8b
+source-commit: fdc4979
 translation: draft
 ---
 

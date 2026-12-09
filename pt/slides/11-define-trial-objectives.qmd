@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fd38f8b
+source-commit: fdc4979
 translation: draft
 ---
 
@@ -90,7 +90,7 @@ Uma testemunha é uma variedade já conhecida, que serve de régua para as novas
 Parta do perfil de produto-alvo. Suas referências são as variedades que um novo produto precisa igualar ou superar, por isso são as testemunhas naturais. Em todo caso, inclua pelo menos três tipos. Uma testemunha de mercado, a variedade comercial líder do segmento, mostra se uma nova opção compete onde a semente é vendida. Uma variedade crioula popular mostra se ela supera o que os agricultores guardam e valorizam. A variedade lançada nos anos anteriores, quando existe, mostra o avanço desde o último lançamento, o ganho genético. Registre o tipo de entrada de cada testemunha, por exemplo testemunha comercial, do agricultor ou histórica, para que a análise saiba qual é qual.
 :::
 
-## A variedade local como quarta parcela {.inset}
+## A variedade local como referência {.inset}
 
 ::: {.pic}
 ![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Lavoura de feijão em Honduras com as parcelas A, B e C marcadas ao lado da área principal do agricultor"}
@@ -299,12 +299,24 @@ Redes de confiança criam apropriação
 
 :::
 
-[Mulheres e homens em proporção igual. Convide os agricultores de volta a cada safra.]{.lead}
+[Convide os agricultores de volta a cada safra.]{.lead}
 
 [[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser e colegas mostram que os agricultores que entram na pesquisa participativa assumem novos papéis na família e na comunidade, e que os extensionistas que entendem essas transições mantêm os agricultores engajados. Grupos de pesquisa de mulheres, cada um responsável por várias parcelas, aumentam a participação das mulheres. Agricultores experientes ajudam os novatos no ciclo seguinte. Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela extensão com uma tipologia de 2.040 propriedades de milho levantadas. Os anfitriões correspondiam aos tipos de propriedade, mas produziam mais milho que os demais, cerca de 20 a 30%. Voss et al. (2023), um projeto de milho do CIMMYT no Quênia que passou os ensaios na propriedade para o tricot e para cientistas sociais, chegou a mais da metade de mulheres como anfitriãs.
+:::
+
+## Amostrar na proporção do segmento {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.pt.svg){.gfig fig-alt="Um segmento de mercado de 20 agricultores, 14 mulheres e 6 homens. Dez são sorteados, 7 mulheres e 3 homens, mantendo 70% de mulheres como no segmento"}
+
+[Equilibre mulheres e homens como no segmento de mercado, não 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+É uma amostra estratificada. Primeiro descubra quem forma o segmento de mercado, por exemplo com uma pesquisa ou o perfil de produto. Se 70% de quem planta e processa a cultura para esse segmento são mulheres, cerca de 70% dos agricultores do ensaio devem ser mulheres. Uma taxa fixa de 50-50 sobrerrepresenta um grupo e sub-representa o outro, e os resultados descrevem uma população que não existe. Use a mesma lógica para outros grupos que importam, como idade ou tarefa, e registre o grupo de cada agricultor para que a análise possa compará-los.
 :::
 
 ## Para aprender mais

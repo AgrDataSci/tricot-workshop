@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: fd38f8b
+source-commit: fdc4979
 translation: draft
 ---
 
@@ -90,7 +90,7 @@ Un témoin est une variété déjà connue, qui sert d'étalon pour les nouvelle
 Partez du profil de produit cible. Ses références sont les variétés qu'un nouveau produit doit égaler ou dépasser, ce sont donc les témoins naturels. Dans tous les cas, incluez au moins trois types. Un témoin du marché, la variété commerciale leader du segment, montre si une nouvelle option peut rivaliser là où les semences se vendent. Une variété locale populaire montre si elle bat ce que les agriculteurs gardent et apprécient. La variété homologuée ces dernières années, quand il y en a une, montre le progrès depuis la dernière homologation, le gain génétique. Notez le type d'entrée de chaque témoin, par exemple témoin commercial, paysan ou historique, pour que l'analyse sache lequel est lequel.
 :::
 
-## La variété locale comme quatrième parcelle {.inset}
+## La variété locale comme référence {.inset}
 
 ::: {.pic}
 ![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Champ de haricot au Honduras avec les parcelles A, B et C marquées à côté de la parcelle principale de l'agriculteur"}
@@ -299,12 +299,24 @@ Des réseaux de confiance créent l'appropriation
 
 :::
 
-[Femmes et hommes à parts égales. Réinvitez les agriculteurs chaque saison.]{.lead}
+[Réinvitez les agriculteurs chaque saison.]{.lead}
 
 [[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser et ses collègues montrent que les agriculteurs qui rejoignent une recherche participative prennent de nouveaux rôles dans le ménage et la communauté, et que les vulgarisateurs qui comprennent ces transitions de rôle gardent les agriculteurs engagés. Des groupes de recherche de femmes, chacun responsable de plusieurs parcelles, augmentent la part des femmes. Les agriculteurs expérimentés aident les nouveaux au cycle suivant. Cairns et al. (2025) ont comparé 191 hôtes d'essais choisis par la vulgarisation avec une typologie de 2 040 fermes de maïs enquêtées. Les hôtes correspondaient aux types de fermes, mais produisaient plus de maïs que les autres, environ 20 à 30 %. Voss et al. (2023), un projet maïs du CIMMYT au Kenya qui a confié les essais en milieu paysan à tricot et à des chercheurs en sciences sociales, a atteint plus de la moitié de femmes parmi les hôtes.
+:::
+
+## Échantillonner en proportion du segment {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.fr.svg){.gfig fig-alt="Un segment de marché de 20 agriculteurs, 14 femmes et 6 hommes. Dix sont tirés, 7 femmes et 3 hommes, soit 70 % de femmes comme dans le segment"}
+
+[Équilibrez femmes et hommes comme dans le segment de marché, pas à 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+C'est un échantillon stratifié. Cherchez d'abord qui compose le segment de marché, par exemple à partir d'une enquête ou du profil de produit. Si 70 % des personnes qui cultivent et transforment la culture pour ce segment sont des femmes, environ 70 % des agriculteurs de l'essai doivent être des femmes. Un taux fixe de 50-50 surreprésente un groupe et sous-représente l'autre, et les résultats décrivent alors une population qui n'existe pas. Appliquez la même logique aux autres groupes importants, comme l'âge ou la tâche, et notez le groupe de chaque agriculteur pour que l'analyse puisse les comparer.
 :::
 
 ## Pour aller plus loin
