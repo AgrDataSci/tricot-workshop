@@ -169,6 +169,18 @@ criteria
 From the trial size page of the handbook, by Joost van Heerwaarden and Marie-Angélique Laporte. Estimates for one area become unreliable with fewer than 10 to 20 farms, so plan at least that many per location if you want to compare locations. With the same number of farms in each location, the ClimMob design stays balanced within each location, so every pair of options is compared about equally often everywhere. Sample several locations within each zone rather than one, and weigh coverage against travel cost. In their example, 20 options in 7 locations need 467 farms, about 67 per location. If the options are expected to respond differently to the environments, the number of farmers grows in proportion.
 :::
 
+## Same rule across agroecologies {.gslide}
+
+![](../assets/img/figures/11/agroecologies.svg){.gfig fig-alt="Two agroecologies side by side, the semi-arid Central zone and the sub-humid Lake zone, each with three locations of 12 farms"}
+
+[Any two agroecologies work the same way. Same number of farms in every location.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Some participants find the altitude example abstract. Use two agroecologies they know, such as the semi-arid Central zone and the sub-humid Lake zone of Tanzania. Each zone gets several locations, spread across the zone, with the same number of farms in each. The design stays balanced within each zone, so the results describe each zone on its own and can be compared between zones. If the options are expected to respond differently in the two zones, plan 10 to 20 farms per location and more farms overall.
+:::
+
 ## Who takes part {.split}
 
 ![](../assets/img/photos/tanzania-05.jpg){.half fig-alt="Who takes part"}
