@@ -151,6 +151,24 @@ criteria
 
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
+## Choose the environments
+
+::: {.figside}
+![](../assets/img/figures/11/environments.svg){fig-alt="A target region in three zones, lowland, midland and highland, with two locations per zone and 12 farms at each, joined by the shortest route"}
+
+- Cover the zones where the product will be grown
+- Several locations per zone, 10 to 20 farms each
+- The same number of farms in every location
+:::
+
+[More environments, more farms. Weigh coverage against travel.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+From the trial size page of the handbook, by Joost van Heerwaarden and Marie-Angélique Laporte. Estimates for one area become unreliable with fewer than 10 to 20 farms, so plan at least that many per location if you want to compare locations. With the same number of farms in each location, the ClimMob design stays balanced within each location, so every pair of options is compared about equally often everywhere. Sample several locations within each zone rather than one, and weigh coverage against travel cost. In their example, 20 options in 7 locations need 467 farms, about 67 per location. If the options are expected to respond differently to the environments, the number of farmers grows in proportion.
+:::
+
 ## Who takes part {.split}
 
 ![](../assets/img/photos/tanzania-05.jpg){.half fig-alt="Who takes part"}
