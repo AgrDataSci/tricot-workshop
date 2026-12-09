@@ -45,6 +45,8 @@ Open materials for a workshop that treats product testing with users as a design
 
 ## Cite and archive
 
+> de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+
 Citation metadata are in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). A GitHub release archived on Zenodo gives the materials a DOI.
 
 ## Render locally

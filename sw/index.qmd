@@ -120,3 +120,11 @@ Bandika hiki kwenye msaidizi yeyote wa AI wenye mtandao, kisha uliza swali lako.
 ```
 
 Au tembelea [tovuti ya maniva](https://agrdatasci.github.io/maniva/).
+
+## Jinsi ya kunukuu nyenzo hizi
+
+Nukuu toleo la Kiingereza. DOI inahusu matoleo yote, kwa hiyo nukuu inabaki halali nyenzo zikibadilika.
+
+```{=html}
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Imenakiliwa">Nakili</button></div>
+```

@@ -114,3 +114,10 @@ Paste this into any AI assistant with web access, then ask your question.
 
 Or visit the [maniva website](https://agrdatasci.github.io/maniva/).
 
+## Cite these materials
+
+Cite the English edition. The DOI covers every version, so the citation stays valid as the materials change.
+
+```{=html}
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Copied">Copy</button></div>
+```
