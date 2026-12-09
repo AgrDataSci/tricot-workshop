@@ -440,3 +440,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 /* long entry lists in session 09, as tall as the slide allows */
 .reveal .slides section.figtext .fig img[src*="reliability-pooled"], .reveal .slides section.figtext .fig img[src*="index.svg"] { max-height: 730px; }
 .reveal .slides section.gslide img.gfig[src*="moyo-fig4ab"] { height: 690px; max-height: 690px; width: auto; max-width: 1560px; }
+/* Ask maniva box on the pilot slide of session 03 */
+.reveal .askmaniva { margin-top: .8em; padding-top: .6em; border-top: 2px solid #d5ddd2; text-align: left; }
+.reveal .askmaniva img.mlogo { height: 64px; width: auto; margin: 0 0 .2em; }
+.reveal .askmaniva .ask { display: block; font-weight: 700; color: $dkg; font-size: .82em; line-height: 1.25; margin-bottom: .2em; }
+.reveal .copylink.sm { width: 100%; margin: .4em 0 0; padding: 14px 20px; font-size: .58em; }
+.reveal .copylink.sm .btn-copy { padding: 4px 18px; }

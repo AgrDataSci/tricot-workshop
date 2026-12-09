@@ -350,50 +350,6 @@ trials open in tricot&#8209;data
 Plots at the time of de Sousa et al. (2024). The 27% compares cost per equivalent experimental unit in a single case study in Rwanda, so treat it as an example, not a rule. Replicates from simulations and four datasets. Trial count at the time of writing.
 :::
 
-## Planning defaults {.split}
-
-![](../assets/img/photos/benin-11.jpg){.half fig-alt="Planning defaults"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[8 to 12]{.num}
-
-options
-:::
-
-::: {.stat}
-[3]{.num}
-
-per farmer
-:::
-
-::: {.stat}
-[30+]{.num}
-
-replicates per option
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-traits
-:::
-
-:::
-
-
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
-:::
-
-[Photo: Neil Palmer]{.credit .left}
-
-::: notes
-The defaults describe a full trial. The next slide is for teams that have never run tricot or any on-farm trial.
-:::
-
 ## First time? Start with a pilot {.split}
 
 ![](../assets/img/photos/tanzania-01.jpg){.half fig-alt="First time? Start with a pilot"}
@@ -401,12 +357,22 @@ The defaults describe a full trial. The next slide is for teams that have never 
 ::: {.right}
 - About 50 farmers, even with 10 to 15 varieties
 - The pilot year tests the approach and the logistics
+
+::: {.askmaniva}
+![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Want support to define your experimental design? Ask maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
+:::
 :::
 
 [Photo: Neil Palmer]{.credit .left}
 
 ::: notes
-Scale up to the full design in the second season, once the team and the farmers know the routine.
+Scale up to the full design in the second season, once the team and the farmers know the routine. Paste the link into any AI assistant with web access and describe your trial. It answers from the maniva protocols, data and analysis workflows.
 :::
 
 ## Further learning
