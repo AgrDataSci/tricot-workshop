@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: bd837df
+source-commit: fd38f8b
 translation: draft
 ---
 
@@ -110,7 +110,7 @@ Parta del perfil de producto objetivo. Sus referencias son las variedades que un
 
 ## Cómo usa el análisis los testigos {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="De las respuestas del agricultor a una clasificación de tres y tres pares con Local, unidos en un solo modelo. El resultado muestra el log-valor de cada opción y de Local, con el testigo fijado en cero"}
+![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="Una finca de 300 al frente. Cada finca da una clasificación de tres y tres pares con Local, y todas las fincas entran en un solo modelo. El resultado muestra el log-valor de cada opción y de Local, con el testigo fijado en cero"}
 
 [Ambos testigos entran en un solo modelo. Local es un ítem más, así que cada opción se compara con el testigo y con lo que siembran los agricultores.]{.lead}
 

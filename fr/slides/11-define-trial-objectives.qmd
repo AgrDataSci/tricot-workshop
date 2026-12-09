@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: bd837df
+source-commit: fd38f8b
 translation: draft
 ---
 
@@ -110,7 +110,7 @@ Partez du profil de produit cible. Ses références sont les variétés qu'un no
 
 ## Comment l'analyse utilise les témoins {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.fr.svg){.gfig fig-alt="Des réponses de l'agriculteur à un classement de trois et trois paires avec Local, réunis dans un seul modèle. Le résultat montre la log-valeur de chaque option et de Local, avec le témoin fixé à zéro"}
+![](../../assets/img/figures/11/checks-analysis.fr.svg){.gfig fig-alt="Une ferme sur 300 au premier plan. Chaque ferme donne un classement de trois et trois paires avec Local, et toutes les fermes entrent dans un seul modèle. Le résultat montre la log-valeur de chaque option et de Local, avec le témoin fixé à zéro"}
 
 [Les deux témoins entrent dans un seul modèle. Local est un élément de plus, chaque option se compare donc au témoin et à ce que cultivent les agriculteurs.]{.lead}
 

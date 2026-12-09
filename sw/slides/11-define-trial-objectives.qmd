@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: bd837df
+source-commit: fd38f8b
 translation: draft
 ---
 
@@ -110,7 +110,7 @@ Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapas
 
 ## Jinsi uchambuzi unavyotumia vigezo {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Kutoka majibu ya mkulima hadi upangaji mmoja wa vitatu na jozi tatu na Local, vikiunganishwa katika modeli moja. Matokeo yanaonyesha log ya thamani ya kila chaguo na Local, kigezo kikiwekwa sifuri"}
+![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Shamba moja kati ya 300 mbele. Kila shamba hutoa upangaji mmoja wa vitatu na jozi tatu na Local, na mashamba yote huingia katika modeli moja. Matokeo yanaonyesha log ya thamani ya kila chaguo na Local, kigezo kikiwekwa sifuri"}
 
 [Vigezo vyote viwili huingia katika modeli moja. Local ni kipengele kimoja zaidi, hivyo kila chaguo hulinganishwa na kigezo na kile wakulima wanachopanda.]{.lead}
 

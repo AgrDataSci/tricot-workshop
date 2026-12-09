@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: bd837df
+source-commit: fd38f8b
 translation: draft
 ---
 
@@ -110,7 +110,7 @@ Parta do perfil de produto-alvo. Suas referências são as variedades que um nov
 
 ## Como a análise usa as testemunhas {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação de três e três pares com Local, reunidos num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Uma propriedade de 300 em destaque. Cada propriedade dá uma classificação de três e três pares com Local, e todas entram num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
 
 [As duas testemunhas entram num só modelo. Local é mais um item, então cada opção é comparada com a testemunha e com o que os agricultores plantam.]{.lead}
 
