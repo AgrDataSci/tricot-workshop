@@ -1,5 +1,5 @@
 ---
-title: "Delineamento de experimentos agrícolas e alimentares com agricultores e consumidores"
+title: "Delineamento de experimentos agroalimentares com agricultores e consumidores"
 subtitle: "Uma oficina prática com a abordagem tricot"
 toc: false
 source: index.qmd

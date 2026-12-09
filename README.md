@@ -11,7 +11,7 @@
 
 # Experimental Design Workshop
 
-Design of agricultural and food experiments with farmers and consumers. A practical workshop using the tricot approach.
+Design of agrifood experiments with farmers and consumers. A practical workshop using the tricot approach.
 
 Open materials for a workshop that treats product testing with users as a design process. Teams bring their own crop cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan.
 

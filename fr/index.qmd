@@ -1,5 +1,5 @@
 ---
-title: "Conception d'expérimentations agricoles et alimentaires avec les agriculteurs et les consommateurs"
+title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs"
 subtitle: "Un atelier pratique fondé sur l'approche tricot"
 toc: false
 source: index.qmd

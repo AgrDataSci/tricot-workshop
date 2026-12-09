@@ -3,7 +3,7 @@
 
 language: en                      # a key of LABELS in make_certificates.py
 issuer: the Organisation Name     # reads "By the Organisation Name in recognition of..."
-course: Design of agricultural and food experiments with farmers and consumers with the tricot approach
+course: Design of agrifood experiments with farmers and consumers with the tricot approach
 start: 2027-03-01                 # YYYY-MM-DD
 end: 2027-03-04                   # same as start for a one-day course
 place: City, Country

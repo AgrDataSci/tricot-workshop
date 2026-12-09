@@ -1,5 +1,5 @@
 ---
-title: "Design of agricultural and food experiments with farmers and consumers"
+title: "Design of agrifood experiments with farmers and consumers"
 subtitle: "A practical workshop using the tricot approach"
 toc: false
 ---

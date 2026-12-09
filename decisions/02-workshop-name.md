@@ -10,7 +10,9 @@ The first name, "From problem to trial", opened on the word problem. Which name 
 
 ## Choice and why
 
-The full title is "Design of agricultural and food experiments with farmers and consumers". The short name, used in tabs and across the site, is "Experimental Design Workshop". The repository keeps the name tricot-workshop.
+The full title is "Design of agrifood experiments with farmers and consumers". The short name, used in tabs and across the site, is "Experimental Design Workshop". The repository keeps the name tricot-workshop.
+
+"Agrifood" replaced "agricultural and food" after the Spanish review (December 2026). It is the spelling CGIAR and FAO use, as in agrifood systems, and it gives every language one natural word, agroalimentaire, agroalimentario and agroalimentar. Swahili keeps "kilimo na chakula", which has no single-word form.
 
 "Design of experiments" is the standard term in statistics, so experimental scientists recognise the workshop as their own. "With farmers and consumers" states the participation in concrete words that no discipline owns. "Participatory" and "users" stay out of the title because some researchers read them as a separate research paradigm.
 

@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-This repository holds open materials for the Experimental Design Workshop, "Design of agricultural and food experiments with farmers and consumers". Slides are Quarto reveal.js files that render to a website on GitHub Pages. If a user shares it with you, or wants to adapt it, use it as follows.
+This repository holds open materials for the Experimental Design Workshop, "Design of agrifood experiments with farmers and consumers". Slides are Quarto reveal.js files that render to a website on GitHub Pages. If a user shares it with you, or wants to adapt it, use it as follows.
 
 1. Read `SKILL.md` first. It holds the rules, the slide patterns and an index of the files.
 2. Before changing the structure of the workshop, read the records in `decisions/`. They state why the workshop is built as it is.

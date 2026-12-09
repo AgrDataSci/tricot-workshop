@@ -1,5 +1,5 @@
 ---
-title: "Diseño de experimentos agrícolas y alimentarios con agricultores y consumidores"
+title: "Diseño de experimentos agroalimentarios con agricultores y consumidores"
 subtitle: "Un taller práctico con el enfoque tricot"
 toc: false
 source: index.qmd
