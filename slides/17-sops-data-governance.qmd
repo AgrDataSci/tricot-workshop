@@ -594,20 +594,6 @@ Author list of the data paper in preparation for Scientific Data. Everyone credi
 The map shows the density of occurrence records published through GBIF, from the GBIF website. Researchers publish records through GBIF and get credit when others download and cite them. tricot-data works the same way for trial data, so each team is credited and the pooled data give insights no single trial can.
 :::
 
-## Further learning
-
-::: {.res .video}
-[Video]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consent, just enough data, two-way data flow]{.muted}
-:::
-
-::: {.res .video}
-[Video]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontologies and SOPs]{.muted}
-:::
-
-::: {.res .book}
-[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 3]{.muted}
-:::
-
 ## Ask maniva {.askslide}
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
@@ -622,6 +608,20 @@ The map shows the density of occurrence records published through GBIF, from the
 
 ::: notes
 maniva answers from its protocols, open trial data, knowledge base and analysis workflows. Show it live if there is a connection.
+:::
+
+## Further learning
+
+::: {.res .video}
+[Video]{.kind} **[Module 6. Ethics and data flow](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Consent, just enough data, two-way data flow]{.muted}
+:::
+
+::: {.res .video}
+[Video]{.kind} **[Module 7. FAIR data and metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontologies and SOPs]{.muted}
+:::
+
+::: {.res .book}
+[Book]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapter 3]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}
