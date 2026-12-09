@@ -57,27 +57,9 @@ title-slide-attributes:
 
 [The benchmark is the market leader of the segment. It goes in the trial as a check.]{.lead}
 
-## Two kinds of checks
+## Two kinds of checks {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Embedded checks]{.ch}
-
-- Inside the design, one option among A, B and C
-- Ranked like any other option
-- Same check on many farms
-:::
-
-::: {.card}
-[Local check]{.ch}
-
-- A fourth plot, next to the trial
-- The farmer's own variety, different on each farm
-- Not ranked, compared one by one
-:::
-
-:::
+![](../assets/img/figures/11/checks-two-kinds.svg){.gfig fig-alt="Three farms. Each ranks three options, one of them sometimes the embedded check, and compares them with its own variety in a fourth plot"}
 
 [A check is the yardstick. Embedded checks answer "better than what the market offers?" The local check answers "better than what I grow?"]{.lead}
 
@@ -89,22 +71,12 @@ A check is a variety we already know, used as a yardstick for the new options. t
 
 ## Choosing the embedded checks
 
-::: {.cards .two}
+::: {.figside}
+![](../assets/img/figures/11/checks-choosing.svg){fig-alt="Ten options in a grid. Seven new options in green, and a market check, a popular landrace and a 2022 release in burgundy"}
 
-::: {.card}
-[From the TPP]{.ch}
-
-- When a target product profile exists, take the checks from its benchmarks
-:::
-
-::: {.card}
-[Always include]{.ch}
-
-- A market check, the leading variety farmers buy
-- A popular landrace
-- The latest release, if varieties were released in recent years
-:::
-
+- From the TPP benchmarks, when a TPP exists
+- Always a market check and a popular landrace
+- And the latest release, if there is one
 :::
 
 [About 30% of the options are checks. They enter the design like any other option.]{.lead}
@@ -115,11 +87,15 @@ A check is a variety we already know, used as a yardstick for the new options. t
 Start from the target product profile. Its benchmarks are the varieties a new product has to match or beat, so they are the natural checks. Whatever the case, include at least three kinds. A market check, the leading commercial variety of the segment, shows whether a new option can compete where seed is sold. A popular landrace shows whether it beats what farmers keep and trust. The variety released in the previous years, when there is one, shows progress since the last release, the genetic gain. Record the entry type of each check, for example commercial, farmer or historical check, so the analysis knows which is which.
 :::
 
-## The local variety as a fourth plot
+## The local variety as a fourth plot {.inset}
 
-::: {.figside}
-![](../assets/img/figures/03/tricot-local-check.svg){fig-alt="Two researchers and six farmers. Each farmer tests three varieties and a fourth plot of their own local variety, shown in a different colour on each farm"}
+::: {.pic}
+![](../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bean field in Honduras with plots A, B and C marked next to the farmer's main plot"}
 
+[Photo: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
 - Is A better or worse than the local?
 - Is B better or worse than the local?
 - Is C better or worse than the local?
@@ -129,34 +105,16 @@ Start from the target product profile. Its benchmarks are the varieties a new pr
 
 [de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
 
-## How the analysis uses the checks
+## How the analysis uses the checks {.gslide}
 
-::: {.cards .two}
-
-::: {.card}
-[Embedded checks]{.ch}
-
-- The check is one item in the Plackett-Luce model
-- Set it as the reference
-- Read each option as the chance of beating the check
-:::
-
-::: {.card}
-[Local check]{.ch}
-
-- Each better or worse answer becomes a pair with an item called Local
-- Local pools many farmer varieties
-- Read it as better than what farmers grow now
-:::
-
-:::
+![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="From the farmer's answers to a ranking and pairs with Local, then to bar charts of the chance of beating the check and the share better than the farmer's own variety"}
 
 [Same model, two questions. Report both, and do not mix them up.]{.lead}
 
 [[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Embedded checks are items in the model like any option. With the check as reference, the worth of each option is measured against it, and gosset::reliability() gives the probability that the option is preferred over the check, where 0.5 means equal. The local check is handled differently. gosset::rank_tricot() takes the better or worse answers through the additional.rank argument and adds each one as a ranking of two, the option against an item called Local. Because Local is a different variety on each farm, it stands for what farmers grow now, not for one named variety. Example, option A is preferred over the market check in 60% of comparisons, and 70% of farmers say A beat their own variety.
+Embedded checks are items in the model like any option. With the check as reference, the worth of each option is measured against it, and gosset::reliability() gives the probability that the option is preferred over the check, where 0.5 means equal. The local check is handled differently. gosset::rank_tricot() takes the better or worse answers through the additional.rank argument and adds each one as a ranking of two, the option against an item called Local. Because Local is a different variety on each farm, it stands for what farmers grow now, not for one named variety. Example, option A is preferred over the market check in 62% of comparisons, and 70% of farmers say A beat their own variety.
 :::
 
 ## How many

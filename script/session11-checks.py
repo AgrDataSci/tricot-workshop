@@ -1,0 +1,173 @@
+"""Draw the session 11 figures on checks, as SVG with text kept as text.
+
+    checks-two-kinds.svg   three farms, an embedded check inside the triads, the farmer's own variety as a fourth plot
+    checks-choosing.svg    a pool of ten options, three of them checks
+    checks-analysis.svg    from the farmer's answers to the ClimMob results, with illustrative numbers
+
+Run from the repository root:
+    python3 script/session11-checks.py
+Writes assets/img/figures/11/<name>.svg and <name>.<lang>.svg for fr, es, pt and sw.
+"""
+from xml.sax.saxutils import escape
+
+OUT = 'assets/img/figures/11'
+GRN, BUR, LT, MID, INK, GRY = '#34512f', '#6b4044', '#e6ede3', '#5f7f58', '#18231a', '#4b5a4e'
+OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
+FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
+
+T = {
+ 'en': dict(farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+            k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
+            pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
+            new='New', from_tpp='Checks come from the TPP benchmarks',
+            c1='What the farmer says', c2='What ClimMob builds', c3='What you read',
+            best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
+            ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
+            illus='Illustrative numbers'),
+ 'fr': dict(colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+            k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
+            pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
+            new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
+            c1='Ce que dit l’agriculteur', c2='Ce que construit ClimMob', c3='Ce que vous lisez',
+            best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
+            ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
+            illus='Chiffres d’illustration'),
+ 'es': dict(farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+            k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
+            pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
+            new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
+            c1='Lo que dice el agricultor', c2='Lo que construye ClimMob', c3='Lo que usted lee',
+            best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
+            ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
+            illus='Números ilustrativos'),
+ 'pt': dict(check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+            k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
+            pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
+            new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
+            c1='O que o agricultor diz', c2='O que o ClimMob monta', c3='O que você lê',
+            best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
+            ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
+            illus='Números ilustrativos'),
+ 'sw': dict(farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+            k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
+            pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
+            new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
+            c1='Anachosema mkulima', c2='Anachojenga ClimMob', c3='Unachosoma',
+            best='Bora', worst='Mbaya', mine='kuliko yangu', bt='bora', wo='mbaya',
+            ranking='Upangaji', pairs='Jozi na Local', p1='Uwezekano wa kushinda kigezo', p2='Bora kuliko aina yake',
+            illus='Namba za mfano'),
+}
+
+
+def txt(x, y, s, size=18, fill=INK, weight=400, anchor='start'):
+    return (f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" font-weight="{weight}" '
+            f'text-anchor="{anchor}" {FONT}>{escape(s)}</text>')
+
+
+def plot(x, y, label, fill, size=78, dashed=False, fsize=20):
+    dash = ' stroke-dasharray="7 5"' if dashed else ''
+    stroke = INK if dashed else 'white'
+    out = f'<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="8" fill="{fill}" stroke="{stroke}" stroke-width="2.5"{dash}/>'
+    lines = label.split('\n')
+    for i, ln in enumerate(lines):
+        yy = y + size / 2 + 7 + (i - (len(lines) - 1) / 2) * (fsize + 2)
+        out += txt(x + size / 2, yy, ln, fsize, 'white', 700, 'middle')
+    return out
+
+
+def svg(w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
+            f'<rect width="{w}" height="{h}" fill="white"/>{body}</svg>\n')
+
+
+def two_kinds(L):
+    ckp = L.get('check_plot', L['check'])
+    farms = [['A', 'B', ckp], [ckp, 'C', 'D'], ['A', 'C', 'D']]
+    b = ''
+    for k, opts in enumerate(farms):
+        x0 = 30 + k * 330
+        b += f'<rect x="{x0}" y="20" width="300" height="420" rx="16" fill="{LT}"/>'
+        b += txt(x0 + 150, 58, f"{L['farm']} {k + 1}", 22, GRN, 800, 'middle')
+        for j, o in enumerate(opts):
+            b += plot(x0 + 18 + j * 92, 80, o, BUR if o == ckp else GRN, fsize=min(17, 112 / len(o)) if o == ckp else 26)
+        b += f'<path d="M{x0 + 22} 172 v10 h256 v-10" fill="none" stroke="{GRY}" stroke-width="2"/>'
+        b += txt(x0 + 150, 208, L['ranked'], min(20, 20 * 25 / len(L['ranked'])), GRY, 400, 'middle')
+        b += f'<line x1="{x0 + 150}" y1="222" x2="{x0 + 150}" y2="300" stroke="{GRY}" stroke-width="2" stroke-dasharray="4 4"/>'
+        b += txt(x0 + 158, 268, L['better'], min(20, 20 * 16 / len(L['better'])), GRY, 400, 'start')
+        b += plot(x0 + 102, 310, L['own'].replace(' ', '\n', 1), OWN[k], size=96, dashed=True, fsize=17)
+    y = 480
+    keys = [(GRN, L['k_new'], False), (BUR, L['k_check'], False), ('#b8863b', L['k_own'], True)]
+    x = 40
+    for c, s, d in keys:
+        dash = ' stroke-dasharray="5 4" stroke="#18231a" stroke-width="2"' if d else ''
+        b += f'<rect x="{x}" y="{y}" width="26" height="26" rx="5" fill="{c}"{dash}/>'
+        b += txt(x + 36, y + 21, s, 22, INK)
+        x += 64 + len(s) * 12
+    return svg(1020, 530, b)
+
+
+def choosing(L):
+    b = txt(30, 40, L['pool'], 24, INK, 800)
+    labels = [(f"{L['new']} {i}", GRN) for i in range(1, 8)]
+    labels[1:1] = [(L['market'], BUR)]
+    labels[5:5] = [(L['landrace'], BUR)]
+    labels.append((L['release'], BUR))
+    for i, (s, c) in enumerate(labels):
+        x, y = 30 + (i % 5) * 190, 70 + (i // 5) * 130
+        b += f'<rect x="{x}" y="{y}" width="172" height="110" rx="12" fill="{c}"/>'
+        words = s.split(' ')
+        lines = [s] if len(s) <= 13 or len(words) == 1 else [' '.join(words[:len(words) // 2 + len(words) % 2]), ' '.join(words[len(words) // 2 + len(words) % 2:])]
+        for k, ln in enumerate(lines):
+            b += txt(x + 86, y + 62 + (k - (len(lines) - 1) / 2) * 26, ln, 21, 'white', 700, 'middle')
+    b += txt(30, 360, L['from_tpp'], 20, GRY)
+    return svg(980, 380, b)
+
+
+def analysis(L):
+    b = ''
+    cols = [(20, L['c1']), (360, L['c2']), (700, L['c3'])]
+    for x, t in cols:
+        b += f'<rect x="{x}" y="20" width="310" height="470" rx="16" fill="{LT}"/>'
+        b += txt(x + 155, 58, t, min(23, 23 * 22 / len(t)), GRN, 800, 'middle')
+    for x in (338, 678):
+        b += f'<path d="M{x} 255 l14 0 m-7 -8 l8 8 l-8 8" fill="none" stroke="{GRN}" stroke-width="4"/>'
+    ck = L['check']
+    # farmer
+    for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (L.get('check_plot', ck), BUR)]):
+        b += plot(48 + j * 88, 84, o, c, size=72, fsize=min(16, 104 / len(o)) if c == BUR else 24)
+    b += txt(40, 198, f"{L['best']}{L.get('colon', ': ')}B", 22, INK, 700)
+    b += txt(40, 228, f"{L['worst']}{L.get('colon', ': ')}{ck}", 22, INK, 700)
+    for k, (o, v) in enumerate([('A', L['bt']), ('B', L['bt']), (ck, L['wo'])]):
+        line = f"{o}{L.get('colon', ': ')}{v} {L['mine']}"
+        b += txt(40, 284 + k * 34, line, min(20, 20 * 24 / len(line)), INK)
+    b += plot(118, 386, L['own'].replace(' ', '\n', 1), OWN[0], size=86, dashed=True, fsize=15)
+    # climmob
+    b += txt(380, 110, L['ranking'], 21, GRY, 700)
+    b += txt(380, 148, f"B > A > {ck}", 25, INK, 700)
+    b += txt(380, 230, L['pairs'], 21, GRY, 700)
+    for k, s in enumerate(['A > Local', 'B > Local', f'Local > {ck}']):
+        b += txt(380, 268 + k * 36, s, 25, INK, 700)
+    b += txt(380, 410, 'PlackettLuce', 20, GRY, 400)
+    b += txt(380, 438, 'gosset::reliability()', 20, GRY, 400)
+    # results
+    def bars(y0, title, vals, ref, fmt):
+        out = txt(716, y0, title, min(19, 19 * 27 / len(title)), GRY, 700)
+        for k, (o, v) in enumerate(vals):
+            yy = y0 + 18 + k * 34
+            out += txt(738, yy + 20, o, 21, INK, 700, 'middle')
+            out += f'<rect x="760" y="{yy}" width="{v * 200:.0f}" height="24" rx="4" fill="{GRN}"/>'
+            out += txt(766 + v * 200, yy + 20, fmt(v), 19, INK)
+        x = 760 + ref * 200
+        out += f'<line x1="{x}" y1="{y0 + 12}" x2="{x}" y2="{y0 + 18 + 3 * 34}" stroke="{BUR}" stroke-width="2.5" stroke-dasharray="5 4"/>'
+        return out
+    b += bars(100, L['p1'], [('A', 0.62), ('B', 0.71), ('C', 0.45)], 0.5, lambda v: f'{v:.2f}')
+    b += bars(290, L['p2'], [('A', 0.70), ('B', 0.76), ('C', 0.40)], 0.5, lambda v: f'{v * 100:.0f}%')
+    b += txt(855, 476, L['illus'], 17, GRY, 400, 'middle')
+    return svg(1030, 510, b)
+
+
+for lang, L in T.items():
+    sfx = '' if lang == 'en' else '.' + lang
+    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis)):
+        open(f'{OUT}/{name}{sfx}.svg', 'w').write(fn(L))
+print('wrote checks-two-kinds, checks-choosing and checks-analysis in five languages')
