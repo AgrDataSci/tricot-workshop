@@ -50,7 +50,7 @@ Kwa nini tricot, inavyofanya kazi, na tatizo lililo nyuma ya tatizo.
 | **Ushiriki katika uboreshaji wa mazao**<br>[Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika.]{.muted} | 30 | [fungua](slides/02-participation-in-crop-improvement.qmd) |
 | **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa chaguo tatu, vitalu pungufu, wakulima kama washiriki katika sayansi shirikishi na nafasi ya ClimMob.]{.muted} | 30 | [fungua](slides/03-introduction-to-tricot.qmd) |
 | **Mafunzo kutoka tricot**<br>[Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine.]{.muted} | 40 | [fungua](slides/04-lessons-learned.qmd) |
-| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
+| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo. Kinamalizika na Vyumba vya mazao I.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
 | **tricot kwa vitendo I. Zoezi la kuonja**<br>[Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob.]{.muted} | 50 | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Kufafanua

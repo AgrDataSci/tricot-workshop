@@ -43,7 +43,7 @@ Why tricot, how it works, and the problem behind the problem.
 | **Participation in crop improvement**<br>[From Fisher and Gosset to farmer participation and decentralized testing.]{.muted} | 30 | [open](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction to the tricot approach**<br>[Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob.]{.muted} | 30 | [open](slides/03-introduction-to-tricot.qmd) |
 | **Lessons learned from tricot**<br>[What a decade of tricot trials has shown, with examples from Tanzania and other countries.]{.muted} | 40 | [open](slides/04-lessons-learned.qmd) |
-| **The problem behind the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause.]{.muted} | 20 | [open](slides/05-problem-behind-the-problem.qmd) |
+| **The problem behind the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Ends with Crop rooms I.]{.muted} | 20 | [open](slides/05-problem-behind-the-problem.qmd) |
 | **tricot in practice I. Tasting exercise**<br>[A blind tasting with three options per participant, from packages to data in ClimMob.]{.muted} | 50 | [open](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Frame

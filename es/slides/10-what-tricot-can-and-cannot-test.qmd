@@ -103,7 +103,7 @@ Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto represe
 
 ## Volvamos a las tres historias
 
-| Caso | Palanca | Ajuste |
+| Caso | Categoría | Ajuste |
 |---|---|---|
 | Mijo africano | Secado en lonas | Sí |
 | Fonio | Árboles cortavientos | No solo, toma años |

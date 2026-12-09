@@ -1,6 +1,6 @@
 ---
 title: "Salas por cultura II. Espaço de soluções e perguntas de pesquisa"
-description: "Mapear as opções em quatro alavancas, escolher características e escrever a pergunta de pesquisa"
+description: "Mapear as opções em quatro categorias, escolher características e escrever a pergunta de pesquisa"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
@@ -17,7 +17,7 @@ translation: draft
 
 [Foto: Kauê de Sousa]{.credit}
 
-## Quatro alavancas para um problema
+## Quatro categorias para um problema
 
 ::: {.cards .two}
 

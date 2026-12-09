@@ -61,7 +61,7 @@
   column-gutter: 0.4cm,
   card[
     #text(weight: "bold", fill: dkg)[Resultados esperados]
-    - Opciones clasificadas según cuatro palancas
+    - Opciones clasificadas según cuatro categorías
     - Un borrador del perfil de producto y una pregunta de investigación
   ],
   card(fill: ltg2)[
@@ -82,7 +82,7 @@
 ]
 
 #step("20 min", "Mapear y clasificar opciones")[
-  Listen opciones para cada palanca: *variedades*, *manejo*, *poscosecha*, *mercados*. Clasifiquen las tres mejores por efecto esperado, costo y cuán pronto los agricultores podrían usarlas. Marquen las que tricot puede probar, opciones que los agricultores comparan lado a lado en su finca o en su plato.
+  Listen opciones para cada categoría: *variedades*, *manejo*, *poscosecha*, *mercados*. Clasifiquen las tres mejores por efecto esperado, costo y cuán pronto los agricultores podrían usarlas. Marquen las que tricot puede probar, opciones que los agricultores comparan lado a lado en su finca o en su plato.
 ]
 
 #step("15 min", "Elegir características que los agricultores pueden juzgar")[
@@ -132,14 +132,14 @@
 
   #field("1. El problema validado, de Salas por cultivo I", 1.0cm * sc, body: ex.at("problem", default: none))
 
-  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Opciones por palanca. Clasifiquen las tres mejores]
+  #text(weight: "bold", size: 9pt, fill: dkg)[2\. Opciones por categoría. Clasifiquen las tres mejores]
   #v(-0.2em)
   #table(
     columns: (2.5cm, 1fr, 1.4cm, 2.4cm),
     stroke: 0.6pt + mdg,
     inset: 5pt,
     fill: (_, y) => if y == 0 { dkg },
-    head[Palanca], head[Opciones], head[Rango], head[¿Se prueba con tricot?],
+    head[Categoría], head[Opciones], head[Rango], head[¿Se prueba con tricot?],
     ..range(4).map(i => {
       let r = ex.at("options", default: ((none, none, none), (none, none, none), (none, none, none), (none, none, none))).at(i)
       (text(weight: "bold", fill: dkg, size: 9pt)[#levers.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))

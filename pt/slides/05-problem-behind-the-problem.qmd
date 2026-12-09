@@ -41,7 +41,7 @@ As espigas secam no chão.
 :::
 
 ::: {.step}
-[Alavanca]{.chev}
+[Categoria]{.chev}
 
 Uma lona para secagem, não um programa de melhoramento.
 :::
@@ -75,7 +75,7 @@ Ventos fortes.
 :::
 
 ::: {.step}
-[Alavanca]{.chev}
+[Categoria]{.chev}
 
 Árvores como quebra-ventos, com outros benefícios.
 :::
@@ -86,7 +86,7 @@ Ventos fortes.
 [Foto: Neil Palmer]{.credit .left}
 
 ::: notes
-A resposta do melhoramento não está errada, só não é a alavanca mais barata. A foto dá o contexto e não mostra a cultura da história.
+A resposta do melhoramento não está errada, só não é a opção mais barata. A foto dá o contexto e não mostra a cultura da história.
 :::
 
 ## História 3. Pupunha, Colômbia {.split}
@@ -109,7 +109,7 @@ Plantas malnutridas em solos pobres, alta densidade.
 :::
 
 ::: {.step}
-[Alavanca]{.chev}
+[Categoria]{.chev}
 
 Fertilidade do solo e espaçamento.
 :::

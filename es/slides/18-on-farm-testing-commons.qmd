@@ -1,5 +1,5 @@
 ---
-title: "Los bienes comunes de los ensayos en finca"
+title: "Los comunes de los ensayos en finca"
 description: "maniva, datos tricot abiertos, flujos de análisis, la base de conocimiento y el manual"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-16.jpg
@@ -43,7 +43,7 @@ Formularios en papel, portátiles y computadores de escritorio
 
 [Cada sistema guarda parte de la evidencia. Ninguno la guarda toda.]{.lead}
 
-## maniva. Bienes comunes abiertos para la investigación agrícola
+## maniva. Comunes abiertos para la investigación agrícola
 
 ::: {.layers}
 ::: {}

@@ -1,6 +1,6 @@
 ---
 title: "Salas por cultivo II. Espacio de soluciones y preguntas de investigación"
-description: "Ubicar las opciones en cuatro palancas, elegir características y escribir la pregunta de investigación"
+description: "Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
@@ -17,7 +17,7 @@ translation: draft
 
 [Foto: Kauê de Sousa]{.credit}
 
-## Cuatro palancas para un problema
+## Cuatro categorías para un problema
 
 ::: {.cards .two}
 

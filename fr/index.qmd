@@ -50,7 +50,7 @@ L'intérêt de tricot, son fonctionnement et le problème derrière le problème
 | **La participation à l'amélioration des plantes**<br>[De Fisher et Gosset à la participation des agriculteurs et à l'expérimentation décentralisée.]{.muted} | 30 | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction à l'approche tricot**<br>[Comparaisons triadiques, blocs incomplets, agriculteurs acteurs de la science participative, et rôle de ClimMob.]{.muted} | 30 | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | **Enseignements tirés des essais tricot**<br>[Ce que dix ans d'essais tricot ont montré, avec des exemples en Tanzanie et dans d'autres pays.]{.muted} | 40 | [ouvrir](slides/04-lessons-learned.qmd) |
-| **Le problème derrière le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause.]{.muted} | 20 | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
+| **Le problème derrière le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause. Se termine par Salles par culture I.]{.muted} | 20 | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot en pratique I : exercice de dégustation**<br>[Une dégustation à l'aveugle avec trois options par participant, de la préparation des lots à la saisie des données dans ClimMob.]{.muted} | 50 | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Cadrer

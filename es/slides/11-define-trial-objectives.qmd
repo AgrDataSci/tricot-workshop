@@ -1,6 +1,6 @@
 ---
 title: "Definir los objetivos del ensayo. Selección de participantes y variedades"
-description: "Qué, para quién, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
+description: "Qué, quiénes, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-08.jpg
   data-background-size: cover
@@ -13,7 +13,7 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
 
-[¿Qué estamos probando, para quién y dónde?]{.band .bottom}
+[¿Qué estamos probando, con quiénes y dónde?]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
 

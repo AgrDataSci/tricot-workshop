@@ -41,7 +41,7 @@ Las espigas se secan sobre el suelo desnudo.
 :::
 
 ::: {.step}
-[Palanca]{.chev}
+[Categoría]{.chev}
 
 Una lona para secar, no un programa de mejoramiento.
 :::
@@ -75,7 +75,7 @@ Vientos fuertes.
 :::
 
 ::: {.step}
-[Palanca]{.chev}
+[Categoría]{.chev}
 
 Árboles como cortavientos, con otros beneficios.
 :::
@@ -86,7 +86,7 @@ Vientos fuertes.
 [Foto: Neil Palmer]{.credit .left}
 
 ::: notes
-La respuesta del mejoramiento no está mal, solo no es la palanca más barata. La foto da el contexto y no muestra el cultivo de la historia.
+La respuesta del mejoramiento no está mal, solo no es la opción más barata. La foto da el contexto y no muestra el cultivo de la historia.
 :::
 
 ## Historia 3. Chontaduro, Colombia {.split}
@@ -109,7 +109,7 @@ Plantas desnutridas en suelos pobres, alta densidad.
 :::
 
 ::: {.step}
-[Palanca]{.chev}
+[Categoría]{.chev}
 
 Fertilidad del suelo y distanciamiento.
 :::
