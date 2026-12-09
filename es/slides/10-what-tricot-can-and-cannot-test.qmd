@@ -103,11 +103,11 @@ Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto represe
 
 ## Volvamos a las tres historias
 
-| Caso | Categoría | Ajuste |
-|---|---|---|
-| Mijo africano | Secado en lonas | Sí |
-| Fonio | Árboles cortavientos | No solo, toma años |
-| Chontaduro | Fertilidad y densidad | En parte |
+| Caso | Categoría | Opción | Ajuste |
+|---|---|---|---|
+| Mijo africano | Poscosecha | Secado en lonas | Sí |
+| Fonio | Manejo | Árboles cortavientos | No solo, toma años |
+| Chontaduro | Manejo | Fertilidad y densidad | En parte |
 
 ## Cuando no es tricot
 

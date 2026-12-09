@@ -57,7 +57,7 @@ From results to decisions, trial objectives and research questions.
 | **From results to decisions**<br>[Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions.]{.muted} | 30 | [open](slides/09-from-results-to-decisions.qmd) |
 | **What tricot can and cannot test**<br>[Varieties, practices, food products and concepts, the fit check, and the alternatives.]{.muted} | 30 | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Define trial objectives. Selection of participants and varieties**<br>[What, for whom, where. Trial types, checks, traits, sample size and who takes part.]{.muted} | 25 | [open](slides/11-define-trial-objectives.qmd) |
-| **Crop rooms II. Solution space and research questions**<br>[Map options across four levers, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-crop-rooms-II.qmd) |
+| **Crop rooms II. Solution space and research questions**<br>[Map options across four categories, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-crop-rooms-II.qmd) |
 | **Budgeting for tricot trials**<br>[Cost drivers of a tricot trial and the costing templates.]{.muted} | 30 | [open](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Design

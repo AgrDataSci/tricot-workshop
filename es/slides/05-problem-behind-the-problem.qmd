@@ -43,7 +43,7 @@ Las espigas se secan sobre el suelo desnudo.
 ::: {.step}
 [Categoría]{.chev}
 
-Una lona para secar, no un programa de mejoramiento.
+Poscosecha. Una lona para secar, no un programa de mejoramiento.
 :::
 
 :::
@@ -77,7 +77,7 @@ Vientos fuertes.
 ::: {.step}
 [Categoría]{.chev}
 
-Árboles como cortavientos, con otros beneficios.
+Manejo. Árboles como cortavientos, con otros beneficios.
 :::
 
 :::
@@ -111,7 +111,7 @@ Plantas desnutridas en suelos pobres, alta densidad.
 ::: {.step}
 [Categoría]{.chev}
 
-Fertilidad del suelo y distanciamiento.
+Manejo. Fertilidad del suelo y distanciamiento.
 :::
 
 :::

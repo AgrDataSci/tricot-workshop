@@ -64,7 +64,7 @@ Passer des résultats aux décisions, puis définir les objectifs de l'essai et 
 | **Des résultats aux décisions**<br>[L'arachide en Tanzanie : des classements des agriculteurs aux décisions en matière d'amélioration variétale, de systèmes semenciers et de changement d'échelle.]{.muted} | 30 | [ouvrir](slides/09-from-results-to-decisions.qmd) |
 | **Ce que tricot permet de tester, et ses limites**<br>[Variétés, pratiques, produits alimentaires et concepts ; vérifier l'adéquation de tricot ; les autres approches possibles.]{.muted} | 30 | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Objectifs de l'essai, choix des participants et des variétés**<br>[Quoi, pour qui, où : types d'essais, témoins, caractères, taille de l'échantillon et participants.]{.muted} | 25 | [ouvrir](slides/11-define-trial-objectives.qmd) |
-| **Groupes par culture II : espace des solutions et questions de recherche**<br>[Situer les options sur quatre leviers, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-crop-rooms-II.qmd) |
+| **Groupes par culture II : espace des solutions et questions de recherche**<br>[Situer les options sur quatre catégories, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-crop-rooms-II.qmd) |
 | **Budgétiser un essai tricot**<br>[Les principaux postes de dépenses d'un essai tricot et les modèles de budget.]{.muted} | 30 | [ouvrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Concevoir

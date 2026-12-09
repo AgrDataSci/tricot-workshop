@@ -1,6 +1,6 @@
 ---
 title: "Crop rooms II. Solution space and research questions"
-description: "Map options across four levers, choose traits, and write the research question"
+description: "Map options across four categories, choose traits, and write the research question"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
@@ -14,7 +14,7 @@ title-slide-attributes:
 
 [Photo: Kauê de Sousa]{.credit}
 
-## Four levers for one problem
+## Four categories for one problem
 
 ::: {.cards .two}
 

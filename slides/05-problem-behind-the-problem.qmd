@@ -38,9 +38,9 @@ Heads are dried on bare soil.
 :::
 
 ::: {.step}
-[Lever]{.chev}
+[Category]{.chev}
 
-A tarp for drying, not a breeding pipeline.
+Post-harvest. A tarp for drying, not a breeding pipeline.
 :::
 
 :::
@@ -72,9 +72,9 @@ Strong winds.
 :::
 
 ::: {.step}
-[Lever]{.chev}
+[Category]{.chev}
 
-Trees as windbreaks, with other benefits.
+Management. Trees as windbreaks, with other benefits.
 :::
 
 :::
@@ -83,7 +83,7 @@ Trees as windbreaks, with other benefits.
 [Photo: Neil Palmer]{.credit .left}
 
 ::: notes
-The breeding answer is not wrong, just not the cheapest lever. The photo sets the context and does not show the crop of the story.
+The breeding answer is not wrong, just not the cheapest option. The photo sets the context and does not show the crop of the story.
 :::
 
 ## Story 3. Peach palm, Colombia {.split}
@@ -106,9 +106,9 @@ Malnourished plants on poor soils, high density.
 :::
 
 ::: {.step}
-[Lever]{.chev}
+[Category]{.chev}
 
-Soil fertility and spacing.
+Management. Soil fertility and spacing.
 :::
 
 :::

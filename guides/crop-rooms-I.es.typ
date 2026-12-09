@@ -95,7 +95,7 @@
 ]
 
 #step("20 min", "Encontrar tres explicaciones alternativas")[
-  Dibujen el árbol del problema. Pongan el problema en el tronco, sus efectos arriba y las posibles causas abajo. Usen una raíz por ámbito: *genética*, *manejo*, *poscosecha* y *mercados*. Pregunten cinco veces «¿por qué?» a partir de la causa más plausible. El mejoramiento genético es una de las cuatro vías de acción.
+  Dibujen el árbol del problema. Pongan el problema en el tronco, sus efectos arriba y las posibles causas abajo. Usen una raíz por categoría: *genética*, *manejo*, *poscosecha* y *mercados*. Pregunten cinco veces «¿por qué?» a partir de la causa más plausible. El mejoramiento genético es una de las cuatro categorías.
   #v(0.1em)
   #card[
     #text(size: 8.5pt)[*Ejemplo, mijo dedo en Uganda.* Los agricultores dicen que se caen los granos y piden espigas compactas. Se observó que secan las espigas sobre el suelo desnudo. Una lona de secado puede resolver el problema.]

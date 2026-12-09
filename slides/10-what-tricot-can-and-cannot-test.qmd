@@ -100,11 +100,11 @@ Eight product concepts for hybrid maize seed. Each concept stands for a change i
 
 ## Back to the three stories
 
-| Case | Lever | Fit |
-|---|---|---|
-| Finger millet | Drying on tarps | Yes |
-| Fonio | Windbreak trees | Not alone, takes years |
-| Peach palm | Fertility and density | Partly |
+| Case | Category | Option | Fit |
+|---|---|---|---|
+| Finger millet | Post-harvest | Drying on tarps | Yes |
+| Fonio | Management | Windbreak trees | Not alone, takes years |
+| Peach palm | Management | Fertility and density | Partly |
 
 ## When it is not tricot
 

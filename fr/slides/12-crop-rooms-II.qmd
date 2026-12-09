@@ -1,6 +1,6 @@
 ---
 title: "Salles par culture II. Espace des solutions et questions de recherche"
-description: "Situer les options sur quatre leviers, choisir les caractères et écrire la question de recherche"
+description: "Situer les options sur quatre catégories, choisir les caractères et écrire la question de recherche"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
@@ -17,7 +17,7 @@ translation: draft
 
 [Photo : Kauê de Sousa]{.credit}
 
-## Quatre leviers pour un problème
+## Quatre catégories pour un problème
 
 ::: {.cards .two}
 

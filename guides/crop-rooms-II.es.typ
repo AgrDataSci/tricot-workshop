@@ -111,7 +111,7 @@
 
 #pagebreak()
 
-#let levers = ("Variedades", "Manejo", "Poscosecha", "Mercados")
+#let categories = ("Variedades", "Manejo", "Poscosecha", "Mercados")
 #let sheet(kicker, title, ex: (:), note: none) = [
   #let sc = if ex.len() == 0 { 1.15 } else { 1 }
   #text(size: 8.5pt, fill: mdg, weight: "bold")[#kicker]
@@ -142,7 +142,7 @@
     head[Categoría], head[Opciones], head[Rango], head[¿Se prueba con tricot?],
     ..range(4).map(i => {
       let r = ex.at("options", default: ((none, none, none), (none, none, none), (none, none, none), (none, none, none))).at(i)
-      (text(weight: "bold", fill: dkg, size: 9pt)[#levers.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
+      (text(weight: "bold", fill: dkg, size: 9pt)[#categories.at(i)], block(height: 0.7cm * sc, ans(r.at(0))), ans(r.at(1)), ans(r.at(2)))
     }).flatten(),
   )
 

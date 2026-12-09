@@ -95,10 +95,10 @@
 ]
 
 #step("20 min", "Find three alternative explanations")[
-  Draw the problem tree. Put the reported problem on the trunk, its effects above and possible causes below, one root per lever: *genetics*, *management*, *post-harvest*, *markets*. Then ask "why?" five times for the strongest cause. Breeding is one lever among four.
+  Draw the problem tree. Put the reported problem on the trunk, its effects above and possible causes below, one root per category: *genetics*, *management*, *post-harvest*, *markets*. Then ask "why?" five times for the strongest cause. Breeding is one category among four.
   #v(0.1em)
   #card[
-    #text(size: 8.5pt)[*Example, finger millet in Uganda.* Reported: grain falls, farmers ask for compact fingers. Found: heads are dried on bare soil. Lever: a tarp for drying, not a breeding pipeline.]
+    #text(size: 8.5pt)[*Example, finger millet in Uganda.* Reported: grain falls, farmers ask for compact fingers. Found: heads are dried on bare soil. Category: post-harvest, a tarp for drying, not a breeding pipeline.]
   ]
 ]
 

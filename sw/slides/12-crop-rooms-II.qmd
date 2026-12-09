@@ -1,6 +1,6 @@
 ---
 title: "Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti"
-description: "Panga chaguo kwenye nyenzo nne, chagua sifa, na andika swali la utafiti"
+description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
   data-background-size: cover
@@ -17,7 +17,7 @@ translation: draft
 
 [Picha: Kauê de Sousa]{.credit}
 
-## Nyenzo nne kwa tatizo moja
+## Kategoria nne kwa tatizo moja
 
 ::: {.cards .two}
 

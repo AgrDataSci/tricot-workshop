@@ -103,11 +103,11 @@ Huit concepts de produits pour les semences de maïs hybride. Chaque concept rep
 
 ## Retour aux trois histoires
 
-| Cas | Levier | Adapté |
-|---|---|---|
-| Éleusine | Séchage sur bâches | Oui |
-| Fonio | Arbres brise-vent | Pas seul, prend des années |
-| Palmier pêche | Fertilité et densité | En partie |
+| Cas | Catégorie | Option | Adapté |
+|---|---|---|---|
+| Éleusine | Post-récolte | Séchage sur bâches | Oui |
+| Fonio | Conduite | Arbres brise-vent | Pas seul, prend des années |
+| Palmier pêche | Conduite | Fertilité et densité | En partie |
 
 ## Quand ce n'est pas tricot
 

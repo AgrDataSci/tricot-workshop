@@ -103,11 +103,11 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 ## De volta às três histórias
 
-| Caso | Categoria | Adequação |
-|---|---|---|
-| Eleusine | Secagem em lonas | Sim |
-| Fonio | Árvores quebra-vento | Não sozinho, leva anos |
-| Pupunha | Fertilidade e densidade | Em parte |
+| Caso | Categoria | Opção | Adequação |
+|---|---|---|---|
+| Eleusine | Pós-colheita | Secagem em lonas | Sim |
+| Fonio | Manejo | Árvores quebra-vento | Não sozinho, leva anos |
+| Pupunha | Manejo | Fertilidade e densidade | Em parte |
 
 ## Quando não é tricot
 
