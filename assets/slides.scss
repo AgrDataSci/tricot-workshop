@@ -433,3 +433,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .req.n { background: #3f7dbf; color: white; }
 .tpp .src { font-size: .38em; color: #4b5a4e; margin-top: .4em; text-align: left; }
 .reveal .slides section.gslide img.gfig[src*="checks-analysis"], .reveal .slides section.gslide img.gfig[src*="sampling-segment"] { height: 600px; max-height: 600px; width: auto; }
+/* session 11 environment figures, larger for big rooms */
+.reveal .figside.env { grid-template-columns: 1fr 360px; gap: 30px; }
+.reveal .slides section .figside.env > ul { font-size: .78em; }
+.reveal .slides section.gslide img.gfig[src*="agroecologies"] { height: 600px; max-height: 600px; width: auto; }

@@ -142,7 +142,7 @@ This follows the beans example in the PlackettLuce vignette by Heather Turner. E
 
 ## Choose the environments
 
-::: {.figside}
+::: {.figside .env}
 ![](../assets/img/figures/11/environments.svg){fig-alt="A target region in three zones, lowland, midland and highland, with two locations per zone and 12 farms at each, joined by the shortest route"}
 
 - Cover the zones where the product will be grown

@@ -224,6 +224,24 @@ def sampling(L):
     return svg(1000, 510, b)
 
 
+def farm_card(x, y, gap, L):
+    """A card of 12 farm squares above a location at (x, y), its bottom gap px above the dot.
+    A label too long for one line at 20 px or more goes on two lines."""
+    lab = L['nfarms'].format(n=12)
+    size = lambda t: min(23, 124 / (0.58 * len(t)))
+    lines = [lab] if size(lab) >= 20 else lab.split(' ', 1)
+    h = 60 + 26 * len(lines)
+    top = y - gap - h
+    out = f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="{h}" rx="8" fill="white" stroke="#d5ddd2"/>'
+    for i, t in enumerate(lines):
+        out += txt(x, top + 26 + i * 25, t, min(22, size(t)), INK, 700, 'middle')
+    for k in range(12):
+        fx, fy = x - 58 + (k % 6) * 20, top + 12 + 26 * len(lines) + (k // 6) * 20
+        out += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{OPT}"/>'
+    out += f'<line x1="{x}" y1="{top + h:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+    return out
+
+
 def environments(L):
     import math
     W, H, X0, X1, BASE = 1000, 560, 20, 980, 500
@@ -249,32 +267,26 @@ def environments(L):
         b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="#9aa898" stroke-width="1.5" stroke-dasharray="3 5"/>'
         b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="white" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 5" clip-path="url(#terr)"/>'
         lab = f'{alt:,} m'.replace(',', ' ')
-        b += txt(X0 + 8, y - 8, lab, 16, GRY) if alt > 1000 else txt(X1 - 8, y - 8, lab, 16, 'white', 600, 'end')
+        b += txt(X0 + 8, y - 8, lab, 22, GRY) if alt > 1000 else txt(X1 - 8, y - 8, lab, 22, 'white', 700, 'end')
     b += f'<path d="M{X0} {ground(X0):.1f} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f'" fill="none" stroke="{GRN}" stroke-width="2"/>'
     labs = ((300, BASE - 22), (640, ya(cuts[0]) - 18), (860, ya(cuts[1]) - 18))
     for z, (lx, ly) in zip(L['zones'], labs):
-        b += txt(lx, ly, z, min(22, 22 * 14 / len(z)), 'white', 800, 'middle')
+        b += txt(lx, ly, z, min(30, 30 * 11 / len(z)), 'white', 800, 'middle')
     sites = [100, 240, 440, 580, 760, 905]
     route = ' '.join(f'L{x} {ground(x) - 4:.1f}' for x in xs if sites[0] <= x <= sites[-1])
     b += f'<path d="M{route[1:]}" fill="none" stroke="{INK}" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 6"/>'
     for x in sites:
         y = ground(x)
-        top = y - 132
-        b += f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="86" rx="8" fill="white" stroke="#d5ddd2"/>'
-        b += txt(x, top + 24, L['nfarms'].format(n=12), 17, INK, 700, 'middle')
-        for k in range(12):
-            fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
-            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{OPT}"/>'
-        b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+        b += farm_card(x, y, 46, L)
         b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{NEUT}" stroke="white" stroke-width="3"/>'
-    ly = BASE + 38
-    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{NEUT}"/>'
-    b += txt(58, ly, L['loc'], 19, INK)
-    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{OPT}"/>'
-    b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
-    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
-    b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
-    b += txt(x + 62, ly, L['route'], 19, GRY)
+    ly = BASE + 44
+    b += f'<circle cx="40" cy="{ly - 9}" r="13" fill="{NEUT}"/>'
+    b += txt(62, ly, L['loc'], 25, INK)
+    b += f'<rect x="{86 + len(L["loc"]) * 14}" y="{ly - 18}" width="18" height="18" rx="4" fill="{OPT}"/>'
+    b += txt(112 + len(L['loc']) * 14, ly, L['farm1'], 25, INK)
+    x = 160 + (len(L['loc']) + len(L['farm1'])) * 14
+    b += f'<line x1="{x}" y1="{ly - 9}" x2="{x + 50}" y2="{ly - 9}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    b += txt(x + 62, ly, L['route'], min(25, (980 - x - 62) / (0.55 * len(L['route']))), GRY)
     return svg(W, H, b)
 
 def agroecologies(L):
@@ -295,8 +307,8 @@ def agroecologies(L):
         b += f'<rect x="{a}" y="20" width="470" height="{BASE - 20}" fill="{sky}"/>'
         b += f'<path d="M{a} {BASE} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f' L{e} {BASE} Z" fill="{land}"/>'
         b += f'<path d="M{a} {ground(a):.1f} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f'" fill="none" stroke="{edge}" stroke-width="2"/>'
-        b += txt(a + 235, 62, name, 24, GRN, 800, 'middle')
-        b += txt(a + 235, 90, sub, 19, GRY, 400, 'middle')
+        b += txt(a + 235, 64, name, 32, GRN, 800, 'middle')
+        b += txt(a + 235, 100, sub, 25, GRY, 400, 'middle')
         if k == 1:
             b += f'<ellipse cx="{a + 330}" cy="465" rx="110" ry="18" fill="#7fa9c4"/>'
         else:
@@ -311,22 +323,16 @@ def agroecologies(L):
     path = ' '.join(('M' if i == 0 else 'L') + f'{x} {y - 4:.1f}' for i, (x, y) in enumerate(sites_all))
     b += f'<path d="{path}" fill="none" stroke="{INK}" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 6"/>'
     for x, y in sites_all:
-        top = y - 190
-        b += f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="86" rx="8" fill="white" stroke="#d5ddd2"/>'
-        b += txt(x, top + 24, L['nfarms'].format(n=12), min(17, 17 * 15 / len(L['nfarms'].format(n=12))), INK, 700, 'middle')
-        for k in range(12):
-            fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
-            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{OPT}"/>'
-        b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+        b += farm_card(x, y, 104, L)
         b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{NEUT}" stroke="white" stroke-width="3"/>'
-    ly = BASE + 38
-    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{NEUT}"/>'
-    b += txt(58, ly, L['loc'], 19, INK)
-    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{OPT}"/>'
-    b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
-    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
-    b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
-    b += txt(x + 62, ly, L['route'], 19, GRY)
+    ly = BASE + 44
+    b += f'<circle cx="40" cy="{ly - 9}" r="13" fill="{NEUT}"/>'
+    b += txt(62, ly, L['loc'], 25, INK)
+    b += f'<rect x="{86 + len(L["loc"]) * 14}" y="{ly - 18}" width="18" height="18" rx="4" fill="{OPT}"/>'
+    b += txt(112 + len(L['loc']) * 14, ly, L['farm1'], 25, INK)
+    x = 160 + (len(L['loc']) + len(L['farm1'])) * 14
+    b += f'<line x1="{x}" y1="{ly - 9}" x2="{x + 50}" y2="{ly - 9}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    b += txt(x + 62, ly, L['route'], min(25, (980 - x - 62) / (0.55 * len(L['route']))), GRY)
     return svg(W, H, b)
 
 for lang, L in T.items():
