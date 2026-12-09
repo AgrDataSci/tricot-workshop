@@ -107,14 +107,14 @@ Start from the target product profile. Its benchmarks are the varieties a new pr
 
 ## How the analysis uses the checks {.gslide}
 
-![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="From the farmer's answers to a ranking and pairs with Local, then to bar charts of the chance of beating the check and the share better than the farmer's own variety"}
+![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="From the farmer's answers to one ranking of three and three pairs with Local, joined in one model. The result shows the worth of every option, the check and Local on one scale"}
 
-[Same model, two questions. Report both, and do not mix them up.]{.lead}
+[Both checks join one model. Local is one more item, so every option is compared with the check and with what farmers grow.]{.lead}
 
-[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Embedded checks are items in the model like any option. With the check as reference, the worth of each option is measured against it, and gosset::reliability() gives the probability that the option is preferred over the check, where 0.5 means equal. The local check is handled differently. gosset::rank_tricot() takes the better or worse answers through the additional.rank argument and adds each one as a ranking of two, the option against an item called Local. Because Local is a different variety on each farm, it stands for what farmers grow now, not for one named variety. Example, option A is preferred over the market check in 62% of comparisons, and 70% of farmers say A beat their own variety.
+This follows the beans example in the PlackettLuce vignette by Heather Turner. Each farmer gives one ranking of three, best to worst, and three comparisons with the local variety. Each comparison becomes a ranking of two, the option against an item called Local, and all four rankings join the same rankings object. Local is then estimated like any variety, on the same worth scale as the options and the embedded checks, and can be set as the reference. To model the effect of the environment with a Plackett-Luce tree, group the four rankings by farmer, so the tree splits farmers and not single comparisons. gosset::rank_tricot() does this preparation through its additional.rank argument, and gosset::reliability() then gives the probability that an option is preferred over the check or over Local, where 0.5 means equal. Because Local is a different variety on each farm, it stands for what farmers grow now, not for one named variety. In the example, B ranks highest, Local sits above the market check, and C falls below both.
 :::
 
 ## How many

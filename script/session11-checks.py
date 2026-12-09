@@ -16,7 +16,7 @@ OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 T = {
- 'en': dict(farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+ 'en': dict(k4='4 rankings per farmer, one model', worth='Worth on one scale', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
             k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
             pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
             new='New', from_tpp='Checks come from the TPP benchmarks',
@@ -24,7 +24,7 @@ T = {
             best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
             ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
             illus='Illustrative numbers'),
- 'fr': dict(colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+ 'fr': dict(k4='4 classements par agriculteur, un modèle', worth='Valeur sur une seule échelle', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
             k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
             pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
             new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
@@ -32,7 +32,7 @@ T = {
             best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
             ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
             illus='Chiffres d’illustration'),
- 'es': dict(farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+ 'es': dict(k4='4 clasificaciones por agricultor, un modelo', worth='Valor en una sola escala', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
             k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
             pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
             new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
@@ -40,7 +40,7 @@ T = {
             best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
             ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
             illus='Números ilustrativos'),
- 'pt': dict(check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+ 'pt': dict(k4='4 classificações por agricultor, um modelo', worth='Valor numa só escala', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
             k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
             pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
             new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
@@ -48,7 +48,7 @@ T = {
             best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
             ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
             illus='Números ilustrativos'),
- 'sw': dict(farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+ 'sw': dict(k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Thamani kwa kipimo kimoja', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
             k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
             pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
             new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
@@ -147,21 +147,20 @@ def analysis(L):
     b += txt(380, 230, L['pairs'], 21, GRY, 700)
     for k, s in enumerate(['A > Local', 'B > Local', f'Local > {ck}']):
         b += txt(380, 268 + k * 36, s, 25, INK, 700)
-    b += txt(380, 410, 'PlackettLuce', 20, GRY, 400)
-    b += txt(380, 438, 'gosset::reliability()', 20, GRY, 400)
-    # results
-    def bars(y0, title, vals, ref, fmt):
-        out = txt(716, y0, title, min(19, 19 * 27 / len(title)), GRY, 700)
-        for k, (o, v) in enumerate(vals):
-            yy = y0 + 18 + k * 34
-            out += txt(738, yy + 20, o, 21, INK, 700, 'middle')
-            out += f'<rect x="760" y="{yy}" width="{v * 200:.0f}" height="24" rx="4" fill="{GRN}"/>'
-            out += txt(766 + v * 200, yy + 20, fmt(v), 19, INK)
-        x = 760 + ref * 200
-        out += f'<line x1="{x}" y1="{y0 + 12}" x2="{x}" y2="{y0 + 18 + 3 * 34}" stroke="{BUR}" stroke-width="2.5" stroke-dasharray="5 4"/>'
-        return out
-    b += bars(100, L['p1'], [('A', 0.62), ('B', 0.71), ('C', 0.45)], 0.5, lambda v: f'{v:.2f}')
-    b += bars(290, L['p2'], [('A', 0.70), ('B', 0.76), ('C', 0.40)], 0.5, lambda v: f'{v * 100:.0f}%')
+    b += f'<line x1="380" y1="388" x2="650" y2="388" stroke="{GRY}" stroke-width="1.5"/>'
+    k4 = L['k4']
+    b += txt(380, 420, k4.split(', ')[0], min(19, 19 * 26 / len(k4.split(', ')[0])), INK, 700)
+    b += txt(380, 448, k4.split(', ')[1] + ', PlackettLuce', 18, GRY)
+    # results: worth of every item on one scale, Local and the check included
+    b += txt(716, 100, L['worth'], min(19, 19 * 27 / len(L['worth'])), GRY, 700)
+    items = [('B', 0.30, GRN, False), ('A', 0.24, GRN, False), ('Local', 0.20, OWN[0], True),
+             (L.get('check_plot', ck), 0.16, BUR, False), ('C', 0.10, GRN, False)]
+    for k, (o, v, c, d) in enumerate(items):
+        yy = 122 + k * 62
+        dash = ' stroke="#18231a" stroke-width="2" stroke-dasharray="5 4"' if d else ''
+        b += txt(716, yy + 33, o, min(19, 19 * 7 / len(o)), INK, 700)
+        b += f'<rect x="800" y="{yy + 10}" width="{v * 480:.0f}" height="34" rx="5" fill="{c}"{dash}/>'
+        b += txt(808 + v * 480, yy + 34, f'{v:.2f}', 18, INK)
     b += txt(855, 476, L['illus'], 17, GRY, 400, 'middle')
     return svg(1030, 510, b)
 
