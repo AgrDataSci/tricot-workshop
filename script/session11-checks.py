@@ -3,6 +3,7 @@
     checks-two-kinds.svg   three farms, an embedded check inside the triads, the farmer's own variety as a fourth plot
     checks-choosing.svg    a pool of ten options, three of them checks
     checks-analysis.svg    from the farmer's answers to the ClimMob results, with illustrative numbers
+    sampling-segment.svg   a stratified sample that keeps the share of women and men of the market segment
 
 Run from the repository root:
     python3 script/session11-checks.py
@@ -16,7 +17,7 @@ OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 T = {
- 'en': dict(of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
+ 'en': dict(seg='Market segment', seg_sub='70% women', samp='Sample', samp_sub='70% women, as in the segment', women='Women', men='Men', of='of', tot1='300 farms × 4 rankings', tot2='= 1,200 rankings, one model', plus3='+ 3 pairs with Local', c3b='All farms together', k4='4 rankings per farmer, one model', worth='Log-worth, check = 0', farm='Farm', check='Check', own='Own variety', ranked='Ranked best to worst', better='Better or worse?',
             k_new='New option', k_check='Embedded check', k_own='Local check, the farmer’s own variety',
             pool='Ten options, three of them checks', market='Market check', landrace='Popular landrace', release='Release 2022',
             new='New', from_tpp='Checks come from the TPP benchmarks',
@@ -24,7 +25,7 @@ T = {
             best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
             ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
             illus='Illustrative numbers'),
- 'fr': dict(of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+ 'fr': dict(seg='Segment de marché', seg_sub='70 % de femmes', samp='Échantillon', samp_sub='70 % de femmes, comme dans le segment', women='Femmes', men='Hommes', of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
             k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
             pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
             new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
@@ -32,7 +33,7 @@ T = {
             best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
             ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
             illus='Chiffres d’illustration'),
- 'es': dict(of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+ 'es': dict(seg='Segmento de mercado', seg_sub='70% mujeres', samp='Muestra', samp_sub='70% mujeres, como en el segmento', women='Mujeres', men='Hombres', of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
             k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
             pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
             new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
@@ -40,7 +41,7 @@ T = {
             best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
             ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
             illus='Números ilustrativos'),
- 'pt': dict(of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+ 'pt': dict(seg='Segmento de mercado', seg_sub='70% mulheres', samp='Amostra', samp_sub='70% mulheres, como no segmento', women='Mulheres', men='Homens', of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
             k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
             pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
             new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
@@ -48,7 +49,7 @@ T = {
             best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
             ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
             illus='Números ilustrativos'),
- 'sw': dict(of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
+ 'sw': dict(seg='Kundi la soko', seg_sub='Wanawake 70%', samp='Sampuli', samp_sub='Wanawake 70%, kama katika kundi', women='Wanawake', men='Wanaume', of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
             k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
             pool='Chaguo kumi, vigezo vitatu kati yake', market='Kigezo cha soko', landrace='Kienyeji inayopendwa', release='Iliyoidhinishwa 2022',
             new='Jipya', from_tpp='Vigezo hutoka kwenye viwango vya TPP',
@@ -183,8 +184,44 @@ def analysis(L):
     return svg(1030, 524, b)
 
 
+def person(x, y, c, ring=False):
+    out = ''
+    if ring:
+        out += f'<rect x="{x - 26}" y="{y - 30}" width="52" height="78" rx="12" fill="none" stroke="{INK}" stroke-width="2.5"/>'
+    out += f'<circle cx="{x}" cy="{y - 6}" r="13" fill="{c}"/>'
+    out += f'<rect x="{x - 17}" y="{y + 10}" width="34" height="32" rx="10" fill="{c}"/>'
+    return out
+
+
+def sampling(L):
+    W, M = OWN[0], GRN
+    b = f'<rect x="20" y="20" width="440" height="430" rx="16" fill="{LT}"/>'
+    b += txt(240, 62, L['seg'], 24, GRN, 800, 'middle')
+    b += txt(240, 92, L['seg_sub'], 19, GRY, 700, 'middle')
+    # 20 people, 14 women and 6 men, mixed; the ringed ones are sampled, 7 women and 3 men
+    men = {2, 6, 9, 11, 14, 18}
+    sexes = ''.join('M' if i in men else 'W' for i in range(20))
+    picked = {1, 3, 8, 10, 12, 15, 17, 6, 14, 18}
+    for i, sx in enumerate(sexes):
+        x, y = 80 + (i % 5) * 80, 140 + (i // 5) * 78
+        b += person(x, y, W if sx == 'W' else M, ring=i in picked)
+    b += f'<path d="M470 235 h70 m-12 -10 l12 10 l-12 10" fill="none" stroke="{GRN}" stroke-width="4"/>'
+    b += f'<rect x="555" y="20" width="430" height="430" rx="16" fill="{LT}"/>'
+    b += txt(770, 62, L['samp'], 24, GRN, 800, 'middle')
+    b += txt(770, 92, L['samp_sub'], min(19, 19 * 30 / len(L['samp_sub'])), GRY, 700, 'middle')
+    for i in range(7):
+        b += person(615 + (i % 4) * 75, 150 + (i // 4) * 90, W)
+    for i in range(3):
+        b += person(615 + i * 75, 350, M)
+    for k, (c, t) in enumerate(((W, L['women']), (M, L['men']))):
+        b += f'<rect x="{40 + k * 220}" y="472" width="26" height="26" rx="6" fill="{c}"/>'
+        b += txt(76 + k * 220, 492, t, 20, INK)
+    return svg(1000, 510, b)
+
+
 for lang, L in T.items():
     sfx = '' if lang == 'en' else '.' + lang
-    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis)):
+    for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis),
+                     ('sampling-segment', sampling)):
         open(f'{OUT}/{name}{sfx}.svg', 'w').write(fn(L))
-print('wrote checks-two-kinds, checks-choosing and checks-analysis in five languages')
+print('wrote checks-two-kinds, checks-choosing, checks-analysis and sampling-segment in five languages')

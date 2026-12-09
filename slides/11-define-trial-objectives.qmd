@@ -87,7 +87,7 @@ A check is a variety we already know, used as a yardstick for the new options. t
 Start from the target product profile. Its benchmarks are the varieties a new product has to match or beat, so they are the natural checks. Whatever the case, include at least three kinds. A market check, the leading commercial variety of the segment, shows whether a new option can compete where seed is sold. A popular landrace shows whether it beats what farmers keep and trust. The variety released in the previous years, when there is one, shows progress since the last release, the genetic gain. Record the entry type of each check, for example commercial, farmer or historical check, so the analysis knows which is which.
 :::
 
-## The local variety as a fourth plot {.inset}
+## The local variety as benchmark {.inset}
 
 ::: {.pic}
 ![](../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bean field in Honduras with plots A, B and C marked next to the farmer's main plot"}
@@ -296,12 +296,24 @@ Trusted networks build ownership
 
 :::
 
-[Women and men at an even ratio. Invite farmers back every season.]{.lead}
+[Invite farmers back every season.]{.lead}
 
 [[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser and colleagues show that farmers who join participatory research take on new roles in the household and the community, and that extension workers who understand these role transitions keep farmers engaged. Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle. Cairns et al. (2025) compared 191 extension-selected trial hosts with a typology of 2,040 surveyed maize farms. Hosts matched the farm types, but produced more maize than the rest, about 20 to 30%. Voss et al. (2023), a CIMMYT maize project in Kenya that moved on-farm trials to tricot and social scientists, reached more than half women as hosts.
+:::
+
+## Sample in proportion to the segment {.gslide}
+
+![](../assets/img/figures/11/sampling-segment.svg){.gfig fig-alt="A market segment of 20 farmers with 14 women and 6 men. Ten are sampled, 7 women and 3 men, keeping 70% women as in the segment"}
+
+[Balance women and men as in the market segment, not 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+This is a stratified sample. First find out who makes up the market segment, for example from a survey or the product profile. If 70% of the people who grow and process the crop for this segment are women, about 70% of the trial farmers should be women. A fixed 50-50 rate over-represents one group and under-represents the other, so the results describe a population that does not exist. Use the same logic for other groups that matter, such as age or task, and record each farmer's group so the analysis can compare them.
 :::
 
 ## Further learning
