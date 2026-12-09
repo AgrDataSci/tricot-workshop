@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/16-climmob-advanced.qmd
-source-commit: 32c7042
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -136,6 +136,22 @@ Agriculteurs qui rejoignent le cycle suivant
 Agriculteurs qui gardent une option
 :::
 
+:::
+
+## Demandez à maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Bloqué pendant un essai en cours ? Demandez à maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
+```
+
+[Collez le lien dans un assistant d'IA avec accès au web, puis décrivez votre essai.]{.paste}
+
+::: notes
+maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

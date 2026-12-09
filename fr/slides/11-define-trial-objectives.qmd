@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 13a0d43
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -350,6 +350,22 @@ C'est un échantillon stratifié. Cherchez d'abord qui compose le segment de mar
 
 ::: {.res .book}
 [Livre (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Chapitres 2 et 3, avec les calculateurs]{.muted}
+:::
+
+## Demandez à maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Besoin d'aide pour choisir les témoins, les sites et les participants ? Demandez à maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
+```
+
+[Collez le lien dans un assistant d'IA avec accès au web, puis décrivez votre essai.]{.paste}
+
+::: notes
+maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

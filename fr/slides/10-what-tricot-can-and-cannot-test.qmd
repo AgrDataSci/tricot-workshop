@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 3a40198
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -137,6 +137,22 @@ Huit concepts de produits pour les semences de maïs hybride. Chaque concept rep
 - Des produits pas encore fabriqués
 :::
 
+:::
+
+## Demandez à maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vous ne savez pas si tricot convient à votre question ? Demandez à maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
+```
+
+[Collez le lien dans un assistant d'IA avec accès au web, puis décrivez votre essai.]{.paste}
+
+::: notes
+maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

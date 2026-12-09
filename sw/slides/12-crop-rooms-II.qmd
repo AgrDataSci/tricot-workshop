@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: 9b7d7a9
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -157,6 +157,22 @@ GenderUp, ya McGuire, Leeuwis, Rietveld na Teeken, husaidia timu kubaini jinsia 
 
 ::: notes
 Ragot, Bonierbale na Weltzien wanaeleza njia kutoka mahitaji ya soko hadi wasifu wa bidhaa, vipaumbele na maamuzi ya uzalishaji wa mbegu bora. Zana za G+ za CGIAR Gender and Breeding Initiative husaidia timu kueleza kwanza kundi la wateja, kisha kukagua athari ya kila sifa ya wasifu kwa wanawake na wanaume.
+:::
+
+## Uliza maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Unahitaji msaada kuandika swali lako la utafiti? Uliza maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+[Bandika kiungo kwenye msaidizi wa AI wenye mtandao, kisha eleza jaribio lako.]{.paste}
+
+::: notes
+maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

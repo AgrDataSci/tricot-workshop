@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: 9b7d7a9
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -157,6 +157,22 @@ GenderUp, de McGuire, Leeuwis, Rietveld et Teeken, aide les équipes à repérer
 
 ::: notes
 Ragot, Bonierbale et Weltzien décrivent le chemin de la demande du marché aux profils de produit, aux priorités et aux décisions de sélection. Les outils G+ de la CGIAR Gender and Breeding Initiative aident les équipes à décrire d'abord le segment de clientèle, puis à vérifier l'effet de chaque caractère du profil sur les femmes et les hommes.
+:::
+
+## Demandez à maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Besoin d'aide pour écrire votre question de recherche ? Demandez à maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
+```
+
+[Collez le lien dans un assistant d'IA avec accès au web, puis décrivez votre essai.]{.paste}
+
+::: notes
+maniva répond à partir de ses protocoles, des données d'essais ouvertes, de sa base de connaissances et de ses flux d'analyse. Montrez-le en direct s'il y a une connexion.
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 3a40198
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -137,6 +137,22 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 - Bidhaa ambazo bado hazijatengenezwa
 :::
 
+:::
+
+## Uliza maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Huna uhakika kama tricot inafaa swali lako? Uliza maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+[Bandika kiungo kwenye msaidizi wa AI wenye mtandao, kisha eleza jaribio lako.]{.paste}
+
+::: notes
+maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

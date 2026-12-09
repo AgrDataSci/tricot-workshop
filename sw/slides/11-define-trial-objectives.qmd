@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 13a0d43
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -350,6 +350,22 @@ Hii ni sampuli ya matabaka. Kwanza tafuta nani wanaunda kundi la soko, kwa mfano
 
 ::: {.res .book}
 [Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 2 na 3, pamoja na vikokotoo]{.muted}
+:::
+
+## Uliza maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Unahitaji msaada kuchagua vigezo, maeneo na washiriki? Uliza maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+[Bandika kiungo kwenye msaidizi wa AI wenye mtandao, kisha eleza jaribio lako.]{.paste}
+
+::: notes
+maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

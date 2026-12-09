@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: dcbb2f8
+source-commit: 0a80b33
 translation: draft
 ---
 
@@ -609,6 +609,22 @@ Ramani inaonyesha wingi wa kumbukumbu za matukio zilizochapishwa kupitia GBIF, k
 
 ::: {.res .book}
 [Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 3]{.muted}
+:::
+
+## Uliza maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Unahitaji msaada kupanga data yako na ridhaa? Uliza maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+[Bandika kiungo kwenye msaidizi wa AI wenye mtandao, kisha eleza jaribio lako.]{.paste}
+
+::: notes
+maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}
