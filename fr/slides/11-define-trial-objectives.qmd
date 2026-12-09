@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 9dcf7f7
+source-commit: 12df60c
 translation: draft
 ---
 
@@ -119,40 +119,6 @@ Partez du profil de produit cible. Ses références sont les variétés qu'un no
 ::: notes
 Cela suit l'exemple des haricots de la vignette PlackettLuce de Heather Turner. Chaque agriculteur donne un classement de trois, de la meilleure à la pire, et trois comparaisons avec la variété locale. Chaque comparaison devient un classement de deux, l'option contre un élément appelé Local, et les quatre classements rejoignent le même objet de classements. Local est alors estimé comme toute variété, sur la même échelle de valeur que les options et les témoins intégrés, et peut servir de référence. Pour modéliser l'effet du milieu avec un arbre de Plackett-Luce, regroupez les quatre classements par agriculteur, pour que l'arbre sépare des agriculteurs et non des comparaisons isolées. gosset::rank_tricot() fait cette préparation avec l'argument additional.rank, et gosset::reliability() donne ensuite la probabilité qu'une option soit préférée au témoin ou à Local, 0,5 signifiant l'égalité. Comme Local est une variété différente dans chaque ferme, il représente ce que les agriculteurs cultivent aujourd'hui, pas une variété précise. Dans l'exemple, B est en tête, Local se place au-dessus du témoin du marché et C tombe sous les deux. Le graphique montre la log-valeur avec le témoin fixé à zéro. Les options à droite de la ligne sont préférées au témoin, et les barres montrent l'incertitude.
 :::
-
-## Combien
-
-::: {.stats}
-
-::: {.stat}
-[30+]{.num}
-
-tests par option
-:::
-
-::: {.stat}
-[3]{.num}
-
-options par ferme
-:::
-
-::: {.stat}
-[100]{.num}
-
-fermes pour 10 options
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-critères
-:::
-
-:::
-
-[Première fois avec tricot ? Faites un pilote avec environ 50 agriculteurs pour tester l'approche et la logistique.]{.lead}
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 
 ## Choisir les environnements
 
