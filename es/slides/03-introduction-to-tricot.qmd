@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 48fe9fd
+source-commit: 242e2fc
 translation: draft
 ---
 
@@ -353,50 +353,6 @@ ensayos abiertos en tricot&#8209;data
 Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unidad experimental equivalente en un solo estudio de caso en Ruanda, así que tómelo como ejemplo, no como regla. Repeticiones a partir de simulaciones y cuatro conjuntos de datos. Número de ensayos al momento de escribir.
 :::
 
-## Valores de referencia para planificar {.split}
-
-![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Valores de referencia para planificar"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[8 a 12]{.num}
-
-opciones
-:::
-
-::: {.stat}
-[3]{.num}
-
-por agricultor
-:::
-
-::: {.stat}
-[30+]{.num}
-
-repeticiones por opción
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-características
-:::
-
-:::
-
-
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
-:::
-
-[Foto: Neil Palmer]{.credit .left}
-
-::: notes
-Estos valores describen un ensayo completo. La siguiente diapositiva es para equipos que nunca han hecho tricot ni ningún ensayo en finca.
-:::
-
 ## ¿Primera vez? Empiece con un piloto {.split}
 
 ![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="¿Primera vez? Empiece con un piloto"}
@@ -404,12 +360,22 @@ Estos valores describen un ensayo completo. La siguiente diapositiva es para equ
 ::: {.right}
 - Unos 50 agricultores, incluso con 10 a 15 variedades
 - El año piloto prueba el enfoque y la logística
+
+::: {.askmaniva}
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[¿Quiere apoyo para definir su diseño experimental? Pregunte a maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+:::
 :::
 
 [Foto: Neil Palmer]{.credit .left}
 
 ::: notes
-Pase al diseño completo en la segunda temporada, cuando el equipo y los agricultores conozcan la rutina.
+Pase al diseño completo en la segunda temporada, cuando el equipo y los agricultores conozcan la rutina. Pegue el enlace en cualquier asistente de IA con acceso a la web y describa su ensayo. Responde a partir de los protocolos, los datos y los flujos de análisis de maniva.
 :::
 
 ## Para aprender más

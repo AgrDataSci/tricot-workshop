@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 48fe9fd
+source-commit: 242e2fc
 translation: draft
 ---
 
@@ -353,50 +353,6 @@ ensaios abertos no tricot&#8209;data
 Parcelas na época de de Sousa et al. (2024). Os 27% comparam o custo por unidade experimental equivalente em um único estudo de caso em Ruanda, então tome como exemplo, não como regra. Repetições a partir de simulações e quatro conjuntos de dados. Número de ensaios na época da redação.
 :::
 
-## Valores de referência para planejar {.split}
-
-![](../../assets/img/photos/benin-11.jpg){.half fig-alt="Valores de referência para planejar"}
-
-::: {.right}
-::: {.stats}
-
-::: {.stat}
-[8 a 12]{.num}
-
-opções
-:::
-
-::: {.stat}
-[3]{.num}
-
-por agricultor
-:::
-
-::: {.stat}
-[30+]{.num}
-
-repetições por opção
-:::
-
-::: {.stat}
-[≤ 10]{.num}
-
-características
-:::
-
-:::
-
-
-
-[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
-:::
-
-[Foto: Neil Palmer]{.credit .left}
-
-::: notes
-Esses valores descrevem um ensaio completo. O próximo slide é para equipes que nunca fizeram tricot nem nenhum ensaio na propriedade.
-:::
-
 ## Primeira vez? Comece com um piloto {.split}
 
 ![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Primeira vez? Comece com um piloto"}
@@ -404,12 +360,22 @@ Esses valores descrevem um ensaio completo. O próximo slide é para equipes que
 ::: {.right}
 - Cerca de 50 agricultores, mesmo com 10 a 15 variedades
 - O ano piloto testa a abordagem e a logística
+
+::: {.askmaniva}
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Quer apoio para definir o seu delineamento experimental? Pergunte ao maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+:::
 :::
 
 [Foto: Neil Palmer]{.credit .left}
 
 ::: notes
-Passe ao delineamento completo na segunda safra, quando a equipe e os agricultores já conhecerem a rotina.
+Passe ao delineamento completo na segunda safra, quando a equipe e os agricultores já conhecerem a rotina. Cole o link em qualquer assistente de IA com acesso à web e descreva o seu ensaio. Ele responde a partir dos protocolos, dos dados e dos fluxos de análise do maniva.
 :::
 
 ## Para aprender mais
