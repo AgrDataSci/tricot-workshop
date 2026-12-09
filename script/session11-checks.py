@@ -4,7 +4,7 @@
     checks-choosing.svg    a pool of ten options, three of them checks
     checks-analysis.svg    from the farmer's answers to the ClimMob results, with illustrative numbers
     sampling-segment.svg   a stratified sample that keeps the share of women and men of the market segment
-    environments.svg       a target region in three zones, two locations per zone, the same number of farms in each
+    environments.svg       an altitudinal gradient in three zones, two locations per zone, the same number of farms in each
 
 Run from the repository root:
     python3 script/session11-checks.py
@@ -221,32 +221,57 @@ def sampling(L):
 
 
 def environments(L):
-    b = ''
-    shades = ('#eef3ec', '#dbe6d7', '#c5d6bf')
-    for k, (z, c) in enumerate(zip(L['zones'], shades)):
-        x = 20 + k * 320
-        b += f'<rect x="{x}" y="20" width="320" height="420" fill="{c}"/>'
-        b += txt(x + 160, 60, z, min(22, 22 * 16 / len(z)), GRN, 800, 'middle')
-    b += f'<rect x="20" y="20" width="960" height="420" rx="0" fill="none" stroke="{MID}" stroke-width="2"/>'
-    sites = [(110, 150), (250, 290), (420, 130), (560, 280), (740, 160), (880, 300)]
-    path = ' '.join(('M' if i == 0 else 'L') + f'{x} {y}' for i, (x, y) in enumerate(sites))
-    b += f'<path d="{path}" fill="none" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
-    for x, y in sites:
-        b += f'<rect x="{x - 62}" y="{y + 24}" width="138" height="88" rx="8" fill="white" fill-opacity="0.85"/>'
-        for k in range(12):
-            fx, fy = x - 50 + (k % 6) * 20, y + 34 + (k // 6) * 20
-            b += f'<rect x="{fx}" y="{fy}" width="14" height="14" rx="3" fill="{GRN}"/>'
-        b += f'<circle cx="{x}" cy="{y}" r="16" fill="{BUR}" stroke="white" stroke-width="3"/>'
-        b += txt(x, y + 100, L['nfarms'].format(n=12), 18, INK, 700, 'middle')
-    b += f'<circle cx="40" cy="478" r="11" fill="{BUR}"/>'
-    b += txt(58, 485, L['loc'], 19, INK)
-    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="471" width="14" height="14" rx="3" fill="{GRN}"/>'
-    b += txt(100 + len(L['loc']) * 11, 485, L['farm1'], 19, INK)
-    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
-    b += f'<line x1="{x}" y1="478" x2="{x + 50}" y2="478" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
-    b += txt(x + 62, 485, L['route'], 19, GRY)
-    return svg(1000, 500, b)
+    import math
+    W, H, X0, X1, BASE = 1000, 560, 20, 980, 500
+    Y0, PX = 480, 360 / 2400            # y of 200 m, pixels per metre
 
+    def ya(alt):
+        return Y0 - (alt - 200) * PX
+
+    def ground(x):
+        u = (x - X0) / (X1 - X0)
+        return Y0 - 20 - 330 * u ** 1.25 + 34 * math.sin(u * 15) * (0.25 + u) - 14 * math.sin(u * 37)
+
+    xs = list(range(X0, X1 + 1, 3))
+    terrain = f'M{X0} {BASE} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f' L{X1} {BASE} Z'
+    b = '<defs><clipPath id="terr"><path d="' + terrain + '"/></clipPath></defs>'
+    b += f'<rect x="{X0}" y="20" width="{X1 - X0}" height="{BASE - 20}" fill="#f4f7f3"/>'
+    cuts = (900, 1700)
+    bands = ((ya(cuts[0]), BASE, '#a9c39f'), (ya(cuts[1]), ya(cuts[0]), '#7fa274'), (20, ya(cuts[1]), '#55784d'))
+    for top, bot, c in bands:
+        b += f'<rect x="{X0}" y="{top:.1f}" width="{X1 - X0}" height="{bot - top:.1f}" fill="{c}" clip-path="url(#terr)"/>'
+    for alt in cuts:
+        y = ya(alt)
+        b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="#9aa898" stroke-width="1.5" stroke-dasharray="3 5"/>'
+        b += f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="white" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 5" clip-path="url(#terr)"/>'
+        lab = f'{alt:,} m'.replace(',', ' ')
+        b += txt(X0 + 8, y - 8, lab, 16, GRY) if alt > 1000 else txt(X1 - 8, y - 8, lab, 16, 'white', 600, 'end')
+    b += f'<path d="M{X0} {ground(X0):.1f} ' + ' '.join(f'L{x} {ground(x):.1f}' for x in xs) + f'" fill="none" stroke="{GRN}" stroke-width="2"/>'
+    labs = ((300, BASE - 22), (640, ya(cuts[0]) - 18), (860, ya(cuts[1]) - 18))
+    for z, (lx, ly) in zip(L['zones'], labs):
+        b += txt(lx, ly, z, min(22, 22 * 14 / len(z)), 'white', 800, 'middle')
+    sites = [100, 240, 440, 580, 760, 905]
+    route = ' '.join(f'L{x} {ground(x) - 4:.1f}' for x in xs if sites[0] <= x <= sites[-1])
+    b += f'<path d="M{route[1:]}" fill="none" stroke="{INK}" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    for x in sites:
+        y = ground(x)
+        top = y - 132
+        b += f'<rect x="{x - 66}" y="{top:.1f}" width="132" height="86" rx="8" fill="white" stroke="#d5ddd2"/>'
+        b += txt(x, top + 24, L['nfarms'].format(n=12), 17, INK, 700, 'middle')
+        for k in range(12):
+            fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
+            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{GRN}"/>'
+        b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
+        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{BUR}" stroke="white" stroke-width="3"/>'
+    ly = BASE + 38
+    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{BUR}"/>'
+    b += txt(58, ly, L['loc'], 19, INK)
+    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{GRN}"/>'
+    b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
+    x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
+    b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
+    b += txt(x + 62, ly, L['route'], 19, GRY)
+    return svg(W, H, b)
 
 for lang, L in T.items():
     sfx = '' if lang == 'en' else '.' + lang
