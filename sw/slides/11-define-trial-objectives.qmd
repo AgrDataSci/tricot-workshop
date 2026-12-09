@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 6799f15
+source-commit: 83a934e
 translation: draft
 ---
 
@@ -110,14 +110,14 @@ Anza na wasifu wa bidhaa lengwa. Viwango vyake ni aina ambazo bidhaa mpya inapas
 
 ## Jinsi uchambuzi unavyotumia vigezo {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Kutoka majibu ya mkulima hadi upangaji na jozi na Local, kisha hadi chati za uwezekano wa kushinda kigezo na sehemu iliyo bora kuliko aina ya mkulima"}
+![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Kutoka majibu ya mkulima hadi upangaji mmoja wa vitatu na jozi tatu na Local, vikiunganishwa katika modeli moja. Matokeo yanaonyesha thamani ya kila chaguo, kigezo na Local kwa kipimo kimoja"}
 
-[Modeli moja, maswali mawili. Ripoti yote mawili bila kuyachanganya.]{.lead}
+[Vigezo vyote viwili huingia katika modeli moja. Local ni kipengele kimoja zaidi, hivyo kila chaguo hulinganishwa na kigezo na kile wakulima wanachopanda.]{.lead}
 
-[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Vigezo ndani ya usanifu ni vipengele vya modeli kama chaguo lolote. Kigezo kikiwa rejea, thamani ya kila chaguo hupimwa dhidi yake, na gosset::reliability() hutoa uwezekano kwamba chaguo linapendelewa kuliko kigezo, ambapo 0.5 ni sawa. Kigezo cha kienyeji hushughulikiwa tofauti. gosset::rank_tricot() hupokea majibu ya bora au baya kupitia hoja ya additional.rank na kuongeza kila moja kama upangaji wa viwili, chaguo dhidi ya kipengele kiitwacho Local. Kwa kuwa Local ni aina tofauti katika kila shamba, kinawakilisha kile ambacho wakulima hupanda sasa, si aina moja yenye jina. Mfano, chaguo A linapendelewa kuliko kigezo cha soko katika 62% ya ulinganisho, na 70% ya wakulima husema A ilishinda aina yao.
+Hii inafuata mfano wa maharage katika maelezo ya PlackettLuce ya Heather Turner. Kila mkulima hutoa upangaji mmoja wa vitatu, kutoka bora hadi mbaya, na ulinganisho mitatu na aina ya kienyeji. Kila ulinganisho huwa upangaji wa viwili, chaguo dhidi ya kipengele kiitwacho Local, na upangaji wote minne huingia katika kitu kimoja cha upangaji. Local hukadiriwa kama aina yoyote, kwa kipimo kimoja cha thamani pamoja na chaguo na vigezo ndani ya usanifu, na kinaweza kuwekwa kama rejea. Ili kuonyesha athari ya mazingira kwa mti wa Plackett-Luce, panga upangaji minne kwa kila mkulima, ili mti utenganishe wakulima na si ulinganisho mmoja mmoja. gosset::rank_tricot() hufanya maandalizi haya kupitia hoja ya additional.rank, na gosset::reliability() kisha hutoa uwezekano kwamba chaguo linapendelewa kuliko kigezo au Local, ambapo 0.5 ni sawa. Kwa kuwa Local ni aina tofauti katika kila shamba, kinawakilisha kile wakulima wanachopanda sasa, si aina moja yenye jina. Katika mfano, B ni ya kwanza, Local iko juu ya kigezo cha soko, na C iko chini ya vyote viwili.
 :::
 
 ## Ngapi

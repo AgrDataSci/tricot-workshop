@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 6799f15
+source-commit: 83a934e
 translation: draft
 ---
 
@@ -110,14 +110,14 @@ Parta do perfil de produto-alvo. Suas referências são as variedades que um nov
 
 ## Como a análise usa as testemunhas {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação e pares com Local, e depois a barras da chance de superar a testemunha e da parcela melhor que a variedade do agricultor"}
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Das respostas do agricultor a uma classificação de três e três pares com Local, reunidos num só modelo. O resultado mostra o valor de cada opção, da testemunha e de Local numa só escala"}
 
-[O mesmo modelo, duas perguntas. Relate as duas, sem misturar.]{.lead}
+[As duas testemunhas entram num só modelo. Local é mais um item, então cada opção é comparada com a testemunha e com o que os agricultores plantam.]{.lead}
 
-[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-As testemunhas integradas são itens do modelo como qualquer opção. Com a testemunha como referência, o valor de cada opção é medido em relação a ela, e gosset::reliability() dá a probabilidade de a opção ser preferida à testemunha, sendo 0,5 empate. A testemunha local é tratada de outra forma. gosset::rank_tricot() recebe as respostas melhor ou pior pelo argumento additional.rank e adiciona cada uma como uma classificação de dois, a opção contra um item chamado Local. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. Exemplo, a opção A é preferida à testemunha de mercado em 62% das comparações, e 70% dos agricultores dizem que A superou a sua própria variedade.
+Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá uma classificação de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira uma classificação de dois, a opção contra um item chamado Local, e as quatro classificações entram no mesmo objeto de classificações. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe as quatro classificações por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas.
 :::
 
 ## Quantos

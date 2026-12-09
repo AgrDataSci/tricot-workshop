@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 6799f15
+source-commit: 83a934e
 translation: draft
 ---
 
@@ -110,14 +110,14 @@ Parta del perfil de producto objetivo. Sus referencias son las variedades que un
 
 ## Cómo usa el análisis los testigos {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="De las respuestas del agricultor a una clasificación y pares con Local, y luego a barras de la probabilidad de superar al testigo y la proporción mejor que la variedad del agricultor"}
+![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="De las respuestas del agricultor a una clasificación de tres y tres pares con Local, unidos en un solo modelo. El resultado muestra el valor de cada opción, el testigo y Local en una sola escala"}
 
-[El mismo modelo, dos preguntas. Reporte ambas sin mezclarlas.]{.lead}
+[Ambos testigos entran en un solo modelo. Local es un ítem más, así que cada opción se compara con el testigo y con lo que siembran los agricultores.]{.lead}
 
-[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Los testigos integrados son ítems del modelo como cualquier opción. Con el testigo como referencia, el valor de cada opción se mide frente a él, y gosset::reliability() da la probabilidad de que la opción sea preferida al testigo, donde 0,5 significa igualdad. El testigo local se trata de otra forma. gosset::rank_tricot() recibe las respuestas mejor o peor por el argumento additional.rank y añade cada una como una clasificación de dos, la opción contra un ítem llamado Local. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. Ejemplo, la opción A es preferida al testigo de mercado en el 62% de las comparaciones, y el 70% de los agricultores dice que A superó a su propia variedad.
+Esto sigue el ejemplo de frijol de la viñeta de PlackettLuce de Heather Turner. Cada agricultor da una clasificación de tres, de mejor a peor, y tres comparaciones con la variedad local. Cada comparación se convierte en una clasificación de dos, la opción contra un ítem llamado Local, y las cuatro clasificaciones se unen en el mismo objeto de clasificaciones. Local se estima entonces como cualquier variedad, en la misma escala de valor que las opciones y los testigos integrados, y puede usarse como referencia. Para modelar el efecto del ambiente con un árbol de Plackett-Luce, agrupe las cuatro clasificaciones por agricultor, para que el árbol divida agricultores y no comparaciones sueltas. gosset::rank_tricot() hace esta preparación con el argumento additional.rank, y gosset::reliability() da luego la probabilidad de que una opción sea preferida al testigo o a Local, donde 0,5 significa igualdad. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. En el ejemplo, B queda primera, Local queda por encima del testigo de mercado y C queda por debajo de ambos.
 :::
 
 ## Cuántos
