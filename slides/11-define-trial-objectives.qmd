@@ -37,6 +37,8 @@ title-slide-attributes:
 
 ## Target product profile
 
+:::: {.tpp}
+
 ::: {.cards}
 
 ::: {.card}
@@ -54,6 +56,27 @@ title-slide-attributes:
 :::
 
 :::
+
+::: {}
+| Requirement | ID | Type | Trait |
+|:--|:--|:--|:--|
+| [Essential: Maintain]{.req .m} | TR-00275 | Biotic - Pests | Millipede damage |
+| [Essential: Improve]{.req .i} | TR-00274 | Physiological | Survival index |
+| [Essential: Maintain]{.req .m} | TR-00273 | Phenological | Maturity |
+| [Essential: Maintain]{.req .m} | TR-00271 | Biotic - Pests | Reaction to sweet potato weevil |
+| [Essential: Maintain]{.req .m} | TR-00270 | Biotic - Disease | Virus symptoms |
+| [Nice to have]{.req .n} | TR-00268 | Morphological | Plant growth habit |
+| [Essential: Maintain]{.req .m} | TR-00267 | Agronomic | Vine vigor |
+| [Essential: Improve]{.req .i} | TR-00266 | Agronomic | Total foliage yield |
+| [Essential: Maintain]{.req .m} | TR-00264 | Quality - Visual | Storage root primary shape |
+| [Essential: Maintain]{.req .m} | TR-00263 | Quality - Visual | Storage root size |
+| [Essential: Maintain]{.req .m} | TR-00262 | Morphological | Number of storage roots per harvested plant |
+| [Essential: Improve]{.req .i} | TR-00261 | Agronomic | Total storage roots yield |
+
+[Sweetpotato, East and Southern Africa. 12 of 23 traits. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
 
 [The benchmark is the market leader of the segment. It goes in the trial as a check.]{.lead}
 
