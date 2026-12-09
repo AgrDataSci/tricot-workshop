@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0e22497
+source-commit: 13a0d43
 translation: draft
 ---
 
@@ -145,7 +145,7 @@ Esto sigue el ejemplo de frijol de la viñeta de PlackettLuce de Heather Turner.
 
 ## Elegir los ambientes
 
-::: {.figside}
+::: {.figside .env}
 ![](../../assets/img/figures/11/environments.es.svg){fig-alt="Una región objetivo en tres zonas, tierras bajas, zona media y tierras altas, con dos sitios por zona y 12 fincas en cada uno, unidos por la ruta más corta"}
 
 - Cubra las zonas donde se sembrará el producto

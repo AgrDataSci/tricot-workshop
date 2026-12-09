@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0e22497
+source-commit: 13a0d43
 translation: draft
 ---
 
@@ -145,7 +145,7 @@ Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Ca
 
 ## Escolher os ambientes
 
-::: {.figside}
+::: {.figside .env}
 ![](../../assets/img/figures/11/environments.pt.svg){fig-alt="Uma região-alvo em três zonas, baixada, altitude média e terras altas, com dois locais por zona e 12 propriedades em cada, ligados pela rota mais curta"}
 
 - Cubra as zonas onde o produto será plantado

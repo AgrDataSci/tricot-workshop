@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0e22497
+source-commit: 13a0d43
 translation: draft
 ---
 
@@ -145,7 +145,7 @@ Cela suit l'exemple des haricots de la vignette PlackettLuce de Heather Turner. 
 
 ## Choisir les environnements
 
-::: {.figside}
+::: {.figside .env}
 ![](../../assets/img/figures/11/environments.fr.svg){fig-alt="Une région cible en trois zones, basse, moyenne et haute altitude, avec deux sites par zone et 12 fermes dans chacun, reliés par l'itinéraire le plus court"}
 
 - Couvrez les zones où le produit sera cultivé

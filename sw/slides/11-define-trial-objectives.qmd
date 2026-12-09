@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 0e22497
+source-commit: 13a0d43
 translation: draft
 ---
 
@@ -145,7 +145,7 @@ Hii inafuata mfano wa maharage katika maelezo ya PlackettLuce ya Heather Turner.
 
 ## Chagua mazingira
 
-::: {.figside}
+::: {.figside .env}
 ![](../../assets/img/figures/11/environments.sw.svg){fig-alt="Eneo lengwa lenye kanda tatu, nyanda za chini, za kati na za juu, maeneo mawili kwa kila kanda na mashamba 12 katika kila moja, yakiunganishwa na njia fupi zaidi"}
 
 - Fikia kanda ambako bidhaa itapandwa
