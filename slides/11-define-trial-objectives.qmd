@@ -28,7 +28,7 @@ title-slide-attributes:
 :::
 
 ::: {.column width="42%"}
-![](../assets/img/figures/11/check-embedded.svg){fig-alt="Network of nine options, each on three farms. Three of them are checks, shown in burgundy"}
+![](../assets/img/figures/11/check-embedded.svg){fig-alt="Network of nine options, each on three farms. Three of them are checks, shown in orange"}
 :::
 
 ::::
@@ -95,7 +95,7 @@ A check is a variety we already know, used as a yardstick for the new options. t
 ## Choosing the embedded checks
 
 ::: {.figside}
-![](../assets/img/figures/11/checks-choosing.svg){fig-alt="Ten options in a grid. Seven new options in green, and a market check, a popular landrace and a 2022 release in burgundy"}
+![](../assets/img/figures/11/checks-choosing.svg){fig-alt="Ten options in a grid. Seven new options in teal, and a market check, a popular landrace and a 2022 release in orange"}
 
 - From the TPP benchmarks, when a TPP exists
 - Always a market check and a popular landrace

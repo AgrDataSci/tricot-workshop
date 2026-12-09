@@ -15,7 +15,10 @@ from xml.sax.saxutils import escape
 
 OUT = 'assets/img/figures/11'
 GRN, BUR, LT, MID, INK, GRY = '#34512f', '#6b4044', '#e6ede3', '#5f7f58', '#18231a', '#4b5a4e'
-OWN = ['#b8863b', '#5b7fa6', '#8a6a9a']
+# Data colours: ColorBrewer Dark2, colour-blind safe for these roles. Options teal, check orange,
+# local variety purple. Green and burgundy stay as the house colours for text and frames.
+OPT, CHK, LOC, NEUT = '#1b9e77', '#d95f02', '#7570b3', '#666666'
+OWN = [LOC, LOC, LOC]
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 T = {
@@ -92,14 +95,14 @@ def two_kinds(L):
         b += f'<rect x="{x0}" y="20" width="300" height="420" rx="16" fill="{LT}"/>'
         b += txt(x0 + 150, 58, f"{L['farm']} {k + 1}", 22, GRN, 800, 'middle')
         for j, o in enumerate(opts):
-            b += plot(x0 + 18 + j * 92, 80, o, BUR if o == ckp else GRN, fsize=min(17, 112 / len(o)) if o == ckp else 26)
+            b += plot(x0 + 18 + j * 92, 80, o, CHK if o == ckp else OPT, fsize=min(17, 112 / len(o)) if o == ckp else 26)
         b += f'<path d="M{x0 + 22} 172 v10 h256 v-10" fill="none" stroke="{GRY}" stroke-width="2"/>'
         b += txt(x0 + 150, 208, L['ranked'], min(20, 20 * 25 / len(L['ranked'])), GRY, 400, 'middle')
         b += f'<line x1="{x0 + 150}" y1="222" x2="{x0 + 150}" y2="300" stroke="{GRY}" stroke-width="2" stroke-dasharray="4 4"/>'
         b += txt(x0 + 158, 268, L['better'], min(20, 20 * 16 / len(L['better'])), GRY, 400, 'start')
         b += plot(x0 + 102, 310, L['own'].replace(' ', '\n', 1), OWN[k], size=96, dashed=True, fsize=17)
     y = 480
-    keys = [(GRN, L['k_new'], False), (BUR, L['k_check'], False), ('#b8863b', L['k_own'], True)]
+    keys = [(OPT, L['k_new'], False), (CHK, L['k_check'], False), (LOC, L['k_own'], True)]
     x = 40
     for c, s, d in keys:
         dash = ' stroke-dasharray="5 4" stroke="#18231a" stroke-width="2"' if d else ''
@@ -111,10 +114,10 @@ def two_kinds(L):
 
 def choosing(L):
     b = txt(30, 40, L['pool'], 24, INK, 800)
-    labels = [(f"{L['new']} {i}", GRN) for i in range(1, 8)]
-    labels[1:1] = [(L['market'], BUR)]
-    labels[5:5] = [(L['landrace'], BUR)]
-    labels.append((L['release'], BUR))
+    labels = [(f"{L['new']} {i}", OPT) for i in range(1, 8)]
+    labels[1:1] = [(L['market'], CHK)]
+    labels[5:5] = [(L['landrace'], CHK)]
+    labels.append((L['release'], CHK))
     for i, (s, c) in enumerate(labels):
         x, y = 30 + (i % 5) * 190, 70 + (i // 5) * 130
         b += f'<rect x="{x}" y="{y}" width="172" height="110" rx="12" fill="{c}"/>'
@@ -141,8 +144,8 @@ def analysis(L):
     ckp = L.get('check_plot', ck)
     # farmer, farm 1 of many
     b += txt(175, 88, f"{L['farm']} 1 {L['of']} 300", 22, GRY, 700, 'middle')
-    for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (ckp, BUR)]):
-        b += plot(48 + j * 88, 104, o, c, size=72, fsize=min(19, 118 / len(o)) if c == BUR else 24)
+    for j, (o, c) in enumerate([('A', OPT), ('B', OPT), (ckp, CHK)]):
+        b += plot(48 + j * 88, 104, o, c, size=72, fsize=min(19, 118 / len(o)) if c == CHK else 24)
     b += txt(40, 216, f"{L['best']}{L.get('colon', ': ')}B", 25, INK, 700)
     b += txt(40, 248, f"{L['worst']}{L.get('colon', ': ')}{ck}", 25, INK, 700)
     for k, (o, v) in enumerate([('A', L['bt']), ('B', L['bt']), (ck, L['wo'])]):
@@ -166,8 +169,8 @@ def analysis(L):
     # results: worth of every item on one scale, Local and the check included
     b += txt(716, 102, L['worth'], min(23, 23 * 23 / len(L['worth'])), GRY, 700)
     # log-worth with the check as reference, as plotted by gosset for a PlackettLuce model
-    items = [('B', 0.63, 0.20, GRN), ('A', 0.41, 0.22, GRN), ('Local', 0.22, 0.12, OWN[0]),
-             (L.get('check_plot', ck), 0.0, 0.0, BUR), ('C', -0.47, 0.24, GRN)]
+    items = [('B', 0.63, 0.20, OPT), ('A', 0.41, 0.22, OPT), ('Local', 0.22, 0.12, OWN[0]),
+             (L.get('check_plot', ck), 0.0, 0.0, CHK), ('C', -0.47, 0.24, OPT)]
     x0, x1, lo, hi = 812, 995, -0.9, 1.0
     sx = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
     top, bot = 124, 428
@@ -196,7 +199,7 @@ def person(x, y, c, ring=False):
 
 
 def sampling(L):
-    W, M = OWN[0], GRN
+    W, M = CHK, OPT
     b = f'<rect x="20" y="20" width="440" height="430" rx="16" fill="{LT}"/>'
     b += txt(240, 64, L['seg'], 30, GRN, 800, 'middle')
     b += txt(240, 98, L['seg_sub'], 24, GRY, 700, 'middle')
@@ -261,13 +264,13 @@ def environments(L):
         b += txt(x, top + 24, L['nfarms'].format(n=12), 17, INK, 700, 'middle')
         for k in range(12):
             fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
-            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{GRN}"/>'
+            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{OPT}"/>'
         b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
-        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{BUR}" stroke="white" stroke-width="3"/>'
+        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{NEUT}" stroke="white" stroke-width="3"/>'
     ly = BASE + 38
-    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{BUR}"/>'
+    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{NEUT}"/>'
     b += txt(58, ly, L['loc'], 19, INK)
-    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{GRN}"/>'
+    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{OPT}"/>'
     b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
     x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
     b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
@@ -313,13 +316,13 @@ def agroecologies(L):
         b += txt(x, top + 24, L['nfarms'].format(n=12), min(17, 17 * 15 / len(L['nfarms'].format(n=12))), INK, 700, 'middle')
         for k in range(12):
             fx, fy = x - 58 + (k % 6) * 20, top + 38 + (k // 6) * 20
-            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{GRN}"/>'
+            b += f'<rect x="{fx}" y="{fy:.1f}" width="14" height="14" rx="3" fill="{OPT}"/>'
         b += f'<line x1="{x}" y1="{top + 86:.1f}" x2="{x}" y2="{y - 14:.1f}" stroke="{GRY}" stroke-width="1.5"/>'
-        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{BUR}" stroke="white" stroke-width="3"/>'
+        b += f'<circle cx="{x}" cy="{y:.1f}" r="14" fill="{NEUT}" stroke="white" stroke-width="3"/>'
     ly = BASE + 38
-    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{BUR}"/>'
+    b += f'<circle cx="40" cy="{ly - 7}" r="11" fill="{NEUT}"/>'
     b += txt(58, ly, L['loc'], 19, INK)
-    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{GRN}"/>'
+    b += f'<rect x="{78 + len(L["loc"]) * 11}" y="{ly - 14}" width="14" height="14" rx="3" fill="{OPT}"/>'
     b += txt(100 + len(L['loc']) * 11, ly, L['farm1'], 19, INK)
     x = 140 + (len(L['loc']) + len(L['farm1'])) * 11
     b += f'<line x1="{x}" y1="{ly - 7}" x2="{x + 50}" y2="{ly - 7}" stroke="{GRY}" stroke-width="2.5" stroke-dasharray="8 6"/>'
