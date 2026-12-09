@@ -130,60 +130,60 @@ def analysis(L):
     b = ''
     # farm cards stacked behind the first panel, to show it is one farm of many
     for dx, shade in ((24, '#c9d6c4'), (12, '#d7e2d3')):
-        b += f'<rect x="{20 + dx}" y="{20 + dx}" width="310" height="470" rx="16" fill="{shade}"/>'
+        b += f'<rect x="{20 + dx}" y="{20 + dx}" width="310" height="492" rx="16" fill="{shade}"/>'
     cols = [(20, L['c1']), (360, L['c2']), (700, L['c3b'])]
     for x, t in cols:
-        b += f'<rect x="{x}" y="20" width="310" height="470" rx="16" fill="{LT}"/>'
-        b += txt(x + 155, 58, t, min(23, 23 * 22 / len(t)), GRN, 800, 'middle')
+        b += f'<rect x="{x}" y="20" width="310" height="492" rx="16" fill="{LT}"/>'
+        b += txt(x + 155, 60, t, min(27, 27 * 19 / len(t)), GRN, 800, 'middle')
     for x in (338, 678):
         b += f'<path d="M{x} 255 l14 0 m-7 -8 l8 8 l-8 8" fill="none" stroke="{GRN}" stroke-width="4"/>'
     ck = L['check']
     ckp = L.get('check_plot', ck)
     # farmer, farm 1 of many
-    b += txt(175, 88, f"{L['farm']} 1 {L['of']} 300", 18, GRY, 700, 'middle')
+    b += txt(175, 88, f"{L['farm']} 1 {L['of']} 300", 22, GRY, 700, 'middle')
     for j, (o, c) in enumerate([('A', GRN), ('B', GRN), (ckp, BUR)]):
-        b += plot(48 + j * 88, 102, o, c, size=72, fsize=min(16, 104 / len(o)) if c == BUR else 24)
-    b += txt(40, 212, f"{L['best']}{L.get('colon', ': ')}B", 21, INK, 700)
-    b += txt(40, 240, f"{L['worst']}{L.get('colon', ': ')}{ck}", 21, INK, 700)
+        b += plot(48 + j * 88, 104, o, c, size=72, fsize=min(19, 118 / len(o)) if c == BUR else 24)
+    b += txt(40, 216, f"{L['best']}{L.get('colon', ': ')}B", 25, INK, 700)
+    b += txt(40, 248, f"{L['worst']}{L.get('colon', ': ')}{ck}", 25, INK, 700)
     for k, (o, v) in enumerate([('A', L['bt']), ('B', L['bt']), (ck, L['wo'])]):
         line = f"{o}{L.get('colon', ': ')}{v} {L['mine']}"
-        b += txt(40, 290 + k * 32, line, min(19, 19 * 24 / len(line)), INK)
-    b += plot(124, 392, L['own'].replace(' ', '\n', 1), OWN[0], size=80, dashed=True, fsize=15)
+        b += txt(40, 296 + k * 34, line, min(23, 23 * 21 / len(line)), INK)
+    b += plot(115, 396, L['own'].replace(' ', '\n', 1), OWN[0], size=96, dashed=True, fsize=19)
     # climmob, one row per farm
     def farm(y, n, r):
-        out = txt(380, y, f"{L['farm']} {n}", 16, GRY, 700)
-        return out + txt(380, y + 28, r, min(23, 23 * 14 / len(r)), INK, 700)
+        out = txt(380, y, f"{L['farm']} {n}", 20, GRY, 700)
+        return out + txt(380, y + 32, r, min(28, 28 * 12 / len(r)), INK, 700)
     b += farm(100, 1, f"B > A > {ckp}")
     for k, pr in enumerate(['A > Local, B > Local,', f'Local > {ckp}']):
-        b += txt(380, 154 + k * 22, pr, 18, GRY)
-    b += farm(212, 2, f"{ckp} > C > D")
-    b += txt(380, 262, L['plus3'], min(18, 18 * 25 / len(L['plus3'])), GRY)
-    b += farm(296, 3, "A > D > C")
-    b += txt(515, 362, '⋮', 26, GRY, 700, 'middle')
-    b += f'<line x1="380" y1="380" x2="650" y2="380" stroke="{GRY}" stroke-width="1.5"/>'
-    b += txt(380, 412, L['tot1'], min(19, 19 * 24 / len(L['tot1'])), INK, 700)
-    b += txt(380, 440, L['tot2'], min(18, 18 * 27 / len(L['tot2'])), GRY)
+        b += txt(380, 160 + k * 25, pr, 21, GRY)
+    b += farm(222, 2, f"{ckp} > C > D")
+    b += txt(380, 278, L['plus3'], min(21, 21 * 23 / len(L['plus3'])), GRY)
+    b += farm(316, 3, "A > D > C")
+    b += txt(515, 386, '⋮', 26, GRY, 700, 'middle')
+    b += f'<line x1="380" y1="400" x2="650" y2="400" stroke="{GRY}" stroke-width="1.5"/>'
+    b += txt(380, 434, L['tot1'], min(23, 23 * 21 / len(L['tot1'])), INK, 700)
+    b += txt(380, 464, L['tot2'], min(21, 21 * 24 / len(L['tot2'])), GRY)
     # results: worth of every item on one scale, Local and the check included
-    b += txt(716, 100, L['worth'], min(19, 19 * 27 / len(L['worth'])), GRY, 700)
+    b += txt(716, 102, L['worth'], min(23, 23 * 23 / len(L['worth'])), GRY, 700)
     # log-worth with the check as reference, as plotted by gosset for a PlackettLuce model
     items = [('B', 0.63, 0.20, GRN), ('A', 0.41, 0.22, GRN), ('Local', 0.22, 0.12, OWN[0]),
              (L.get('check_plot', ck), 0.0, 0.0, BUR), ('C', -0.47, 0.24, GRN)]
     x0, x1, lo, hi = 812, 995, -0.9, 1.0
     sx = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
-    top, bot = 120, 410
+    top, bot = 124, 428
     b += f'<rect x="{x0}" y="{top}" width="{x1 - x0}" height="{bot - top}" fill="white" stroke="{INK}" stroke-width="1.5"/>'
     b += f'<line x1="{sx(0):.1f}" y1="{top}" x2="{sx(0):.1f}" y2="{bot}" stroke="#bbbbbb" stroke-width="2"/>'
     for t in (-0.5, 0, 0.5):
         b += f'<line x1="{sx(t):.1f}" y1="{bot}" x2="{sx(t):.1f}" y2="{bot + 6}" stroke="{INK}" stroke-width="1.5"/>'
-        b += txt(sx(t), bot + 28, f'{t:g}', 18, INK, 400, 'middle')
+        b += txt(sx(t), bot + 30, f'{t:g}', 22, INK, 400, 'middle')
     for k, (o, v, se, c) in enumerate(items):
-        yy = top + 32 + k * 56
-        b += txt(x0 - 10, yy + 7, o, min(19, 19 * 7 / len(o)), INK, 700, 'end')
+        yy = top + 32 + k * 60
+        b += txt(x0 - 10, yy + 8, o, min(23, 23 * 6 / len(o)), INK, 700, 'end')
         if se:
             b += f'<line x1="{sx(v - se):.1f}" y1="{yy}" x2="{sx(v + se):.1f}" y2="{yy}" stroke="{INK}" stroke-width="2.5"/>'
-        b += f'<circle cx="{sx(v):.1f}" cy="{yy}" r="9" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
-    b += txt(855, 478, L['illus'], 17, GRY, 400, 'middle')
-    return svg(1030, 524, b)
+        b += f'<circle cx="{sx(v):.1f}" cy="{yy}" r="11" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
+    b += txt(855, 500, L['illus'], 20, GRY, 400, 'middle')
+    return svg(1030, 546, b)
 
 
 def person(x, y, c, ring=False):
@@ -198,26 +198,26 @@ def person(x, y, c, ring=False):
 def sampling(L):
     W, M = OWN[0], GRN
     b = f'<rect x="20" y="20" width="440" height="430" rx="16" fill="{LT}"/>'
-    b += txt(240, 62, L['seg'], 24, GRN, 800, 'middle')
-    b += txt(240, 92, L['seg_sub'], 19, GRY, 700, 'middle')
+    b += txt(240, 64, L['seg'], 30, GRN, 800, 'middle')
+    b += txt(240, 98, L['seg_sub'], 24, GRY, 700, 'middle')
     # 20 people, 14 women and 6 men, mixed; the ringed ones are sampled, 7 women and 3 men
     men = {2, 6, 9, 11, 14, 18}
     sexes = ''.join('M' if i in men else 'W' for i in range(20))
     picked = {1, 3, 8, 10, 12, 15, 17, 6, 14, 18}
     for i, sx in enumerate(sexes):
-        x, y = 80 + (i % 5) * 80, 140 + (i // 5) * 78
+        x, y = 80 + (i % 5) * 80, 148 + (i // 5) * 76
         b += person(x, y, W if sx == 'W' else M, ring=i in picked)
     b += f'<path d="M470 235 h70 m-12 -10 l12 10 l-12 10" fill="none" stroke="{GRN}" stroke-width="4"/>'
     b += f'<rect x="555" y="20" width="430" height="430" rx="16" fill="{LT}"/>'
-    b += txt(770, 62, L['samp'], 24, GRN, 800, 'middle')
-    b += txt(770, 92, L['samp_sub'], min(19, 19 * 30 / len(L['samp_sub'])), GRY, 700, 'middle')
+    b += txt(770, 64, L['samp'], 30, GRN, 800, 'middle')
+    b += txt(770, 98, L['samp_sub'], min(24, 24 * 27 / len(L['samp_sub'])), GRY, 700, 'middle')
     for i in range(7):
         b += person(615 + (i % 4) * 75, 150 + (i // 4) * 90, W)
     for i in range(3):
         b += person(615 + i * 75, 350, M)
     for k, (c, t) in enumerate(((W, L['women']), (M, L['men']))):
         b += f'<rect x="{40 + k * 220}" y="472" width="26" height="26" rx="6" fill="{c}"/>'
-        b += txt(76 + k * 220, 492, t, 20, INK)
+        b += txt(76 + k * 220, 496, t, 26, INK)
     return svg(1000, 510, b)
 
 
