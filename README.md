@@ -20,6 +20,25 @@ Open materials for a workshop that treats product testing with users as a design
 ![](assets/img/photos/tanzania-19.jpg)
 <sub>Photo: Neil Palmer</sub>
 
+## Use it
+
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app.
+3. Ask your question in your own words, for example "Help me plan a two-day workshop on designing an on-farm bean trial with farmers."
+
+The assistant picks the sessions that fit, drafts an agenda and points to the slides on the site. To keep the answer to the workshop materials, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-workshop`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as tricot and ClimMob.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md).
+
+---
+
+*The rest of this page is for people who work with the files and code directly.*
+
 ## What is here
 
 | Path | Content |
