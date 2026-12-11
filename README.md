@@ -28,7 +28,7 @@ You need no installation and no code.
    ```text
    https://github.com/AgrDataSci/maniva
    ```
-2. Paste it into Claude or ChatGPT, on the website or the phone app.
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "Help me plan a two-day workshop on designing an on-farm bean trial with farmers."
 
 The assistant picks the sessions that fit, drafts an agenda and points to the slides on the site. To keep the answer to the workshop materials, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-workshop`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as tricot and ClimMob.
