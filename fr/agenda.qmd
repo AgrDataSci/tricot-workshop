@@ -2,14 +2,24 @@
 title: "Programme type"
 subtitle: "Lieu, du JJ/MM au JJ/MM AAAA, Ville, Pays"
 source: agenda.qmd
-source-commit: de0ffe6
+source-commit: 7b6ad3b
 translation: draft
 ---
 
-Un programme de quatre jours pour les séances 01 à 19, puis l'atelier Analyser, séances 20 à 25, et un cours complet pour étudiants. Prenez-le comme un guide de durée et d'ordre, pas comme un programme figé. Remplacez les marqueurs par votre lieu, vos dates et vos responsables, et voyez [organiser un atelier](facilitate.qmd) pour l'adapter.
+Trois programmes utilisent les mêmes séances. Choisissez-en un dans le tableau, puis ouvrez son onglet ci-dessous. Prenez chaque programme comme un guide de durée et d'ordre, pas comme un programme figé. Remplacez les marqueurs par votre lieu, vos dates et vos responsables, et voyez [organiser un atelier](facilitate.qmd) pour l'adapter.
+
+| Programme | Pour | Durée | Séances | Quand |
+|---|---|---|---|---|
+| Atelier de conception | Équipes de projet et professionnels | 4 jours | 01 à 19 | Avant l'essai |
+| Atelier Analyser | Analystes et gestionnaires de données | 1 ou 2 jours | 20 à 25 | Après le premier essai |
+| Cours complet | Étudiants | 1 ou 2 semaines | 01 à 25, et un projet | À tout moment |
+
+::: {.panel-tabset}
+
+## Atelier de conception
 
 ::: {.day-head}
-### Jour 1, mardi. Comprendre
+### Jour 1. Comprendre
 :::
 
 | Heure | Séance | Responsable | Diapositives |
@@ -25,7 +35,7 @@ Un programme de quatre jours pour les séances 01 à 19, puis l'atelier Analyser
 | 16:00 | Clôture | | |
 
 ::: {.day-head}
-### Jour 2, mercredi. Cadrer
+### Jour 2. Cadrer
 :::
 
 | Heure | Séance | Responsable | Diapositives |
@@ -42,7 +52,7 @@ Un programme de quatre jours pour les séances 01 à 19, puis l'atelier Analyser
 | 16:00 | Clôture | | |
 
 ::: {.day-head}
-### Jour 3, jeudi. Choisir et concevoir
+### Jour 3. Choisir et concevoir
 :::
 
 | Heure | Séance | Responsable | Diapositives |
@@ -58,18 +68,14 @@ Un programme de quatre jours pour les séances 01 à 19, puis l'atelier Analyser
 | 16:00 | Clôture | | |
 
 ::: {.day-head}
-### Jour 4, vendredi. Réunion interne de projet
+### Jour 4. Réunion interne de projet
 :::
 
 Planification du projet et évaluation de l'atelier, réservées aux équipes de projet.
 
-## Le parcours Analyser
+## Atelier Analyser
 
-Les séances 20 à 25 servent deux publics. Les professionnels en milieu de carrière, comme les équipes des systèmes nationaux de recherche agricole, suivent l'analyse dans un atelier à part, une fois qu'ils disposent des données de leur premier essai. Les étudiants qui ont une ou deux semaines pour apprendre suivent la conception et l'analyse en un seul cours. Les deux sont décrits dans [animer un atelier](facilitate.qmd#le-parcours-analyser).
-
-## Atelier Analyser. Agriculture expérimentale fondée sur les données
-
-Organisez-le une fois que l'équipe dispose des données de son premier essai. Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, permet à chaque équipe d'analyser son propre essai avec les facilitateurs et d'en présenter les résultats.
+**Agriculture expérimentale fondée sur les données.** Organisez-le une fois que l'équipe dispose des données de son premier essai. Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, permet à chaque équipe d'analyser son propre essai avec les facilitateurs et d'en présenter les résultats.
 
 ::: {.day-head}
 ### Jour 1. Analyser
@@ -96,7 +102,7 @@ Organisez-le une fois que l'équipe dispose des données de son premier essai. U
 | 15:00 | Chaque équipe présente ses résultats | Équipes | |
 | 16:00 | Clôture |  | |
 
-## Cours complet pour étudiants, une ou deux semaines
+## Cours complet
 
 La conception d'abord, l'analyse ensuite, en un seul cours. Les étudiants n'ont pas d'essai à eux, l'analyse utilise donc des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). L'hôte ajoute les crédits et l'évaluation, et la [description du cours](course.qmd) donne les acquis d'apprentissage.
 
@@ -105,21 +111,25 @@ La conception d'abord, l'analyse ensuite, en un seul cours. Les étudiants n'ont
 :::
 
 | Jour | Thème | Séances |
-|---|---|---|
+|---|----------|----------|
 | 1 | Comprendre | 01 à 06 |
 | 2 | Cadrer | 07 à 13 |
 | 3 | Choisir et concevoir | 14 à 19 |
 | 4 | Analyser I | 20 à 22 |
 | 5 | Analyser II | 23 à 25 |
 
+La semaine 1 reprend les horaires des deux autres onglets, avec l'analyse répartie sur deux jours, à un rythme plus lent.
+
 ::: {.day-head}
 ### Semaine 2, facultative. Un projet
 :::
 
 | Jour | Travail |
-|---|---|
+|---|-----------------|
 | 1 | Choisir un essai dans tricot-data, seul ou en binôme, et poser la question de recherche |
 | 2 | Construire les classements et ajuster le modèle |
 | 3 | Comparer options et caractères, puis tester groupes et climat |
 | 4 | Rédiger l'analyse |
 | 5 | Présentations et clôture |
+
+:::

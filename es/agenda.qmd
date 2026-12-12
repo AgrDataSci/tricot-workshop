@@ -2,14 +2,24 @@
 title: "Agenda de ejemplo"
 subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
 source: agenda.qmd
-source-commit: de0ffe6
+source-commit: 7b6ad3b
 translation: draft
 ---
 
-Una agenda de cuatro días para las sesiones 01 a 19, luego el taller Analizar, sesiones 20 a 25, y un curso completo para estudiantes. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
+Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestaña abajo. Tome cada agenda como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
+
+| Programa | Para | Duración | Sesiones | Cuándo |
+|---|---|---|---|---|
+| Taller de diseño | Equipos de proyecto y profesionales | 4 días | 01 a 19 | Antes del ensayo |
+| Taller Analizar | Analistas y gestores de datos | 1 o 2 días | 20 a 25 | Después del primer ensayo |
+| Curso completo | Estudiantes | 1 o 2 semanas | 01 a 25, y un proyecto | En cualquier momento |
+
+::: {.panel-tabset}
+
+## Taller de diseño
 
 ::: {.day-head}
-### Día 1, martes. Comprender
+### Día 1. Comprender
 :::
 
 | Hora | Sesión | Responsable | Diapositivas |
@@ -25,7 +35,7 @@ Una agenda de cuatro días para las sesiones 01 a 19, luego el taller Analizar, 
 | 16:00 | Cierre | | |
 
 ::: {.day-head}
-### Día 2, miércoles. Enmarcar
+### Día 2. Enmarcar
 :::
 
 | Hora | Sesión | Responsable | Diapositivas |
@@ -42,7 +52,7 @@ Una agenda de cuatro días para las sesiones 01 a 19, luego el taller Analizar, 
 | 16:00 | Cierre | | |
 
 ::: {.day-head}
-### Día 3, jueves. Elegir y diseñar
+### Día 3. Elegir y diseñar
 :::
 
 | Hora | Sesión | Responsable | Diapositivas |
@@ -58,18 +68,14 @@ Una agenda de cuatro días para las sesiones 01 a 19, luego el taller Analizar, 
 | 16:00 | Cierre | | |
 
 ::: {.day-head}
-### Día 4, viernes. Reunión interna del proyecto
+### Día 4. Reunión interna del proyecto
 :::
 
 Planificación del proyecto y evaluación del taller, solo para los equipos del proyecto.
 
-## El recorrido Analizar
+## Taller Analizar
 
-Las sesiones 20 a 25 sirven a dos públicos. Los profesionales a mitad de carrera, como los equipos de los sistemas nacionales de investigación agrícola, toman el análisis como un taller aparte, cuando ya tienen los datos de su primer ensayo. Los estudiantes con una o dos semanas para aprender toman el diseño y el análisis en un solo curso. Ambos están en [conducir un taller](facilitate.qmd#el-recorrido-analizar).
-
-## Taller Analizar. Agricultura experimental basada en datos
-
-Hágalo cuando el equipo ya tenga los datos de su primer ensayo. Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada equipo analice su propio ensayo con los facilitadores y presente los resultados.
+**Agricultura experimental basada en datos.** Hágalo cuando el equipo ya tenga los datos de su primer ensayo. Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada equipo analice su propio ensayo con los facilitadores y presente los resultados.
 
 ::: {.day-head}
 ### Día 1. Analizar
@@ -96,7 +102,7 @@ Hágalo cuando el equipo ya tenga los datos de su primer ensayo. Un día cubre l
 | 15:00 | Cada equipo presenta sus resultados | Equipos | |
 | 16:00 | Cierre |  | |
 
-## Curso completo para estudiantes, una o dos semanas
+## Curso completo
 
 Primero el diseño y después el análisis, en un solo curso. Los estudiantes no tienen un ensayo propio, así que el análisis usa ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). La institución anfitriona agrega los créditos y la evaluación, y la [descripción del curso](course.qmd) da los resultados de aprendizaje.
 
@@ -105,21 +111,25 @@ Primero el diseño y después el análisis, en un solo curso. Los estudiantes no
 :::
 
 | Día | Tema | Sesiones |
-|---|---|---|
+|---|----------|----------|
 | 1 | Comprender | 01 a 06 |
 | 2 | Enmarcar | 07 a 13 |
 | 3 | Elegir y diseñar | 14 a 19 |
 | 4 | Analizar I | 20 a 22 |
 | 5 | Analizar II | 23 a 25 |
 
+La semana 1 sigue los horarios de las otras dos pestañas, con el análisis repartido en dos días, a un ritmo más lento.
+
 ::: {.day-head}
 ### Semana 2, opcional. Un proyecto
 :::
 
 | Día | Trabajo |
-|---|---|
+|---|-----------------|
 | 1 | Elegir un ensayo de tricot-data, solo o en pareja, y plantear la pregunta de investigación |
 | 2 | Construir las clasificaciones y ajustar el modelo |
 | 3 | Comparar opciones y características, y luego probar grupos y clima |
 | 4 | Redactar el análisis |
 | 5 | Presentaciones y cierre |
+
+:::

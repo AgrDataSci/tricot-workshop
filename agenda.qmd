@@ -3,10 +3,20 @@ title: "Example agenda"
 subtitle: "Venue, from DD/MM to DD/MM YYYY, City, Country"
 ---
 
-A four-day agenda for sessions 01 to 19, then the Analyse workshop, sessions 20 to 25, and a full course for students. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
+Three programmes use the same sessions. Choose one in the table, then open its tab below. Take each agenda as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
+
+| Programme | For | Length | Sessions | When |
+|---|---|---|---|---|
+| Design workshop | Project teams and professionals | 4 days | 01 to 19 | Before the trial |
+| Analyse workshop | Analysts and data managers | 1 or 2 days | 20 to 25 | After the first trial |
+| Full course | Students | 1 or 2 weeks | 01 to 25, and a project | Any time |
+
+::: {.panel-tabset}
+
+## Design workshop
 
 ::: {.day-head}
-### Day 1, Tuesday. Understand
+### Day 1. Understand
 :::
 
 | Time | Session | Lead | Slides |
@@ -22,7 +32,7 @@ A four-day agenda for sessions 01 to 19, then the Analyse workshop, sessions 20 
 | 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 2, Wednesday. Frame
+### Day 2. Frame
 :::
 
 | Time | Session | Lead | Slides |
@@ -39,7 +49,7 @@ A four-day agenda for sessions 01 to 19, then the Analyse workshop, sessions 20 
 | 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 3, Thursday. Choose and design
+### Day 3. Choose and design
 :::
 
 | Time | Session | Lead | Slides |
@@ -55,18 +65,14 @@ A four-day agenda for sessions 01 to 19, then the Analyse workshop, sessions 20 
 | 16:00 | Close | | |
 
 ::: {.day-head}
-### Day 4, Friday. Internal project meeting
+### Day 4. Internal project meeting
 :::
 
 Project planning and evaluation of the workshop, for project teams only.
 
-## The Analyse track
+## Analyse workshop
 
-Sessions 20 to 25 serve two audiences. Mid-career professionals, such as teams of national agricultural research systems, take the analysis as a workshop of its own once they hold data from their first trial. Students with one or two weeks to learn take design and analysis as one course. See [run a workshop](facilitate.qmd#the-analyse-track) for both.
-
-## Analyse workshop. Data-driven experimental agriculture
-
-Run it once the team holds data from its first trial. One day covers sessions 20 to 25. A second day, optional, lets each team analyse its own trial with the facilitators and present the results.
+**Data-driven experimental agriculture.** Run it once the team holds data from its first trial. One day covers sessions 20 to 25. A second day, optional, lets each team analyse its own trial with the facilitators and present the results.
 
 ::: {.day-head}
 ### Day 1. Analyse
@@ -93,7 +99,7 @@ Run it once the team holds data from its first trial. One day covers sessions 20
 | 15:00 | Each team presents its results | Teams | |
 | 16:00 | Close |  | |
 
-## Full course for students, one or two weeks
+## Full course
 
 Design first and analysis after, in one course. Students have no trial of their own, so the analysis uses trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). The host adds the credits and the assessment, and the [course description](course.qmd) gives the learning outcomes.
 
@@ -102,21 +108,25 @@ Design first and analysis after, in one course. Students have no trial of their 
 :::
 
 | Day | Theme | Sessions |
-|---|---|---|
+|---|----------|----------|
 | 1 | Understand | 01 to 06 |
 | 2 | Frame | 07 to 13 |
 | 3 | Choose and design | 14 to 19 |
 | 4 | Analyse I | 20 to 22 |
 | 5 | Analyse II | 23 to 25 |
 
+Week 1 follows the timetables of the other two tabs, with the analysis spread over two days at a slower pace.
+
 ::: {.day-head}
 ### Week 2, optional. A project
 :::
 
 | Day | Work |
-|---|---|
+|---|-----------------|
 | 1 | Choose a trial from tricot-data, alone or in pairs, and set the research question |
 | 2 | Build the rankings and fit the model |
 | 3 | Compare options and traits, then test groups and climate |
 | 4 | Write the analysis |
 | 5 | Presentations and close |
+
+:::

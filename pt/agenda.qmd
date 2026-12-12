@@ -2,14 +2,24 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: de0ffe6
+source-commit: 7b6ad3b
 translation: draft
 ---
 
-Uma programação de quatro dias para as sessões 01 a 19, depois a oficina Analisar, sessões 20 a 25, e um curso completo para estudantes. Use-a como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
+Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba abaixo. Use cada programação como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
+
+| Programa | Para | Duração | Sessões | Quando |
+|---|---|---|---|---|
+| Oficina de delineamento | Equipes de projeto e profissionais | 4 dias | 01 a 19 | Antes do ensaio |
+| Oficina Analisar | Analistas e gestores de dados | 1 ou 2 dias | 20 a 25 | Depois do primeiro ensaio |
+| Curso completo | Estudantes | 1 ou 2 semanas | 01 a 25, e um projeto | A qualquer momento |
+
+::: {.panel-tabset}
+
+## Oficina de delineamento
 
 ::: {.day-head}
-### Dia 1, terça-feira. Compreender
+### Dia 1. Compreender
 :::
 
 | Horário | Sessão | Responsável | Slides |
@@ -25,7 +35,7 @@ Uma programação de quatro dias para as sessões 01 a 19, depois a oficina Anal
 | 16:00 | Encerramento | | |
 
 ::: {.day-head}
-### Dia 2, quarta-feira. Enquadrar
+### Dia 2. Enquadrar
 :::
 
 | Horário | Sessão | Responsável | Slides |
@@ -42,7 +52,7 @@ Uma programação de quatro dias para as sessões 01 a 19, depois a oficina Anal
 | 16:00 | Encerramento | | |
 
 ::: {.day-head}
-### Dia 3, quinta-feira. Escolher e delinear
+### Dia 3. Escolher e delinear
 :::
 
 | Horário | Sessão | Responsável | Slides |
@@ -58,18 +68,14 @@ Uma programação de quatro dias para as sessões 01 a 19, depois a oficina Anal
 | 16:00 | Encerramento | | |
 
 ::: {.day-head}
-### Dia 4, sexta-feira. Reunião interna do projeto
+### Dia 4. Reunião interna do projeto
 :::
 
 Planejamento do projeto e avaliação da oficina, só para as equipes do projeto.
 
-## A trilha Analisar
+## Oficina Analisar
 
-As sessões 20 a 25 servem a dois públicos. Profissionais em meio de carreira, como as equipes dos sistemas nacionais de pesquisa agropecuária, fazem a análise numa oficina à parte, quando já têm os dados do seu primeiro ensaio. Estudantes com uma ou duas semanas para aprender fazem o delineamento e a análise num só curso. Os dois estão em [conduzir uma oficina](facilitate.qmd#a-trilha-analisar).
-
-## Oficina Analisar. Agricultura experimental baseada em dados
-
-Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
+**Agricultura experimental baseada em dados.** Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
 
 ::: {.day-head}
 ### Dia 1. Analisar
@@ -96,7 +102,7 @@ Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre 
 | 15:00 | Cada equipe apresenta os seus resultados | Equipes | |
 | 16:00 | Encerramento |  | |
 
-## Curso completo para estudantes, uma ou duas semanas
+## Curso completo
 
 Primeiro o delineamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação, e a [descrição do curso](course.qmd) traz os resultados de aprendizagem.
 
@@ -105,21 +111,25 @@ Primeiro o delineamento e depois a análise, num só curso. Os estudantes não t
 :::
 
 | Dia | Tema | Sessões |
-|---|---|---|
+|---|----------|----------|
 | 1 | Compreender | 01 a 06 |
 | 2 | Enquadrar | 07 a 13 |
 | 3 | Escolher e delinear | 14 a 19 |
 | 4 | Analisar I | 20 a 22 |
 | 5 | Analisar II | 23 a 25 |
 
+A semana 1 segue os horários das outras duas abas, com a análise distribuída em dois dias, num ritmo mais lento.
+
 ::: {.day-head}
 ### Semana 2, opcional. Um projeto
 :::
 
 | Dia | Trabalho |
-|---|---|
+|---|-----------------|
 | 1 | Escolher um ensaio do tricot-data, sozinho ou em dupla, e definir a pergunta de pesquisa |
 | 2 | Construir os ranqueamentos e ajustar o modelo |
 | 3 | Comparar opções e características, e depois testar grupos e clima |
 | 4 | Redigir a análise |
 | 5 | Apresentações e encerramento |
+
+:::
