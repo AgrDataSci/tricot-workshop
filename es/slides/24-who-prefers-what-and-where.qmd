@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 54a5d7f
+source-commit: 4eb1a99
 translation: draft
 ---
 
@@ -304,7 +304,7 @@ Repetir con 30 y 90 días. ¿Se mantiene la división?
 El caso de uso usa alfa 0,01, la elección conservadora para conjuntos de datos de más de unos 5.000 participantes o una revisión exigente. En agricultura, el costo de no hacer nada puede superar un valor p apenas mayor que 0,05, así que lea el valor p como evidencia, no como un sí o un no. Reporte cómo cambia la división con la ventana.
 :::
 
-## {background-image="../../assets/img/photos/laos-market.jpg" background-size="cover" background-position="center 80%" .photo}
+## {background-image="../../assets/img/photos/terraced-rice-shrine-02.jpg" background-size="cover" background-position="center" .photo}
 
 [Una división no es una causa. El clima viene con suelos, manejo y personas.]{.band .bottom}
 
