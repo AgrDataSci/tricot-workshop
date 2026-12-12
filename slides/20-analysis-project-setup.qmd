@@ -1,0 +1,180 @@
+---
+title: "Setting up an analysis project"
+description: "One folder per analysis, R or Python, and where the data come from"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-05.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
+---
+
+## {background-image="../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}
+
+[An analysis anyone can rerun, including you next season.]{.band .bottom}
+
+[Photo: Jonathan Steinke]{.credit}
+
+## A project, not a script
+
+::: {.cards}
+
+::: {.card}
+[Script]{.ch}
+
+One file, paths that point to your computer. It breaks when the folder moves.
+:::
+
+::: {.card .alt}
+[Project]{.ch}
+
+One folder per analysis, paths relative to it. It runs on any computer.
+:::
+
+:::
+
+::: notes
+Run every script from a fresh session with the project folder as the working directory. In R, open the .Rproj file. In Python, run from the project root. Never use setwd() or absolute paths.
+:::
+
+## One layout for every analysis {.codeslide}
+
+```text
+my-trial-analysis/
+├── data/        raw data, never edited by hand
+├── metadata/    what each column means, licence, provenance
+├── script/      01-..., 02-..., run in order
+├── output/      tables and figures, rebuilt by the scripts
+├── decisions/   why each analysis choice was made
+└── README.md    how to run it and how to cite it
+```
+
+[FAIR template, de Sousa and Laporte <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+This is the layout of template-repo-data-analysis in maniva. Create a new repository from it on GitHub, or copy the folders. The decision records hold the reasoning, so a reviewer, a colleague or an AI assistant can see why a choice was made.
+:::
+
+## R or Python
+
+::: {.cards}
+
+::: {.card}
+[R]{.ch}
+
+The source of truth. gosset, PlackettLuce, ClimMobTools and climatrends.
+:::
+
+::: {.card .alt}
+[Python]{.ch}
+
+pygosset, pyPlackettLuce and pyclimatrends, checked against R.
+:::
+
+:::
+
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+
+::: notes
+Teams choose the language they already use. The Python ports mirror the R functions, arguments and defaults, and every use case in tricot-analysis-workflows checks its Python translation against R. AI assistants usually cannot run R, so they run the Python translation by default.
+:::
+
+## Three sources of data
+
+::: {.flow}
+
+::: {.step}
+[ClimMob]{.chev}
+
+Your own project, through the API
+:::
+
+::: {.step}
+[tricot-data]{.chev}
+
+Public trials, CC0, one file per trial
+:::
+
+::: {.step}
+[Synthetic]{.chev}
+
+Shipped with each use case, to learn
+:::
+
+:::
+
+[[tricot-data](https://github.com/AgrDataSci/tricot-data) <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+## Get ready {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
+```
+
+### Python
+
+```sh
+pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
+pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+```
+
+:::
+
+::: notes
+Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with.
+:::
+
+## Hands-on
+
+::: {.flow}
+
+::: {.step}
+[Create]{.chev}
+
+A project from the template
+:::
+
+::: {.step}
+[Install]{.chev}
+
+R or Python packages
+:::
+
+::: {.step}
+[Run]{.chev}
+
+One use case on its synthetic data
+:::
+
+:::
+
+::: notes
+Use "Which varieties do participants prefer?" as the first use case. In R, open the .Rproj of the use case and run script/01-analysis.R. In Python, run script/python/01-analysis.py from the use case folder. Each team checks that its output/ folder fills with the table and the figure.
+:::
+
+## Further learning
+
+::: {.res .code}
+[Code]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[FAIR and project-oriented template, part of maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Use cases with decision records, in R and Python, part of maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Project-oriented workflow](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/)**<br>[Jenny Bryan, why projects beat setwd()]{.muted}
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

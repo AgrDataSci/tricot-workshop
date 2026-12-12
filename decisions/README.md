@@ -8,6 +8,8 @@ Start a new record from [`_template.md`](_template.md).
 
 - [01 Why run the workshop as a design process?](01-workshop-as-a-design-process.md)
 - [02 What should the workshop be called?](02-workshop-name.md)
+- [03 How do we offer the workshop in other languages?](03-languages.md)
+- [04 Where does the in-depth analysis of tricot data go?](04-analysis-track.md)
 
 ## Status labels
 

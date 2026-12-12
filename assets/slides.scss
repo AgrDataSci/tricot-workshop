@@ -451,3 +451,9 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.askslide img.mlogo { height: 150px; width: auto; margin: 1.8em auto .5em; }
 .reveal .slides section.askslide .lead { display: block; margin: .3em auto .2em; max-width: 85%; }
 .reveal .slides section.askslide .paste { display: block; margin-top: .8em; font-size: .62em; color: #4b5a4e; }
+/* Code slides in the analysis track, sessions 20 to 24 */
+.reveal .slides section.codeslide h2 { text-align: left; }
+.reveal .slides section.codeslide pre { font-size: .5em; line-height: 1.45; width: 100%; max-height: 560px; margin: .3em 0 .6em; border-radius: 14px; background: #f6f8f5; box-shadow: none; }
+.reveal .slides section.codeslide pre code { max-height: 560px; padding: 22px 28px; background: none; }
+.reveal .slides section.codeslide .panel-tabset .nav-tabs { font-size: .6em; border-bottom: 2px solid $ltg2; }
+.reveal .slides section.codeslide .panel-tabset .nav-link.active { color: $dkg; font-weight: 700; }

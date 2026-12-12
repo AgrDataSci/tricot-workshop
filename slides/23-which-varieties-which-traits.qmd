@@ -1,0 +1,158 @@
+---
+title: "Which options, and which traits"
+description: "Worth against the check, how sure the order is, and which traits drive overall preference"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/nigeria-cassava-abc.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo: Abolore Bello"
+---
+
+## {background-image="../assets/img/photos/honduras-feedback-meeting.jpg" background-size="cover" background-position="center" .photo}
+
+[Which option do people prefer, and why?]{.band .bottom}
+
+[Photo: Jonathan Steinke]{.credit}
+
+## Which options do participants prefer? {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/23/log-worth.svg){fig-alt="Log-worth of nine varieties in teal and the check in orange at zero, with 95% intervals. Four varieties sit above the check and five below."}
+:::
+
+::: {.right}
+- Zero is the check
+- Right of zero, preferred over the check
+- Overlapping bars, no clear difference
+:::
+
+[Synthetic data · [R script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/01-analysis.R) · [Python translation](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Log-worth relative to the check, with 95% intervals from quasi standard errors. These are the synthetic data of the use case, so every team gets this same figure when it runs the script. Then the team swaps in its own data.
+:::
+
+## Three numbers for each option
+
+::: {.cards}
+
+::: {.card}
+[Beat the check]{.ch}
+
+Probability of being preferred over the check
+:::
+
+::: {.card .alt}
+[First]{.ch}
+
+How often it ranks first when farms are resampled
+:::
+
+::: {.card}
+[Top three]{.ch}
+
+How often it stays among the best three
+:::
+
+:::
+
+::: notes
+The use case writes all three to output/variety-preference.csv. Beating the check is what a release committee asks first. The bootstrap probabilities show how stable the order is. An option that is first in only half of the resamples is not a clear winner, whatever its point estimate.
+:::
+
+## Which traits drive the choice? {.figtext .wide}
+
+::: {.fig}
+![](../assets/img/figures/23/trait-drivers.svg){fig-alt="Two panels for four traits. Left, Kendall tau with overall preference. Right, partial correlation. Yield and taste are high in both. Colour has a small tau that falls to zero in the partial panel. Drought is near zero in both. All points in teal with 95% intervals."}
+:::
+
+::: {.right}
+- Yield and taste lead
+- Colour fades once they are in
+:::
+
+[Synthetic data · [R script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/01-analysis.R) · [Python translation](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Kendall tau compares each trait ranking with the overall ranking of the same farmer. A trait can look important only because it goes with another one. The partial correlation takes the other traits into account. Here colour has a small link with overall that disappears once yield and taste are in the model.
+:::
+
+## Just enough data
+
+::: {.flow}
+
+::: {.step}
+[Season 1]{.chev}
+
+Rank all candidate traits
+:::
+
+::: {.step}
+[Kendall]{.chev}
+
+Find the traits that drive overall
+:::
+
+::: {.step}
+[Season 2]{.chev}
+
+Keep those, plus overall
+:::
+
+:::
+
+::: notes
+After one or two seasons, the correlation with overall shows which traits drive preference. Keep those and the core traits, overall, marketability and yield, and drop the rest. Fewer questions mean better answers. See session 17.
+:::
+
+## Hands-on
+
+::: {.flow}
+
+::: {.step}
+[Run]{.chev}
+
+Both use cases on their synthetic data
+:::
+
+::: {.step}
+[Swap]{.chev}
+
+Your tasting data or a public trial
+:::
+
+::: {.step}
+[Write]{.chev}
+
+One sentence for a breeder
+:::
+
+:::
+
+::: notes
+The sentence names the options that beat the check, how sure the team is, and the traits behind the choice. For example, which options a breeder should test again next season, and on which traits.
+:::
+
+## Further learning
+
+::: {.res .code}
+[Code]{.kind} **[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Use case and ranking decision record, in R and Python]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Which traits drive preference?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)**<br>[Use case and trait associations decision record, in R and Python]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Consumer testing of gari and eba](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[gosset vignette 2, reliability and Kendall tau with real data]{.muted}
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
