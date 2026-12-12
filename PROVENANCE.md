@@ -8,7 +8,7 @@ Background materials existed before this repository and keep their own authorshi
 
 | Material | Author and setting | Used in | Licence |
 |---|---|---|---|
-| [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis) (course, 2021, updated 2024 and 2025) | Kauê de Sousa, developed while employed at the Inland Norway University of Applied Sciences (INN), Department of Agricultural Sciences, and seconded to Bioversity International | Outline of the Analyse track, sessions 20 to 24 | CC BY 4.0, see its repository |
+| [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis) (course, 2021, updated 2024 and 2025) | Kauê de Sousa, developed while employed at the University of Inland Norway (INN), Department of Agricultural Sciences, and seconded to Bioversity International | Outline of the Analyse track, sessions 20 to 24 | CC BY 4.0, see its repository |
 | Recorded lectures of that course (2021) | Kauê de Sousa, INN and Bioversity International | Linked from session 21 | As published on YouTube |
 | [Product testing with users in agriculture and food](https://learn.climmob.net) (handbook) | Chase et al. (2026) | Self-study before the workshop, and background for every session | As stated in the handbook |
 | Figures from published papers and from the gosset vignettes | Their authors, cited on each slide | Sessions 02 to 19 | As published |

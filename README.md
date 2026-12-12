@@ -89,7 +89,7 @@ quarto preview
 
 These materials are developed by the Alliance of Bioversity International and CIAT, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
 
-The Analyse track builds on the course [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis), which Kauê de Sousa developed in 2021 while employed at the Inland Norway University of Applied Sciences (INN) and seconded to Bioversity International. [`PROVENANCE.md`](PROVENANCE.md) records what these materials build on and what was developed new.
+The Analyse track builds on the course [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis), which Kauê de Sousa developed in 2021 while employed at the University of Inland Norway (INN) and seconded to Bioversity International. [`PROVENANCE.md`](PROVENANCE.md) records what these materials build on and what was developed new.
 
 <img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 

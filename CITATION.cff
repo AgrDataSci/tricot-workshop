@@ -51,7 +51,7 @@ references:
     authors:
       - family-names: de Sousa
         given-names: Kauê
-        affiliation: "Inland Norway University of Applied Sciences; Bioversity International"
+        affiliation: "University of Inland Norway; Bioversity International"
     year: 2021
     url: https://github.com/AgrDataSci/cb-tricot-analysis
     notes: "Course materials developed at INN while seconded to Bioversity International. Background for the Analyse track, sessions 20 to 24."

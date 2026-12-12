@@ -2,7 +2,7 @@
 
 **Status:** proposed
 **Sessions:** `slides/20-analysis-project-setup.qmd` to `slides/25-analysis-in-r-instat.qmd`
-**Tried in:** not yet tried. The outline comes from the course in AgrDataSci/cb-tricot-analysis, developed by Kauê de Sousa in 2021 at the Inland Norway University of Applied Sciences (INN) while seconded to Bioversity International, and updated in 2024 and 2025. See [`PROVENANCE.md`](../PROVENANCE.md)
+**Tried in:** not yet tried. The outline comes from the course in AgrDataSci/cb-tricot-analysis, developed by Kauê de Sousa in 2021 at the University of Inland Norway (INN) while seconded to Bioversity International, and updated in 2024 and 2025. See [`PROVENANCE.md`](../PROVENANCE.md)
 
 ## Question
 
