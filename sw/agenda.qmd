@@ -67,9 +67,9 @@ Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.
 
 Vipindi 20 hadi 25 vinahudumia makundi mawili. Wataalamu walio katikati ya taaluma zao, kama timu za mifumo ya kitaifa ya utafiti wa kilimo, huchukua uchambuzi kama warsha peke yake, wanapokuwa na data za jaribio lao la kwanza. Wanafunzi wenye wiki moja au mbili za kujifunza huchukua usanifu na uchambuzi katika kozi moja. Yote mawili yako katika [kuendesha warsha](facilitate.qmd#njia-ya-kuchambua).
 
-## Warsha ya Kuchambua, baada ya jaribio la kwanza
+## Warsha ya Kuchambua. Kilimo cha majaribio kinachoongozwa na data
 
-Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu kila timu kuchambua jaribio lake na wawezeshaji na kuwasilisha matokeo.
+Iendeshe timu inapokuwa na data za jaribio lake la kwanza. Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu kila timu kuchambua jaribio lake na wawezeshaji na kuwasilisha matokeo.
 
 ::: {.day-head}
 ### Siku ya 1. Kuchambua

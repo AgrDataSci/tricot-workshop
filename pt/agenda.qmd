@@ -67,9 +67,9 @@ Planejamento do projeto e avaliação da oficina, só para as equipes do projeto
 
 As sessões 20 a 25 servem a dois públicos. Profissionais em meio de carreira, como as equipes dos sistemas nacionais de pesquisa agropecuária, fazem a análise numa oficina à parte, quando já têm os dados do seu primeiro ensaio. Estudantes com uma ou duas semanas para aprender fazem o delineamento e a análise num só curso. Os dois estão em [conduzir uma oficina](facilitate.qmd#a-trilha-analisar).
 
-## Oficina Analisar, depois do primeiro ensaio
+## Oficina Analisar. Agricultura experimental baseada em dados
 
-Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
+Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
 
 ::: {.day-head}
 ### Dia 1. Analisar

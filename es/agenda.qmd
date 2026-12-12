@@ -67,9 +67,9 @@ Planificación del proyecto y evaluación del taller, solo para los equipos del 
 
 Las sesiones 20 a 25 sirven a dos públicos. Los profesionales a mitad de carrera, como los equipos de los sistemas nacionales de investigación agrícola, toman el análisis como un taller aparte, cuando ya tienen los datos de su primer ensayo. Los estudiantes con una o dos semanas para aprender toman el diseño y el análisis en un solo curso. Ambos están en [conducir un taller](facilitate.qmd#el-recorrido-analizar).
 
-## Taller Analizar, después del primer ensayo
+## Taller Analizar. Agricultura experimental basada en datos
 
-Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada equipo analice su propio ensayo con los facilitadores y presente los resultados.
+Hágalo cuando el equipo ya tenga los datos de su primer ensayo. Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada equipo analice su propio ensayo con los facilitadores y presente los resultados.
 
 ::: {.day-head}
 ### Día 1. Analizar

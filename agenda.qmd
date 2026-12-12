@@ -64,9 +64,9 @@ Project planning and evaluation of the workshop, for project teams only.
 
 Sessions 20 to 25 serve two audiences. Mid-career professionals, such as teams of national agricultural research systems, take the analysis as a workshop of its own once they hold data from their first trial. Students with one or two weeks to learn take design and analysis as one course. See [run a workshop](facilitate.qmd#the-analyse-track) for both.
 
-## Analyse workshop, after the first trial
+## Analyse workshop. Data-driven experimental agriculture
 
-One day covers sessions 20 to 25. A second day, optional, lets each team analyse its own trial with the facilitators and present the results.
+Run it once the team holds data from its first trial. One day covers sessions 20 to 25. A second day, optional, lets each team analyse its own trial with the facilitators and present the results.
 
 ::: {.day-head}
 ### Day 1. Analyse

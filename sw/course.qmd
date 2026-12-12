@@ -24,6 +24,8 @@ Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua 
 | Kuchambua | 20 hadi 25 | Mtiririko wa kazi kwa mradi, modeli ya Plackett-Luce, upangaji wa daraja kutoka ClimMob, machaguo na sifa, makundi ya watumiaji, hali ya hewa na majaribio yaliyounganishwa, R-Instat |
 | Mradi, wa hiari | Wiki ya 2 | Jaribio kutoka tricot-data, kuanzia swali la utafiti hadi uchambuzi ulioandikwa na uwasilishaji wake |
 
+Mwenyeji anaweza pia kutoa kozi hii kama kozi mbili zenye alama, Kujaribu bidhaa na watumiaji kwa vipindi 01 hadi 19, na Kilimo cha majaribio kinachoongozwa na data kwa vipindi 20 hadi 25 na mradi.
+
 ## Matokeo ya kujifunza
 
 ### Maarifa

@@ -24,6 +24,8 @@ Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent
 | Analyser | 20 à 25 | Un flux de travail par projet, le modèle de Plackett-Luce, les classements depuis ClimMob, options et caractères, groupes d'utilisateurs, climat et essais regroupés, R-Instat |
 | Projet, facultatif | Semaine 2 | Un essai de tricot-data, de la question de recherche à une analyse rédigée et sa présentation |
 
+L'hôte peut aussi proposer le cours en deux cours à crédits, Tests de produits avec les utilisateurs pour les séances 01 à 19, et Agriculture expérimentale fondée sur les données pour les séances 20 à 25 et le projet.
+
 ## Acquis d'apprentissage
 
 ### Connaissances

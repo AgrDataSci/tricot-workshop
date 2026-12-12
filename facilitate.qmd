@@ -28,7 +28,7 @@ The [example agenda](agenda.qmd) shows the four-day version, the Analyse worksho
 
 The materials serve two audiences.
 
-- **Mid-career professionals**, such as teams of national agricultural research systems. Two independent workshops, design first and analysis later. Run the Analyse workshop once the team holds data from its first trial. People learn the analysis best on a trial they ran themselves.
+- **Mid-career professionals**, such as teams of national agricultural research systems. Two independent workshops, design first and analysis later. Run the Analyse workshop, titled Data-driven experimental agriculture, once the team holds data from its first trial. People learn the analysis best on a trial they ran themselves.
 - **Students with one or two weeks to learn.** One full course, design first and analysis after, on trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). A second week adds a project, from the research question to a written analysis. The host adds the credits and the assessment. The [course description](course.qmd) gives the learning outcomes.
 
 The analysis is for people who will analyse the data, not for the whole room of a design workshop. Session 07 gives everyone the short version. Ask for laptops with R or Python installed before the first analysis session, see session 20.

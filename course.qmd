@@ -21,6 +21,8 @@ The course follows the path of a trial with users. Students start from a case, d
 | Analyse | 20 to 25 | A project-oriented workflow, the Plackett-Luce model, rankings from ClimMob, options and traits, user groups, climate and pooled trials, R-Instat |
 | Project, optional | Week 2 | A trial from tricot-data, from the research question to a written analysis and its presentation |
 
+A host can also offer the course as two credit courses, Product testing with users for sessions 01 to 19, and Data-driven experimental agriculture for sessions 20 to 25 and the project.
+
 ## Learning outcomes
 
 ### Knowledge

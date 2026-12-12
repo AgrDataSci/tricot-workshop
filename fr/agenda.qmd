@@ -67,9 +67,9 @@ Planification du projet et évaluation de l'atelier, réservées aux équipes de
 
 Les séances 20 à 25 servent deux publics. Les professionnels en milieu de carrière, comme les équipes des systèmes nationaux de recherche agricole, suivent l'analyse dans un atelier à part, une fois qu'ils disposent des données de leur premier essai. Les étudiants qui ont une ou deux semaines pour apprendre suivent la conception et l'analyse en un seul cours. Les deux sont décrits dans [animer un atelier](facilitate.qmd#le-parcours-analyser).
 
-## Atelier Analyser, après le premier essai
+## Atelier Analyser. Agriculture expérimentale fondée sur les données
 
-Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, permet à chaque équipe d'analyser son propre essai avec les facilitateurs et d'en présenter les résultats.
+Organisez-le une fois que l'équipe dispose des données de son premier essai. Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, permet à chaque équipe d'analyser son propre essai avec les facilitateurs et d'en présenter les résultats.
 
 ::: {.day-head}
 ### Jour 1. Analyser
