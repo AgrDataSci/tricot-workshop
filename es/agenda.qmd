@@ -35,7 +35,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 | 16:00 | Cierre | | |
 
 ::: {.day-head}
-### Día 2. Enmarcar
+### Día 2. Definir
 :::
 
 | Hora | Sesión | Responsable | Diapositivas |
@@ -113,7 +113,7 @@ Primero el diseño y después el análisis, en un solo curso. Los estudiantes no
 | Día | Tema | Sesiones |
 |---|----------|----------|
 | 1 | Comprender | 01 a 06 |
-| 2 | Enmarcar | 07 a 13 |
+| 2 | Definir | 07 a 13 |
 | 3 | Elegir y diseñar | 14 a 19 |
 | 4 | Analizar I | 20 a 22 |
 | 5 | Analizar II | 23 a 25 |

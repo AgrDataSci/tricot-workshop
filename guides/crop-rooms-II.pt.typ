@@ -178,12 +178,12 @@
   )
 ]
 
-#sheet("SALAS POR CULTURA II · FOLHA DE TRABALHO", "Nossas opções e pergunta de pesquisa")
+#sheet("GRUPOS DE TRABALHO POR CULTURA II · FOLHA DE TRABALHO", "Nossas opções e pergunta de pesquisa")
 
 #pagebreak()
 
 #sheet(
-  "SALAS POR CULTURA II · FOLHA DE TRABALHO · EXEMPLO",
+  "GRUPOS DE TRABALHO POR CULTURA II · FOLHA DE TRABALHO · EXEMPLO",
   "Exemplo: fônio na Nigéria e no Benim",
   note: [Continua o exemplo do fônio de Grupos de trabalho por cultura I. As respostas mostram como preencher a folha. Não são dados.],
   ex: (

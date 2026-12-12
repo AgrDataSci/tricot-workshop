@@ -20,7 +20,7 @@ translation: draft
 | Duración | Mantener |
 |---|---|
 | Medio día | 01, 03, 05 y un grupo de trabajo por cultivo |
-| Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
+| Dos días | Comprender y Definir, con una sesión de ClimMob |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
 | Taller Analizar | Sesiones 20 a 25 en un día después del primer ensayo, y un segundo día opcional con el ensayo del equipo |
 | Curso completo para estudiantes | Una semana de diseño y análisis, y una segunda semana opcional para un proyecto con un ensayo de tricot-data |

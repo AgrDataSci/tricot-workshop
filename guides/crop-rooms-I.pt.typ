@@ -176,12 +176,12 @@
   #field("4. O problema validado em uma frase e as evidências a reunir. Registrem no painel do caso", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("SALAS POR CULTURA I · FOLHA DE TRABALHO", "Nosso problema, validado com os agricultores")
+#sheet("GRUPOS DE TRABALHO POR CULTURA I · FOLHA DE TRABALHO", "Nosso problema, validado com os agricultores")
 
 #pagebreak()
 
 #sheet(
-  "SALAS POR CULTURA I · FOLHA DE TRABALHO · EXEMPLO",
+  "GRUPOS DE TRABALHO POR CULTURA I · FOLHA DE TRABALHO · EXEMPLO",
   "Exemplo: fônio na Nigéria e no Benim",
   note: [Com base no caso do fônio da sessão 05. As respostas mostram como preencher a folha.],
   ex: (

@@ -23,7 +23,7 @@ seed system,système semencier,sistema de semillas,sistema de sementes,mfumo wa 
 incomplete block,bloc incomplet,bloque incompleto,bloco incompleto,kitalu pungufu,
 research question,question de recherche,pregunta de investigación,pergunta de pesquisa,swali la utafiti,
 case (team case),cas,caso,caso,kesi,
-crop room,groupe de travail par culture,grupo de trabajo por cultivo,grupo de trabalho por cultura,kikundi cha kazi kwa zao,"Teams work in groups by crop and country. Use the word for room only for a physical room. Session titles: Groupes de travail par culture I, Grupos de trabajo por cultivo I, Grupos de trabalho por cultura I, Vikundi vya kazi kwa zao I"
+working group by crop,groupe de travail par culture,grupo de trabajo por cultivo,grupo de trabalho por cultura,kikundi cha kazi kwa zao,"Formerly crop room. Teams work in groups by crop and country. Use the word for room only for a physical room. Session titles: Groupes de travail par culture I, Grupos de trabajo por cultivo I, Grupos de trabalho por cultura I, Vikundi vya kazi kwa zao I"
 data management plan,plan de gestion des données,plan de gestión de datos,plano de gestão de dados,mpango wa usimamizi wa data,
 data governance,gouvernance des données,gobernanza de datos,governança de dados,usimamizi wa data,
 personally identifiable information (PII),données à caractère personnel,información de identificación personal,informações pessoais identificáveis,taarifa binafsi zinazomtambulisha mtu,
@@ -32,7 +32,7 @@ speaker notes,notes de l'orateur,notas del orador,notas do apresentador,maelezo 
 Thank you,Merci,Gracias,Obrigado,Asanteni,
 Photo,Photo,Foto,Foto,Picha,"Photo credit prefix"
 Understand,Comprendre,Comprender,Compreender,Kuelewa,"Phase 1"
-Frame,Cadrer,Enmarcar,Enquadrar,Kufafanua,"Phase 2"
+Frame,Cadrer,Definir,Enquadrar,Kufafanua,"Phase 2"
 Design,Concevoir,Diseñar,Estruturar,Kusanifu,"Phase 3. pt: Estruturar for the phase, planejamento for trial planning, delineamento for the statistical design"
 Plan,Planifier,Planificar,Planejar,Kupanga,"Phase 4"
 Analyse,Analyser,Analizar,Analisar,Kuchambua,"Optional track, sessions 20 to 25"

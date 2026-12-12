@@ -176,12 +176,12 @@
   #field("4. Le problème validé en une phrase et les éléments à recueillir. Reportez-les dans le canevas du cas", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("SALLES PAR CULTURE I · FICHE DE TRAVAIL", "Notre problème, validé avec les agriculteurs")
+#sheet("GROUPES DE TRAVAIL PAR CULTURE I · FICHE DE TRAVAIL", "Notre problème, validé avec les agriculteurs")
 
 #pagebreak()
 
 #sheet(
-  "SALLES PAR CULTURE I · FICHE DE TRAVAIL · EXEMPLE",
+  "GROUPES DE TRAVAIL PAR CULTURE I · FICHE DE TRAVAIL · EXEMPLE",
   "Exemple : le fonio au Nigéria et au Bénin",
   note: [D’après le cas du fonio de la séance 05. Ces réponses illustrent la façon de remplir la fiche.],
   ex: (

@@ -217,7 +217,7 @@ Farmers answer first, technical staff second. van Asten and colleagues show thre
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger and colleagues reviewed 16 studies that identified crop productivity constraints and sorted the methods by who controls the process and whose opinion is represented. They then compared focus groups, individual surveys and field data in four localities in Tigray, Ethiopia. The methods did not agree on the constraints. Surveys and field data also gave similar rankings across the four localities, so they hid differences between places. Their advice is to justify the choice of method before starting. In the crop rooms, ask how each explanation was found.
+Kraaijvanger and colleagues reviewed 16 studies that identified crop productivity constraints and sorted the methods by who controls the process and whose opinion is represented. They then compared focus groups, individual surveys and field data in four localities in Tigray, Ethiopia. The methods did not agree on the constraints. Surveys and field data also gave similar rankings across the four localities, so they hid differences between places. Their advice is to justify the choice of method before starting. In the working groups by crop, ask how each explanation was found.
 :::
 
 ## {background-image="../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -227,10 +227,10 @@ Kraaijvanger and colleagues reviewed 16 studies that identified crop productivit
 [Photo: Kauê de Sousa]{.credit}
 
 ::: notes
-Crop room in Ecuador. Group by crop and country, farmers and technical staff together.
+Working group by crop in Ecuador. Group by crop and country, farmers and technical staff together.
 :::
 
-## Crop rooms I (60 min)
+## Working groups by crop I (60 min)
 
 ::: {.flow}
 
@@ -260,7 +260,7 @@ What evidence tells them apart
 
 :::
 
-[[Room guide and worksheet (PDF)](../guides/crop-rooms-I.pdf)]{.lead}
+[[Group guide and worksheet (PDF)](../guides/crop-rooms-I.pdf)]{.lead}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

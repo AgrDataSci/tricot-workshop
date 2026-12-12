@@ -12,14 +12,14 @@ Las sesiones del taller forman un solo curso, primero el diseño y después el a
 
 La innovación agrícola necesita productos probados en condiciones reales, con la diversidad de usuarios, ambientes y prácticas que decide su adopción. Los ensayos en estación pierden gran parte de esa diversidad. Los ensayos descentralizados prueban variedades, productos alimentarios y prácticas directamente con los usuarios, y las herramientas digitales hoy les permiten llegar a gran escala.
 
-El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema y los usuarios, enmarcan el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot en ClimMob. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
+El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema y los usuarios, precisan el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot en ClimMob. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
 
 ## Contenido
 
 | Parte | Sesiones | Contenido |
 |---|---|---|
 | Comprender | 01 a 06 | La participación en el mejoramiento de cultivos, el enfoque tricot, lecciones aprendidas, el problema detrás del problema, un ejercicio de degustación |
-| Enmarcar | 07 a 13 | Resultados y decisiones, lo que tricot puede probar, objetivos del ensayo, preguntas de investigación, presupuestos |
+| Definir | 07 a 13 | Resultados y decisiones, lo que tricot puede probar, objetivos del ensayo, preguntas de investigación, presupuestos |
 | Elegir y diseñar | 14 a 19 | El diseño del ensayo en ClimMob, estándares y gobernanza de datos, datos FAIR, los bienes comunes de los ensayos en finca, un ejercicio de evaluación |
 | Analizar | 20 a 25 | Un flujo de trabajo por proyecto, el modelo de Plackett-Luce, clasificaciones desde ClimMob, opciones y características, grupos de usuarios, clima y ensayos combinados, R-Instat |
 | Proyecto, opcional | Semana 2 | Un ensayo de tricot-data, desde la pregunta de investigación hasta un análisis redactado y su presentación |

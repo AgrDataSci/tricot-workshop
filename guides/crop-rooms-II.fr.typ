@@ -178,12 +178,12 @@
   )
 ]
 
-#sheet("SALLES PAR CULTURE II · FICHE DE TRAVAIL", "Nos options et notre question de recherche")
+#sheet("GROUPES DE TRAVAIL PAR CULTURE II · FICHE DE TRAVAIL", "Nos options et notre question de recherche")
 
 #pagebreak()
 
 #sheet(
-  "SALLES PAR CULTURE II · FICHE DE TRAVAIL · EXEMPLE",
+  "GROUPES DE TRAVAIL PAR CULTURE II · FICHE DE TRAVAIL · EXEMPLE",
   "Exemple : le fonio au Nigéria et au Bénin",
   note: [Suite de l'exemple du fonio de Groupes de travail par culture I. Ces réponses illustrent la façon de remplir la fiche. Ce ne sont pas des données.],
   ex: (

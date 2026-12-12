@@ -22,7 +22,7 @@ Los equipos de investigación participantes traen sus propios estudios de caso s
 Por qué tricot, y el problema detrás del problema
 :::
 ::: {}
-**Enmarcar**
+**Definir**
 De problemas validados a preguntas de investigación
 :::
 ::: {}
@@ -55,7 +55,7 @@ Por qué tricot, cómo funciona, y el problema detrás del problema.
 | **El problema detrás del problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa. Cierra con Grupos de trabajo por cultivo I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot en la práctica I. Ejercicio de degustación**<br>[Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos en ClimMob.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
-## Enmarcar
+## Definir
 
 De los resultados a las decisiones, objetivos del ensayo y preguntas de investigación.
 

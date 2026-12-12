@@ -178,12 +178,12 @@
   )
 ]
 
-#sheet("SALAS POR CULTIVO II · HOJA DE TRABAJO", "Nuestras opciones y pregunta de investigación")
+#sheet("GRUPOS DE TRABAJO POR CULTIVO II · HOJA DE TRABAJO", "Nuestras opciones y pregunta de investigación")
 
 #pagebreak()
 
 #sheet(
-  "SALAS POR CULTIVO II · HOJA DE TRABAJO · EJEMPLO",
+  "GRUPOS DE TRABAJO POR CULTIVO II · HOJA DE TRABAJO · EJEMPLO",
   "Ejemplo: fonio en Nigeria y Benín",
   note: [Continúa el ejemplo del fonio de Grupos de trabajo por cultivo I. Las respuestas ilustran cómo llenar la hoja. No son datos.],
   ex: (

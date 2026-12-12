@@ -178,12 +178,12 @@
   )
 ]
 
-#sheet("VYUMBA VYA MAZAO II · KARATASI YA KAZI", "Chaguo zetu na swali la utafiti")
+#sheet("VIKUNDI VYA KAZI KWA ZAO II · KARATASI YA KAZI", "Chaguo zetu na swali la utafiti")
 
 #pagebreak()
 
 #sheet(
-  "VYUMBA VYA MAZAO II · KARATASI YA KAZI · MFANO",
+  "VIKUNDI VYA KAZI KWA ZAO II · KARATASI YA KAZI · MFANO",
   "Mfano: fonio nchini Nigeria na Benin",
   note: [Unaendeleza mfano wa fonio wa Vikundi vya kazi kwa zao I. Majibu yanaonyesha jinsi ya kujaza karatasi. Si data.],
   ex: (

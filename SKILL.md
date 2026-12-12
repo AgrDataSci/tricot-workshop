@@ -98,11 +98,11 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [AGENTS.md](AGENTS.md) | You need the short version of these rules |
 | [index.qmd](index.qmd) | Listing the sessions, their length and their slides |
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
-| [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the crop rooms |
+| [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the working groups by crop |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
 | [course.qmd](course.qmd) | Learning outcomes and literature of the full course for students, for a host that awards credits |
 | [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
-| [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
+| [guides/](guides/) | Working group guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
 | [PROVENANCE.md](PROVENANCE.md) | Crediting the ten years of tricot teaching the workshop builds on, much of it developed at INN, or telling what this repository added |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo by its description, credit and size |

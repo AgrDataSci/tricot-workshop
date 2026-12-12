@@ -176,12 +176,12 @@
   #field("4. Tatizo lililothibitishwa katika sentensi moja na ushahidi wa kukusanya. Nakilini kwenye kiolezo cha kesi", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("VYUMBA VYA MAZAO I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
+#sheet("VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
 
 #pagebreak()
 
 #sheet(
-  "VYUMBA VYA MAZAO I · KARATASI YA KAZI · MFANO",
+  "VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI · MFANO",
   "Mfano: fonio nchini Nigeria na Benin",
   note: [Mfano unatokana na kesi ya fonio katika kipindi cha 05. Majibu yanaonyesha jinsi ya kujaza karatasi.],
   ex: (

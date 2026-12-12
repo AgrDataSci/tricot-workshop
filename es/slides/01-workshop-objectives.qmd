@@ -49,7 +49,7 @@ Por qué tricot, y el problema detrás del problema
 :::
 
 ::: {.step}
-[Enmarcar]{.chev}
+[Definir]{.chev}
 
 De problemas validados a preguntas de investigación
 :::
@@ -71,7 +71,7 @@ Acciones, roles, cronograma y apoyo
 [Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
 
 ::: notes
-Cada día avanza un caso un paso. La agenda se adapta a la duración del taller. Dorst muestra que los diseñadores primero replantean el problema antes de resolverlo, y eso es lo que hacen los días Comprender y Enmarcar. Sumberg y sus colegas llevan a la investigación agrícola los ciclos de retroalimentación de usuarios del desarrollo de nuevos productos, y encuentran que la mayor parte de esa retroalimentación nunca se usa. Cooper revisa qué hace exitosos a los nuevos productos en la industria, con una definición clara del producto y la voz del cliente en los primeros lugares.
+Cada día avanza un caso un paso. La agenda se adapta a la duración del taller. Dorst muestra que los diseñadores primero replantean el problema antes de resolverlo, y eso es lo que hacen los días Comprender y Definir. Sumberg y sus colegas llevan a la investigación agrícola los ciclos de retroalimentación de usuarios del desarrollo de nuevos productos, y encuentran que la mayor parte de esa retroalimentación nunca se usa. Cooper revisa qué hace exitosos a los nuevos productos en la industria, con una definición clara del producto y la voz del cliente en los primeros lugares.
 :::
 
 ## Lo que queremos lograr

@@ -7,7 +7,7 @@ A targeted round on the French, Spanish, Portuguese and Swahili materials, after
 Decided by the owner before the round.
 
 - **Targeted, not line by line.** Approved Portuguese titles and terms, glossary fixes, the semantic fixes the brief lists for each language, landing pages, agendas, deck titles that match them, and the room guides. The decks were not revised line by line.
-- **Crop rooms become working groups** in all four languages. English keeps "crop rooms".
+- **Crop rooms become working groups by crop** in all four languages and, in a second step, in English too.
 - **Commons stays** (communs, comunes, bens comuns, rasilimali za pamoja), as the maniva concept.
 - **Kiswahili changes applied now** and listed below for WorldVeg.
 
@@ -22,7 +22,7 @@ Decided by the owner before the round.
 | Design (phase 3) | pt Estruturar. Note separates Estruturar, planejamento do ensaio and delineamento experimental |
 | Analyse | Note corrected to sessions 20 to 25 |
 | personal identifiable information | Corrected to personally identifiable information (PII) |
-| crop room | groupe de travail par culture, grupo de trabajo por cultivo, grupo de trabalho por cultura, kikundi cha kazi kwa zao |
+| crop room, now working group by crop | groupe de travail par culture, grupo de trabajo por cultivo, grupo de trabalho por cultura, kikundi cha kazi kwa zao |
 | task group approach | fr approche par groupes de tâches |
 | breeding, breeding network, breeder | sw uboreshaji wa kijenetiki wa mazao, mtandao wa uboreshaji wa mazao, mtaalamu wa uboreshaji wa mazao. Seed production is uzalishaji wa mbegu |
 | check (benchmark) | sw chaguo la marejeo, aina ya marejeo for a check variety. Kigezo means criterion |
@@ -68,7 +68,7 @@ Landing page fixes from the brief.
 | ClimMob avanzado, diseño y operación | ClimMob avanzado, diseño y gestión de ensayos (session 16 title and agenda too) |
 | Salas por cultivo | Grupos de trabajo por cultivo, with articles adjusted (los grupos, el mismo grupo) |
 
-Enmarcar is kept for the Frame phase.
+The Frame phase is Definir, in place of Enmarcar, on the landing page, in session 01, the agenda, the guide and the course page.
 
 ### French
 
@@ -105,7 +105,7 @@ Provisional, for WorldVeg to confirm.
 ### All languages
 
 - The print instruction in Portuguese, Spanish and Swahili now reads press `S` for notes and `F` for full screen, then press `E` and use the browser's print option to save a PDF. French already said so.
-- The room guides in `guides/*.typ` carry the new names and were rebuilt with `quarto typst compile`.
+- The guides in `guides/*.typ`, worksheet headers included, carry the new names in all five languages and were rebuilt with `quarto typst compile`.
 
 ## Open questions for native reviewers
 
@@ -122,7 +122,7 @@ Provisional, for WorldVeg to confirm.
 - `python3 script/translation-status.py`, all translations current against their English sources.
 - Full site render with Quarto 1.11.9, no errors. The only warnings are the existing ones for Swahili translations of Quarto labels and the Abstract term.
 - Overflow scan of every translated slide (Playwright, 1600 by 900), no text wider than its box. Title and group slides checked by eye in Portuguese and Swahili.
-- Room guides rebuilt and the first pages checked by eye in Portuguese and Swahili.
+- Group guides rebuilt, pages checked by eye in English, Portuguese and Swahili.
 
 ## Not reviewed in this round
 

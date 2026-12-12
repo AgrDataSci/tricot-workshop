@@ -176,12 +176,12 @@
   #field("4. El problema validado en una frase y la evidencia por reunir. Pásenlos al lienzo del caso", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("SALAS POR CULTIVO I · HOJA DE TRABAJO", "Nuestro problema, validado con los agricultores")
+#sheet("GRUPOS DE TRABAJO POR CULTIVO I · HOJA DE TRABAJO", "Nuestro problema, validado con los agricultores")
 
 #pagebreak()
 
 #sheet(
-  "SALAS POR CULTIVO I · HOJA DE TRABAJO · EJEMPLO",
+  "GRUPOS DE TRABAJO POR CULTIVO I · HOJA DE TRABAJO · EJEMPLO",
   "Ejemplo: fonio en Nigeria y Benín",
   note: [Basado en el caso del fonio de la sesión 05. Las respuestas ilustran cómo llenar la hoja.],
   ex: (

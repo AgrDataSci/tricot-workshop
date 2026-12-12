@@ -27,7 +27,7 @@ Three programmes use the same sessions. Choose one in the table, then open its t
 | 10:30 | Participation in crop improvement | WorkshopFacilitator | [open](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introduction to the tricot approach | WorkshopFacilitator | [open](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lessons learned from tricot in the host country and other countries | WorkshopFacilitator | [open](slides/04-lessons-learned.qmd) |
-| 13:30 | The problem behind the problem, and Crop rooms I | WorkshopFacilitator, room facilitators | [open](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | The problem behind the problem, and Working groups by crop I | WorkshopFacilitator, group facilitators | [open](slides/05-problem-behind-the-problem.qmd) |
 | 15:10 | tricot in practice I. Chocolate tasting | WorkshopFacilitator | [open](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Close | | |
 
@@ -42,7 +42,7 @@ Three programmes use the same sessions. Choose one in the table, then open its t
 | 09:45 | From results to decisions | WorkshopFacilitator | [open](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | What tricot can and cannot test | WorkshopFacilitator | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Define trial objectives. Selection of participants and varieties | WorkshopFacilitator | [open](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Crop rooms II. Solution space and research questions | WorkshopFacilitator | [open](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Working groups by crop II. Solution space and research questions | WorkshopFacilitator | [open](slides/12-crop-rooms-II.qmd) |
 | 13:30 | Budgeting for tricot trials | WorkshopFacilitator | [open](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lessons learned from tricot at the hosting country | HostingOrganization | |
 | 15:00 | Genebank/Field visit | HostingOrganization | |
