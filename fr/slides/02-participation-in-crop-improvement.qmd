@@ -2,10 +2,10 @@
 title: "La participation dans l'amélioration des cultures"
 description: "De Fisher et Gosset à la participation des agriculteurs et aux essais décentralisés"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/central-america-farmer-agroforest.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-background-position: "center 100%"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/02-participation-in-crop-improvement.qmd
 source-commit: a30ad01
 translation: draft

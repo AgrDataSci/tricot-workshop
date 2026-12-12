@@ -89,7 +89,7 @@ Huit concepts de produits pour les semences de maïs hybride. Chaque concept rep
 
 ## Là où tricot a du mal {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Là où tricot a du mal"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Là où tricot a du mal"}
 
 ::: {.right}
 - Les pratiques, plus difficiles que les variétés
@@ -99,7 +99,7 @@ Huit concepts de produits pour les semences de maïs hybride. Chaque concept rep
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ## Retour aux trois histoires
 

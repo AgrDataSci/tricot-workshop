@@ -5,10 +5,10 @@ source: slides/01-workshop-objectives.qmd
 source-commit: 7df7d00
 translation: draft
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-03.jpg
+  data-background-image: ../../assets/img/photos/central-america-agroforest-landscape.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 ---
 
 ## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}

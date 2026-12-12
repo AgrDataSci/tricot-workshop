@@ -2,10 +2,10 @@
 title: "Análise sem código no R-Instat"
 description: "O menu Tricot do R-Instat, uma interface gratuita para o R, para equipes que não escrevem código"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-34.jpg
+  data-background-image: ../../assets/img/photos/norway-ley-field.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 60%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
 source-commit: 7519fcc
 translation: draft

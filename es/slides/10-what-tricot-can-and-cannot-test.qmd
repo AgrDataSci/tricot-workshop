@@ -89,7 +89,7 @@ Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto represe
 
 ## Dónde le cuesta a tricot {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Dónde le cuesta a tricot"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Dónde le cuesta a tricot"}
 
 ::: {.right}
 - Las prácticas, más difíciles que las variedades
@@ -99,7 +99,7 @@ Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto represe
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## Volvamos a las tres historias
 

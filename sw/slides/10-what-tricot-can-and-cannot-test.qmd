@@ -89,7 +89,7 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 
 ## Pale tricot inapopata shida {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Pale tricot inapopata shida"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Pale tricot inapopata shida"}
 
 ::: {.right}
 - Mbinu, ngumu kuliko aina
@@ -99,7 +99,7 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ## Turudi kwenye hadithi tatu
 

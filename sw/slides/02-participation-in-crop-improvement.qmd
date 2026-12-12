@@ -2,10 +2,10 @@
 title: "Ushiriki katika uboreshaji wa mazao"
 description: "Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/central-america-farmer-agroforest.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 100%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/02-participation-in-crop-improvement.qmd
 source-commit: a30ad01
 translation: draft

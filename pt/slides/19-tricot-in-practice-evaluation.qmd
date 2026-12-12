@@ -2,10 +2,10 @@
 title: "tricot na prática II. Avaliação de plantas ou produtos alimentares"
 description: "Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-29.jpg
+  data-background-image: ../../assets/img/photos/norway-barley-height.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 30%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
 source-commit: 3a40198
 translation: draft

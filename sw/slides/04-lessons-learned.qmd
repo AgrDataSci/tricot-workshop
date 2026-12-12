@@ -2,10 +2,10 @@
 title: "Mafunzo kutoka tricot"
 description: "Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-35.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-terraces.jpg
   data-background-size: cover
-  data-background-position: "center 100%"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 58%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/04-lessons-learned.qmd
 source-commit: 671bf54
 translation: draft

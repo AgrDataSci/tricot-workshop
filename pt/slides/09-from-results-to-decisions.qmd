@@ -2,10 +2,10 @@
 title: "Dos resultados às decisões"
 description: "Amendoim na Tanzânia, dos rankings dos agricultores às decisões de melhoramento, sementes e ampliação de escala"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-field.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
 source-commit: 24544a2
 translation: draft

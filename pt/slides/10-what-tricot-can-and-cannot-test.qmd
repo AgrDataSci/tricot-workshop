@@ -89,7 +89,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 ## Onde o tricot tem dificuldade {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Onde o tricot tem dificuldade"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Onde o tricot tem dificuldade"}
 
 ::: {.right}
 - Práticas, mais difíceis que variedades
@@ -99,7 +99,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## De volta às três histórias
 

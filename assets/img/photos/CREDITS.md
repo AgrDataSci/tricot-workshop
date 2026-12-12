@@ -47,6 +47,10 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
 | brazil-peach-palm-market.jpg | Bunches of peach palm fruit, yellow, green and red, at a market in Belém, Brazil | Kauê de Sousa | any | no |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
+| central-america-agroforest-landscape.jpg | Agroforestry landscape with shade trees and a forested hill under cloud, Central America | Kauê de Sousa | any | no |
+| central-america-agroforest-understory.jpg | Agroforestry plot, broad-leaved crop under thin trees on a slope, Central America | Kauê de Sousa | any | no |
+| central-america-banana-agroforest.jpg | Banana in an agroforestry system with bamboo props, Central America, portrait | Kauê de Sousa | half | no |
+| central-america-farmer-agroforest.jpg | Farmer smiling in his agroforestry plot, Central America | Kauê de Sousa | any | no |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
 | counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | no |
@@ -91,11 +95,16 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
 | mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
 | mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
+| nepal-rice-field.jpg | Rice field before harvest below a forested slope and a suspension bridge, Nepal | Kauê de Sousa | any | no |
 | nepal-rice-seedbank.jpg | Rice landrace panicles labelled in Nepali at a community seed bank, Nepal | Kauê de Sousa | any | no |
+| nepal-rice-terraces.jpg | Rice terraces above a lake and valley, Nepal, portrait | Kauê de Sousa | any | no |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
+| norway-barley-height.jpg | Ripe barley plot with a marked stick for plant height, Norway, portrait | Kauê de Sousa | any | no |
+| norway-ley-field.jpg | Grass ley field under cloud, Norway, portrait | Kauê de Sousa | any | no |
 | norway-oat-field.jpg | Ripe oat field, Norway | Kauê de Sousa | any | no |
 | norway-potato-rows.jpg | Potato rows at a research station, Norway, cropped to the field | Kauê de Sousa | any | no |
 | norway-potato-trial.jpg | Potato field with station buildings, Norway, portrait | Kauê de Sousa | half | no |
+| norway-spring-farm.jpg | Stubble field with snow in spring, red barn and forested hills, Norway, portrait | Kauê de Sousa | any | no |
 | peru-potato-huayro.jpg | Tubers of the Peruvian potato cultivar Huayro | Steven Damron, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papa_huayro_1.jpg) (CC BY 2.0) | small | yes |
 | rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
