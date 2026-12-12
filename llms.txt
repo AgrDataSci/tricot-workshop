@@ -25,5 +25,13 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 - [certificates/README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/certificates/README.md): make certificates of completion for the participants
 - [CITATION.cff](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/CITATION.cff): how to cite the materials
 - [Handbook](https://learn.climmob.net): Product testing with users in agriculture and food
-- [maniva](https://github.com/AgrDataSci/maniva): index of the linked repositories. This workshop sits in its protocols layer
-- [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows): the analysis behind the session figures, in R with Python translations checked against R
+
+## Related layers
+
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [tricot-knowledge-base](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/SKILL.md): the published evidence, as verified paper cards
+- [tricot-protocols](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/SKILL.md): standard operating procedures and the questions farmers answer
+- [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
+- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/SKILL.md): the team's analytical methods, in R with Python translations checked against R, which agents run by default
+
+This workshop sits in the protocols layer of maniva. The session figures come from tricot-analysis-workflows.
