@@ -6,10 +6,20 @@ source-commit: de0ffe6
 translation: draft
 ---
 
-Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha warsha ya Kuchambua, vipindi 20 hadi 25, na kozi kamili kwa wanafunzi. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
+Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fungua kichupo chake hapa chini. Chukua kila ratiba kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
+
+| Programu | Kwa | Muda | Vipindi | Lini |
+|---|---|---|---|---|
+| Warsha ya usanifu | Timu za mradi na wataalamu | Siku 4 | 01 hadi 19 | Kabla ya jaribio |
+| Warsha ya Kuchambua | Wachambuzi na wasimamizi wa data | Siku 1 au 2 | 20 hadi 25 | Baada ya jaribio la kwanza |
+| Kozi kamili | Wanafunzi | Wiki 1 au 2 | 01 hadi 25, na mradi | Wakati wowote |
+
+::: {.panel-tabset}
+
+## Warsha ya usanifu
 
 ::: {.day-head}
-### Siku ya 1, Jumanne. Kuelewa
+### Siku ya 1. Kuelewa
 :::
 
 | Saa | Kipindi | Kiongozi | Slaidi |
@@ -25,7 +35,7 @@ Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha warsha ya Kuchambua, vipindi 20
 | 16:00 | Kufunga | | |
 
 ::: {.day-head}
-### Siku ya 2, Jumatano. Kufafanua
+### Siku ya 2. Kufafanua
 :::
 
 | Saa | Kipindi | Kiongozi | Slaidi |
@@ -42,7 +52,7 @@ Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha warsha ya Kuchambua, vipindi 20
 | 16:00 | Kufunga | | |
 
 ::: {.day-head}
-### Siku ya 3, Alhamisi. Kuchagua na kusanifu
+### Siku ya 3. Kuchagua na kusanifu
 :::
 
 | Saa | Kipindi | Kiongozi | Slaidi |
@@ -58,18 +68,14 @@ Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha warsha ya Kuchambua, vipindi 20
 | 16:00 | Kufunga | | |
 
 ::: {.day-head}
-### Siku ya 4, Ijumaa. Mkutano wa ndani wa mradi
+### Siku ya 4. Mkutano wa ndani wa mradi
 :::
 
 Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.
 
-## Njia ya Kuchambua
+## Warsha ya Kuchambua
 
-Vipindi 20 hadi 25 vinahudumia makundi mawili. Wataalamu walio katikati ya taaluma zao, kama timu za mifumo ya kitaifa ya utafiti wa kilimo, huchukua uchambuzi kama warsha peke yake, wanapokuwa na data za jaribio lao la kwanza. Wanafunzi wenye wiki moja au mbili za kujifunza huchukua usanifu na uchambuzi katika kozi moja. Yote mawili yako katika [kuendesha warsha](facilitate.qmd#njia-ya-kuchambua).
-
-## Warsha ya Kuchambua. Kilimo cha majaribio kinachoongozwa na data
-
-Iendeshe timu inapokuwa na data za jaribio lake la kwanza. Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu kila timu kuchambua jaribio lake na wawezeshaji na kuwasilisha matokeo.
+**Kilimo cha majaribio kinachoongozwa na data.** Iendeshe timu inapokuwa na data za jaribio lake la kwanza. Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu kila timu kuchambua jaribio lake na wawezeshaji na kuwasilisha matokeo.
 
 ::: {.day-head}
 ### Siku ya 1. Kuchambua
@@ -96,7 +102,7 @@ Iendeshe timu inapokuwa na data za jaribio lake la kwanza. Siku moja inashughuli
 | 15:00 | Kila timu inawasilisha matokeo yake | Timu | |
 | 16:00 | Kufunga |  | |
 
-## Kozi kamili kwa wanafunzi, wiki moja au mbili
+## Kozi kamili
 
 Usanifu kwanza na uchambuzi baadaye, katika kozi moja. Wanafunzi hawana jaribio lao, kwa hiyo uchambuzi unatumia majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Mwenyeji anaongeza alama za kozi na tathmini, na [maelezo ya kozi](course.qmd) yanatoa matokeo ya kujifunza.
 
@@ -105,21 +111,25 @@ Usanifu kwanza na uchambuzi baadaye, katika kozi moja. Wanafunzi hawana jaribio 
 :::
 
 | Siku | Mada | Vipindi |
-|---|---|---|
+|---|----------|----------|
 | 1 | Kuelewa | 01 hadi 06 |
 | 2 | Kufafanua | 07 hadi 13 |
 | 3 | Kuchagua na kusanifu | 14 hadi 19 |
 | 4 | Kuchambua I | 20 hadi 22 |
 | 5 | Kuchambua II | 23 hadi 25 |
 
+Wiki ya 1 inafuata ratiba za vichupo vingine viwili, na uchambuzi umegawanywa kwa siku mbili, kwa kasi ndogo zaidi.
+
 ::: {.day-head}
 ### Wiki ya 2, ya hiari. Mradi
 :::
 
 | Siku | Kazi |
-|---|---|
+|---|-----------------|
 | 1 | Chagua jaribio kutoka tricot-data, peke yako au wawili wawili, na weka swali la utafiti |
 | 2 | Jenga upangaji wa daraja na utumie modeli |
 | 3 | Linganisha machaguo na sifa, kisha pima makundi na hali ya hewa |
 | 4 | Andika uchambuzi |
 | 5 | Mawasilisho na kufunga |
+
+:::
