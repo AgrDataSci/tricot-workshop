@@ -193,7 +193,7 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 ::: {.figside}
 ![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Mapa del mundo con líneas de ClimMob a grupos de agricultores en Centroamérica, África occidental, África oriental y Asia del Sur"}
 
-- App ODK Collect (Android)
+- ODK Collect en [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android), [FormShare](https://apps.apple.com/app/id6790811013) en iPhone
 - Datos recogidos en papel y enviados por Enketo o una plantilla de Excel
 - Código QR, a cargo del agricultor (probado en Noruega)
 :::
