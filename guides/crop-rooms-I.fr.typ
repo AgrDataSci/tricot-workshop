@@ -1,4 +1,4 @@
-// Salles par culture I guide. Atelier de conception expérimentale, part of maniva.
+// Groupes de travail par culture I guide. Atelier de conception expérimentale, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.fr.typ guides/crop-rooms-I.fr.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Salles par culture I. Le problème signalé est-il le vrai problème ?", author: "Kauê de Sousa")
+#set document(title: "Groupes de travail par culture I. Le problème signalé est-il le vrai problème ?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[ATELIER DE CONCEPTION EXPÉRIMENTALE · TRAVAIL EN GROUPE · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Salles par culture I]
+#text(size: 20pt, weight: "bold")[Groupes de travail par culture I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Le problème signalé est-il le vrai problème ?]
 
@@ -116,7 +116,7 @@
     [*À éviter* comprendre, explorer, améliorer],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Reportez le problème dans la rubrique « Problème exploré et validé » du canevas du cas. Il servira de point de départ aux Salles par culture II.]
+  #text(size: 8.5pt)[Reportez le problème dans la rubrique « Problème exploré et validé » du canevas du cas. Il servira de point de départ aux Groupes de travail par culture II.]
 ]
 
 #v(1fr)

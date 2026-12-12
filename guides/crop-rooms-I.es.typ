@@ -1,4 +1,4 @@
-// Salas por cultivo I guide. Taller de Diseño Experimental, part of maniva.
+// Grupos de trabajo por cultivo I guide. Taller de Diseño Experimental, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.es.typ guides/crop-rooms-I.es.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Salas por cultivo I. ¿El problema señalado es el problema real?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabajo por cultivo I. ¿El problema señalado es el problema real?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[TALLER DE DISEÑO EXPERIMENTAL · TRABAJO EN GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Salas por cultivo I]
+#text(size: 20pt, weight: "bold")[Grupos de trabajo por cultivo I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[¿El problema señalado es el problema real?]
 
@@ -116,7 +116,7 @@
     [*Eviten* comprender, explorar, mejorar],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Anoten el problema en el recuadro «Problema explorado y validado» del lienzo del caso. Las Salas por cultivo II parten de ese problema.]
+  #text(size: 8.5pt)[Anoten el problema en el recuadro «Problema explorado y validado» del lienzo del caso. Los Grupos de trabajo por cultivo II parten de ese problema.]
 ]
 
 #v(1fr)

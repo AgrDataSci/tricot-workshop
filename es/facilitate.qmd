@@ -19,7 +19,7 @@ translation: draft
 
 | Duración | Mantener |
 |---|---|
-| Medio día | 01, 03, 05 y una sala por cultivo |
+| Medio día | 01, 03, 05 y un grupo de trabajo por cultivo |
 | Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
 | Taller Analizar | Sesiones 20 a 25 en un día después del primer ensayo, y un segundo día opcional con el ensayo del equipo |
@@ -38,15 +38,15 @@ El análisis es para quienes van a analizar los datos, no para toda la sala de u
 
 ## Sesiones de grupo
 
-Los equipos trabajan en salas por cultivo, agrupados por cultivo y país. Cada sala llena un bloque del lienzo del caso de la sesión 01.
+Los equipos trabajan en grupos de trabajo por cultivo, agrupados por cultivo y país. Cada grupo llena un bloque del lienzo del caso de la sesión 01.
 
-| Sala | Pregunta | Resultado |
+| Grupo | Pregunta | Resultado |
 |---|---|---|
 | I | ¿El problema reportado es el problema real? | Problema validado, evidencia a recolectar |
 | II | ¿Qué opciones podrían resolverlo, y qué preguntamos? | Espacio de soluciones, pregunta de investigación |
 | Planificación | ¿Qué hacemos ahora? | Diseño del ensayo, plan de datos, acciones |
 
-Imprima la [guía y hoja de trabajo de Salas por cultivo I](../guides/crop-rooms-I.es.pdf) y la de [Salas por cultivo II](../guides/crop-rooms-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por sala.
+Imprima la [guía y hoja de trabajo de Grupos de trabajo por cultivo I](../guides/crop-rooms-I.es.pdf) y la de [Grupos de trabajo por cultivo II](../guides/crop-rooms-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por grupo.
 
 ## Prepararse como facilitador
 

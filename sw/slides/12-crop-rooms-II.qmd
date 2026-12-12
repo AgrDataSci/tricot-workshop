@@ -1,5 +1,5 @@
 ---
-title: "Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti"
+title: "Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti"
 description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg

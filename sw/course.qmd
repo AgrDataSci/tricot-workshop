@@ -59,7 +59,7 @@ Mwanafunzi anaweza
 
 ## Mbinu za kufundisha na kufanya kazi
 
-Mihadhara mifupi, vyumba vya mazao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Mihadhara mifupi, vikundi vya kazi kwa zao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Mahitaji ya awali na programu
 

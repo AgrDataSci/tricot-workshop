@@ -1,4 +1,4 @@
-// Salas por cultura I guide. Oficina de Delineamento Experimental, part of maniva.
+// Grupos de trabalho por cultura I guide. Oficina de Delineamento Experimental, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.pt.typ guides/crop-rooms-I.pt.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Salas por cultura I. O problema relatado é o problema real?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabalho por cultura I. O problema relatado é o problema real?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[OFICINA DE DELINEAMENTO EXPERIMENTAL · TRABALHO EM GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Salas por cultura I]
+#text(size: 20pt, weight: "bold")[Grupos de trabalho por cultura I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[O problema relatado é o problema real?]
 
@@ -116,7 +116,7 @@
     [*Evitem* compreender, explorar, melhorar],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Registrem o problema no quadro «Problema explorado e validado» do painel do caso. Ele será o ponto de partida das Salas por cultura II.]
+  #text(size: 8.5pt)[Registrem o problema no quadro «Problema explorado e validado» do painel do caso. Ele será o ponto de partida dos Grupos de trabalho por cultura II.]
 ]
 
 #v(1fr)

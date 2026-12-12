@@ -59,7 +59,7 @@ L'étudiant sait
 
 ## Méthodes d'enseignement et de travail
 
-De courts exposés, des salles par culture où les équipes travaillent sur leurs propres cas, des exercices pratiques sur des cas d'usage testés de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) et, en semaine 2, un projet sur un essai public de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+De courts exposés, des groupes de travail par culture où les équipes travaillent sur leurs propres cas, des exercices pratiques sur des cas d'usage testés de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) et, en semaine 2, un projet sur un essai public de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Prérequis et logiciels
 

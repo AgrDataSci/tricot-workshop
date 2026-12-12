@@ -30,7 +30,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | 10:30 | A participação no melhoramento de culturas | FacilitadorOficina | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introdução à abordagem tricot | FacilitadorOficina | [abrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lições aprendidas com o tricot no país anfitrião e em outros países | FacilitadorOficina | [abrir](slides/04-lessons-learned.qmd) |
-| 13:30 | O problema por trás do problema, e Salas por cultura I | FacilitadorOficina, facilitadores das salas | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | O problema por trás do problema, e Grupos de trabalho por cultura I | FacilitadorOficina, facilitadores dos grupos | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | 15:10 | tricot na prática I. Degustação de chocolate | FacilitadorOficina | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Encerramento | | |
 
@@ -45,7 +45,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | 09:45 | Dos resultados às decisões | FacilitadorOficina | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | O que o tricot pode e não pode testar | FacilitadorOficina | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Definir os objetivos do ensaio. Seleção de participantes e variedades | FacilitadorOficina | [abrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Salas por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-crop-rooms-II.qmd) |
 | 13:30 | Orçamento de ensaios tricot | FacilitadorOficina | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lições aprendidas com o tricot no país anfitrião | OrganizaçãoAnfitriã | |
 | 15:00 | Visita ao banco de germoplasma ou ao campo | OrganizaçãoAnfitriã | |

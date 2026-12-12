@@ -1,5 +1,5 @@
 ---
-title: "Salas por cultivo II. Espacio de soluciones y preguntas de investigación"
+title: "Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación"
 description: "Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
@@ -83,7 +83,7 @@ Pregunta de investigación
 
 :::
 
-[[Guía de la sala y hoja de trabajo (PDF)](../../guides/crop-rooms-II.es.pdf)]{.lead}
+[[Guía del grupo y hoja de trabajo (PDF)](../../guides/crop-rooms-II.es.pdf)]{.lead}
 
 ## Características y G×E
 

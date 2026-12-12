@@ -220,7 +220,7 @@ Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha saba
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vyumba vya mazao, uliza kila maelezo yalipatikanaje.
+Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vikundi vya kazi kwa zao, uliza kila maelezo yalipatikanaje.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -230,10 +230,10 @@ Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya ma
 [Picha: Kauê de Sousa]{.credit}
 
 ::: notes
-Chumba cha zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
+Kikundi cha kazi kwa zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
 :::
 
-## Vyumba vya mazao I (dak 60)
+## Vikundi vya kazi kwa zao I (dak 60)
 
 ::: {.flow}
 

@@ -220,7 +220,7 @@ Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten e
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger et ses collègues ont passé en revue 16 études sur les contraintes de productivité des cultures et classé les méthodes selon qui contrôle le processus et dont l'avis est représenté. Ils ont ensuite comparé groupes de discussion, enquêtes individuelles et données de terrain dans quatre localités du Tigré, en Éthiopie. Les méthodes ne s'accordaient pas sur les contraintes. Les enquêtes et les données de terrain donnaient aussi des classements semblables dans les quatre localités, et masquaient donc les différences entre lieux. Leur conseil est de justifier le choix de la méthode avant de commencer. Dans les salles par culture, demandez comment chaque explication a été trouvée.
+Kraaijvanger et ses collègues ont passé en revue 16 études sur les contraintes de productivité des cultures et classé les méthodes selon qui contrôle le processus et dont l'avis est représenté. Ils ont ensuite comparé groupes de discussion, enquêtes individuelles et données de terrain dans quatre localités du Tigré, en Éthiopie. Les méthodes ne s'accordaient pas sur les contraintes. Les enquêtes et les données de terrain donnaient aussi des classements semblables dans les quatre localités, et masquaient donc les différences entre lieux. Leur conseil est de justifier le choix de la méthode avant de commencer. Dans les groupes de travail par culture, demandez comment chaque explication a été trouvée.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -230,10 +230,10 @@ Kraaijvanger et ses collègues ont passé en revue 16 études sur les contrainte
 [Photo : Kauê de Sousa]{.credit}
 
 ::: notes
-Salle par culture en Équateur. Groupes par culture et par pays, agriculteurs et personnel technique ensemble.
+Groupe de travail par culture en Équateur. Groupes par culture et par pays, agriculteurs et personnel technique ensemble.
 :::
 
-## Salles par culture I (60 min)
+## Groupes de travail par culture I (60 min)
 
 ::: {.flow}
 
@@ -263,7 +263,7 @@ Quelles preuves permettent de les départager
 
 :::
 
-[[Guide de salle et fiche de travail (PDF)](../../guides/crop-rooms-I.fr.pdf)]{.lead}
+[[Guide de groupe et fiche de travail (PDF)](../../guides/crop-rooms-I.fr.pdf)]{.lead}
 
 ## Merci {.thanks background-color="#ffffff"}
 

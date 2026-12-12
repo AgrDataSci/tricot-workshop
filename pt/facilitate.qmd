@@ -19,7 +19,7 @@ translation: draft
 
 | Duração | Manter |
 |---|---|
-| Meio dia | 01, 03, 05 e uma sala por cultura |
+| Meio dia | 01, 03, 05 e um grupo de trabalho por cultura |
 | Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
 | Oficina Analisar | Sessões 20 a 25 num dia depois do primeiro ensaio, e um segundo dia opcional com o ensaio da equipe |
@@ -38,15 +38,15 @@ A análise é para quem vai analisar os dados, não para a sala toda de uma ofic
 
 ## Sessões em grupo
 
-As equipes trabalham em salas por cultura, agrupadas por cultura e país. Cada sala preenche um bloco do canvas do caso da sessão 01.
+As equipes trabalham em grupos de trabalho por cultura, agrupadas por cultura e país. Cada grupo preenche um bloco do canvas do caso da sessão 01.
 
-| Sala | Pergunta | Resultado |
+| Grupo | Pergunta | Resultado |
 |---|---|---|
 | I | O problema relatado é o problema real? | Problema validado, evidências a coletar |
 | II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
 | Planejamento | O que fazemos agora? | Planejamento do ensaio, plano de dados, ações |
 
-Imprima o [guia e a folha de trabalho das Salas por cultura I](../guides/crop-rooms-I.pt.pdf) e os das [Salas por cultura II](../guides/crop-rooms-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por sala.
+Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/crop-rooms-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/crop-rooms-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
 
 ## Preparar-se como facilitador
 

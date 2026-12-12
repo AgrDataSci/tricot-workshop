@@ -30,7 +30,7 @@ Trois programmes utilisent les mêmes séances. Choisissez-en un dans le tableau
 | 10:30 | La participation dans l'amélioration des cultures | FacilitateurAtelier | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introduction à l'approche tricot | FacilitateurAtelier | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Leçons tirées de tricot dans le pays hôte et ailleurs | FacilitateurAtelier | [ouvrir](slides/04-lessons-learned.qmd) |
-| 13:30 | Le problème derrière le problème, et Salles par culture I | FacilitateurAtelier, facilitateurs des salles | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | Le problème derrière le problème, et Groupes de travail par culture I | FacilitateurAtelier, facilitateurs des groupes | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
 | 15:10 | tricot en pratique I. Dégustation de chocolat | FacilitateurAtelier | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Clôture | | |
 
@@ -45,7 +45,7 @@ Trois programmes utilisent les mêmes séances. Choisissez-en un dans le tableau
 | 09:45 | Des résultats aux décisions | FacilitateurAtelier | [ouvrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Ce que tricot peut et ne peut pas tester | FacilitateurAtelier | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Définir les objectifs de l'essai. Choix des participants et des variétés | FacilitateurAtelier | [ouvrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Salles par culture II. Espace des solutions et questions de recherche | FacilitateurAtelier | [ouvrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Groupes de travail par culture II. Espace des solutions et questions de recherche | FacilitateurAtelier | [ouvrir](slides/12-crop-rooms-II.qmd) |
 | 13:30 | Budgétiser les essais tricot | FacilitateurAtelier | [ouvrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Leçons tirées de tricot dans le pays hôte | OrganisationHôte | |
 | 15:00 | Visite de la banque de gènes ou du terrain | OrganisationHôte | |

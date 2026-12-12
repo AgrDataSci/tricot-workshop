@@ -52,7 +52,7 @@ Por qué tricot, cómo funciona, y el problema detrás del problema.
 | **La participación en el mejoramiento de cultivos**<br>[De Fisher y Gosset a la participación de agricultores y los ensayos descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introducción al enfoque tricot**<br>[Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de ClimMob.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
 | **Lecciones aprendidas de tricot**<br>[Lo que una década de ensayos tricot ha mostrado, con ejemplos de Tanzania y otros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
-| **El problema detrás del problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa. Cierra con Salas por cultivo I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| **El problema detrás del problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa. Cierra con Grupos de trabajo por cultivo I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | **tricot en la práctica I. Ejercicio de degustación**<br>[Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos en ClimMob.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Enmarcar
@@ -66,7 +66,7 @@ De los resultados a las decisiones, objetivos del ensayo y preguntas de investig
 | **De los resultados a las decisiones**<br>[Maní en Tanzania, de los ordenamientos de preferencias de los agricultores a decisiones sobre mejoramiento genético, sistemas de semillas y escalamiento.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la evaluación de pertinencia y las alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Definir los objetivos del ensayo. Selección de participantes y variedades**<br>[Qué, quiénes, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
-| **Salas por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
+| **Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
 | **Presupuesto de ensayos tricot**<br>[Los factores de costo de un ensayo tricot y las plantillas de presupuesto.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Diseñar

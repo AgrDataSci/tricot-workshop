@@ -1,4 +1,4 @@
-// Vyumba vya mazao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
+// Vikundi vya kazi kwa zao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.sw.typ guides/crop-rooms-I.sw.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Vyumba vya mazao I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
+#set document(title: "Vikundi vya kazi kwa zao I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[WARSHA YA USANIFU WA MAJARIBIO · KAZI YA VIKUNDI · DAKIKA 60]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Vyumba vya mazao I]
+#text(size: 20pt, weight: "bold")[Vikundi vya kazi kwa zao I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Je, tatizo lililoripotiwa ndilo tatizo halisi?]
 
@@ -116,7 +116,7 @@
     [*Epukeni* elewa, chunguza, boresha],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vyumba vya mazao II vitaanzia.]
+  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vikundi vya kazi kwa zao II vitaanzia.]
 ]
 
 #v(1fr)
