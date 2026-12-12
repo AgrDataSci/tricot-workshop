@@ -1,7 +1,7 @@
 # Where does the in-depth analysis of tricot data go?
 
 **Status:** proposed
-**Sessions:** `slides/20-analysis-project-setup.qmd` to `slides/24-who-prefers-what-and-where.qmd`
+**Sessions:** `slides/20-analysis-project-setup.qmd` to `slides/25-analysis-in-r-instat.qmd`
 **Tried in:** not yet tried. The content comes from the 2021 to 2024 course in AgrDataSci/cb-tricot-analysis
 
 ## Question
@@ -10,7 +10,7 @@ The workshop is a design process, and session 07 gives everyone a short view of 
 
 ## Choice and why
 
-An optional Analyse track of five sessions in this workshop, 20 to 24, which replaces the older course in AgrDataSci/cb-tricot-analysis.
+An optional Analyse track of six sessions in this workshop, 20 to 25, which replaces the older course in AgrDataSci/cb-tricot-analysis.
 
 - One set of materials to keep current, in one design, with the same translations, certificates and site.
 - The hands-on work runs the use cases of tricot-analysis-workflows, which are tested and carry a Python translation checked against R. The slides hold no code that is not tested elsewhere, except short examples that mirror the use cases and the package documentation.

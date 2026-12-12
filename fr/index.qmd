@@ -84,7 +84,7 @@ ClimMob, plan d'essai, gouvernance des données et communs.
 
 ## Analyser
 
-Un parcours optionnel pour analystes, gestionnaires de données et étudiants, en journée supplémentaire ou en cours à part entière. Chaque séance se termine par une pratique sur les cas d'usage de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), en R ou en Python.
+Un parcours optionnel pour analystes, gestionnaires de données et étudiants, en journée supplémentaire ou en cours à part entière. Chaque séance se termine par une pratique sur les cas d'usage de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), en R ou en Python, et la dernière montre la même analyse dans R-Instat.
 
 | Séance | Min | Diapositives |
 |---|---|---|
@@ -93,6 +93,7 @@ Un parcours optionnel pour analystes, gestionnaires de données et étudiants, e
 | **De ClimMob aux classements**<br>[Récupérer les données de ClimMob ou de tricot-data, construire les classements et les contrôler avant l'ajustement.]{.muted} | 45 | [ouvrir](slides/22-from-climmob-to-rankings.qmd) |
 | **Quelles options, et quels caractères**<br>[La valeur face au témoin, la solidité de l'ordre, et les caractères qui orientent le choix.]{.muted} | 45 | [ouvrir](slides/23-which-varieties-which-traits.qmd) |
 | **Qui préfère quoi, et où**<br>[Groupes d'utilisateurs et climat, avec des tests du rapport de vraisemblance et des arbres de Plackett-Luce.]{.muted} | 60 | [ouvrir](slides/24-who-prefers-what-and-where.qmd) |
+| **Analyser sans code dans R-Instat**<br>[Le menu Tricot de R-Instat, de l'import depuis ClimMob aux modèles de Plackett-Luce, pour les équipes qui n'écrivent pas de code.]{.muted} | 30 | [ouvrir](slides/25-analysis-in-r-instat.qmd) |
 
 ## Planifier
 

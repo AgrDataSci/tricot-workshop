@@ -84,7 +84,7 @@ ClimMob, usanifu wa jaribio, usimamizi wa data na rasilimali za pamoja.
 
 ## Kuchambua
 
-Njia ya hiari kwa wachambuzi, wasimamizi wa data na wanafunzi, kama siku ya ziada au kozi peke yake. Kila kipindi kinaishia kwa mazoezi kwenye mifano ya matumizi ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), kwa R au Python.
+Njia ya hiari kwa wachambuzi, wasimamizi wa data na wanafunzi, kama siku ya ziada au kozi peke yake. Kila kipindi kinaishia kwa mazoezi kwenye mifano ya matumizi ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), kwa R au Python, na cha mwisho kinaonyesha uchambuzi ule ule katika R-Instat.
 
 | Kipindi | Dak | Slaidi |
 |---|---|---|
@@ -93,6 +93,7 @@ Njia ya hiari kwa wachambuzi, wasimamizi wa data na wanafunzi, kama siku ya ziad
 | **Kutoka ClimMob hadi upangaji wa daraja**<br>[Pata data kutoka ClimMob au tricot-data, jenga upangaji na uhakiki kabla ya kuendesha modeli.]{.muted} | 45 | [fungua](slides/22-from-climmob-to-rankings.qmd) |
 | **Machaguo yapi, na sifa zipi**<br>[Thamani dhidi ya kigezo, uhakika wa mpangilio, na sifa zinazoongoza uchaguzi.]{.muted} | 45 | [fungua](slides/23-which-varieties-which-traits.qmd) |
 | **Nani anapendelea nini, na wapi**<br>[Makundi ya watumiaji na hali ya hewa, kwa majaribio ya uwiano wa uwezekano na miti ya Plackett-Luce.]{.muted} | 60 | [fungua](slides/24-who-prefers-what-and-where.qmd) |
+| **Uchambuzi bila msimbo katika R-Instat**<br>[Menyu ya Tricot ya R-Instat, kutoka kuleta data za ClimMob hadi modeli za Plackett-Luce, kwa timu zisizoandika msimbo.]{.muted} | 30 | [fungua](slides/25-analysis-in-r-instat.qmd) |
 
 ## Kupanga
 

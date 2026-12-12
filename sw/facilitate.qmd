@@ -22,7 +22,7 @@ translation: draft
 | Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
-| Siku moja zaidi | Njia ya Kuchambua, 20 hadi 24, kwa wachambuzi na wanafunzi, baada ya siku nne au kama kozi peke yake |
+| Siku moja zaidi | Njia ya Kuchambua, 20 hadi 25, kwa wachambuzi na wanafunzi, baada ya siku nne au kama kozi peke yake |
 
 [Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne.
 

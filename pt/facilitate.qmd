@@ -22,7 +22,7 @@ translation: draft
 | Meio dia | 01, 03, 05 e uma sala por cultura |
 | Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
-| Mais um dia | A trilha Analisar, 20 a 24, para analistas e estudantes, depois dos quatro dias ou como curso à parte |
+| Mais um dia | A trilha Analisar, 20 a 25, para analistas e estudantes, depois dos quatro dias ou como curso à parte |
 
 A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias.
 

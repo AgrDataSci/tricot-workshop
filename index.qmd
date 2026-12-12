@@ -77,7 +77,7 @@ ClimMob, trial design, data governance and the commons.
 
 ## Analyse
 
-An optional track for analysts, data managers and students, as an extra day or a course of its own. Each session ends with hands-on work on the use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), in R or Python.
+An optional track for analysts, data managers and students, as an extra day or a course of its own. Each session ends with hands-on work on the use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), in R or Python, and the last one shows the same analysis in R-Instat.
 
 | Session | Min | Slides |
 |---|---|---|
@@ -86,6 +86,7 @@ An optional track for analysts, data managers and students, as an extra day or a
 | **From ClimMob to rankings**<br>[Get the data from ClimMob or tricot-data, build rankings and check them before fitting.]{.muted} | 45 | [open](slides/22-from-climmob-to-rankings.qmd) |
 | **Which options, and which traits**<br>[Worth against the check, how sure the order is, and the traits that drive the choice.]{.muted} | 45 | [open](slides/23-which-varieties-which-traits.qmd) |
 | **Who prefers what, and where**<br>[Groups of users and climate, with likelihood ratio tests and Plackett-Luce trees.]{.muted} | 60 | [open](slides/24-who-prefers-what-and-where.qmd) |
+| **Analysis without code in R-Instat**<br>[The Tricot menu of R-Instat, from ClimMob import to Plackett-Luce models, for teams who do not write code.]{.muted} | 30 | [open](slides/25-analysis-in-r-instat.qmd) |
 
 ## Plan
 
