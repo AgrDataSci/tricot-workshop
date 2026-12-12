@@ -8,11 +8,11 @@ title-slide-attributes:
   data-credit: "Photo: Neil Palmer"
 ---
 
-## {background-image="../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [“Are we working on the right problem?”]{.band .center}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 The first risk Erika Hall lists in Just Enough Research (2013). Ask the room for one example.

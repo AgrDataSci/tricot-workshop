@@ -78,11 +78,11 @@ Use chocolate, a local snack or a dish of the crop. Prepare 6 to 8 options, code
 | 8 | Cocoa content |
 | 9 | Overall preference |
 
-## {background-image="../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/vietnam-paddy-field.jpg" background-size="cover" background-position="center" .photo}
 
 [Results come back in the next session.]{.band .bottom}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: Mohri, UN-CECAR (CC BY 2.0)]{.credit}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

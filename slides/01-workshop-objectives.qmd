@@ -8,11 +8,11 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}
 
 [tricot is an approach. Your case is the work.]{.band .bottom}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: Brad Collis, DFAT (CC BY 2.0)]{.credit}
 
 ## Before and during the workshop
 

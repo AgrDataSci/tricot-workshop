@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0 or CC BY 3.0 Brazil, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -45,7 +45,12 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
 | benin-35.jpg | Two hands beside cards A, B and C and three leaves, laid on a solar panel | Neil Palmer | any | yes |
 | benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
+| brazil-eggplant.jpg | Eggplant fruit under insect-damaged leaves in an organic plantation, Brazil | José Cruz, Agência Brasil, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P%C3%A9_de_berinjela.jpg) (CC BY 3.0 BR) | any | yes |
+| brazil-market-cara.jpg | Market stall with yam (cará), one cut to show purple flesh, sweet potato, guava and limes, Brazil, portrait | Kauê de Sousa | any | no |
+| brazil-market-cassava.jpg | Cassava (macaxeira) sellers under the roof of a large market, Brazil, portrait | Kauê de Sousa | any | no |
+| brazil-market-roots.jpg | Market stall with sweet potato, yam (cará) and limes, shoppers behind, Brazil, portrait | Kauê de Sousa | any | no |
 | brazil-peach-palm-market.jpg | Bunches of peach palm fruit, yellow, green and red, at a market in Belém, Brazil | Kauê de Sousa | any | no |
+| cambodia-rice-transplanting.jpg | Farmers transplanting rice seedlings side by side, Cambodia | Brad Collis, DFAT photo library, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cambodian_farmers_planting_rice.jpg) (CC BY 2.0) | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
 | central-america-agroforest-landscape.jpg | Agroforestry landscape with shade trees and a forested hill under cloud, Honduras | Kauê de Sousa | any | no |
 | central-america-agroforest-understory.jpg | Agroforestry plot, broad-leaved crop under thin trees on a slope, Honduras | Kauê de Sousa | any | no |
@@ -84,6 +89,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
 | india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
+| laos-market.jpg | Roadside fruit market under umbrellas below forested hills, Laos, portrait | Kauê de Sousa | any | no |
 | laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
 | laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
 | laos-workshop-web.jpg | tricot workshop in Laos, participants holding a web of string | Kauê de Sousa | any | no |
@@ -163,6 +169,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
+| vietnam-paddy-field.jpg | Paddy fields after transplanting, farmers at work, Vietnam | Mohri, UN-CECAR, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paddy_field,_Vietnam.jpg) (CC BY 2.0) | any | yes |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
