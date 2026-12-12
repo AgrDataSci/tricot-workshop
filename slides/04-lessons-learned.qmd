@@ -2,10 +2,10 @@
 title: "Lessons learned from tricot"
 description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/nepal-rice-terraces.jpg
+  data-background-image: ../assets/img/photos/benin-30.jpg
   data-background-size: cover
-  data-background-position: "center 58%"
-  data-credit: "Photo: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
 ---
 
 ## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
