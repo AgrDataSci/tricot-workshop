@@ -117,6 +117,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
 | rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-hand.jpg | Rice panicles resting on an open hand | Kauê de Sousa | small | no |
+| rstudio-tricot-code.jpg | RStudio on a laptop with R code that turns tricot data into rankings, portrait | Kauê de Sousa | any | no |
 | smart-phone.jpg | Woman smiling, using a tablet | Georgina Smith (CIAT) | small | yes |
 | soil-hand.jpg | Hand holding a seedling in soil, close | Georgina Smith (CIAT) | small | yes |
 | station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any | no |
@@ -167,6 +168,8 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-02.jpg | Ripening terraced rice, forest and mountains, landscape | Kauê de Sousa | small | no |
 | terraced-rice-shrine-01.jpg | Terraced rice with a small pagoda shrine and trees, hills behind | Kauê de Sousa | small | no |
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
+| training-petunias-climmob.jpg | Three potted petunias labelled A, B and C beside a laptop and a tablet showing a ClimMob project, training course, participant name on screen blurred, portrait | Kauê de Sousa | any | no |
+| training-petunias-team.jpg | Training participants at laptops and tablets recording a petunia evaluation, a package QR label on the table, portrait | Kauê de Sousa | any | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
@@ -176,5 +179,6 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small | yes |
+| workshop-laptops-icraf.jpg | Workshop participants at laptops around a long table at ICRAF, a speaker standing, portrait | Kauê de Sousa | any | no |
 
 `maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

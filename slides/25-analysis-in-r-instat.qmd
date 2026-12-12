@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/ecuador-workshop-05.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/training-petunias-team.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [The same models, from menus instead of code.]{.band .bottom}
 
