@@ -2,10 +2,10 @@
 title: "La participación en el mejoramiento de cultivos"
 description: "De Fisher y Gosset a la participación de agricultores y los ensayos descentralizados"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/central-america-farmer-agroforest.jpg
+  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
-  data-background-position: "center 100%"
-  data-credit: "Foto: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Foto: Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
 source-commit: 0bdddfe
 translation: draft
