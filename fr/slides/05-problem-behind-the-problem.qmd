@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 54a5d7f
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -57,7 +57,7 @@ La demande de caractère était réelle. La cause se trouvait après la récolte
 
 ## Histoire 2. Fonio, Nigeria et Bénin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Histoire 2. Fonio, Nigeria et Bénin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio moissonné et entassé au champ, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Conduite. Des arbres en brise-vent, avec d'autres bénéfices.
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 La réponse par la sélection n'est pas fausse, ce n'est simplement pas l'option la moins chère. La photo donne le contexte et ne montre pas la culture de l'histoire.

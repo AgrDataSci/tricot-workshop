@@ -2,12 +2,12 @@
 title: "Nani anapendelea nini, na wapi"
 description: "Makundi ya watumiaji na hali ya hewa kama vigezo, kwa majaribio ya uwiano wa uwezekano na miti ya Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/norway-spring-farm.jpg
+  data-background-image: ../../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center 45%"
+  data-background-position: "center 80%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 4eb1a99
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -304,7 +304,7 @@ Rudia kwa siku 30 na 90. Je, mgawanyiko unabaki?
 Mfano wa matumizi unatumia alpha 0.01, chaguo la tahadhari kwa seti za data zenye zaidi ya takriban washiriki 5,000 au mapitio makali. Katika kilimo, gharama ya kutofanya chochote inaweza kuzidi thamani ya p iliyo juu kidogo ya 0.05, kwa hiyo soma thamani ya p kama ushahidi, si kama ndiyo au hapana. Ripoti jinsi mgawanyiko unavyobadilika na kipindi.
 :::
 
-## {background-image="../../assets/img/photos/terraced-rice-shrine-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Mgawanyiko si sababu. Hali ya hewa huja na udongo, usimamizi na watu.]{.band .bottom}
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: 54a5d7f
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -81,11 +81,11 @@ Tumia chokoleti, kitafunio cha kienyeji au chakula cha zao. Andaa chaguo 6 hadi 
 | 8 | Kiasi cha kakao |
 | 9 | Pendeleo la jumla |
 
-## {background-image="../../assets/img/photos/vietnam-paddy-field.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 100%" .photo}
 
 [Matokeo yatarudi katika kipindi kijacho.]{.band .bottom}
 
-[Picha: Mohri, UN-CECAR (CC BY 2.0)]{.credit}
+[Picha: Mabel Nabateregga]{.credit}
 
 ## Asanteni {.thanks background-color="#ffffff"}
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 54a5d7f
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -57,7 +57,7 @@ A demanda pela característica era real. A causa estava depois da colheita. A fo
 
 ## História 2. Fonio, Nigéria e Benin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="História 2. Fonio, Nigéria e Benin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio colhido e empilhado no campo, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Manejo. Árvores como quebra-ventos, com outros benefícios.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 A resposta do melhoramento não está errada, só não é a opção mais barata. A foto dá o contexto e não mostra a cultura da história.

@@ -2,12 +2,12 @@
 title: "Quem prefere o quê, e onde"
 description: "Grupos de usuários e clima como covariáveis, com testes da razão de verossimilhança e árvores de Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/norway-spring-farm.jpg
+  data-background-image: ../../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center 45%"
+  data-background-position: "center 80%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 4eb1a99
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -304,7 +304,7 @@ Refazer com 30 e 90 dias. A divisão se mantém?
 O caso de uso usa alfa 0,01, a escolha conservadora para conjuntos de dados acima de cerca de 5.000 participantes ou uma revisão exigente. Na agricultura, o custo de não fazer nada pode superar um valor p logo acima de 0,05, então leia o valor p como evidência, não como um sim ou não. Reporte como a divisão muda com a janela.
 :::
 
-## {background-image="../../assets/img/photos/terraced-rice-shrine-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Uma divisão não é uma causa. O clima vem junto com solos, manejo e pessoas.]{.band .bottom}
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 54a5d7f
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -57,7 +57,7 @@ Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inaonyesh
 
 ## Hadithi 2. Fonio, Nigeria na Benin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Hadithi 2. Fonio, Nigeria na Benin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio iliyovunwa na kurundikwa shambani, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Usimamizi. Miti ya kuzuia upepo, yenye faida nyingine.
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 Jibu la uboreshaji wa kijenetiki wa mazao si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.

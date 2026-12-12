@@ -2,12 +2,12 @@
 title: "Leer los resultados"
 description: "Un resumen y una lectura guiada del informe de ClimMob del ejercicio de degustación"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-21.jpg
+  data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 018da3a
+source-commit: 34e158d
 translation: draft
 ---
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 54a5d7f
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -57,7 +57,7 @@ La demanda de característica era real. La causa estaba después de la cosecha. 
 
 ## Historia 2. Fonio, Nigeria y Benín {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Historia 2. Fonio, Nigeria y Benín"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio cosechado y apilado en el campo, Malí"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Manejo. Árboles como cortavientos, con otros beneficios.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 La respuesta del mejoramiento no está mal, solo no es la opción más barata. La foto da el contexto y no muestra el cultivo de la historia.
