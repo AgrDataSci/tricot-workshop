@@ -47,10 +47,10 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
 | brazil-peach-palm-market.jpg | Bunches of peach palm fruit, yellow, green and red, at a market in Belém, Brazil | Kauê de Sousa | any | no |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
-| central-america-agroforest-landscape.jpg | Agroforestry landscape with shade trees and a forested hill under cloud, Central America | Kauê de Sousa | any | no |
-| central-america-agroforest-understory.jpg | Agroforestry plot, broad-leaved crop under thin trees on a slope, Central America | Kauê de Sousa | any | no |
-| central-america-banana-agroforest.jpg | Banana in an agroforestry system with bamboo props, Central America, portrait | Kauê de Sousa | half | no |
-| central-america-farmer-agroforest.jpg | Farmer smiling in his agroforestry plot, Central America | Kauê de Sousa | any | no |
+| central-america-agroforest-landscape.jpg | Agroforestry landscape with shade trees and a forested hill under cloud, Honduras | Kauê de Sousa | any | no |
+| central-america-agroforest-understory.jpg | Agroforestry plot, broad-leaved crop under thin trees on a slope, Honduras | Kauê de Sousa | any | no |
+| central-america-banana-agroforest.jpg | Banana in an agroforestry system with bamboo props, Honduras, portrait | Kauê de Sousa | half | no |
+| central-america-farmer-agroforest.jpg | Farmer smiling in his agroforestry plot, Honduras | Kauê de Sousa | any | no |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
 | counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | no |
