@@ -147,6 +147,15 @@ Glossary and deck terms compared with the French, Spanish, Portuguese and Swahil
 - Matching Wikipedia, no change. Crops (éleusine, mijo africano, ulezi, pois bambara, njugu mawe, kunde, caupí, feijão-caupi, pupunha, chontaduro, fonio). Design (plan en blocs incomplets équilibrés, delineamento em blocos casualizados, diseño de bloques incompletos, casualização, interacción genotipo-ambiente). Agronomy (culture associée, cultivo asociado, consórcio, mejoramiento genético, amélioration des plantes, banco de germoplasma, ugani). Teaching (acquis d'apprentissage, resultados de aprendizaje, resultados de aprendizagem, facilitateur, facilitador, ECTS).
 - For reviewers. fr Wikipedia titles citizen science "sciences participatives" (Rachel). sw Wikipedia writes fonio as "mfonio" (WorldVeg). Swahili statistics terms have no Wikipedia articles.
 
+## Wikipedia follow-up, 12 December 2026
+
+- Place names. es and pt write Ruanda in the session 04 cost table. sw writes Ecuador, while Swahili Wikipedia lists the country as Ekuador. WorldVeg to choose.
+- Numbers. fr, es and pt tables, big numbers and formulas now use the decimal comma. Thousands use a non-breaking space in fr and a point in es and pt. Two figures (session 11 checks analysis, session 24 climate window) have decimal-comma ticks in those languages. sw keeps the English style.
+- French typography. Spaces before ? ! : ; and guillemets already follow French usage. Spanish opening ¿ and ¡ already present.
+- pt. "classificação" for a farmer's ranking became "ranking" in session 04, session 11 and the session 11 figures.
+- New page, glossary.qmd in five languages, linked from the preparation page. Meanings are paraphrased, since Wikipedia is CC BY-SA, and each row links to the article in that language or to English.
+- Photos. Commons candidates with checked licences are listed for Kauê. Nothing downloaded.
+
 ## Not reviewed in this round
 
 - A line-by-line read of the 25 decks, their notes and figure labels in each language.

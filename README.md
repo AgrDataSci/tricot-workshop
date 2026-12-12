@@ -50,6 +50,7 @@ The assistant picks the sessions that fit, drafts an agenda and points to the sl
 | `facilitate.qmd` | How to adapt the programme and run the group sessions |
 | `agenda.qmd` | Example agenda to adapt, with timing and order of the sessions |
 | `course.qmd` | Course description of the full course for students, with learning outcomes, suitable for credits |
+| `glossary.qmd` | Key terms used in the sessions, paraphrased, with links to Wikipedia in each language |
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
 | `assets/img/figures/` | Figures by session. Figures with words are SVG drawn by the scripts in `script/` |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |

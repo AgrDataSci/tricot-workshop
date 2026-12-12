@@ -101,6 +101,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the working groups by crop |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
 | [course.qmd](course.qmd) | Learning outcomes and literature of the full course for students, for a host that awards credits |
+| [glossary.qmd](glossary.qmd) | Key terms with short meanings and Wikipedia links, in five languages |
 | [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Working group guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
