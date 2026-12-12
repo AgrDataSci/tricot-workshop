@@ -301,7 +301,7 @@ Refit with 30 and 90 days. Does the split hold?
 The use case runs alpha 0.01, the conservative choice for data sets above about 5,000 participants or a demanding review. In agriculture the cost of doing nothing can outweigh a p-value just above 0.05, so read the p-value as evidence, not as a go or no-go. Report how the split changes with the window.
 :::
 
-## {background-image="../assets/img/photos/laos-market.jpg" background-size="cover" background-position="center 80%" .photo}
+## {background-image="../assets/img/photos/terraced-rice-shrine-02.jpg" background-size="cover" background-position="center" .photo}
 
 [A split is not a cause. Climate comes with soils, management and people.]{.band .bottom}
 
