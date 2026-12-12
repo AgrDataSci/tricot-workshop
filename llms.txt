@@ -20,6 +20,7 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 
 - [prepare.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/prepare.qmd): self-study before the workshop
 - [agenda.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/agenda.qmd): example agenda to adapt, with timing and order of the sessions
+- [course.qmd](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/course.qmd): course description of the full course for students, with learning outcomes, suitable for credits
 - [decisions/01-workshop-as-a-design-process.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/01-workshop-as-a-design-process.md): why the workshop is built this way
 - [decisions/02-workshop-name.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/02-workshop-name.md): why the workshop has its name
 - [decisions/04-analysis-track.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/04-analysis-track.md): why the in-depth analysis is an optional track here, replacing the older cb-tricot-analysis course

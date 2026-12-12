@@ -95,7 +95,7 @@ One day covers sessions 20 to 25. A second day, optional, lets each team analyse
 
 ## Full course for students, one or two weeks
 
-Design first and analysis after, in one course. Students have no trial of their own, so the analysis uses trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). The host adds the credits and the assessment.
+Design first and analysis after, in one course. Students have no trial of their own, so the analysis uses trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). The host adds the credits and the assessment, and the [course description](course.qmd) gives the learning outcomes.
 
 ::: {.day-head}
 ### Week 1. Design and analysis

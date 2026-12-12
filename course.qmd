@@ -1,0 +1,87 @@
+---
+title: "Course description"
+subtitle: "Design of agrifood experiments with farmers and consumers, as a full course for students"
+---
+
+The workshop sessions run as one course, design first and analysis after, over one or two weeks. The course is suitable for credits in a master's or PhD programme. The host sets the credits, the assessment and the dates. The [example agenda](agenda.qmd) shows both weeks.
+
+## Overview
+
+Agricultural innovation needs products tested in real conditions, with the diverse users, environments and practices that decide whether they are adopted. On-station trials miss much of that diversity. Decentralised trials test crop varieties, food products and practices directly with users, and digital tools now let them run at scale.
+
+The course follows the path of a trial with users. Students start from a case, define the problem and the users, frame the product and its market segment, and design a trial with the tricot approach in ClimMob. They then analyse tricot data with rank-based models and turn the results into decisions for breeding, seed systems and food products.
+
+## Content
+
+| Part | Sessions | Content |
+|---|---|---|
+| Understand | 01 to 06 | Participation in crop improvement, the tricot approach, lessons learned, the problem behind the problem, a tasting exercise |
+| Frame | 07 to 13 | Results and decisions, what tricot can test, trial objectives, research questions, budgets |
+| Choose and design | 14 to 19 | Trial design in ClimMob, data standards and governance, FAIR data, the on-farm testing commons, an evaluation exercise |
+| Analyse | 20 to 25 | A project-oriented workflow, the Plackett-Luce model, rankings from ClimMob, options and traits, user groups, climate and pooled trials, R-Instat |
+| Project, optional | Week 2 | A trial from tricot-data, from the research question to a written analysis and its presentation |
+
+## Learning outcomes
+
+### Knowledge
+
+The student
+
+- understands participatory and decentralised experimentation, and how testing with users fits demand-led breeding and a design process
+- understands the tricot approach, its design as incomplete blocks and its use with farmers and consumers
+- understands heterogeneity in agricultural systems, including target environments, user groups and genotype by environment by management interactions
+- understands how trial objectives, product profiles and market segments shape a trial
+- knows ethical and FAIR principles for data from participants
+- knows rank-based models for tricot data and how they support decisions
+
+### Skills
+
+The student can
+
+- design a decentralised trial for a defined objective, and set it up in ClimMob
+- choose the options, the checks and the participants of a trial
+- manage trial data following ethical and FAIR principles
+- analyse tricot data in R or Python with a project-oriented workflow, from rankings to Plackett-Luce models and trees
+- link trial data to climate and to farm and household data, and say where results can be recommended
+- interpret results for decisions on varieties and products
+
+### General competence
+
+The student can
+
+- explain the results of a trial to breeders, partners and participants
+- reflect on the rights and the role of participants as citizen scientists
+
+## Teaching and working methods
+
+Short lectures, crop rooms where teams work on their own cases, hands-on exercises on tested use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), and, in week 2, a project on a public trial from [tricot-data](https://github.com/AgrDataSci/tricot-data).
+
+## Prerequisites and software
+
+Basic statistics. For the analysis, R or Python on a laptop, or R-Instat for a route without code. ClimMob runs in a web browser. Data collection uses ODK Collect on Android and FormShare on iPhone.
+
+## Assessment
+
+The host sets it. The written analysis and the presentation of the project in week 2 suit it.
+
+## Literature
+
+### Required
+
+- Chase R et al. (2026) Product testing with users in agriculture and food. Bioversity International. <https://learn.climmob.net>
+- de Sousa K et al. (2024) The tricot approach. An agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. <https://doi.org/10.1007/s13593-023-00937-1>
+- van Etten J et al. (2019) Crop variety management for climate adaptation supported by citizen science. PNAS 116(10), 4194–4199. <https://doi.org/10.1073/pnas.1813720116>
+- Turner HL et al. (2020) Modelling rankings in R. The PlackettLuce package. Computational Statistics 35, 1027–1057. <https://doi.org/10.1007/s00180-020-00959-3>
+
+### Recommended
+
+- van Etten J et al. (2019) First experiences with a novel farmer citizen science approach. Experimental Agriculture 55(S1), 275–296. <https://doi.org/10.1017/S0014479716000739>
+- Coe R (2002) Analyzing ranking and rating data from participatory on-farm trials. In Bellon MR, Reeves J (eds) Quantitative analysis of data from participatory methods in plant breeding. CIMMYT, 44–65. <https://knowledgecenter.cimmyt.org/bib/5626>
+- de Sousa K et al. (2021) Data-driven decentralized breeding increases prediction accuracy in a challenging crop production environment. Communications Biology 4, 944. <https://doi.org/10.1038/s42003-021-02463-w>
+- Brown D et al. (2022) Rank-based data synthesis of common bean on-farm trials across four Central American countries. Crop Science 62(6), 2246–2266. <https://doi.org/10.1002/csc2.20817>
+- de Sousa K et al. (2023) gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. <https://doi.org/10.1016/j.softx.2023.101402>
+- de Sousa K et al. (2023) Climate variability indices for ecological and crop models in R. The climatrends package. Journal of Open Source Software 8(85), 4405. <https://doi.org/10.21105/joss.04405>
+
+## Where it comes from
+
+The course builds on two course descriptions first written in 2021, one on product testing with users and one on data-driven experimental agriculture. Both describe courses suitable for credits. See [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md).

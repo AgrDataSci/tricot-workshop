@@ -99,6 +99,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the crop rooms |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
+| [course.qmd](course.qmd) | Learning outcomes and literature of the full course for students, for a host that awards credits |
 | [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |

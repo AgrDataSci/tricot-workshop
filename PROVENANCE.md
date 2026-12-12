@@ -17,6 +17,8 @@ One part of it is published as a course in its own repository, [Analysis of expe
 | 08 Plackett-Luce trees | 24 Who prefers what, and where |
 | 03 Short introduction to R | Left out, the track is for people who already use R or Python |
 
+Two course descriptions, first written in 2021, set out the plan for this teaching as courses suitable for credits. One covers product testing with users, the design side. The other covers data-driven experimental agriculture, the analysis side. They shaped the two audiences of the workshop and the [course description](course.qmd) of the full course for students.
+
 The workshop also draws on work by others, credited where it is used.
 
 | Material | Authors | Used in |
