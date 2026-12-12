@@ -30,6 +30,10 @@ One row per participant, three options and the best and worst letter for each tr
 
 ## Get your own project {.codeslide}
 
+::: {.panel-tabset}
+
+### R
+
 ```r
 library("ClimMobTools")
 
@@ -42,10 +46,26 @@ dat = getDataCM(key = key, project = "breadwheat",
                 userowner = "gosset", server = "climmob3")
 ```
 
-[[ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) · API key from your ClimMob account]{.cite}
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools) · API key from your ClimMob account]{.cite}
 
 ::: notes
-Keep your own key out of scripts, for example in an environment variable read with Sys.getenv("CLIMMOB_KEY"). ClimMobTools has no Python port. Teams working in Python download the data from the project page in ClimMob and read the file with pandas.
+Keep your own key out of scripts, for example in an environment variable read with Sys.getenv("CLIMMOB_KEY") in R or os.environ["CLIMMOB_KEY"] in Python. pyClimMobTools mirrors ClimMobTools 1.9.0, so the functions, arguments and results are the same in both languages.
 :::
 
 ## Or start from a public trial {.codeslide}

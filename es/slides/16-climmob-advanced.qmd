@@ -104,7 +104,7 @@ Una encuesta de Wiggins y sus colegas a proyectos de ciencia ciudadana encontró
 | [chirps](https://github.com/AgrDataSci/chirps) | Lluvia y temperatura diarias de CHIRPS y CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
 | [PlackettLuce](https://github.com/hturner/PlackettLuce) | El modelo de Plackett-Luce para clasificaciones | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
 
-[Los equipos sin R usan las versiones en Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) y [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+[Los equipos sin R usan las versiones en Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) y [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools).]{.lead}
 
 [Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
 

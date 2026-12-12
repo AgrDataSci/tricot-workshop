@@ -55,12 +55,12 @@ The source of truth. gosset, PlackettLuce, ClimMobTools and climatrends.
 ::: {.card .alt}
 [Python]{.ch}
 
-pygosset, pyPlackettLuce and pyclimatrends, checked against R.
+pygosset, pyPlackettLuce, pyclimatrends and pyClimMobTools, checked against R.
 :::
 
 :::
 
-[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools)]{.cite}
 
 ::: notes
 Teams choose the language they already use. The Python ports mirror the R functions, arguments and defaults, and every use case in tricot-analysis-workflows checks its Python translation against R. AI assistants usually cannot run R, so they run the Python translation by default.
@@ -107,6 +107,7 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -114,7 +115,7 @@ pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-ana
 [[R and Python, in the tricot-analysis-workflows skill](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with.
+Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with. The third line adds pyClimMobTools, to read ClimMob projects in Python.
 :::
 
 ## Hands-on {.split}

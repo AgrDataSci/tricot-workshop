@@ -33,6 +33,10 @@ Una fila por participante, tres opciones y la letra de la mejor y la peor para c
 
 ## Obtener su propio proyecto {.codeslide}
 
+::: {.panel-tabset}
+
+### R
+
 ```r
 library("ClimMobTools")
 
@@ -45,10 +49,26 @@ dat = getDataCM(key = key, project = "breadwheat",
                 userowner = "gosset", server = "climmob3")
 ```
 
-[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · Clave API de su cuenta de ClimMob]{.cite}
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools (EN)](https://github.com/AgrDataSci/pyClimMobTools) · Clave API de su cuenta de ClimMob]{.cite}
 
 ::: notes
-Mantenga su propia clave fuera de los scripts, por ejemplo en una variable de entorno leída con Sys.getenv("CLIMMOB_KEY"). ClimMobTools no tiene port a Python. Los equipos que trabajan en Python descargan los datos desde la página del proyecto en ClimMob y leen el archivo con pandas.
+Mantenga su propia clave fuera de los scripts, por ejemplo en una variable de entorno leída con Sys.getenv("CLIMMOB_KEY") en R u os.environ["CLIMMOB_KEY"] en Python. pyClimMobTools replica ClimMobTools 1.9.0, así que las funciones, los argumentos y los resultados son los mismos en los dos lenguajes.
 :::
 
 ## O empezar con un ensayo público {.codeslide}

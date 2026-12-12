@@ -33,6 +33,10 @@ Safu moja kwa kila mshiriki, machaguo matatu na herufi ya bora na mbaya zaidi kw
 
 ## Pata mradi wako mwenyewe {.codeslide}
 
+::: {.panel-tabset}
+
+### R
+
 ```r
 library("ClimMobTools")
 
@@ -45,10 +49,26 @@ dat = getDataCM(key = key, project = "breadwheat",
                 userowner = "gosset", server = "climmob3")
 ```
 
-[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · Ufunguo wa API kutoka akaunti yako ya ClimMob]{.cite}
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools (EN)](https://github.com/AgrDataSci/pyClimMobTools) · Ufunguo wa API kutoka akaunti yako ya ClimMob]{.cite}
 
 ::: notes
-Weka ufunguo wako nje ya hati, kwa mfano katika kigezo cha mazingira kinachosomwa kwa Sys.getenv("CLIMMOB_KEY"). ClimMobTools haina toleo la Python. Timu zinazofanya kazi kwa Python hupakua data kutoka ukurasa wa mradi ndani ya ClimMob na kusoma faili kwa pandas.
+Weka ufunguo wako nje ya hati, kwa mfano katika kigezo cha mazingira kinachosomwa kwa Sys.getenv("CLIMMOB_KEY") katika R au os.environ["CLIMMOB_KEY"] katika Python. pyClimMobTools inafuata ClimMobTools 1.9.0, kwa hiyo kazi, hoja na matokeo ni yaleyale katika lugha zote mbili.
 :::
 
 ## Au anza na jaribio la umma {.codeslide}
