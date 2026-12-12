@@ -6,7 +6,7 @@ source-commit: e6a63f5
 translation: draft
 ---
 
-Una agenda de cuatro días que usa todas las sesiones. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
+Una agenda de cuatro días para las sesiones 01 a 19, y luego dos agendas para el recorrido Analizar, sesiones 20 a 25. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
 
 ::: {.day-head}
 ### Día 1, martes. Comprender
@@ -62,3 +62,36 @@ Una agenda de cuatro días que usa todas las sesiones. Tómela como guía de tie
 :::
 
 Planificación del proyecto y evaluación del taller, solo para los equipos del proyecto.
+
+## El recorrido Analizar
+
+Las sesiones 20 a 25 llevan a analistas, gestores de datos y estudiantes por el análisis de los datos tricot. Se aprende mejor después de haber hecho un ensayo. Por eso el recorrido funciona mejor separado del taller de diseño, con los datos del propio equipo. Siguen dos agendas, un curso académico y un quinto día para una semana intensiva. Los tres formatos están en [conducir un taller](facilitate.qmd#el-recorrido-analizar).
+
+::: {.day-head}
+### Curso académico, seis semanas
+:::
+
+| Semana | Sesión | Trabajo antes de la sesión siguiente | Diapositivas |
+|---|---|---|---|
+| 1 | Preparar un proyecto de análisis | Preparar el proyecto y elegir el ensayo a analizar, el suyo o un ensayo de su cultivo en tricot-data | [abrir](slides/20-analysis-project-setup.qmd) |
+| 2 | El modelo de Plackett-Luce | Ajustar el modelo con los datos de ejemplo de la sesión y leer el valor | [abrir](slides/21-plackett-luce-model.qmd) |
+| 3 | De ClimMob a las clasificaciones | Construir las clasificaciones de su ensayo y revisarlas | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 4 | Qué opciones, y qué características | Ordenar las opciones de su ensayo frente al testigo, y encontrar las características que guían la elección | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 5 | Quién prefiere qué, y dónde | Probar si un grupo de usuarios o una covariable climática cambia la clasificación | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| 6 | Análisis sin código en R-Instat | Presentar el análisis de su ensayo | [abrir](slides/25-analysis-in-r-instat.qmd) |
+
+::: {.day-head}
+### Día 5. Analizar, para una semana intensiva
+:::
+
+Empiece la semana el lunes para que el quinto día quepa en ella.
+
+| Hora | Sesión | Responsable | Diapositivas |
+|---|---|---|---|
+| 09:00 | Preparar un proyecto de análisis | FacilitadorTaller | [abrir](slides/20-analysis-project-setup.qmd) |
+| 09:45 | El modelo de Plackett-Luce | FacilitadorTaller | [abrir](slides/21-plackett-luce-model.qmd) |
+| 10:45 | De ClimMob a las clasificaciones | FacilitadorTaller | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Qué opciones, y qué características | FacilitadorTaller | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Quién prefiere qué, y dónde | FacilitadorTaller | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Análisis sin código en R-Instat | FacilitadorTaller | [abrir](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Cierre | | |

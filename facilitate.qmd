@@ -19,13 +19,19 @@ title: "Run a workshop"
 | Half a day | 01, 03, 05 and a crop room |
 | Two days | Understand and Frame, with one ClimMob session |
 | Four days | All sessions in three days, and a half day for the project teams to plan |
-| One more day | The Analyse track, 20 to 25, for analysts and students, after the four days or as a course of its own |
+| Analyse track | Sessions 20 to 25 after the first trial, as an academic course over six weeks or a short workshop of one or two days. In an intense week, a fifth day after the four days |
 
-The [example agenda](agenda.qmd) shows the four-day version.
+The [example agenda](agenda.qmd) shows the four-day version and two agendas for the Analyse track.
 
 ## The Analyse track
 
-The track is for people who will analyse the data, not for the whole room. Ask for laptops with R or Python installed before the day, see session 20. Session 07 is the short version for everyone, and the track goes deeper. Run it after the tasting exercise, so teams analyse data they collected themselves, or use a trial of their crop from [tricot-data](https://github.com/AgrDataSci/tricot-data).
+The track is for people who will analyse the data, not for the whole room. Session 07 gives everyone the short version. People learn the analysis best once they have run a trial, so run the track apart from the design workshop, on the team's own data.
+
+- **Academic course.** The recommended format. One session a week for six weeks, with work between sessions on the participants' own trial or a trial of their crop from [tricot-data](https://github.com/AgrDataSci/tricot-data). It suits a university course, or analysts and students after their first trial season. Add the credits and the assessment in a local agenda.
+- **Short workshop after the trial.** One or two days, when teams come back with their data.
+- **Intense week.** A fifth day right after the design workshop, on the data of the tasting exercise or a trial from tricot-data. It works, and it is tiring.
+
+Ask for laptops with R or Python installed before the first session, see session 20.
 
 ## Group sessions
 

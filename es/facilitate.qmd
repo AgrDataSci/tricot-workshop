@@ -22,13 +22,19 @@ translation: draft
 | Medio día | 01, 03, 05 y una sala por cultivo |
 | Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
-| Un día más | El recorrido Analizar, 20 a 25, para analistas y estudiantes, después de los cuatro días o como curso aparte |
+| Recorrido Analizar | Sesiones 20 a 25 después del primer ensayo, como curso académico de seis semanas o taller corto de uno o dos días. En una semana intensiva, un quinto día después de los cuatro días |
 
-La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días.
+La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días y dos agendas para el recorrido Analizar.
 
 ## El recorrido Analizar
 
-Este recorrido es para quienes van a analizar los datos, no para toda la sala. Pida computadoras con R o Python instalado antes del día (vea la sesión 20). La sesión 07 es la versión corta para todos, y el recorrido va más a fondo. Hágalo después del ejercicio de degustación, para que los equipos analicen datos que recolectaron, o use un ensayo de su cultivo de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Este recorrido es para quienes van a analizar los datos, no para toda la sala. La sesión 07 da a todos la versión corta. El análisis se aprende mejor después de haber hecho un ensayo. Por eso, haga el recorrido separado del taller de diseño, con los datos del propio equipo.
+
+- **Curso académico.** El formato recomendado. Una sesión por semana durante seis semanas, con trabajo entre sesiones sobre el ensayo de los participantes o un ensayo de su cultivo en [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Sirve para un curso universitario, o para analistas y estudiantes después de su primera temporada de ensayos. Agregue los créditos y la evaluación en una agenda local.
+- **Taller corto después del ensayo.** Uno o dos días, cuando los equipos vuelven con sus datos.
+- **Semana intensiva.** Un quinto día justo después del taller de diseño, con los datos del ejercicio de degustación o un ensayo de tricot-data. Funciona, y cansa.
+
+Pida computadoras con R o Python instalado antes de la primera sesión (vea la sesión 20).
 
 ## Sesiones de grupo
 

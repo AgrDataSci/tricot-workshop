@@ -6,7 +6,7 @@ source-commit: e6a63f5
 translation: draft
 ---
 
-Uma programação de quatro dias que usa todas as sessões. Use-a como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
+Uma programação de quatro dias para as sessões 01 a 19, e depois duas programações para a trilha Analisar, sessões 20 a 25. Use-a como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
 
 ::: {.day-head}
 ### Dia 1, terça-feira. Compreender
@@ -62,3 +62,36 @@ Uma programação de quatro dias que usa todas as sessões. Use-a como guia de t
 :::
 
 Planejamento do projeto e avaliação da oficina, só para as equipes do projeto.
+
+## A trilha Analisar
+
+As sessões 20 a 25 levam analistas, gestores de dados e estudantes pela análise dos dados tricot. Aprende-se melhor depois de conduzir um ensaio. Por isso a trilha funciona melhor separada da oficina de delineamento, com os dados da própria equipe. Seguem duas programações, um curso acadêmico e um quinto dia para uma semana intensiva. Os três formatos estão em [conduzir uma oficina](facilitate.qmd#a-trilha-analisar).
+
+::: {.day-head}
+### Curso acadêmico, seis semanas
+:::
+
+| Semana | Sessão | Trabalho antes da próxima sessão | Slides |
+|---|---|---|---|
+| 1 | Preparar um projeto de análise | Preparar o projeto e escolher o ensaio a analisar, o seu ou um ensaio da sua cultura no tricot-data | [abrir](slides/20-analysis-project-setup.qmd) |
+| 2 | O modelo de Plackett-Luce | Ajustar o modelo com os dados de exemplo da sessão e ler o valor | [abrir](slides/21-plackett-luce-model.qmd) |
+| 3 | Do ClimMob aos ranqueamentos | Construir os ranqueamentos do seu ensaio e verificá-los | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 4 | Quais opções, e quais características | Ordenar as opções do seu ensaio frente à testemunha, e encontrar as características que guiam a escolha | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 5 | Quem prefere o quê, e onde | Testar se um grupo de usuários ou uma covariável climática muda o ranqueamento | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| 6 | Análise sem código no R-Instat | Apresentar a análise do seu ensaio | [abrir](slides/25-analysis-in-r-instat.qmd) |
+
+::: {.day-head}
+### Dia 5. Analisar, para uma semana intensiva
+:::
+
+Comece a semana na segunda-feira para que o quinto dia caiba nela.
+
+| Horário | Sessão | Responsável | Slides |
+|---|---|---|---|
+| 09:00 | Preparar um projeto de análise | FacilitadorOficina | [abrir](slides/20-analysis-project-setup.qmd) |
+| 09:45 | O modelo de Plackett-Luce | FacilitadorOficina | [abrir](slides/21-plackett-luce-model.qmd) |
+| 10:45 | Do ClimMob aos ranqueamentos | FacilitadorOficina | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Quem prefere o quê, e onde | FacilitadorOficina | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Análise sem código no R-Instat | FacilitadorOficina | [abrir](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Encerramento | | |

@@ -22,13 +22,19 @@ translation: draft
 | Meio dia | 01, 03, 05 e uma sala por cultura |
 | Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
-| Mais um dia | A trilha Analisar, 20 a 25, para analistas e estudantes, depois dos quatro dias ou como curso à parte |
+| Trilha Analisar | Sessões 20 a 25 depois do primeiro ensaio, como curso acadêmico de seis semanas ou oficina curta de um ou dois dias. Numa semana intensiva, um quinto dia depois dos quatro dias |
 
-A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias.
+A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias e duas programações para a trilha Analisar.
 
 ## A trilha Analisar
 
-Esta trilha é para quem vai analisar os dados, não para a sala toda. Peça computadores com R ou Python instalado antes do dia (veja a sessão 20). A sessão 07 é a versão curta para todos, e a trilha vai mais fundo. Faça-a depois do exercício de degustação, para que as equipes analisem dados que coletaram, ou use um ensaio da sua cultura do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Esta trilha é para quem vai analisar os dados, não para a sala toda. A sessão 07 dá a todos a versão curta. A análise se aprende melhor depois de conduzir um ensaio. Por isso, faça a trilha separada da oficina de delineamento, com os dados da própria equipe.
+
+- **Curso acadêmico.** O formato recomendado. Uma sessão por semana durante seis semanas, com trabalho entre as sessões sobre o ensaio dos participantes ou um ensaio da sua cultura do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Serve para um curso universitário, ou para analistas e estudantes depois da primeira safra de ensaios. Acrescente os créditos e a avaliação numa programação local.
+- **Oficina curta depois do ensaio.** Um ou dois dias, quando as equipes voltam com seus dados.
+- **Semana intensiva.** Um quinto dia logo depois da oficina de delineamento, com os dados do exercício de degustação ou um ensaio do tricot-data. Funciona, e cansa.
+
+Peça computadores com R ou Python instalado antes da primeira sessão (veja a sessão 20).
 
 ## Sessões em grupo
 

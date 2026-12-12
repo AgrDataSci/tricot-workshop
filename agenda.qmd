@@ -3,7 +3,7 @@ title: "Example agenda"
 subtitle: "Venue, from DD/MM to DD/MM YYYY, City, Country"
 ---
 
-A four-day agenda that uses all the sessions. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
+A four-day agenda for sessions 01 to 19, then two agendas for the Analyse track, sessions 20 to 25. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
 
 ::: {.day-head}
 ### Day 1, Tuesday. Understand
@@ -59,3 +59,36 @@ A four-day agenda that uses all the sessions. Take it as a guide to timing and o
 :::
 
 Project planning and evaluation of the workshop, for project teams only.
+
+## The Analyse track
+
+Sessions 20 to 25 take analysts, data managers and students through the analysis of tricot data. People learn it best once they have run a trial, so the track runs best apart from the design workshop, on the team's own data. Two agendas follow, an academic course and a fifth day for an intense week. See [run a workshop](facilitate.qmd#the-analyse-track) for the three formats.
+
+::: {.day-head}
+### Academic course, six weeks
+:::
+
+| Week | Session | Work before the next session | Slides |
+|---|---|---|---|
+| 1 | Setting up an analysis project | Set up the project and choose the trial to analyse, your own or a trial of your crop from tricot-data | [open](slides/20-analysis-project-setup.qmd) |
+| 2 | The Plackett-Luce model | Fit the model on the example data of the session and read the worth | [open](slides/21-plackett-luce-model.qmd) |
+| 3 | From ClimMob to rankings | Build the rankings of your trial and check them | [open](slides/22-from-climmob-to-rankings.qmd) |
+| 4 | Which options, and which traits | Rank the options of your trial against the check, and find the traits that drive the choice | [open](slides/23-which-varieties-which-traits.qmd) |
+| 5 | Who prefers what, and where | Test whether one group of users or one climate covariate changes the ranking | [open](slides/24-who-prefers-what-and-where.qmd) |
+| 6 | Analysis without code in R-Instat | Present the analysis of your trial | [open](slides/25-analysis-in-r-instat.qmd) |
+
+::: {.day-head}
+### Day 5. Analyse, for an intense week
+:::
+
+Start the week on Monday so the fifth day fits in it.
+
+| Time | Session | Lead | Slides |
+|---|---|---|---|
+| 09:00 | Setting up an analysis project | WorkshopFacilitator | [open](slides/20-analysis-project-setup.qmd) |
+| 09:45 | The Plackett-Luce model | WorkshopFacilitator | [open](slides/21-plackett-luce-model.qmd) |
+| 10:45 | From ClimMob to rankings | WorkshopFacilitator | [open](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Which options, and which traits | WorkshopFacilitator | [open](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Who prefers what, and where | WorkshopFacilitator | [open](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Analysis without code in R-Instat | WorkshopFacilitator | [open](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Close | | |

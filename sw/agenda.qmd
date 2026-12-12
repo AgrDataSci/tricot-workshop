@@ -6,7 +6,7 @@ source-commit: e6a63f5
 translation: draft
 ---
 
-Ratiba ya siku nne inayotumia vipindi vyote. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
+Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha ratiba mbili za njia ya Kuchambua, vipindi 20 hadi 25. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
 
 ::: {.day-head}
 ### Siku ya 1, Jumanne. Kuelewa
@@ -62,3 +62,36 @@ Ratiba ya siku nne inayotumia vipindi vyote. Ichukue kama mwongozo wa muda na mp
 :::
 
 Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.
+
+## Njia ya Kuchambua
+
+Vipindi 20 hadi 25 vinawapitisha wachambuzi, wasimamizi wa data na wanafunzi katika uchambuzi wa data za tricot. Watu hujifunza vizuri zaidi baada ya kuendesha jaribio. Kwa hiyo njia hii hufanya kazi vizuri zaidi ikiwa tofauti na warsha ya usanifu, kwa data za timu yenyewe. Zifuatazo ni ratiba mbili, kozi ya kitaaluma na siku ya tano kwa wiki ya kina. Mifumo mitatu iko katika [kuendesha warsha](facilitate.qmd#njia-ya-kuchambua).
+
+::: {.day-head}
+### Kozi ya kitaaluma, wiki sita
+:::
+
+| Wiki | Kipindi | Kazi kabla ya kipindi kijacho | Slaidi |
+|---|---|---|---|
+| 1 | Kuandaa mradi wa uchambuzi | Andaa mradi na uchague jaribio la kuchambua, lako au jaribio la zao lako kutoka tricot-data | [fungua](slides/20-analysis-project-setup.qmd) |
+| 2 | Modeli ya Plackett-Luce | Tumia modeli kwa data za mfano za kipindi na usome thamani | [fungua](slides/21-plackett-luce-model.qmd) |
+| 3 | Kutoka ClimMob hadi upangaji wa daraja | Jenga upangaji wa daraja wa jaribio lako na uukague | [fungua](slides/22-from-climmob-to-rankings.qmd) |
+| 4 | Machaguo yapi, na sifa zipi | Panga machaguo ya jaribio lako dhidi ya kilinganishi, na utafute sifa zinazoongoza uchaguzi | [fungua](slides/23-which-varieties-which-traits.qmd) |
+| 5 | Nani anapendelea nini, na wapi | Pima kama kundi moja la watumiaji au kigezo kimoja cha hali ya hewa kinabadilisha upangaji | [fungua](slides/24-who-prefers-what-and-where.qmd) |
+| 6 | Uchambuzi bila msimbo katika R-Instat | Wasilisha uchambuzi wa jaribio lako | [fungua](slides/25-analysis-in-r-instat.qmd) |
+
+::: {.day-head}
+### Siku ya 5. Kuchambua, kwa wiki ya kina
+:::
+
+Anza wiki Jumatatu ili siku ya tano iingie ndani yake.
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:00 | Kuandaa mradi wa uchambuzi | MwezeshajiWarsha | [fungua](slides/20-analysis-project-setup.qmd) |
+| 09:45 | Modeli ya Plackett-Luce | MwezeshajiWarsha | [fungua](slides/21-plackett-luce-model.qmd) |
+| 10:45 | Kutoka ClimMob hadi upangaji wa daraja | MwezeshajiWarsha | [fungua](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Machaguo yapi, na sifa zipi | MwezeshajiWarsha | [fungua](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Nani anapendelea nini, na wapi | MwezeshajiWarsha | [fungua](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Uchambuzi bila msimbo katika R-Instat | MwezeshajiWarsha | [fungua](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Kufunga | | |

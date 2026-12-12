@@ -22,13 +22,19 @@ translation: draft
 | Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
-| Siku moja zaidi | Njia ya Kuchambua, 20 hadi 25, kwa wachambuzi na wanafunzi, baada ya siku nne au kama kozi peke yake |
+| Njia ya Kuchambua | Vipindi 20 hadi 25 baada ya jaribio la kwanza, kama kozi ya kitaaluma ya wiki sita au warsha fupi ya siku moja au mbili. Kwa wiki ya kina, siku ya tano baada ya siku nne |
 
-[Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne.
+[Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne na ratiba mbili za njia ya Kuchambua.
 
 ## Njia ya Kuchambua
 
-Njia hii ni kwa watakaochambua data, si kwa washiriki wote. Omba kompyuta zenye R au Python zilizosakinishwa kabla ya siku hiyo (tazama kipindi 20). Kipindi 07 ni toleo fupi kwa wote, na njia hii inaingia ndani zaidi. Iendeshe baada ya zoezi la kuonja, ili timu zichambue data walizokusanya, au tumia jaribio la zao lao kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Njia hii ni kwa watakaochambua data, si kwa washiriki wote. Kipindi 07 kinawapa wote toleo fupi. Watu hujifunza uchambuzi vizuri zaidi baada ya kuendesha jaribio. Kwa hiyo iendeshe njia hii tofauti na warsha ya usanifu, kwa data za timu yenyewe.
+
+- **Kozi ya kitaaluma.** Mfumo unaopendekezwa. Kipindi kimoja kwa wiki kwa wiki sita, na kazi kati ya vipindi kwenye jaribio la washiriki au jaribio la zao lao kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Inafaa kozi ya chuo kikuu, au wachambuzi na wanafunzi baada ya msimu wao wa kwanza wa majaribio. Ongeza alama za kozi na tathmini katika ratiba ya eneo lako.
+- **Warsha fupi baada ya jaribio.** Siku moja au mbili, timu zinaporudi na data zao.
+- **Wiki ya kina.** Siku ya tano mara baada ya warsha ya usanifu, kwa data za zoezi la kuonja au jaribio kutoka tricot-data. Inawezekana, na inachosha.
+
+Omba kompyuta zenye R au Python zilizosakinishwa kabla ya kipindi cha kwanza (tazama kipindi 20).
 
 ## Vipindi vya vikundi
 
