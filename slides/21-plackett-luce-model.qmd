@@ -109,10 +109,6 @@ The third assumption is the one that fails most often. Women and men, districts 
 :::
 
 ::: {.res .code}
-[Code]{.kind} **[pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Python port of PlackettLuce, checked against R]{.muted}
-:::
-
-::: {.res .code}
 [Code]{.kind} **[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[The model on tricot data, with checks, in R and Python, part of maniva]{.muted}
 :::
 

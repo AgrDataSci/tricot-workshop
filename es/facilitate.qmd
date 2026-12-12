@@ -22,8 +22,13 @@ translation: draft
 | Medio día | 01, 03, 05 y una sala por cultivo |
 | Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
+| Un día más | El recorrido Analizar, 20 a 24, para analistas y estudiantes, después de los cuatro días o como curso aparte |
 
 La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días.
+
+## El recorrido Analizar
+
+Este recorrido es para quienes van a analizar los datos, no para toda la sala. Pida computadoras con R o Python instalado antes del día (vea la sesión 20). La sesión 07 es la versión corta para todos, y el recorrido va más a fondo. Hágalo después del ejercicio de degustación, para que los equipos analicen datos que recolectaron, o use un ensayo de su cultivo de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Sesiones de grupo
 

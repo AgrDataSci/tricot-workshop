@@ -1,0 +1,179 @@
+---
+title: "Machaguo yapi, na sifa zipi"
+description: "Thamani dhidi ya kigezo, uhakika wa mpangilio, na sifa zipi zinaongoza upendeleo wa jumla"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Abolore Bello"
+source: slides/23-which-varieties-which-traits.qmd
+source-commit: c7823e6
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-feedback-meeting.jpg" background-size="cover" background-position="center" .photo}
+
+[Watu wanapendelea chaguo lipi, na kwa nini?]{.band .bottom}
+
+[Picha: Jonathan Steinke]{.credit}
+
+## Washiriki wanapendelea machaguo yapi? {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/23/log-worth.svg){fig-alt="Thamani ya logi ya aina tisa kwa rangi ya kijani-samawati na kigezo kwa machungwa kwenye sifuri, na vipindi vya 95%. Aina nne ziko juu ya kigezo na tano chini."}
+:::
+
+::: {.right}
+- Sifuri ni kigezo
+- Kulia mwa sifuri, inapendelewa kuliko kigezo
+- Nguzo zinazopishana, hakuna tofauti wazi
+:::
+
+[Data za kuiga · [Hati ya R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/01-analysis.R) · [Tafsiri ya Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Thamani ya logi ikilinganishwa na kigezo, na vipindi vya 95% kutoka makosa sanifu ya karibu. Hizi ni data za kuiga za mfano wa matumizi, kwa hiyo kila timu hupata kielelezo hiki hiki inapoendesha hati. Kisha timu huweka data zake.
+:::
+
+## Takwimu tatu kwa kila chaguo
+
+::: {.cards}
+
+::: {.card}
+[Kushinda kigezo]{.ch}
+
+Uwezekano wa kupendelewa kuliko kigezo
+:::
+
+::: {.card .alt}
+[Ya kwanza]{.ch}
+
+Mara ngapi inakuwa ya kwanza mashamba yanapochukuliwa sampuli upya
+:::
+
+::: {.card}
+[Tatu bora]{.ch}
+
+Mara ngapi inabaki kati ya tatu bora
+:::
+
+:::
+
+[[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Mfano wa matumizi huandika zote tatu katika output/variety-preference.csv. Kushinda kigezo ndilo swali la kwanza la kamati ya kuidhinisha aina. Uwezekano wa bootstrap unaonyesha jinsi mpangilio ulivyo thabiti. Chaguo linalokuwa la kwanza katika nusu tu ya sampuli mpya si mshindi wa wazi, bila kujali makadirio yake.
+:::
+
+## Sifa zipi zinaongoza uchaguzi? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/23/trait-drivers.svg){fig-alt="Paneli mbili kwa sifa nne. Kushoto, tau ya Kendall na upendeleo wa jumla. Kulia, uwiano wa sehemu. Mavuno na ladha ziko juu katika zote mbili. Rangi ina tau ndogo inayoshuka hadi sifuri katika paneli ya sehemu. Ukame uko karibu na sifuri katika zote mbili. Nukta zote ni za kijani-samawati na vipindi vya 95%."}
+:::
+
+::: {.right}
+- Mavuno na ladha vinaongoza
+- Rangi inafifia vinapoingizwa
+:::
+
+[Data za kuiga · [Hati ya R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/01-analysis.R) · [Tafsiri ya Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Tau ya Kendall inalinganisha upangaji wa kila sifa na upangaji wa jumla wa mkulima yule yule. Sifa inaweza kuonekana muhimu kwa sababu tu inaenda pamoja na nyingine. Uwiano wa sehemu unazingatia sifa nyingine. Hapa rangi ina uhusiano mdogo na upendeleo wa jumla unaotoweka mara mavuno na ladha zinapoingizwa kwenye modeli.
+:::
+
+## Data za kutosha tu {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="Mkulima akishika kadi ya uchunguzi kati ya vitalu vya maharage A, B na C"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Msimu 1]{.chev}
+
+Panga sifa zote zinazopendekezwa
+:::
+
+::: {.step}
+[Kendall]{.chev}
+
+Tafuta sifa zinazoongoza upendeleo wa jumla
+:::
+
+::: {.step}
+[Msimu 2]{.chev}
+
+Bakiza hizo, pamoja na ya jumla
+:::
+
+:::
+:::
+
+[Picha: Jonathan Steinke]{.credit .left}
+
+[[Kumbukumbu ya uamuzi kuhusu uhusiano wa sifa (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/trait-associations.md)<br>Kipindi 17, viwango vya data na data za kutosha tu]{.cite}
+
+::: notes
+Baada ya msimu mmoja au miwili, uwiano na upendeleo wa jumla unaonyesha sifa zipi zinaongoza upendeleo. Bakiza hizo pamoja na sifa za msingi, jumla, uuzikaji na mavuno, na uache zilizobaki. Maswali machache, majibu bora. Tazama kipindi 17.
+:::
+
+## Mazoezi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Mwezeshaji akizungumza na kikundi kilichoketi, Ekwado"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Endesha]{.chev}
+
+Mifano yote miwili kwa data zake za kuiga
+:::
+
+::: {.step}
+[Badilisha]{.chev}
+
+Data zako za kuonja au jaribio la umma
+:::
+
+::: {.step}
+[Andika]{.chev}
+
+Sentensi moja kwa mzalishaji wa mbegu bora
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+[[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[Sifa zipi zinaongoza upendeleo? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)]{.cite}
+
+::: notes
+Sentensi inataja machaguo yanayoshinda kigezo, timu ina uhakika kiasi gani, na sifa zilizo nyuma ya uchaguzi. Kwa mfano, machaguo yapi mzalishaji wa mbegu bora anapaswa kujaribu tena msimu ujao, na kwa sifa zipi.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Mfano wa matumizi na kumbukumbu ya uamuzi kuhusu upangaji, kwa R na Python]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Sifa zipi zinaongoza upendeleo? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)**<br>[Mfano wa matumizi na kumbukumbu ya uamuzi kuhusu uhusiano wa sifa, kwa R na Python]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Majaribio na walaji ya gari na eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 ya gosset, uaminifu na tau ya Kendall kwa data halisi]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

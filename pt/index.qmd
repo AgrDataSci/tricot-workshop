@@ -35,6 +35,8 @@ Ações, papéis e apoio
 :::
 :::
 
+Uma trilha opcional **Analisar** leva analistas e estudantes de um projeto do ClimMob a resultados que podem defender, em R ou Python.
+
 As sessões abaixo são módulos independentes. Escolha e ordene conforme a sua oficina, veja [conduzir uma oficina](facilitate.qmd) e a [programação de exemplo](agenda.qmd).
 
 Os slides abrem no navegador. Pressione `S` para as notas do apresentador, `F` para tela cheia, e `E` e depois imprimir para salvar um PDF.
@@ -80,6 +82,18 @@ ClimMob, delineamento do ensaio, governança de dados e bens comuns.
 | **Os bens comuns dos ensaios em propriedades rurais**<br>[maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual.]{.muted} | 45 | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | **tricot na prática II. Avaliação de plantas ou produtos alimentares**<br>[Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto.]{.muted} | 60 | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 
+## Analisar
+
+Uma trilha opcional para analistas, gestores de dados e estudantes, como um dia extra ou um curso à parte. Cada sessão termina com prática nos casos de uso de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), em R ou Python.
+
+| Sessão | Min | Slides |
+|---|---|---|
+| **Preparar um projeto de análise**<br>[Uma pasta por análise, R ou Python, e de onde vêm os dados.]{.muted} | 30 | [abrir](slides/20-analysis-project-setup.qmd) |
+| **O modelo de Plackett-Luce**<br>[Como os ranqueamentos parciais de muitas propriedades se juntam numa só escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
+| **Do ClimMob aos ranqueamentos**<br>[Obter os dados do ClimMob ou do tricot-data, construir os ranqueamentos e verificá-los antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| **Quais opções, e quais características**<br>[O valor frente à testemunha, quão seguro é o ordenamento, e as características que orientam a escolha.]{.muted} | 45 | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| **Quem prefere o quê, e onde**<br>[Grupos de usuários e clima, com testes da razão de verossimilhança e árvores de Plackett-Luce.]{.muted} | 60 | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+
 ## Planejar
 
 As equipes encerram a oficina com um plano de ação para o seu caso. Quem faz o quê, até quando e com qual apoio. Esta parte não tem slides. Use o modelo de planejamento do estudo de caso da primeira sessão.
@@ -109,7 +123,7 @@ Sessões 04, 16 e 18
 ::: {}
 **Análise**
 *Como raciocinamos com os dados?*
-Sessões 07, 08 e 09
+Sessões 07, 08 e 09, e a trilha Analisar
 :::
 :::
 

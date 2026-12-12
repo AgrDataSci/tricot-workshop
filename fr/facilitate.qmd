@@ -22,8 +22,13 @@ translation: draft
 | Une demi-journée | 01, 03, 05 et une salle par culture |
 | Deux jours | Comprendre et Cadrer, avec une séance ClimMob |
 | Quatre jours | Toutes les séances en trois jours, et une demi-journée de planification pour les équipes de projet |
+| Une journée de plus | Le parcours Analyser, 20 à 24, pour analystes et étudiants, après les quatre jours ou comme cours à part |
 
 Le [programme type](agenda.qmd) montre la version sur quatre jours.
+
+## Le parcours Analyser
+
+Ce parcours s'adresse aux personnes qui analyseront les données, pas à toute la salle. Demandez des ordinateurs avec R ou Python installé avant la journée (voir la séance 20). La séance 07 est la version courte pour tous, le parcours va plus loin. Organisez-le après l'exercice de dégustation, pour que les équipes analysent des données qu'elles ont collectées, ou utilisez un essai de leur culture dans [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Séances de groupe
 

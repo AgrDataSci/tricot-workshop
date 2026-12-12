@@ -22,8 +22,13 @@ translation: draft
 | Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
+| Siku moja zaidi | Njia ya Kuchambua, 20 hadi 24, kwa wachambuzi na wanafunzi, baada ya siku nne au kama kozi peke yake |
 
 [Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne.
+
+## Njia ya Kuchambua
+
+Njia hii ni kwa watakaochambua data, si kwa washiriki wote. Omba kompyuta zenye R au Python zilizosakinishwa kabla ya siku hiyo (tazama kipindi 20). Kipindi 07 ni toleo fupi kwa wote, na njia hii inaingia ndani zaidi. Iendeshe baada ya zoezi la kuonja, ili timu zichambue data walizokusanya, au tumia jaribio la zao lao kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Vipindi vya vikundi
 

@@ -29,13 +29,13 @@ Hatari ya kwanza anayoitaja Erika Hall katika Just Enough Research (2013). Waomb
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Nafaka huanguka. Wakulima huomba vichwa vilivyoshikamana.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Vichwa hukaushwa juu ya udongo mtupu.
 :::
@@ -63,13 +63,13 @@ Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inatoa mu
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Mimea huanguka. Wakulima huomba aina zinazostahimili.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Upepo mkali.
 :::
@@ -97,13 +97,13 @@ Jibu la uzalishaji wa mbegu si baya, ila si chaguo nafuu zaidi. Picha inatoa muk
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Wadudu na magonjwa.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Mimea yenye lishe duni katika udongo hafifu, msongamano mkubwa.
 :::

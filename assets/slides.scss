@@ -103,7 +103,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 /* resources */
 .res { border-radius: 16px; padding: 22px 30px; margin-bottom: 22px; font-size: .82em; background: $ltg; }
 .res.book, .res.paper { background: $ltb; }
-.res .kind { display: inline-block; width: 120px; font-weight: 900; color: $dkg; }
+.res .kind { display: inline-block; min-width: 120px; padding-right: 18px; font-weight: 900; color: $dkg; }
 .res.book .kind, .res.paper .kind { color: $bur; }
 
 .reveal table td, .reveal table th { padding: 16px 18px; }
@@ -459,3 +459,5 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.codeslide .panel-tabset .nav-link.active { color: $dkg; font-weight: 700; }
 /* maps and figures in a trio keep their whole frame */
 .reveal .trio img.contain { object-fit: contain; background: #ffffff; }
+/* Swahili has long words that do not fit the six compact cards of session 01 */
+.reveal :lang(sw) .cards.compact .card .ch, .reveal .cards.compact .card .ch:lang(sw) { font-size: .78em; }

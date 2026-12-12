@@ -1,0 +1,134 @@
+---
+title: "Modeli ya Plackett-Luce"
+description: "Jinsi upangaji wa daraja wa sehemu kutoka mashamba mengi unavyoungana katika kipimo kimoja cha thamani"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/21-plackett-luce-model.qmd
+source-commit: c7823e6
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
+
+[Bora na mbaya zaidi kati ya tatu. Huo tayari ni upangaji kamili wa daraja.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Jibu moja, upangaji mmoja wa daraja {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/03/observation-card.sw.svg){fig-alt="Kadi ya uchunguzi ya kifurushi FR-35. Ukuaji bora wa majani C, mbaya zaidi A. Bora katika kujizungusha B, mbaya zaidi C."}
+:::
+
+::: {.right}
+- Ukuaji bora wa majani ni C, mbaya zaidi ni A
+- Kwa hiyo B iko katikati
+- $C \succ B \succ A$, upangaji kamili wa daraja wa zote tatu
+:::
+
+[Kadi ya uchunguzi kutoka kipindi 03<br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Kwa machaguo matatu, bora na mbaya zaidi huamua lile la kati. Kwa hiyo kila jibu la tricot ni upangaji kamili wa daraja wa machaguo matatu aliyopokea mkulima. Shamba ni kitalu pungufu, kwa sababu liliona machaguo matatu kati ya mengi.
+:::
+
+## Kutoka jozi hadi upangaji wa daraja {.gslide}
+
+![](../../assets/img/figures/21/pairs-vs-rankings.sw.svg){.gfig fig-alt="Paneli mbili. Kushoto, Bradley-Terry inagawanya jibu moja, C juu ya B juu ya A, kuwa jozi tatu tofauti, na uhusiano kati yao unapotea. Kulia, Plackett-Luce inahifadhi upangaji mzima, kama kuchagua C kati ya machaguo matatu, kisha B kati ya mawili yaliyobaki."}
+
+[Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+::: notes
+Bradley-Terry ni hali maalum ya Plackett-Luce kwa jozi. Kugawanya upangaji wa tatu kuwa jozi tatu kunazichukulia kama majibu huru, jambo ambalo si kweli. Plackett-Luce inahifadhi upangaji mzima.
+:::
+
+## Upangaji wa daraja ni mfuatano wa machaguo {.big-list}
+
+[$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
+
+- Kwanza, C inachaguliwa kati ya zote tatu
+- Kisha B inachaguliwa kati ya mbili zilizobaki
+- $p$ ni thamani ya kila chaguo
+
+[Plackett (1975) Applied Statistics <https://doi.org/10.2307/2346567><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+## Mfano uliotatuliwa {.big-list}
+
+[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+
+[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+
+- Modeli inatafuta thamani zinazofanya upangaji ulioonekana uwezekane zaidi
+
+::: notes
+Uliza washiriki uwezekano wa upangaji wa kinyume, A juu ya B juu ya C. Ni 0.2 mara 0.3 juu ya 0.8, takriban 0.08. Machaguo yenye thamani kubwa yana uwezekano mkubwa wa kuja kwanza, lakini mpangilio wowote unaweza kutokea. Ndiyo maana shamba moja haliamui kamwe, lakini mashamba mengi kwa pamoja huamua.
+:::
+
+## Thamani na thamani ya logi {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/21/worth.svg){fig-alt="Paneli mbili kwa machaguo sita ya jaribio la kuiga. Kushoto, thamani kama nguzo zinazojumlisha moja, Option 1 ikiwa juu zaidi. Kulia, thamani ya logi na vipindi vya 95%, kigezo kwa rangi ya machungwa kwenye sifuri, machaguo matatu ya rangi ya kijani-samawati juu yake na mawili chini."}
+:::
+
+::: {.right}
+- Thamani hujumlisha moja
+- Thamani ya logi huweka kigezo kwenye sifuri
+- Juu ya sifuri inashinda kigezo
+:::
+
+[Jaribio la kuiga, washiriki 300, machaguo sita · [Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Kumbukumbu ya uamuzi kuhusu upangaji wa daraja (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Ripoti thamani ya logi ikilinganishwa na kigezo pamoja na makosa sanifu ya karibu, ili kila chaguo liweze kulinganishwa na lingine lolote, si tu na kigezo. Uwezekano kwamba chaguo i linapendelewa kuliko kigezo ni thamani ya i ikigawanywa kwa jumla ya thamani zote mbili.
+:::
+
+## Upangaji wote huungana katika mtandao mmoja {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Mtandao wa aina za mchicha, na mstari kwa kila jozi iliyokutana kwenye shamba moja"}
+
+[Aina za mchicha, majaribio matatu ya tricot yameunganishwa, kwa hiyo mtandao haujasawazishwa]{.cite}
+
+::: notes
+Kila mstari ni jozi ya machaguo yaliyokutana kwenye shamba moja. Modeli inahitaji mtandao uliounganika, ili kila chaguo liweze kulinganishwa na mengine yote kupitia mnyororo wa mashamba. Ugawaji wa nasibu ndani ya ClimMob hujenga mtandao uliounganika na uliosawazishwa kwa jaribio moja. Kuunganisha majaribio kunaweza kuvunja usawa, kama hapa.
+:::
+
+## Modeli inachukulia nini {.gslide}
+
+![](../../assets/img/figures/21/assumptions.sw.svg){.gfig fig-alt="Paneli tatu. Majibu huru, washiriki watatu kila mmoja na machaguo yake matatu. Hakuna chaguo la tatu, A dhidi ya B ina nafasi sawa iwe chaguo la tatu ni C au D. Kipimo kimoja, kikundi cha watu na mstari mmoja ambapo machaguo A, B na C yamekaa."}
+
+[[Dhana, katika kumbukumbu ya uamuzi kuhusu upangaji wa daraja (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
+
+::: notes
+Dhana ya tatu ndiyo inayoshindwa mara nyingi zaidi. Wanawake na wanaume, wilaya na hali za hewa zinaweza kupendelea machaguo tofauti. Kipindi 24 kinailegeza kwa makundi na miti ya Plackett-Luce.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[PlackettLuce, kifurushi cha R (EN)](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth na Kosmidis, pamoja na mfano wa maharage]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Modeli kwa data za tricot, pamoja na ukaguzi, kwa R na Python, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .paper}
+[Makala (EN)]{.kind} **[Modelling rankings in R. The PlackettLuce package](https://doi.org/10.1007/s00180-020-00959-3)**<br>[Turner et al. (2020) Computational Statistics]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Mihadhara iliyorekodiwa ya kozi ya 2021](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Uchambuzi wa data za tricot, matoleo ya awali ya vifurushi]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
