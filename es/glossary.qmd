@@ -2,7 +2,7 @@
 title: "Términos clave"
 subtitle: "El significado breve de los términos usados en las sesiones, con enlaces a Wikipedia"
 source: glossary.qmd
-source-commit: 0368dbd
+source-commit: 71de0b6
 translation: draft
 ---
 
