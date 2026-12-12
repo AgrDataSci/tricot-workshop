@@ -107,6 +107,42 @@ The data ship with gosset and pygosset, one row per farmer with the three variet
 When women were recruited mostly in some districts, a difference between women and men can be a difference between districts. Check this before reporting a gender difference.
 :::
 
+## User types from farm data {.split}
+
+![](../assets/img/photos/tanzania-35.jpg){.half fig-alt="Two women at a market, one holding up a large bunch of leafy vegetables"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Cluster]{.chev}
+
+Farm and household data, without the rankings
+:::
+
+::: {.step}
+[Choose]{.chev}
+
+Two to five types, none below 10%
+:::
+
+::: {.step}
+[Test]{.chev}
+
+Do the types rank differently?
+:::
+
+:::
+:::
+
+[Photo: Neil Palmer]{.credit .left}
+
+[[Do user groups prefer different varieties?, route B](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties) · [Socioeconomic heterogeneity decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+Gender is one variable, and a coarse proxy for the users a breeding programme targets. When the trial holds farm and household data, such as farm size, share of the harvest sold or distance to market, build user types from those data first, then test whether the types rank the options differently. The types are built without the rankings, so the test is not circular and the types can be recognised in the field. The use case clusters with VarSelLCM, which declares a variable irrelevant when it does not shape the types. Distance-based clustering on mixed data can let one yes or no variable, such as the gender of the household head, take over the partition. Types that do not differ in preference need no separate recommendation.
+:::
+
 ## Where it is hot, other options win {.figtext .wide}
 
 ::: {.fig}
@@ -140,6 +176,60 @@ The tree tests every climate index and splits the farms where the ranking change
 
 ::: notes
 The window runs from planting to the target stage, estimated with growing degree days. The base temperature and the degree days to flowering must come from a documented source for the crop and varieties. The workflow stops if they are missing, because a guessed window can create or hide an effect. Daily rainfall and temperature come from a documented source, such as CHIRPS and CHIRTS through environment-data in maniva, or NASA POWER through climatrends. Record the source and the download date.
+:::
+
+## Where can we recommend? {.figtext .wide}
+
+::: {.fig}
+![](../assets/img/figures/24/extrapolation.svg){fig-alt="Scatter of trial plots by hottest day and rainfall in the window, inside a dashed box of the range seen in the trial. Two target sites, typical and warm, sit inside it in teal. Two, hotter and wetter, sit outside and are flagged in orange."}
+:::
+
+::: {.right}
+- Each index in the range the trial saw
+- The mix seen too, by Mahalanobis distance
+- Outside either, no recommendation
+:::
+
+[Synthetic data · [How does climate shape performance?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Python translation](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+A tree learned on the trial farms predicts well only where conditions look like those farms. The use case flags a target site when any index falls outside the observed range, or when its Mahalanobis distance passes the 99% chi-squared limit. The second check catches combinations the trial never saw, such as hot and wet, even when each index alone is in range. Report flagged sites, and plan the next trial there instead of recommending.
+:::
+
+## Trials never designed together {.split}
+
+![](../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Bean field with plots A, B and C outlined next to the main plot"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Screen]{.chev}
+
+Same trait, dates, places, shared varieties
+:::
+
+::: {.step}
+[Rank]{.chev}
+
+Within each block, any metric
+:::
+
+::: {.step}
+[Pool]{.chev}
+
+One network, one tree on climate
+:::
+
+:::
+:::
+
+[Photo: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Can heterogeneous trials be combined?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Trial data sit in reports, theses and partner files, scored with different metrics and designs. Turning each block into a ranking removes the scale, so a disease index, days to symptoms and yield can enter one Plackett-Luce model. Keep only varieties in the main connected network, then let a tree on the climate of each evaluation show where the ranking changes. Ranks lose the size of differences, and varieties seen in few evaluations keep wide uncertainty. The use case follows Brown et al. (2023) on banana and black leaf streak. Brown et al. (2022) did the same for common bean in Central America.
 :::
 
 ## Choices that change the answer
@@ -192,7 +282,7 @@ Climate splits the farms, but it does not prove that climate is the cause. Clima
 ::: {.step}
 [Groups]{.chev}
 
-Gender split on the tasting data
+Gender split, then user types
 :::
 
 ::: {.step}

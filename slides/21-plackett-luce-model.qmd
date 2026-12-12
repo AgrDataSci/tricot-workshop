@@ -82,6 +82,24 @@ Ask the room for the probability of the reverse ranking, A over B over C. It is 
 Report log-worth relative to the check with quasi standard errors, so each option can be compared with any other, not only with the reference. The probability that option i is preferred over the check is the worth of i over the sum of both worths.
 :::
 
+## Each farm is an incomplete block {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/21/incomplete-blocks.svg){fig-alt="Grid of eight farms by six options, A to F. Each farm has three options filled in, each option goes to four farms, and every pair of options shares at least one farm."}
+:::
+
+::: {.right}
+- A farm tests three options out of many
+- Every pair meets on some farm
+- ClimMob balances who meets whom
+:::
+
+[Illustration · [Trial design on ClimMob, session 15](15-trial-design-on-climmob.qmd) · [Design checks in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+A classical design puts every option in every block. With ten or more options that cannot fit on one farm, so tricot gives each farm an incomplete block of three. Each option goes to the same number of farms, and each pair of options meets on about the same number of farms, so every comparison has about the same precision. The next slide shows the network these blocks build. Session 15 shows how ClimMob randomises the packages.
+:::
+
 ## All rankings join in one network {.gslide}
 
 ![](../assets/img/figures/07/trial-network.png){.gfig fig-alt="Network of amaranth varieties, with a line for each pair that met on the same farm"}

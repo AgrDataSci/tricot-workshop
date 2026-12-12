@@ -10,6 +10,7 @@ tests/test_python_parity.py.
     23/trait-drivers.svg     which-traits-drive-preference
     24/climate-tree.svg      how-does-climate-shape-performance
     24/climate-window.svg    how-does-climate-shape-performance, one plot
+    24/extrapolation.svg     how-does-climate-shape-performance, target sites
     20/project-vs-script.svg an illustration, no data
 
 Figures with words keep their labels in LABELS or PROJECT, one entry per
@@ -137,6 +138,32 @@ for ax, (col, lab, n) in zip(axes, panels):
 axes[0].set_yticks(list(y))
 axes[0].set_yticklabels(w['item'])
 save(fig, '24', 'climate-tree')
+
+# Methods: extrapolation.svg
+# Trial plots on the two indices most people read first, the hottest day and
+# total rainfall in the window, with the four target sites of the use case and
+# their flag from extrapolation_check(), the range check and the Mahalanobis
+# distance on all four indices at the 99% chi-squared quantile.
+ex = pd.read_csv(os.path.join(uc(name), 'output/extrapolation-check.csv'))
+ex.index = ['typical', 'warm', 'hotter', 'wetter']
+tr = ci[keep]
+fig, ax = plt.subplots(figsize=(11, 6.6))
+ax.scatter(tr['maxDT'], tr['Rtotal'], s=14, color='#b3b3b3', zorder=2, label='Trial plots')
+ax.add_patch(plt.Rectangle((tr['maxDT'].min(), tr['Rtotal'].min()), tr['maxDT'].max() - tr['maxDT'].min(),
+                           tr['Rtotal'].max() - tr['Rtotal'].min(), fill=False, ls='--', lw=1.6,
+                           ec='#4d4d4d', zorder=3, label='Range seen in the trial'))
+for site, r in ex.iterrows():
+    flag = bool(r['extrapolation'])
+    ax.scatter(r['maxDT'], r['Rtotal'], s=240, zorder=4, marker='X' if flag else 'o',
+               color='#d95f02' if flag else '#1b9e77', edgecolor='white', linewidth=1.5)
+    ax.annotate(site + (', flagged' if flag else ''), (r['maxDT'], r['Rtotal']), xytext=(12, 8),
+                textcoords='offset points', fontsize=17, color='#18231a')
+ax.scatter([], [], s=200, marker='o', color='#1b9e77', label='Target site, in range')
+ax.scatter([], [], s=200, marker='X', color='#d95f02', label='Target site, extrapolation')
+ax.set_xlabel('Hottest day in the window, maxDT (°C)')
+ax.set_ylabel('Rainfall in the window (mm)')
+ax.legend(frameon=False, fontsize=14, loc='upper left')
+save(fig, '24', 'extrapolation')
 
 
 # ---- Session 24, the climate window of one plot -----------------------------

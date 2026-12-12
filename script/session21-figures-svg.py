@@ -2,6 +2,7 @@
 
     21/pairs-vs-rankings.svg  one tricot answer as three pairs or as one ranking
     21/assumptions.svg        the three assumptions of the Plackett-Luce model
+    21/incomplete-blocks.svg  each farm an incomplete block of three options
     21/worth.svg              worth and log-worth from a simulated tricot trial
 
 The first two are illustrations with their words kept as text. Their labels
@@ -34,6 +35,7 @@ TEAL, ORANGE, GREY = '#1b9e77', '#d95f02', '#666666'
 
 LABELS = {
     'en': {
+        'farms': 'Farms', 'options': 'Options', 'block': 'Each farm, a block of 3 options out of 6',
         'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
         'answer': 'One answer', 'pairs': 'Three separate pairs',
         'lost': 'The link between the pairs is lost',
@@ -45,6 +47,7 @@ LABELS = {
         'scale': 'One scale', 'scale_t': 'One worth per option for everyone',
     },
     'fr': {
+        'farms': 'Exploitations', 'options': 'Options', 'block': 'Chaque exploitation, un bloc de 3 options sur 6',
         'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
         'answer': 'Une réponse', 'pairs': 'Trois paires séparées',
         'lost': 'Le lien entre les paires est perdu',
@@ -56,6 +59,7 @@ LABELS = {
         'scale': 'Une seule échelle', 'scale_t': 'Une valeur par option pour tous',
     },
     'es': {
+        'farms': 'Fincas', 'options': 'Opciones', 'block': 'Cada finca, un bloque de 3 opciones de 6',
         'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
         'answer': 'Una respuesta', 'pairs': 'Tres pares separados',
         'lost': 'Se pierde el vínculo entre los pares',
@@ -67,6 +71,7 @@ LABELS = {
         'scale': 'Una sola escala', 'scale_t': 'Un valor por opción para todos',
     },
     'pt': {
+        'farms': 'Propriedades', 'options': 'Opções', 'block': 'Cada propriedade, um bloco de 3 opções de 6',
         'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
         'answer': 'Uma resposta', 'pairs': 'Três pares separados',
         'lost': 'O vínculo entre os pares se perde',
@@ -78,6 +83,7 @@ LABELS = {
         'scale': 'Uma só escala', 'scale_t': 'Um valor por opção para todos',
     },
     'sw': {
+        'farms': 'Mashamba', 'options': 'Machaguo', 'block': 'Kila shamba, kitalu cha machaguo 3 kati ya 6',
         'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
         'answer': 'Jibu moja', 'pairs': 'Jozi tatu tofauti',
         'lost': 'Uhusiano kati ya jozi unapotea',
@@ -189,6 +195,31 @@ for lang, L in LABELS.items():
         b.append(tile(x - 22, 318, letter, 44))
         b.append(f'<circle cx="{x}" cy="300" r="9" fill="{TEAL}"/>')
     write('assumptions', lang, svg(1420, 520, b))
+
+
+# ---- incomplete-blocks.svg --------------------------------------------------
+# Eight farms, six options, three options per farm. Every pair of options meets
+# on at least one farm, and each option goes to four farms, so the network of
+# comparisons is connected and balanced.
+BLOCKS = ['ABE', 'CDE', 'BCD', 'AEF', 'ABD', 'CEF', 'BDF', 'ACF']
+for lang, L in LABELS.items():
+    b = []
+    x0, y0, c = 250, 110, 76
+    b.append(text(x0 + 3 * c, 50, L['options'], 28, 'bold', GREEN, 'middle'))
+    for j, letter in enumerate('ABCDEF'):
+        b.append(text(x0 + j * c + c / 2, 92, letter, 26, 'bold', INK, 'middle'))
+    b.append(text(40, y0 + 4 * c * 0.82, L['farms'], 28, 'bold', GREEN))
+    for i, blk in enumerate(BLOCKS):
+        y = y0 + i * c * 0.82
+        b.append(text(x0 - 20, y + 42, str(i + 1), 22, 'normal', GREY, 'end'))
+        for j, letter in enumerate('ABCDEF'):
+            x = x0 + j * c
+            if letter in blk:
+                b.append(tile(x + 8, y + 4, letter, 54))
+            else:
+                b.append(f'<rect x="{x + 8}" y="{y + 4}" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>')
+    b.append(text(x0 + 3 * c, y0 + 8 * c * 0.82 + 40, L['block'], 24, 'normal', INK, 'middle'))
+    write('incomplete-blocks', lang, svg(760, 700, b))
 
 
 # ---- worth.svg, from a simulated tricot trial -------------------------------
