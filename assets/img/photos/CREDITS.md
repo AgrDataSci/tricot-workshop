@@ -76,6 +76,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
 | groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | yes |
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
+| haiti-sorghum-compost.jpg | Sorghum (pitimi) harvests from four compost doses laid out side by side on a tarp, with labels and four people behind, Haiti | Vic Hinterlang, SOIL, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comparing_pitimi_(sorghum)_harvest_from_different_growing_conditions._Photo_credit-_Vic_Hinterlang_(16407057498).jpg) (CC BY 2.0) | any | yes |
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
@@ -93,6 +94,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
 | laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
 | laos-workshop-web.jpg | tricot workshop in Laos, participants holding a web of string | Kauê de Sousa | any | no |
+| laptop-notebook.jpg | Hands writing in a notebook beside a laptop, from above | Nenad Stojković, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg) (CC BY 2.0) | any | yes |
 | lead-farmer-training.jpg | Two views of a lead farmer training in a classroom, flip charts | Béla Teeken (IITA) | small | ask |
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | yes |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
