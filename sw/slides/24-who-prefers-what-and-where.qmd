@@ -110,6 +110,45 @@ Data zinakuja na gosset na pygosset, safu moja kwa kila mkulima yenye aina tatu,
 Wanawake wanapochaguliwa zaidi katika wilaya fulani, tofauti kati ya wanawake na wanaume inaweza kuwa tofauti kati ya wilaya. Hakiki hili kabla ya kuripoti tofauti ya kijinsia.
 :::
 
+## Je, kundi ni mahali? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Data za mfano za ngano ya mkate katika gosset na pygosset, wakulima 380 wenye kijiji kilichorekodiwa. V = 0.13 · `confounding_check()` katika [Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+V ya Cramér huanzia 0, wanawake na wanaume wanapogawanyika sawa katika vijiji, hadi 1, kila kijiji kinapokuwa na wanawake tu au wanaume tu. Mfano wa matumizi huweka alama V ikizidi 0.3. Hapa V ni 0.13 kwa wakulima 380 wenye kijiji kilichorekodiwa, na wanawake walishiriki katika vijiji 12 kati ya 14, kwa hiyo jaribio la jinsia la slaidi zilizopita si hasa tofauti kati ya vijiji. Vijiji vingi ni vidogo, kwa hiyo soma V kama maelezo, si kama jaribio, na tarajia onyo kuhusu idadi ndogo zinazotarajiwa katika R. V ikiwa kubwa, linganisha wanawake na wanaume ndani ya kila kijiji au eneo, kwa `stratified_heterogeneity()` ya mfano wa matumizi.
+:::
+
 ## Aina za watumiaji kutoka data za shamba {.split}
 
 ![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Wanawake wawili sokoni, mmoja ameshika fungu kubwa la mboga za majani"}

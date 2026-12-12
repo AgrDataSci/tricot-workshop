@@ -110,6 +110,45 @@ Les données sont fournies avec gosset et pygosset, une ligne par agriculteur av
 Quand les femmes ont été recrutées surtout dans certains districts, une différence entre femmes et hommes peut être une différence entre districts. Vérifiez-le avant de rapporter une différence de genre.
 :::
 
+## Le groupe est-il un lieu ? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Données d'exemple du blé tendre dans gosset et pygosset, 380 agriculteurs avec un village renseigné. V = 0,13 · `confounding_check()` dans [Les groupes d'utilisateurs préfèrent-ils des variétés différentes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Le V de Cramér va de 0, quand femmes et hommes se répartissent de la même façon entre les villages, à 1, quand chaque village ne compte que des femmes ou que des hommes. Le cas d'usage signale un V au-dessus de 0,3. Ici V vaut 0,13 sur les 380 agriculteurs dont le village est renseigné, et des femmes ont participé dans 12 des 14 villages, donc le test sur le genre des diapositives précédentes n'est pas surtout une différence entre villages. Beaucoup de villages sont petits, alors lisez V comme une description, pas comme un test, et attendez-vous à un avertissement sur les petits effectifs attendus dans R. Quand V est élevé, comparez femmes et hommes à l'intérieur de chaque village ou site, avec `stratified_heterogeneity()` du cas d'usage.
+:::
+
 ## Types d'utilisateurs selon les exploitations {.split}
 
 ![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Deux femmes au marché, l'une tenant une grosse botte de légumes-feuilles"}

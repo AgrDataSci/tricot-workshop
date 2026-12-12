@@ -110,6 +110,45 @@ Los datos vienen con gosset y pygosset, una fila por participante con las tres v
 Cuando las mujeres se reclutaron sobre todo en algunos distritos, una diferencia entre mujeres y hombres puede ser una diferencia entre distritos. Verifíquelo antes de reportar una diferencia de género.
 :::
 
+## ¿El grupo es un lugar? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Datos de ejemplo de trigo harinero en gosset y pygosset, 380 agricultores con la aldea registrada. V = 0,13 · `confounding_check()` en [¿Prefieren distintos grupos de usuarios variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+La V de Cramér va de 0, cuando mujeres y hombres se reparten igual entre aldeas, a 1, cuando cada aldea tiene solo mujeres o solo hombres. El caso de uso marca una V por encima de 0,3. Aquí V es 0,13 en los 380 agricultores con la aldea registrada, y hubo mujeres en 12 de las 14 aldeas, así que la prueba por género de las diapositivas anteriores no es sobre todo una diferencia entre aldeas. Muchas aldeas son pequeñas, así que lea V como una descripción, no como una prueba, y espere en R un aviso sobre frecuencias esperadas pequeñas. Cuando V es alta, compare mujeres y hombres dentro de cada aldea o sitio, con `stratified_heterogeneity()` del caso de uso.
+:::
+
 ## Tipos de usuarios a partir de la finca {.split}
 
 ![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Dos mujeres en un mercado, una sostiene un gran manojo de hortalizas de hoja"}

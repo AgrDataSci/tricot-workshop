@@ -110,6 +110,45 @@ Os dados vêm com o gosset e o pygosset, uma linha por agricultor com as três v
 Quando as mulheres foram recrutadas sobretudo em alguns distritos, uma diferença entre mulheres e homens pode ser uma diferença entre distritos. Verifique isso antes de reportar uma diferença de gênero.
 :::
 
+## O grupo é um lugar? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Dados de exemplo de trigo-comum no gosset e pygosset, 380 agricultores com a aldeia registrada. V = 0,13 · `confounding_check()` em [Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+O V de Cramér vai de 0, quando mulheres e homens se distribuem igual entre as aldeias, a 1, quando cada aldeia tem só mulheres ou só homens. O caso de uso marca um V acima de 0,3. Aqui V é 0,13 nos 380 agricultores com a aldeia registrada, e houve mulheres em 12 das 14 aldeias, então o teste por gênero dos slides anteriores não é sobretudo uma diferença entre aldeias. Muitas aldeias são pequenas, então leia V como uma descrição, não como um teste, e espere no R um aviso sobre frequências esperadas pequenas. Quando V é alto, compare mulheres e homens dentro de cada aldeia ou local, com `stratified_heterogeneity()` do caso de uso.
+:::
+
 ## Tipos de usuários a partir da propriedade {.split}
 
 ![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Duas mulheres numa feira, uma segurando um grande maço de hortaliças folhosas"}

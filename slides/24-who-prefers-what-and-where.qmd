@@ -107,6 +107,45 @@ The data ship with gosset and pygosset, one row per farmer with the three variet
 When women were recruited mostly in some districts, a difference between women and men can be a difference between districts. Check this before reporting a gender difference.
 :::
 
+## Is the group a place? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Bread wheat example data in gosset and pygosset, 380 farmers with a village recorded. V = 0.13 · `confounding_check()` in [Do user groups prefer different varieties?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Cramér's V runs from 0, when women and men spread alike across villages, to 1, when each village holds only women or only men. The use case flags a V above 0.3. Here V is 0.13 over the 380 farmers with a village recorded, and women took part in 12 of the 14 villages, so the gender test of the previous slides is not mostly a village difference. Many villages are small, so read V as a description, not as a test, and expect a warning about small expected counts in R. When V is high, compare women and men inside each village or site, with `stratified_heterogeneity()` in the use case.
+:::
+
 ## User types from farm data {.split}
 
 ![](../assets/img/photos/tanzania-35.jpg){.half fig-alt="Two women at a market, one holding up a large bunch of leafy vegetables"}
