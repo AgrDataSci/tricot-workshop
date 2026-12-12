@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: a02f7ef
+source-commit: 4b14ec2
 translation: draft
 ---
 
