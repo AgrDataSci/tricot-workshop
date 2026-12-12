@@ -1,20 +1,12 @@
 # Provenance
 
-This file records what these materials build on and what was developed new in this repository. The git history dates every change.
+These materials organise about ten years of tricot teaching into one framework. This file records the two layers, the teaching they build on and the work done in this repository. The git history dates every change in the second layer.
 
-## Background materials
+## Background. Ten years of tricot teaching
 
-Background materials existed before this repository and keep their own authorship and licences.
+Kauê de Sousa built the lessons, courses and training on the tricot approach and its analysis over about ten years. For six of those years he was employed at the University of Inland Norway (INN), Department of Agricultural Sciences, and seconded to Bioversity International. This teaching is the base of the workshop, both the design sessions and the Analyse track.
 
-| Material | Author and setting | Used in | Licence |
-|---|---|---|---|
-| [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis) (course, 2021, updated 2024 and 2025) | Kauê de Sousa, developed while employed at the University of Inland Norway (INN), Department of Agricultural Sciences, and seconded to Bioversity International | Outline of the Analyse track, sessions 20 to 24 | CC BY 4.0, see its repository |
-| Recorded lectures of that course (2021) | Kauê de Sousa, INN and Bioversity International | Linked from session 21 | As published on YouTube |
-| [Product testing with users in agriculture and food](https://learn.climmob.net) (handbook) | Chase et al. (2026) | Self-study before the workshop, and background for every session | As stated in the handbook |
-| Figures from published papers and from the gosset vignettes | Their authors, cited on each slide | Sessions 02 to 19 | As published |
-| Photos | Their photographers, listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md) | All sessions | As listed |
-
-How the 2021 course maps to the Analyse track.
+One part of it is published as a course in its own repository, [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis) (2021, updated 2024 and 2025), with recorded lectures. It maps to the Analyse track as follows.
 
 | 2021 course | Analyse track |
 |---|---|
@@ -25,20 +17,27 @@ How the 2021 course maps to the Analyse track.
 | 08 Plackett-Luce trees | 24 Who prefers what, and where |
 | 03 Short introduction to R | Left out, the track is for people who already use R or Python |
 
-## Developed in this repository
+The workshop also draws on work by others, credited where it is used.
 
-New work, December 2026, by the authors in [`CITATION.cff`](CITATION.cff), with the support listed under Acknowledgements in the [README](README.md).
+| Material | Authors | Used in |
+|---|---|---|
+| [Product testing with users in agriculture and food](https://learn.climmob.net) (handbook) | Chase et al. (2026) | Self-study before the workshop, and background for every session |
+| Figures from published papers and from the gosset vignettes | Their authors, cited on each slide | Sessions 02 to 19 |
+| Photos | Their photographers, listed in [`assets/img/photos/CREDITS.md`](assets/img/photos/CREDITS.md) | All sessions |
 
-- **The workshop as a design process.** Sessions 01 to 19, organised around the teams' own crop cases, with the crop rooms, their guides and worksheets, decision records 01 to 03 and the example agenda. First run in Arusha, Tanzania, in December 2026.
+## This repository. One framework, December 2026
+
+This repository rebuilt, reorganised and extended that body of teaching into a coherent framework. The work was done in December 2026 by the authors in [`CITATION.cff`](CITATION.cff), with the support listed under Acknowledgements in the [README](README.md).
+
+- **The workshop as a design process.** Sessions 01 to 19 follow the path from a reported problem to a trial design, organised around the teams' own crop cases, with crop rooms, their guides and worksheets, decision records 01 to 03 and an example agenda.
 - **The Analyse track, sessions 20 to 25.** Rewritten from the 2021 outline in the maniva design, with
   - figures drawn by scripts in [`script/`](script/) from the tested use cases of tricot-analysis-workflows,
   - a Python route alongside R, using the maniva ports,
   - hands-on work on the use cases and their decision records, and on public trials in tricot-data,
-  - new illustrations for session 21 and a worth plot from a simulated trial,
-  - session 25 on the Tricot menu of R-Instat, which is new.
+  - session 25 on the Tricot menu of R-Instat.
 - **Four languages.** French, Spanish, Portuguese and Swahili for every session, with translated figures, a glossary and a status script ([decision record 03](decisions/03-languages.md)).
-- **Support for facilitators.** Certificates of completion as an anonymous template, a photo credits register and slide patterns for reuse.
+- **Support for facilitators.** Certificates of completion as an anonymous template, a photo credits register, slide patterns for reuse, and links from each session to the layers of maniva.
 
 ## Rights
 
-Background materials stay credited to their authors. The 2021 course is credited to Kauê de Sousa and was developed at INN while seconded to Bioversity International. The new work in this repository is under [CC BY 4.0](LICENSE).
+Kauê de Sousa holds the rights to the background teaching as academic work, and licenses it under CC BY 4.0. INN and Bioversity International are credited as the institutions where it was developed. The work in this repository is under [CC BY 4.0](LICENSE). Material by others keeps the terms of its authors.

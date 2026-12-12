@@ -23,7 +23,7 @@ Read SKILL.md before helping a user. It holds the rules, the slide patterns and 
 - [decisions/01-workshop-as-a-design-process.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/01-workshop-as-a-design-process.md): why the workshop is built this way
 - [decisions/02-workshop-name.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/02-workshop-name.md): why the workshop has its name
 - [decisions/04-analysis-track.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/decisions/04-analysis-track.md): why the in-depth analysis is an optional track here, replacing the older cb-tricot-analysis course
-- [PROVENANCE.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/PROVENANCE.md): what the materials build on, including the 2021 analysis course developed at INN, and what was developed new
+- [PROVENANCE.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/PROVENANCE.md): the ten years of tricot teaching the materials build on, much of it developed at INN, and the work done in this repository
 - [certificates/README.md](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/certificates/README.md): make certificates of completion for the participants
 - [CITATION.cff](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/CITATION.cff): how to cite the materials
 - [Handbook](https://learn.climmob.net): Product testing with users in agriculture and food
