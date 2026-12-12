@@ -21,6 +21,9 @@ Write maniva and tricot in lowercase, always. That holds in headings, table cell
 | Frame | Which options could solve it, and what do we ask? | 07 to 13 |
 | Design | How do we run the trial and manage the data? | 14 to 19 |
 | Plan | Who does what, by when? | Group work, no slides |
+| Analyse (optional) | How do we analyse the data, in R or Python? | 20 to 24 |
+
+The Analyse track is for analysts and students, as an extra day or a course of its own (`decisions/04-analysis-track.md`). It replaces the older course in AgrDataSci/cb-tricot-analysis, and its hands-on work runs the use cases of tricot-analysis-workflows.
 
 The tricot basics are self-study before the workshop, from the [handbook](https://learn.climmob.net) and seven video modules listed in `prepare.qmd`.
 
@@ -46,6 +49,7 @@ Slides are 1600 by 900. Styles live in `assets/slides.scss` and follow the maniv
 | Numbers | `::: {.stats}` with `::: {.stat}` blocks, each starting with `[30+]{.num}` |
 | Steps | `::: {.flow}` with `::: {.step}` blocks, each starting with `[Step]{.chev}` |
 | Figure from tricot-data | `## {background-image="../assets/img/maps/trial-locations.jpg" background-size="contain" background-color="white"}` then `[Source]{.figure-cap}` |
+| Code | `## Title {.codeslide}` then a code block, or a `::: {.panel-tabset}` with `### R` and `### Python` tabs. Use only code that mirrors a tested use case or the package documentation, with `=` for assignment in R |
 | Analysis figure and text | `## Title {.figtext}` then a `::: {.fig}` block with the figure from `assets/img/figures/`, a `::: {.right}` block and `[Step · Script. <link to tricot-analysis-workflows>]{.cite}`. Add `.wide` for wide figures |
 | Figure only | `## Title {.figonly}` then the figure with `{.full-fig style="max-height: 640px"}` |
 
@@ -61,7 +65,7 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 - **Figures from their source.** Copy analysis figures at 300 dpi from the script that makes them in tricot-analysis-workflows, keep them in `assets/img/figures/NN/`, and link the script on the slide. Also link the R script, which is the source of truth, and its Python translation in `script/python/` where one exists, so teams without R can follow. Do not paste a screenshot of a slide.
 - **Python for teams without R.** Point them to the Python translations of tricot-analysis-workflows and the ports pygosset, pyPlackettLuce and pyclimatrends.
 - **No blurry photos.** Photos marked small in `CREDITS.md` go only in the inset or trio patterns. Rebuild text from older decks as markdown, do not paste it as an image.
-- **Words stay text.** Every word on a slide is markdown or SVG text, so the decks can be translated. Draw figures with words as SVG from a script in `script/`, keep their labels in a `LABELS` dictionary per language, and write `figure.<lang>.svg` for each extra language. Figures from papers and data plots stay in English, as published or as the analysis scripts draw them. `script/session09-figures-svg.py` draws the session 09 analysis figures as SVG from the checked Python translation in tricot-analysis-workflows, and `script/workflow-figures-svg.py` redraws the session 09 map.
+- **Words stay text.** Every word on a slide is markdown or SVG text, so the decks can be translated. Draw figures with words as SVG from a script in `script/`, keep their labels in a `LABELS` dictionary per language, and write `figure.<lang>.svg` for each extra language. Figures from papers and data plots stay in English, as published or as the analysis scripts draw them. `script/session09-figures-svg.py` draws the session 09 analysis figures as SVG from the checked Python translation in tricot-analysis-workflows, and `script/workflow-figures-svg.py` redraws the session 09 map. `script/analysis-track-figures-svg.py` draws the figures of sessions 23 and 24 from the use cases the track runs.
 - **Colour-blind safe data colours.** Green `#34512f` and burgundy `#6b4044` are house colours for text, frames and cards, never for data. In figures, use ColorBrewer Dark2 by role: test options teal `#1b9e77`, checks orange `#d95f02`, the local variety or farmer's own variety purple `#7570b3`, neutral markers grey `#666666`. Use these three for any figure with up to three categories. For four or more categories, such as zones or seasons, use Okabe-Ito (`#0072b2`, `#e69f00`, `#009e73`, `#cc79a7`, `#d55e00`, `#56b4e9`). For diverging values, such as better or worse than the check, use ColorBrewer RdBu, and for sequential values YlGnBu. Never pair red with green to carry meaning. Name the colours in `fig-alt` and keep alt text in step with the figure. Figures from papers keep their published colours, and illustrations of farms and landscapes keep their natural colours.
 - **End with thanks.** Every deck ends with the Thank you slide, the Alliance and CGIAR logo and the link to the site home. The builder adds it.
 - **Pilot first.** For teams new to tricot or to on-farm trials, recommend a pilot of about 50 farmers, even with 10 to 15 varieties.

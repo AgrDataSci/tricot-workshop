@@ -19,8 +19,13 @@ title: "Run a workshop"
 | Half a day | 01, 03, 05 and a crop room |
 | Two days | Understand and Frame, with one ClimMob session |
 | Four days | All sessions in three days, and a half day for the project teams to plan |
+| One more day | The Analyse track, 20 to 24, for analysts and students, after the four days or as a course of its own |
 
 The [example agenda](agenda.qmd) shows the four-day version.
+
+## The Analyse track
+
+The track is for people who will analyse the data, not for the whole room. Ask for laptops with R or Python installed before the day, see session 20. Session 07 is the short version for everyone, and the track goes deeper. Run it after the tasting exercise, so teams analyse data they collected themselves, or use a trial of their crop from [tricot-data](https://github.com/AgrDataSci/tricot-data).
 
 ## Group sessions
 

@@ -28,6 +28,8 @@ Actions, roles and support
 :::
 :::
 
+An optional **Analyse** track takes analysts and students from a ClimMob project to results they can defend, in R or Python.
+
 The sessions below are building blocks. Pick and order them to fit your workshop, see [run a workshop](facilitate.qmd) and the [example agenda](agenda.qmd).
 
 Slides open in the browser. Press `S` for speaker notes, `F` for full screen, and `E` then print to save a PDF.
@@ -73,6 +75,18 @@ ClimMob, trial design, data governance and the commons.
 | **The on-farm testing commons**<br>[maniva, open tricot data, analysis workflows, the knowledge base and the handbook.]{.muted} | 45 | [open](slides/18-on-farm-testing-commons.qmd) |
 | **tricot in practice II. Plant or food product evaluation**<br>[A multi-trait evaluation where teams choose the traits and record context.]{.muted} | 60 | [open](slides/19-tricot-in-practice-evaluation.qmd) |
 
+## Analyse
+
+An optional track for analysts, data managers and students, as an extra day or a course of its own. Each session ends with hands-on work on the use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), in R or Python.
+
+| Session | Min | Slides |
+|---|---|---|
+| **Setting up an analysis project**<br>[One folder per analysis, R or Python, and where the data come from.]{.muted} | 30 | [open](slides/20-analysis-project-setup.qmd) |
+| **The Plackett-Luce model**<br>[How partial rankings from many farms join into one scale of worth.]{.muted} | 30 | [open](slides/21-plackett-luce-model.qmd) |
+| **From ClimMob to rankings**<br>[Get the data from ClimMob or tricot-data, build rankings and check them before fitting.]{.muted} | 45 | [open](slides/22-from-climmob-to-rankings.qmd) |
+| **Which options, and which traits**<br>[Worth against the check, how sure the order is, and the traits that drive the choice.]{.muted} | 45 | [open](slides/23-which-varieties-which-traits.qmd) |
+| **Who prefers what, and where**<br>[Groups of users and climate, with likelihood ratio tests and Plackett-Luce trees.]{.muted} | 60 | [open](slides/24-who-prefers-what-and-where.qmd) |
+
 ## Plan
 
 Teams close the workshop with an action plan for their case. Who does what, by when, and with which support. There are no slides for this part. Use the case canvas from the first session.
@@ -102,7 +116,7 @@ Sessions 04, 16 and 18
 ::: {}
 **Analysis**
 *How do we reason with the data?*
-Sessions 07, 08 and 09
+Sessions 07, 08 and 09, and the Analyse track
 :::
 :::
 

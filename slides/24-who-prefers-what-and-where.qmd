@@ -1,0 +1,224 @@
+---
+title: "Who prefers what, and where"
+description: "Groups of users and climate as covariates, with likelihood ratio tests and Plackett-Luce trees"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/tanzania-33.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
+---
+
+## {background-image="../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+
+[One ranking rarely fits every farmer and every place.]{.band .bottom}
+
+[Photo: Neil Palmer]{.credit}
+
+## Two ways in
+
+::: {.cards}
+
+::: {.card}
+[Groups in the design]{.ch}
+
+Women and men, districts. Split and compare with a likelihood ratio.
+:::
+
+::: {.card .alt}
+[Covariates of each farm]{.ch}
+
+Climate, soil, how people farm. Let a Plackett-Luce tree find the split.
+:::
+
+:::
+
+[Socioeconomic heterogeneity and climate decision records, tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions>]{.cite}
+
+## Do women and men rank differently? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+G = PlackettLuce::group(R, seq_len(nrow(R)))
+
+gosset::likelihood_ratio(G, split = gender)
+```
+
+### Python
+
+```python
+G = pl.group(R, np.arange(1, len(R) + 1))
+
+pg.likelihood_ratio(G, split=gender)
+```
+
+:::
+
+::: notes
+The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the ClimMob report. Report the size of every group, including those left out. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
+:::
+
+## A group, or a place?
+
+::: {.flow}
+
+::: {.step}
+[Cross]{.chev}
+
+Group against site or district
+:::
+
+::: {.step}
+[Flag]{.chev}
+
+Cramér's V above 0.3
+:::
+
+::: {.step}
+[Test within]{.chev}
+
+Compare groups inside each site
+:::
+
+:::
+
+[Do user groups prefer different varieties? <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties>]{.cite}
+
+::: notes
+When women were recruited mostly in some districts, a difference between women and men can be a difference between districts. Check this before reporting a gender difference.
+:::
+
+## Where it is hot, other options win {.figtext .wide}
+
+::: {.fig}
+![](../assets/img/figures/24/climate-tree.svg){fig-alt="Plackett-Luce tree with two panels. Left, plots where the hottest day stayed up to 35 °C, where the check in orange leads and every variety in teal is below it. Right, plots where the hottest day went above 35 °C, where varieties 01 and 02 are above the check."}
+:::
+
+::: {.right}
+- The tree splits farms by the hottest day
+- Varieties 01 and 02 win only in the heat
+:::
+
+[Synthetic data · [R script](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/01-analysis.R) · [Python translation](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+The tree tests every climate index and splits the farms where the ranking changes most. On these synthetic data it splits on the hottest day between planting and flowering. A single ranking for all farms would have hidden the two varieties that do well in hot places.
+:::
+
+## Climate from the crop's own calendar
+
+::: {.flow}
+
+::: {.step}
+[Planting]{.chev}
+
+Date of each plot
+:::
+
+::: {.step}
+[Window]{.chev}
+
+Degree days to flowering
+:::
+
+::: {.step}
+[Indices]{.chev}
+
+Heat, temperature range, rain
+:::
+
+:::
+
+[[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
+
+::: notes
+The window runs from planting to the target stage, estimated with growing degree days. The base temperature and the degree days to flowering must come from a documented source for the crop and varieties. The workflow stops if they are missing, because a guessed window can create or hide an effect. Daily rainfall and temperature come from a documented source, such as CHIRPS and CHIRTS through environment-data in maniva, or NASA POWER through climatrends. Record the source and the download date.
+:::
+
+## Choices that change the answer
+
+::: {.cards}
+
+::: {.card}
+[Alpha]{.ch}
+
+0.05 or 0.10 in practice. 0.01 for very large data sets.
+:::
+
+::: {.card .alt}
+[Node size]{.ch}
+
+At least 100 rankings in each group the tree makes.
+:::
+
+::: {.card}
+[Window]{.ch}
+
+Refit with 30 and 90 days. Does the split hold?
+:::
+
+:::
+
+::: notes
+The use case runs alpha 0.01, the conservative choice for data sets above about 5,000 participants or a demanding review. In agriculture the cost of doing nothing can outweigh a p-value just above 0.05, so read the p-value as evidence, not as a go or no-go. Report how the split changes with the window.
+:::
+
+## A split is not a cause {.statement}
+
+::: notes
+Climate splits the farms, but it does not prove that climate is the cause. Climate goes with soils, management and who the farmers are. Before applying a result to a new site, check that the site falls within the climate the trial covered. The use case flags target sites outside the observed range of any index, or far from the combinations observed.
+:::
+
+## Hands-on
+
+::: {.flow}
+
+::: {.step}
+[Groups]{.chev}
+
+Gender split on the tasting data
+:::
+
+::: {.step}
+[Tree]{.chev}
+
+Climate use case on its synthetic data
+:::
+
+::: {.step}
+[Explain]{.chev}
+
+Who should grow what, and where
+:::
+
+:::
+
+## Further learning
+
+::: {.res .code}
+[Code]{.kind} **[Do user groups prefer different varieties?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)**<br>[Predefined groups and user types, in R and Python]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[How does climate shape performance?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)**<br>[Climate windows, Plackett-Luce trees and extrapolation, in R and Python]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Trait prioritization and crop performance](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[gosset vignette 1, a Plackett-Luce tree on common bean in Nicaragua]{.muted}
+:::
+
+::: {.res .paper}
+[Paper]{.kind} **van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>**<br>[Crop variety management for climate adaptation supported by citizen science]{.muted}
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

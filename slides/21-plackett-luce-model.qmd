@@ -1,0 +1,177 @@
+---
+title: "The Plackett-Luce model"
+description: "How partial rankings from many farms join into one scale of worth"
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo: Neil Palmer"
+---
+
+## {background-image="../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
+
+[Best and worst of three. That is already a full ranking.]{.band .bottom}
+
+[Photo: Neil Palmer]{.credit}
+
+## One answer, one ranking
+
+::: {.flow}
+
+::: {.step}
+[Best]{.chev}
+
+C
+:::
+
+::: {.step}
+[Middle]{.chev}
+
+B
+:::
+
+::: {.step}
+[Worst]{.chev}
+
+A
+:::
+
+:::
+
+[$C \succ B \succ A$, read as C is preferred over B, and B over A]{.lead}
+
+::: notes
+With three options, the best and the worst fix the middle. So each tricot answer is a complete ranking of the three options the farmer received. The farm is an incomplete block, because it saw three options out of many.
+:::
+
+## From pairs to rankings
+
+::: {.cards}
+
+::: {.card}
+[Bradley-Terry]{.ch}
+
+Two options at a time. A tricot answer becomes three pairs, and their link is lost.
+:::
+
+::: {.card .alt}
+[Plackett-Luce]{.ch}
+
+Rankings of any length, partial rankings and ties, in one model.
+:::
+
+:::
+
+[Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+::: notes
+Bradley-Terry is the special case of Plackett-Luce for pairs. Splitting a ranking of three into three pairs treats them as independent answers, which they are not. Plackett-Luce keeps the ranking whole.
+:::
+
+## A ranking is a sequence of choices {.big-list}
+
+[$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
+
+- First, C is chosen from all three
+- Then B is chosen from the two left
+- $p$ is the worth of each option
+
+## A worked example {.big-list}
+
+[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+
+[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+
+- The model finds the worths that make the observed rankings most likely
+
+::: notes
+Ask the room for the probability of the reverse ranking, A over B over C. It is 0.2 times 0.3 over 0.8, about 0.08. Options with a high worth are more likely to come first, but any order can happen. That is why one farm never decides, and many farms together do.
+:::
+
+## Worth and log-worth
+
+::: {.cards}
+
+::: {.card}
+[Worth]{.ch}
+
+Sums to one. The chance an option is preferred over all the others.
+:::
+
+::: {.card .alt}
+[Log-worth]{.ch}
+
+Relative to the check, set at zero. Above zero beats the check.
+:::
+
+:::
+
+::: notes
+Report log-worth relative to the check with quasi standard errors, so each option can be compared with any other, not only with the reference. The probability that option i is preferred over the check is the worth of i over the sum of both worths.
+:::
+
+## All rankings join in one network {.gslide}
+
+![](../assets/img/figures/07/trial-network.png){.gfig fig-alt="Network of amaranth varieties, with a line for each pair that met on the same farm"}
+
+[Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
+
+::: notes
+Each line is a pair of options that met on the same farm. The model needs the network to be connected, so every option can be compared with every other through a chain of farms. The randomisation in ClimMob builds a connected and balanced network for one trial. Pooling trials can break the balance, as here.
+:::
+
+## What the model assumes
+
+::: {.flow}
+
+::: {.step}
+[Independent]{.chev}
+
+Each answer comes from a different participant
+:::
+
+::: {.step}
+[No third option]{.chev}
+
+A over B does not depend on C
+:::
+
+::: {.step}
+[One scale]{.chev}
+
+One worth per option for everyone
+:::
+
+:::
+
+::: notes
+The third assumption is the one that fails most often. Women and men, districts and climates can prefer different options. Session 24 relaxes it with groups and Plackett-Luce trees.
+:::
+
+## Further learning
+
+::: {.res .code}
+[Code]{.kind} **[PlackettLuce, R package](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth and Kosmidis, with the beans example]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Python port of PlackettLuce, checked against R]{.muted}
+:::
+
+::: {.res .paper}
+[Paper]{.kind} **[Modelling rankings in R. The PlackettLuce package](https://doi.org/10.1007/s00180-020-00959-3)**<br>[Turner et al. (2020) Computational Statistics]{.muted}
+:::
+
+::: {.res .video}
+[Video]{.kind} **[Recorded lectures of the 2021 course](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Analysis of tricot data, earlier package versions]{.muted}
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

@@ -43,7 +43,7 @@ The assistant picks the sessions that fit, drafts an agenda and points to the sl
 
 | Path | Content |
 |---|---|
-| `slides/` | 19 session decks in Quarto reveal.js, one `.qmd` per session |
+| `slides/` | 24 session decks in Quarto reveal.js, one `.qmd` per session |
 | `index.qmd` | The sessions, grouped by phase |
 | `prepare.qmd` | Self-study before the workshop, handbook and video modules |
 | `facilitate.qmd` | How to adapt the programme and run the group sessions |
