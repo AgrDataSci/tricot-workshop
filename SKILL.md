@@ -102,5 +102,6 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Room guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |
+| [PROVENANCE.md](PROVENANCE.md) | Crediting background materials, such as the 2021 analysis course developed at INN, or telling what was developed new |
 | [assets/img/photos/CREDITS.md](assets/img/photos/CREDITS.md) | Choosing a photo by its description, credit and size |
 | [.zenodo.json](.zenodo.json) and [CITATION.cff](CITATION.cff) | Citing or archiving a release |
