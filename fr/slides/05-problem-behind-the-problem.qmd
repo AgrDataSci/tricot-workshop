@@ -23,7 +23,7 @@ Le premier risque cité par Erika Hall dans Just Enough Research (2013). Demande
 
 ## Histoire 1. Éleusine, Ouganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Histoire 1. Éleusine, Ouganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Histoire 1. Éleusine, Ouganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,10 +49,10 @@ Post-récolte. Une bâche pour le séchage, pas un programme de sélection.
 :::
 :::
 
-[Photo : Kauê de Sousa]{.credit .left}
+[Photo : Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-La demande de caractère était réelle. La cause se trouvait après la récolte. La photo donne le contexte et ne montre pas la culture de l'histoire.
+La demande de caractère était réelle. La cause se trouvait après la récolte. La photo montre une agricultrice qui récolte de l'éleusine dans le nord de l'Ouganda.
 :::
 
 ## Histoire 2. Fonio, Nigeria et Bénin {.split}
@@ -125,7 +125,7 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 
 ## Questionner le problème signalé {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionner le problème signalé"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Questionner le problème signalé"}
 
 ::: {.right}
 - Le problème de qui ?
@@ -134,7 +134,7 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 - Qu'ont essayé les agriculteurs ?
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

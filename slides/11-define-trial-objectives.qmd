@@ -172,7 +172,7 @@ Some participants find the altitude example abstract. Use two agroecologies they
 
 ## Who takes part {.split}
 
-![](../assets/img/photos/tanzania-05.jpg){.half fig-alt="Who takes part"}
+![](../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Who takes part"}
 
 ::: {.right}
 - Plan the sample, do not draw it at random
@@ -180,7 +180,7 @@ Some participants find the altitude example abstract. Use two agroecologies they
 - Then assign options at random
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Asian Development Bank (CC BY 2.0)]{.credit .left}
 
 [Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
 

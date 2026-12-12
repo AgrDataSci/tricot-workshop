@@ -175,7 +175,7 @@ Certains participants trouvent l'exemple de l'altitude abstrait. Prenez deux agr
 
 ## Qui participe {.split}
 
-![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Qui participe"}
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Qui participe"}
 
 ::: {.right}
 - Planifier l'échantillon, ne pas le tirer au hasard
@@ -183,7 +183,7 @@ Certains participants trouvent l'exemple de l'altitude abstrait. Prenez deux agr
 - Puis attribuer les options au hasard
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Asian Development Bank (CC BY 2.0)]{.credit .left}
 
 [Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
 

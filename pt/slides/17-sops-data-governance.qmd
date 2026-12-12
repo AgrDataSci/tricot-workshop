@@ -506,7 +506,7 @@ Metadados de um arquivo de ensaio, data/cowpea/cowpea-GHA-057fab8893c4.json, res
 
 ## Os parceiros lideram os artigos {.split}
 
-![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Os parceiros lideram os artigos"}
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Os parceiros lideram os artigos"}
 
 ::: {.right}
 ::: {.stats}
@@ -521,7 +521,7 @@ Quem gera os dados publica seus próprios casos de uso.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Contagem da base de conhecimento tricot, artigos de pesquisa revisados por pares que analisam dados tricot. Parceiros significa qualquer primeiro autor além de Jacob van Etten e Kauê de Sousa, de programas nacionais, centros do CGIAR, universidades e estudantes. A base é curada, então a literatura completa é maior. Revisões, artigos de software e perspectivas ficam de fora.

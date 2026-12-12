@@ -20,7 +20,7 @@ The first risk Erika Hall lists in Just Enough Research (2013). Ask the room for
 
 ## Story 1. Finger millet, Uganda {.split}
 
-![](../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Story 1. Finger millet, Uganda"}
+![](../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Story 1. Finger millet, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -46,10 +46,10 @@ Post-harvest. A tarp for drying, not a breeding pipeline.
 :::
 :::
 
-[Photo: Kauê de Sousa]{.credit .left}
+[Photo: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-The trait request was real. The cause sat after harvest. The photo sets the context and does not show the crop of the story.
+The trait request was real. The cause sat after harvest. The photo shows a farmer harvesting finger millet in northern Uganda.
 :::
 
 ## Story 2. Fonio, Nigeria and Benin {.split}
@@ -122,7 +122,7 @@ Biopesticides treat the symptom. The photo shows peach palm fruit at a market in
 
 ## Challenge the reported problem {.split}
 
-![](../assets/img/photos/tanzania-19.jpg){.half fig-alt="Challenge the reported problem"}
+![](../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Challenge the reported problem"}
 
 ::: {.right}
 - Whose problem is it?
@@ -131,7 +131,7 @@ Biopesticides treat the symptom. The photo shows peach palm fruit at a market in
 - What have farmers tried?
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

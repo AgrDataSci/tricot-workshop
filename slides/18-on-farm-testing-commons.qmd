@@ -2,10 +2,10 @@
 title: "The on-farm testing commons"
 description: "maniva, open tricot data, analysis workflows, the knowledge base and the handbook"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-16.jpg
+  data-background-image: ../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
 ## Data is not in one place

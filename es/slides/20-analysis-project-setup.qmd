@@ -2,10 +2,10 @@
 title: "Preparar un proyecto de análisis"
 description: "Una carpeta por análisis, R o Python, y de dónde vienen los datos"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/norway-potato-rows.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/20-analysis-project-setup.qmd
 source-commit: 6e8639e
 translation: draft

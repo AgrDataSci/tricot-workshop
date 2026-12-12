@@ -81,7 +81,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 
 ## Agricultura experimental {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agricultura experimental"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Agricultura experimental"}
 
 ::: {.right}
 - Conocimiento que mejora la práctica agrícola
@@ -89,7 +89,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 - Los agricultores y consumidores son los usuarios
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## Desafío 1: la renovación de variedades
 

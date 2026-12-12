@@ -81,7 +81,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 
 ## L'agriculture expérimentale {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agriculture expérimentale"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Agriculture expérimentale"}
 
 ::: {.right}
 - Des connaissances qui améliorent les pratiques agricoles
@@ -89,7 +89,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 - Les agriculteurs et les consommateurs sont les utilisateurs
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ## Défi 1 : le renouvellement des variétés
 

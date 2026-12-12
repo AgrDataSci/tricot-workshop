@@ -2,10 +2,10 @@
 title: "El modelo de Plackett-Luce"
 description: "Cómo las clasificaciones parciales de muchas fincas se unen en una sola escala de valor"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/norway-oat-field.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
 source-commit: d3e9f8e
 translation: draft

@@ -2,10 +2,10 @@
 title: "Rasilimali za pamoja za majaribio shambani"
 description: "maniva, data huria ya tricot, mtiririko wa uchambuzi, hazina ya maarifa na kitabu cha mwongozo"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
 source-commit: 3a40198
 translation: draft

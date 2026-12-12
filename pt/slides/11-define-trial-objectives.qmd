@@ -175,7 +175,7 @@ Alguns participantes acham o exemplo da altitude abstrato. Use duas agroecologia
 
 ## Quem participa {.split}
 
-![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Quem participa"}
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Quem participa"}
 
 ::: {.right}
 - Planejar a amostra, não sorteá-la ao acaso
@@ -183,7 +183,7 @@ Alguns participantes acham o exemplo da altitude abstrato. Use duas agroecologia
 - Depois atribuir as opções ao acaso
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Asian Development Bank (CC BY 2.0)]{.credit .left}
 
 [Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
 

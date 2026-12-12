@@ -78,7 +78,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## Experimental agriculture {.split}
 
-![](../assets/img/photos/benin-25.jpg){.half fig-alt="Experimental agriculture"}
+![](../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Experimental agriculture"}
 
 ::: {.right}
 - Knowledge that improves farming practice
@@ -86,7 +86,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 - Farmers and consumers are the users
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## Challenge 1: variety turnover
 

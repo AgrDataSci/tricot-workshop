@@ -506,7 +506,7 @@ Métadonnées d'un fichier d'essai, data/cowpea/cowpea-GHA-057fab8893c4.json, ab
 
 ## Les partenaires mènent les articles {.split}
 
-![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Les partenaires mènent les articles"}
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Les partenaires mènent les articles"}
 
 ::: {.right}
 ::: {.stats}
@@ -521,7 +521,7 @@ Les producteurs de données publient leurs propres cas d'usage.
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ::: notes
 Décompte issu de la base de connaissances tricot, articles de recherche évalués par les pairs qui analysent des données tricot. Partenaires désigne tout premier auteur autre que Jacob van Etten et Kauê de Sousa, issu de programmes nationaux, de centres du CGIAR, d'universités ou étudiant. La base est sélectionnée, donc la littérature complète est plus large. Les revues, articles de logiciels et perspectives sont exclus.

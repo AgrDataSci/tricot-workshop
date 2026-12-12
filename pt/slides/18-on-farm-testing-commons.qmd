@@ -2,10 +2,10 @@
 title: "Os bens comuns dos ensaios na propriedade"
 description: "maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
 source-commit: 3a40198
 translation: draft

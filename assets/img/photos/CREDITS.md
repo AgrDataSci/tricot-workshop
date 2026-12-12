@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -70,21 +70,33 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
-| honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
+| honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
 | honduras-seed-packages.jpg | Three seed bags A, B and C for package FR-35, with an observation card and a leaflet in Spanish | Jonathan Steinke | any | yes |
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
+| india-pearl-millet.jpg | Pearl millet field ready for harvest, India, black frame cropped | J'ram DJ, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_millet_crop_ready_for_harvest_rural_farm_India.jpg) (CC BY 2.0) | half | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
+| india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
+| laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
+| laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
+| laos-workshop-web.jpg | tricot workshop in Laos, participants holding a web of string | Kauê de Sousa | any | no |
 | lead-farmer-training.jpg | Two views of a lead farmer training in a classroom, flip charts | Béla Teeken (IITA) | small | ask |
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | yes |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
 | maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
+| mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
+| mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
+| nepal-rice-seedbank.jpg | Rice landrace panicles labelled in Nepali at a community seed bank, Nepal | Kauê de Sousa | any | no |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
+| norway-oat-field.jpg | Ripe oat field, Norway | Kauê de Sousa | any | no |
+| norway-potato-rows.jpg | Potato rows at a research station, Norway, cropped to the field | Kauê de Sousa | any | no |
+| norway-potato-trial.jpg | Potato field with station buildings, Norway, portrait | Kauê de Sousa | half | no |
+| peru-potato-huayro.jpg | Tubers of the Peruvian potato cultivar Huayro | Steven Damron, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papa_huayro_1.jpg) (CC BY 2.0) | small | yes |
 | rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
 | rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small | no |
@@ -141,6 +153,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
+| uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |

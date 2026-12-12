@@ -2,10 +2,10 @@
 title: "ClimMob avançado, planejamento e operação"
 description: "Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-image: ../../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/16-climmob-advanced.qmd
 source-commit: 40cb9d8
 translation: draft

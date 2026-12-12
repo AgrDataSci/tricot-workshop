@@ -2,10 +2,10 @@
 title: "Les biens communs des essais en milieu paysan"
 description: "maniva, données tricot ouvertes, flux d'analyse, base de connaissances et manuel"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
 source-commit: 3a40198
 translation: draft

@@ -2,10 +2,10 @@
 title: "ClimMob advanced design and operations"
 description: "Running a live trial, troubleshooting, documentation, sharing and the API"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-18.jpg
+  data-background-image: ../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
 ## Troubleshooting

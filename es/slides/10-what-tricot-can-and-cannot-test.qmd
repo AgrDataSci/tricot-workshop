@@ -2,10 +2,10 @@
 title: "Lo que tricot puede y no puede evaluar"
 description: "Variedades, prácticas, productos alimentarios y conceptos, la prueba de ajuste y las alternativas"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/mexico-milpa.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
 source-commit: fd53965
 translation: draft

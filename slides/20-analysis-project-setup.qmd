@@ -2,10 +2,10 @@
 title: "Setting up an analysis project"
 description: "One folder per analysis, R or Python, and where the data come from"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../assets/img/photos/norway-potato-rows.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
 ## {background-image="../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}

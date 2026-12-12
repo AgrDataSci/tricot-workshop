@@ -175,7 +175,7 @@ Baadhi ya washiriki huona mfano wa mwinuko kuwa mgumu kuelewa. Tumia kanda mbili
 
 ## Nani anashiriki {.split}
 
-![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Nani anashiriki"}
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Nani anashiriki"}
 
 ::: {.right}
 - Panga sampuli, usiichague kinasibu
@@ -183,7 +183,7 @@ Baadhi ya washiriki huona mfano wa mwinuko kuwa mgumu kuelewa. Tumia kanda mbili
 - Kisha gawa chaguo kinasibu
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Asian Development Bank (CC BY 2.0)]{.credit .left}
 
 [Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
 

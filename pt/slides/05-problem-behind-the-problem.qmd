@@ -23,7 +23,7 @@ O primeiro risco que Erika Hall lista em Just Enough Research (2013). Peça um e
 
 ## História 1. Eleusine, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Eleusine, Uganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="História 1. Eleusine, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,10 +49,10 @@ Pós-colheita. Uma lona para secagem, não um programa de melhoramento.
 :::
 :::
 
-[Foto: Kauê de Sousa]{.credit .left}
+[Foto: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-A demanda pela característica era real. A causa estava depois da colheita. A foto dá o contexto e não mostra a cultura da história.
+A demanda pela característica era real. A causa estava depois da colheita. A foto mostra uma agricultora colhendo eleusine no norte de Uganda.
 :::
 
 ## História 2. Fonio, Nigéria e Benin {.split}
@@ -125,7 +125,7 @@ Os biopesticidas tratam o sintoma. A foto mostra frutos de pupunha em uma feira 
 
 ## Questionar o problema relatado {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionar o problema relatado"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Questionar o problema relatado"}
 
 ::: {.right}
 - De quem é o problema?
@@ -134,7 +134,7 @@ Os biopesticidas tratam o sintoma. A foto mostra frutos de pupunha em uma feira 
 - O que os agricultores já tentaram?
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

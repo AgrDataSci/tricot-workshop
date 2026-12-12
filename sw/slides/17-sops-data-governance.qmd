@@ -506,7 +506,7 @@ Metadata za faili moja la jaribio, data/cowpea/cowpea-GHA-057fab8893c4.json, zim
 
 ## Washirika huongoza makala {.split}
 
-![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Washirika huongoza makala"}
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Washirika huongoza makala"}
 
 ::: {.right}
 ::: {.stats}
@@ -521,7 +521,7 @@ Wazalishaji wa data huchapisha mifano yao ya matumizi.
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Hesabu kutoka hazina ya maarifa ya tricot, makala za utafiti zilizopitiwa na wataalamu zinazochambua data za tricot. Washirika ni mwandishi yeyote wa kwanza zaidi ya Jacob van Etten na Kauê de Sousa, kutoka mipango ya kitaifa, vituo vya CGIAR, vyuo vikuu na wanafunzi. Hazina imechaguliwa, hivyo machapisho yote ni mengi zaidi. Mapitio, makala za programu na mitazamo havijajumuishwa.
