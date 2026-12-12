@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 40cb9d8
+source-commit: 6e8639e
 translation: draft
 ---
 
