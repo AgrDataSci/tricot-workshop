@@ -110,7 +110,6 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
-pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -118,7 +117,7 @@ pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 [[R et Python, dans la skill de tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Installez avant la séance, avec une bonne connexion. Les portages Python s'installent depuis GitHub en deux étapes, car pygosset demande la version la plus récente de pyPlackettLuce. Les deux fichiers fixent les commits avec lesquels tous les tests de parité ont réussi. La troisième ligne ajoute pyClimMobTools, pour lire les projets ClimMob en Python.
+Installez avant la séance, avec une bonne connexion. Les portages Python s'installent depuis GitHub en deux étapes, car pygosset demande la version la plus récente de pyPlackettLuce. Les deux fichiers fixent les commits avec lesquels tous les tests de parité ont réussi. Ils incluent pyClimMobTools, pour lire les projets ClimMob en Python.
 :::
 
 ## Pratique {.split}
