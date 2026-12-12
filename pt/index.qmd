@@ -3,7 +3,7 @@ title: "Delineamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: f671cb3
+source-commit: 992dfe3
 translation: draft
 ---
 
