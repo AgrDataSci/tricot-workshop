@@ -7,11 +7,11 @@ title-slide-attributes:
   data-background-position: "center 60%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: 0bdddfe
+source-commit: 2103768
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/ecuador-workshop-05.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/training-petunias-team.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Modeli zile zile, kwa menyu badala ya msimbo.]{.band .bottom}
 

@@ -2,12 +2,12 @@
 title: "Le modèle de Plackett-Luce"
 description: "Comment les classements partiels de nombreuses exploitations se rejoignent sur une seule échelle de valeur"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/norway-oat-field.jpg
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: a30ad01
+source-commit: 2103768
 translation: draft
 ---
 
