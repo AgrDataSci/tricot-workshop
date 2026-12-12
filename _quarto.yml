@@ -9,6 +9,7 @@ project:
     - prepare.qmd
     - agenda.qmd
     - facilitate.qmd
+    - course.qmd
     - slides/*.qmd
     - fr/*.qmd
     - fr/slides/*.qmd
