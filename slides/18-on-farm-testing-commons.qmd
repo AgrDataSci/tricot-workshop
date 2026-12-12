@@ -114,17 +114,25 @@ countries
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
-## The handbook {.split}
+## The handbook
 
-![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="The handbook"}
+::: {.stats}
 
-::: {.right}
-- Thirteen chapters, ten steps
-- Calculators and SOPs
-- [learn.climmob.net](https://learn.climmob.net)
+::: {.stat}
+[13]{.num}
+
+chapters
 :::
 
-[Photo: Mabel Nabateregga]{.credit .left}
+::: {.stat}
+[10]{.num}
+
+steps
+:::
+
+:::
+
+Calculators and SOPs at [learn.climmob.net](https://learn.climmob.net)
 
 ## Try it with your case
 
