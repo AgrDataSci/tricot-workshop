@@ -54,7 +54,7 @@ The trait request was real. The cause sat after harvest. The photo shows a farme
 
 ## Story 2. Fonio, Nigeria and Benin {.split}
 
-![](../assets/img/photos/benin-24.jpg){.half fig-alt="Story 2. Fonio, Nigeria and Benin"}
+![](../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio harvested and stacked in the field, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -80,7 +80,7 @@ Management. Trees as windbreaks, with other benefits.
 :::
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 The breeding answer is not wrong, just not the cheapest option. The photo sets the context and does not show the crop of the story.
