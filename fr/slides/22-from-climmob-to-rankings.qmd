@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/22-from-climmob-to-rankings.qmd
-source-commit: 992dfe3
+source-commit: d3e9f8e
 translation: draft
 ---
 
