@@ -88,6 +88,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 - Use the terms in `translations/glossary.csv`. tricot, maniva and ClimMob are never translated.
 - After changing an English deck, run `python3 script/translation-status.py` and update or flag the translations that fall behind.
 - Only a native speaker marks a translation `reviewed`.
+- `translations/review-report.md` lists the decisions of the last translation review and the open questions for native reviewers. Read it before changing a term in the glossary.
 
 ## Index
 

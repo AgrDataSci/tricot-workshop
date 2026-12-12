@@ -39,7 +39,7 @@ Njia ya hiari ya **Kuchambua** inawapeleka wachambuzi na wanafunzi kutoka mradi 
 
 Vipindi vifuatavyo ni sehemu za mafunzo zinazoweza kutumiwa kwa kujitegemea. Chagueni na mpange kulingana na warsha yenu, tazama [kuendesha warsha](facilitate.qmd) na [ratiba ya mfano](agenda.qmd).
 
-Slaidi hufunguka kwenye kivinjari. Bonyeza `S` kwa maelezo ya mwasilishaji, `F` kwa skrini nzima, na `E` kisha chapisha ili kuhifadhi PDF.
+Slaidi hufunguka kwenye kivinjari. Bonyeza `S` kwa maelezo ya mwasilishaji na `F` kwa skrini nzima. Ili kuhifadhi PDF, bonyeza `E` kisha tumia chaguo la kuchapisha la kivinjari.
 
 
 ## Kuelewa
