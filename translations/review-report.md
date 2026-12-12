@@ -137,6 +137,16 @@ Changes from Kauê's read of the Portuguese site.
 - All languages. The session 04 slide "Market traits drive choice" is removed.
 - sw. The new citizen science caption needs a WorldVeg check.
 
+## Wikipedia term check, 12 December 2026
+
+Glossary and deck terms compared with the French, Spanish, Portuguese and Swahili Wikipedias, about 40 terms across crops, statistics and design, agronomy and teaching.
+
+- pt. Finger millet is "eleusine". In Brazil "milheto" names pearl millet, so it would mislead.
+- es. Free riders are "polizones", the term Wikipedia uses for the free-rider problem.
+- Glossary. "local variety" is the local check, the farmer's own variety. Landrace stays es "criolla", pt "crioula", as the decks already have it. Finger millet added as a row.
+- Matching Wikipedia, no change. Crops (éleusine, mijo africano, ulezi, pois bambara, njugu mawe, kunde, caupí, feijão-caupi, pupunha, chontaduro, fonio). Design (plan en blocs incomplets équilibrés, delineamento em blocos casualizados, diseño de bloques incompletos, casualização, interacción genotipo-ambiente). Agronomy (culture associée, cultivo asociado, consórcio, mejoramiento genético, amélioration des plantes, banco de germoplasma, ugani). Teaching (acquis d'apprentissage, resultados de aprendizaje, resultados de aprendizagem, facilitateur, facilitador, ECTS).
+- For reviewers. fr Wikipedia titles citizen science "sciences participatives" (Rachel). sw Wikipedia writes fonio as "mfonio" (WorldVeg). Swahili statistics terms have no Wikipedia articles.
+
 ## Not reviewed in this round
 
 - A line-by-line read of the 25 decks, their notes and figure labels in each language.

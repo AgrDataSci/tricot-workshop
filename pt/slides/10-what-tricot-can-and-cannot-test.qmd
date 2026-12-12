@@ -105,7 +105,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 | Caso | Categoria | Opção | Adequação |
 |---|---|---|---|
-| Milheto | Pós-colheita | Secagem em lonas | Sim |
+| Eleusine | Pós-colheita | Secagem em lonas | Sim |
 | Fonio | Manejo | Árvores quebra-vento | Não sozinho, leva anos |
 | Pupunha | Manejo | Fertilidade e densidade | Em parte |
 

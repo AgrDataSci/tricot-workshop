@@ -21,9 +21,9 @@ translation: draft
 O primeiro risco que Erika Hall lista em Just Enough Research (2013). Peça um exemplo à sala.
 :::
 
-## História 1. Milheto, Uganda {.split}
+## História 1. Eleusine, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Milheto, Uganda"}
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Eleusine, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -152,7 +152,7 @@ Os agricultores respondem primeiro, a equipe técnica depois. van Asten e colega
 | Por que no chão? | Não há lona à mão |
 | Por que não? | Ninguém testou opções de secagem com os agricultores |
 
-[Cadeia ilustrativa baseada na história do milheto]{.cite}
+[Cadeia ilustrativa baseada na história da eleusine]{.cite}
 
 ## Desenhar a árvore de problemas
 
