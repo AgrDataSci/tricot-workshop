@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 992dfe3
+source-commit: 40cb9d8
 translation: draft
 ---
 
@@ -58,12 +58,12 @@ A fonte de referência. gosset, PlackettLuce, ClimMobTools e climatrends.
 ::: {.card .alt}
 [Python]{.ch}
 
-pygosset, pyPlackettLuce e pyclimatrends, verificados contra o R.
+pygosset, pyPlackettLuce, pyclimatrends e pyClimMobTools, verificados contra o R.
 :::
 
 :::
 
-[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools)]{.cite}
 
 ::: notes
 As equipes escolhem a linguagem que já usam. Os ports em Python reproduzem as funções, os argumentos e os padrões do R, e cada caso de uso de tricot-analysis-workflows verifica sua tradução para Python contra o R. Os assistentes de IA em geral não conseguem rodar R, então usam a tradução para Python por padrão.
@@ -110,6 +110,7 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -117,7 +118,7 @@ pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-ana
 [[R e Python, na skill de tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Instale antes da sessão, com uma boa conexão. Os ports em Python se instalam a partir do GitHub em duas etapas, porque o pygosset pede a versão mais recente do pyPlackettLuce. Os dois arquivos fixam os commits com que todos os testes de paridade passaram.
+Instale antes da sessão, com uma boa conexão. Os ports em Python se instalam a partir do GitHub em duas etapas, porque o pygosset pede a versão mais recente do pyPlackettLuce. Os dois arquivos fixam os commits com que todos os testes de paridade passaram. A terceira linha acrescenta o pyClimMobTools, para ler projetos do ClimMob em Python.
 :::
 
 ## Prática {.split}

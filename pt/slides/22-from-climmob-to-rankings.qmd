@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/22-from-climmob-to-rankings.qmd
-source-commit: d3e9f8e
+source-commit: 40cb9d8
 translation: draft
 ---
 
@@ -33,6 +33,10 @@ Uma linha por participante, três opções e a letra da melhor e da pior para ca
 
 ## Obter seu próprio projeto {.codeslide}
 
+::: {.panel-tabset}
+
+### R
+
 ```r
 library("ClimMobTools")
 
@@ -45,10 +49,26 @@ dat = getDataCM(key = key, project = "breadwheat",
                 userowner = "gosset", server = "climmob3")
 ```
 
-[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · Chave de API da sua conta do ClimMob]{.cite}
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools (EN)](https://github.com/AgrDataSci/pyClimMobTools) · Chave de API da sua conta do ClimMob]{.cite}
 
 ::: notes
-Mantenha sua própria chave fora dos scripts, por exemplo numa variável de ambiente lida com Sys.getenv("CLIMMOB_KEY"). O ClimMobTools não tem port para Python. As equipes que trabalham em Python baixam os dados da página do projeto no ClimMob e leem o arquivo com pandas.
+Mantenha sua própria chave fora dos scripts, por exemplo numa variável de ambiente lida com Sys.getenv("CLIMMOB_KEY") em R ou os.environ["CLIMMOB_KEY"] em Python. O pyClimMobTools replica o ClimMobTools 1.9.0, então as funções, os argumentos e os resultados são os mesmos nas duas linguagens.
 :::
 
 ## Ou começar com um ensaio público {.codeslide}

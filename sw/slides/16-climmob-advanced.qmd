@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/16-climmob-advanced.qmd
-source-commit: 0a80b33
+source-commit: 40cb9d8
 translation: draft
 ---
 
@@ -104,7 +104,7 @@ Utafiti wa Wiggins na wenzake kuhusu miradi ya sayansi ya raia uligundua kwamba 
 | [chirps](https://github.com/AgrDataSci/chirps) | Mvua na joto la kila siku kutoka CHIRPS na CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
 | [PlackettLuce](https://github.com/hturner/PlackettLuce) | Modeli ya Plackett-Luce kwa upangaji wa daraja | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
 
-[Timu zisizotumia R hutumia matoleo ya Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) na [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+[Timu zisizotumia R hutumia matoleo ya Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) na [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools).]{.lead}
 
 [Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
 

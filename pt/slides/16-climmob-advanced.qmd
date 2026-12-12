@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/16-climmob-advanced.qmd
-source-commit: 0a80b33
+source-commit: 40cb9d8
 translation: draft
 ---
 
@@ -104,7 +104,7 @@ Um levantamento de Wiggins e colegas com projetos de ciência cidadã mostrou qu
 | [chirps](https://github.com/AgrDataSci/chirps) | Chuva e temperatura diárias do CHIRPS e do CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
 | [PlackettLuce](https://github.com/hturner/PlackettLuce) | O modelo de Plackett-Luce para ranqueamentos | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
 
-[As equipes sem R usam as versões em Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset) e [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends).]{.lead}
+[As equipes sem R usam as versões em Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) e [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools).]{.lead}
 
 [Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
 

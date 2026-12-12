@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 992dfe3
+source-commit: 40cb9d8
 translation: draft
 ---
 
@@ -58,12 +58,12 @@ Chanzo cha marejeo. gosset, PlackettLuce, ClimMobTools na climatrends.
 ::: {.card .alt}
 [Python]{.ch}
 
-pygosset, pyPlackettLuce na pyclimatrends, zimehakikiwa dhidi ya R.
+pygosset, pyPlackettLuce, pyclimatrends na pyClimMobTools, zimehakikiwa dhidi ya R.
 :::
 
 :::
 
-[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools)]{.cite}
 
 ::: notes
 Timu huchagua lugha ambayo tayari wanaitumia. Matoleo ya Python yanafuata kazi, hoja na thamani msingi za R, na kila mfano wa matumizi katika tricot-analysis-workflows unahakiki tafsiri yake ya Python dhidi ya R. Wasaidizi wa AI kwa kawaida hawawezi kuendesha R, kwa hiyo hutumia tafsiri ya Python kwa msingi.
@@ -110,6 +110,7 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -117,7 +118,7 @@ pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-ana
 [[R na Python, katika skill ya tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Sakinisha kabla ya kipindi, ukiwa na mtandao mzuri. Matoleo ya Python husakinishwa kutoka GitHub kwa hatua mbili, kwa sababu pygosset inaomba toleo jipya zaidi la pyPlackettLuce. Faili hizo mbili zinabainisha commits ambazo majaribio yote ya ulinganifu yalifaulu nazo.
+Sakinisha kabla ya kipindi, ukiwa na mtandao mzuri. Matoleo ya Python husakinishwa kutoka GitHub kwa hatua mbili, kwa sababu pygosset inaomba toleo jipya zaidi la pyPlackettLuce. Faili hizo mbili zinabainisha commits ambazo majaribio yote ya ulinganifu yalifaulu nazo. Mstari wa tatu unaongeza pyClimMobTools, ili kusoma miradi ya ClimMob kwa Python.
 :::
 
 ## Mazoezi {.split}
