@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 0bdddfe
+source-commit: 0cdf6f5
 translation: draft
 ---
 
