@@ -47,23 +47,44 @@ Climate, soil, how people farm. A tree finds the split
 ### R
 
 ```r
-G = PlackettLuce::group(R, seq_len(nrow(R)))
+library("PlackettLuce")
+library("gosset")
+data("breadwheat", package = "gosset")
 
-gosset::likelihood_ratio(G, split = gender)
+R = rank_tricot(breadwheat,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("overall_best", "overall_worst"),
+                validate.rankings = TRUE)
+
+G = group(R, seq_len(nrow(R)))
+
+likelihood_ratio(G, split = breadwheat$gender)
 ```
 
 ### Python
 
 ```python
+import numpy as np
+import pyplackettluce as pl
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+R = pg.rank_tricot(breadwheat,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["overall_best", "overall_worst"],
+                   validate_rankings=True)
+
 G = pl.group(R, np.arange(1, len(R) + 1))
 
-pg.likelihood_ratio(G, split=gender)
+pg.likelihood_ratio(G, split=breadwheat["gender"])
 ```
 
 :::
 
+[Bread wheat in Vaishali, India, 2014 Rabi season, 493 farmers. Example data in gosset and pygosset]{.cite}
+
 ::: notes
-The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the ClimMob report. Report the size of every group, including those left out. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
+The data ship with gosset and pygosset, one row per farmer with the three varieties, the best and worst for each trait, and the farmer's gender, age, district and village. The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the ClimMob report. Report the size of every group, including those left out. Here 55 women and 438 men took part, so read the result with the size of the smaller group in mind. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
 :::
 
 ## A group, or a place? {.inset}

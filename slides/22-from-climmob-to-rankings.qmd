@@ -139,6 +139,7 @@ Each farmer also says whether each option is better or worse than the variety sh
 ### R
 
 ```r
+# beans, loaded on the previous slide
 G = rank_tricot(beans,
                 items = c("variety_a", "variety_b", "variety_c"),
                 input = c("best", "worst"),
@@ -149,6 +150,7 @@ G = rank_tricot(beans,
 ### Python
 
 ```python
+# beans, loaded on the previous slide
 G = pg.rank_tricot(beans,
                    items=["variety_a", "variety_b", "variety_c"],
                    input=["best", "worst"],
