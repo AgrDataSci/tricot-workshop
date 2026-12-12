@@ -58,7 +58,7 @@ Mejor y peor, característica por característica
 ::: {.step}
 [Enviar]{.chev}
 
-En ClimMob
+A ClimMob
 :::
 
 :::

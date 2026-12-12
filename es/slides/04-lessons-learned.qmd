@@ -30,8 +30,8 @@ Cada punto es una finca. El mapa viene de tricot-data y se actualiza con cada ve
 ::: {.figside .wide}
 ![](../../assets/img/figures/04/steinke-fig2.png){fig-alt="Variedades distinguibles de la mejor, según el número de observadores"}
 
-- La clasificación de un agricultor es ruidosa
-- Juntos coinciden con el agrónomo
+- La clasificación de una sola persona es ruidosa
+- En conjunto, coinciden con la evaluación agronómica
 :::
 
 [Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
@@ -264,7 +264,13 @@ Figura 4 de Voss et al. (2025), con el panel b ampliado. Las mujeres jóvenes es
 | Parte del ingreso del amaranto | 22% | 35% | 14% | 29% |
 | Años cultivando amaranto | 1,2 | 6,2 | 5,5 | 9,0 |
 
+[Los segmentos generalistas obtienen del amaranto una parte menor de sus ingresos que los especializados.]{.lead}
+
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Los segmentos vienen de un análisis de conglomerados de siete variables de encuesta, hecho aparte de las clasificaciones. Son el género, la edad, los años cultivando amaranto, la distancia al mercado, quién controla la producción y la venta, y la parte de los ingresos que viene del amaranto. Los segmentos generalistas obtienen del amaranto una parte menor de sus ingresos que los especializados, que dependen más del cultivo.
+:::
 
 ## Riesgo climático
 
@@ -294,7 +300,7 @@ El desempeño de las variedades cambia por encima de 18,7 °C de noche
 ::: {.step}
 [Evaluar el riesgo]{.chev}
 
-El menor peor arrepentimiento, INTA Fuerte Sequía
+INTA Fuerte Sequía pierde menos en su peor temporada
 :::
 
 ::: {.step}
@@ -308,7 +314,7 @@ Las dos mejores variedades por zona
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Frijol común en Nicaragua. Fig. 2, parte del cuadro 3 y fig. 3A de van Etten et al. (2019). La variedad local tiene la mayor probabilidad de ganar, pero INTA Fuerte Sequía tiene el menor peor arrepentimiento, la mayor pérdida frente a la mejor variedad en cualquier temporada. El mapa extiende la recomendación a zonas sin ensayos, usando la temporada promedio.
+Frijol común en Nicaragua. Fig. 2, parte del cuadro 3 y fig. 3A de van Etten et al. (2019). La variedad local tiene la mayor probabilidad de ganar, pero INTA Fuerte Sequía tiene el menor peor arrepentimiento, la mayor pérdida frente a la mejor variedad en cualquier temporada. El mapa extiende la recomendación a zonas sin ensayos, usando la temporada promedio. El arrepentimiento mide cuánto queda una variedad por detrás de la mejor en una temporada, en probabilidad de ganar. El peor arrepentimiento es el mayor de todas las temporadas. Quien elige la variedad local gana más a menudo, pero en una mala temporada pierde hasta 0,023 frente a la mejor opción. Con INTA Fuerte Sequía la pérdida nunca supera 0,021, por eso es la opción más segura para quien quiere evitar una mala temporada.
 :::
 
 ## Síntesis de datos

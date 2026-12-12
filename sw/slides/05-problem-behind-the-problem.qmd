@@ -123,6 +123,25 @@ Usimamizi. Rutuba ya udongo na nafasi kati ya mimea.
 Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pichi sokoni Belém, Brazil.
 :::
 
+## Hoji tatizo lililoripotiwa {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
+
+::: {.right}
+- Ni tatizo la nani?
+- Hutokea lini na wapi?
+- Kiasi gani kinapotea?
+- Wakulima wamejaribu nini?
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
+:::
+
 ## Uliza kwa nini, mara tano
 
 | Kwa nini | Jibu |
@@ -177,25 +196,6 @@ Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pic
 :::
 
 [Hall (2013) Just Enough Research]{.cite}
-
-## Hoji tatizo lililoripotiwa {.split}
-
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
-
-::: {.right}
-- Ni tatizo la nani?
-- Hutokea lini na wapi?
-- Kiasi gani kinapotea?
-- Wakulima wamejaribu nini?
-:::
-
-[Picha: Neil Palmer]{.credit .left}
-
-[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
-
-::: notes
-Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
-:::
 
 ## Mbinu huamua tatizo unalopata
 

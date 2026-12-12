@@ -136,7 +136,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 /* stacked flow for the stories */
 .flow.vertical { grid-template-columns: 1fr; gap: 22px; }
-.flow.vertical .step { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 24px; font-size: .9em; }
+.flow.vertical .step { display: grid; grid-template-columns: 290px 1fr; align-items: center; gap: 24px; font-size: .9em; }
 .flow.vertical .step p { margin: 0; padding: 0; }
 .flow.vertical .step .chev { clip-path: none; border-radius: 16px; margin: 0; padding: 22px 10px; }
 .flow.vertical .step:last-child .chev { background: $bur; }
@@ -397,7 +397,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 // Six-step vertical flow (session 17, from breeding requirements to standard data)
 .flow.vertical.sop { gap: 14px; margin-top: .2em; }
-.flow.vertical.sop .step { grid-template-columns: 200px 1fr; font-size: .78em; }
+.flow.vertical.sop .step { grid-template-columns: 290px 1fr; font-size: .78em; }
 .flow.vertical.sop .step .chev { padding: 14px 10px; }
 
 // Cards with icon rows (session 17, protocol and personal information)

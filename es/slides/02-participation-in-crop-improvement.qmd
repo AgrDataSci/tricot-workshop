@@ -28,9 +28,9 @@ translation: draft
 [Foto: Anne Wangalachi (CIMMYT)]{.credit-small}
 :::
 ::: {}
-![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Juzgar juntos"}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Evaluar en conjunto"}
 
-[Juzgar juntos]{.cap}
+[Evaluar en conjunto]{.cap}
 
 [Foto: Stephanie Malyon (CIAT)]{.credit-small}
 :::
@@ -59,7 +59,7 @@ translation: draft
 ::: {.card .alt}
 [William Gosset, Guinness]{.ch}
 
-- Franjas pareadas (ABBA) para controlar las tendencias del campo
+- Franjas en pares (ABBA) para controlar las tendencias del campo
 - Diseño simple y rápido de instalar
 - Buena precisión con menos parcelas
 - Menos variedades

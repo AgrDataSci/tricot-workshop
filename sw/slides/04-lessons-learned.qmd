@@ -264,7 +264,13 @@ Kielelezo 4 cha Voss et al. (2025), sehemu b imekuzwa. Wanawake vijana waliobobe
 | Sehemu ya mapato kutoka mchicha | 22% | 35% | 14% | 29% |
 | Miaka ya kulima mchicha | 1.2 | 6.2 | 5.5 | 9.0 |
 
+[Wakulima wa jumla hupata sehemu ndogo ya mapato yao kutokana na mchicha kuliko waliobobea.]{.lead}
+
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+Makundi haya yanatokana na uchambuzi wa makundi wa vigezo saba vya utafiti, uliofanywa tofauti na upangaji wa daraja. Vigezo hivyo ni jinsia, umri, miaka ya kulima mchicha, umbali hadi sokoni, nani anadhibiti uzalishaji na mauzo, na sehemu ya mapato inayotokana na mchicha. Wakulima wa jumla hupata sehemu ndogo ya mapato yao kutokana na mchicha kuliko waliobobea, ambao wanategemea zao hili zaidi.
+:::
 
 ## Hatari ya tabianchi
 
@@ -294,7 +300,7 @@ Utendaji wa aina hubadilika juu ya 18.7 °C usiku
 ::: {.step}
 [Tathmini hatari]{.chev}
 
-Majuto madogo zaidi, INTA Fuerte Sequía
+INTA Fuerte Sequía hupoteza kidogo zaidi katika msimu wake mbaya zaidi
 :::
 
 ::: {.step}
@@ -308,7 +314,7 @@ Aina mbili bora kwa kila eneo
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Maharage ya kawaida nchini Nicaragua. Kielelezo 2, sehemu ya Jedwali 3 na Kielelezo 3A cha van Etten et al. (2019). Aina ya kienyeji ina uwezekano mkubwa zaidi wa kushinda, lakini INTA Fuerte Sequía ina majuto madogo zaidi, yaani hasara kubwa zaidi dhidi ya aina bora katika msimu wowote. Ramani inapanua pendekezo hadi maeneo yasiyo na majaribio, kwa kutumia msimu wa wastani.
+Maharage ya kawaida nchini Nicaragua. Kielelezo 2, sehemu ya Jedwali 3 na Kielelezo 3A cha van Etten et al. (2019). Aina ya kienyeji ina uwezekano mkubwa zaidi wa kushinda, lakini INTA Fuerte Sequía ina majuto madogo zaidi, yaani hasara kubwa zaidi dhidi ya aina bora katika msimu wowote. Ramani inapanua pendekezo hadi maeneo yasiyo na majaribio, kwa kutumia msimu wa wastani. Majuto yanaonyesha kiasi ambacho aina moja inabaki nyuma ya aina bora katika msimu mmoja, kwa uwezekano wa kushinda. Majuto makubwa zaidi ni yale ya juu kabisa katika misimu yote. Mkulima anayechagua aina ya kienyeji hushinda mara nyingi zaidi, lakini katika msimu mbaya hupoteza hadi 0.023 dhidi ya chaguo bora. Kwa INTA Fuerte Sequía hasara haizidi 0.021, kwa hiyo ndilo chaguo salama zaidi kwa mkulima anayetaka kuepuka msimu mbaya.
 :::
 
 ## Kuunganisha data

@@ -38,7 +38,7 @@ Software en línea gratuito para diseñar, conducir y analizar un ensayo tricot
 ::: {.step}
 [Antes]{.chev}
 
-Proyecto, técnicos de campo, opciones<br>Registro, aleatorización, paquetes
+Proyecto, técnicos de campo y opciones<br>Registro, aleatorización y paquetes
 :::
 
 ::: {.step}
@@ -50,7 +50,7 @@ Momentos de recolección de datos<br>Monitoreo
 ::: {.step}
 [Después]{.chev}
 
-Documentación, informe<br>Retroalimentación, compartir
+Documentación e informe<br>Retroalimentación y difusión
 :::
 
 :::

@@ -261,7 +261,13 @@ Figure 4 of Voss et al. (2025), with panel b enlarged. Young women specialists p
 | Income share from amaranth | 22% | 35% | 14% | 29% |
 | Years growing amaranth | 1.2 | 6.2 | 5.5 | 9.0 |
 
+[Generalists earn a smaller share of their income from amaranth than specialists.]{.lead}
+
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
+
+::: notes
+The segments come from a cluster analysis of seven survey variables, done apart from the rankings. These are gender, age, years growing amaranth, distance to market, who controls production and sales, and the share of income from amaranth. Generalists earn a smaller share of their income from amaranth than specialists, who depend more on the crop.
+:::
 
 ## Climate risk
 
@@ -291,7 +297,7 @@ Variety performance changes above 18.7 °C at night
 ::: {.step}
 [Assess risk]{.chev}
 
-Lowest worst regret, INTA Fuerte Sequía
+INTA Fuerte Sequía loses least in its worst season
 :::
 
 ::: {.step}
@@ -305,7 +311,7 @@ Top two varieties for each area
 [van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season.
+Common bean in Nicaragua. Fig. 2, part of Table 3 and Fig. 3A of van Etten et al. (2019). The local variety has the highest probability of winning, but INTA Fuerte Sequía has the lowest worst regret, the largest loss against the best variety in any season. The map extends the recommendation to areas without trials, using the average season. Regret is how far a variety falls behind the best variety in a season, in probability of winning. Worst regret is its largest regret over all seasons. A farmer who picks the local variety wins most often, but in a bad season loses up to 0.023 against the best choice. With INTA Fuerte Sequía the loss is never more than 0.021, so it is the safer choice for a farmer who wants to avoid a bad season.
 :::
 
 ## Data synthesis

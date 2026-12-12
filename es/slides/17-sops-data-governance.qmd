@@ -29,7 +29,7 @@ translation: draft
 :::
 
 ::: {.card .alt}
-[Lean data]{.ch}
+[Solo los datos necesarios]{.ch}
 
 - Encuestas telefónicas cortas
 - Datos para crear valor, no para cumplir
@@ -42,7 +42,7 @@ translation: draft
 [Jarvis et al. (2015) Less is more. The 5Q approach. CIAT <https://hdl.handle.net/10568/70148><br>Dichter et al. (2016) The power of lean data. Stanford Social Innovation Review <https://ssir.org/articles/entry/the_power_of_lean_data>]{.cite}
 
 ::: notes
-5Q hace series de cinco preguntas a todos en un proyecto a intervalos regulares. En su primera fase en Lushoto, Tanzania, 870 agricultores dieron su opinión en 15 minutos a 25 centavos de dólar por agricultor. Lean data, de Acumen, lleva la medición del informe a los financiadores hacia el valor para la empresa y sus clientes, con mensajes de texto, llamadas de voz y encuestas cortas.
+5Q hace series de cinco preguntas a todos en un proyecto a intervalos regulares. En su primera fase en Lushoto, Tanzania, 870 agricultores dieron su opinión en 15 minutos a 25 centavos de dólar por agricultor. Lean Data, el enfoque de Acumen que aquí llamamos solo los datos necesarios, lleva la medición del informe a los financiadores hacia el valor para la empresa y sus clientes, con mensajes de texto, llamadas de voz y encuestas cortas.
 :::
 
 ## Características que vale la pena preguntar en finca {.split}

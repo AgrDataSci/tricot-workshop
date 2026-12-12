@@ -193,7 +193,7 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 ::: {.figside}
 ![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Mapa del mundo con líneas de ClimMob a grupos de agricultores en Centroamérica, África occidental, África oriental y Asia del Sur"}
 
-- App ODK (Android e iOS)
+- App ODK Collect (Android)
 - Datos recogidos en papel y enviados por Enketo o una plantilla de Excel
 - Código QR, a cargo del agricultor (probado en Noruega)
 :::
@@ -358,7 +358,7 @@ Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unida
 ![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="¿Primera vez? Empiece con un piloto"}
 
 ::: {.right}
-- Unos 50 agricultores, incluso con 10 a 15 variedades
+- Unos 50 agricultores, aunque se prueben 10 a 15 variedades
 - El año piloto prueba el enfoque y la logística
 
 ::: {.askmaniva}

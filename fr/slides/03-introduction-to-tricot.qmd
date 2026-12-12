@@ -193,7 +193,7 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 ::: {.figside}
 ![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Carte du monde avec des lignes reliant ClimMob à des groupes d'agriculteurs en Amérique centrale, Afrique de l'Ouest, Afrique de l'Est et Asie du Sud"}
 
-- Application ODK (Android et iOS)
+- Application ODK Collect (Android)
 - Données collectées sur papier puis saisies via Enketo ou un modèle Excel
 - Code QR, saisie par l'agriculteur (testé en Norvège)
 :::
