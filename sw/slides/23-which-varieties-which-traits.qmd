@@ -1,6 +1,6 @@
 ---
 title: "Machaguo yapi, na sifa zipi"
-description: "Thamani dhidi ya kigezo, uhakika wa mpangilio, na sifa zipi zinaongoza upendeleo wa jumla"
+description: "Thamani ikilinganishwa na chaguo la marejeo, uhakika wa mpangilio, na sifa zipi zinaongoza upendeleo wa jumla"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover

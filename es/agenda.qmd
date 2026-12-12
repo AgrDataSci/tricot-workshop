@@ -40,7 +40,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 
 | Hora | Sesión | Responsable | Diapositivas |
 |---|---|---|---|
-| 09:00 | El análisis detrás de los datos tricot | FacilitadorTaller | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| 09:00 | Cómo analizar los datos de tricot | FacilitadorTaller | [abrir](slides/07-analytics-behind-tricot.qmd) |
 | 09:15 | Repaso y resultados del chocolate | FacilitadorTaller | [abrir](slides/08-reading-the-results.qmd) |
 | 09:45 | De los resultados a las decisiones | FacilitadorTaller | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Lo que tricot puede y no puede evaluar | FacilitadorTaller | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
@@ -59,7 +59,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 |---|---|---|---|
 | 09:00 | Introducción a ClimMob | FacilitadorTaller | [abrir](slides/14-introduction-to-climmob.qmd) |
 | 09:30 | Diseño del ensayo en ClimMob | FacilitadorTaller | [abrir](slides/15-trial-design-on-climmob.qmd) |
-| 10:35 | ClimMob avanzado, diseño y operación | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
+| 10:35 | ClimMob avanzado, diseño y gestión de ensayos | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
 | 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-sops-data-governance.qmd) |
 | 11:45 | Los comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot en la práctica II. Evaluación de plantas o productos alimentarios | FacilitadorTaller | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |

@@ -262,7 +262,7 @@ Une femme et un homme classent chaque moment du même essai
 [Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
-L'approche groupe de tâche, issue des essais manioc de l'IITA et du NRCRI au Nigeria. Les plantes ont été classées par l'agriculteur qui conduisait l'essai, le gari et l'eba par la transformatrice ou le transformateur du ménage, y compris les personnes rémunérées pour transformer. Le ménage a ensuite choisi ensemble la variété à replanter. Les dyades, une femme et un homme par essai, comparent les classements des femmes et des hommes sur les mêmes parcelles, à exploitation égale.
+L'approche par groupes de tâches, issue des essais manioc de l'IITA et du NRCRI au Nigeria. Les plantes ont été classées par l'agriculteur qui conduisait l'essai, le gari et l'eba par la transformatrice ou le transformateur du ménage, y compris les personnes rémunérées pour transformer. Le ménage a ensuite choisi ensemble la variété à replanter. Les dyades, une femme et un homme par essai, comparent les classements des femmes et des hommes sur les mêmes parcelles, à exploitation égale.
 :::
 
 ## L'agriculteur référent {.inset}

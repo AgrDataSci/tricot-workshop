@@ -1,6 +1,6 @@
 ---
 title: "Quelles options, et quels caractères"
-description: "La valeur face au témoin, la solidité de l'ordre, et les caractères qui orientent la préférence globale"
+description: "La valeur face au témoin, l'incertitude du classement et les caractères qui orientent la préférence globale"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover
