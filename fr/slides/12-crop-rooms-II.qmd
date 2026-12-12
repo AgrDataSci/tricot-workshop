@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/12-crop-rooms-II.qmd
-source-commit: c32fc1a
+source-commit: a30ad01
 translation: draft
 ---
 
