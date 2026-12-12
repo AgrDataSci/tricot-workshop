@@ -85,6 +85,24 @@ Uliza washiriki uwezekano wa upangaji wa kinyume, A juu ya B juu ya C. Ni 0.2 ma
 Ripoti thamani ya logi ikilinganishwa na kigezo pamoja na makosa sanifu ya karibu, ili kila chaguo liweze kulinganishwa na lingine lolote, si tu na kigezo. Uwezekano kwamba chaguo i linapendelewa kuliko kigezo ni thamani ya i ikigawanywa kwa jumla ya thamani zote mbili.
 :::
 
+## Kila shamba ni kitalu pungufu {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.sw.svg){fig-alt="Gridi ya mashamba manane kwa machaguo sita, A hadi F. Kila shamba lina machaguo matatu yaliyojazwa, kila chaguo linakwenda kwenye mashamba manne, na kila jozi ya machaguo inashiriki angalau shamba moja."}
+:::
+
+::: {.right}
+- Shamba hujaribu machaguo matatu kati ya mengi
+- Kila jozi hukutana kwenye shamba fulani
+- ClimMob husawazisha nani hukutana na nani
+:::
+
+[Mchoro · [Usanifu wa jaribio ndani ya ClimMob, kipindi 15](15-trial-design-on-climmob.qmd) · [Ukaguzi wa usanifu katika kumbukumbu ya maamuzi kuhusu upangaji (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Usanifu wa kawaida huweka kila chaguo katika kila kitalu. Kwa machaguo kumi au zaidi hilo haliwezekani shambani, kwa hiyo tricot inampa kila shamba kitalu pungufu cha machaguo matatu. Kila chaguo linakwenda kwenye idadi sawa ya mashamba, na kila jozi ya machaguo hukutana kwenye takriban idadi sawa ya mashamba, kwa hiyo kila ulinganisho una usahihi unaokaribiana. Slaidi inayofuata inaonyesha mtandao ambao vitalu hivi hujenga. Kipindi 15 kinaonyesha jinsi ClimMob inavyopanga vifurushi kwa nasibu.
+:::
+
 ## Upangaji wote huungana katika mtandao mmoja {.gslide}
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Mtandao wa aina za mchicha, na mstari kwa kila jozi iliyokutana kwenye shamba moja"}

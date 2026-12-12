@@ -263,6 +263,10 @@ Le facilitateur partage une clé API avec accès en lecture au projet de formati
 [Code]{.kind} **[rank_tricot() (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Référence de gosset, avec la comparaison locale]{.muted}
 :::
 
+::: {.res .paper}
+[Article (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
 ## Merci {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}

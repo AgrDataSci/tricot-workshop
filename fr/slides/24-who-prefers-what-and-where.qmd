@@ -110,6 +110,42 @@ Les données sont fournies avec gosset et pygosset, une ligne par agriculteur av
 Quand les femmes ont été recrutées surtout dans certains districts, une différence entre femmes et hommes peut être une différence entre districts. Vérifiez-le avant de rapporter une différence de genre.
 :::
 
+## Types d'utilisateurs selon les exploitations {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Deux femmes au marché, l'une tenant une grosse botte de légumes-feuilles"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Regrouper]{.chev}
+
+Données de l'exploitation et du ménage, sans les classements
+:::
+
+::: {.step}
+[Choisir]{.chev}
+
+De deux à cinq types, aucun sous 10 %
+:::
+
+::: {.step}
+[Tester]{.chev}
+
+Les types classent-ils différemment ?
+:::
+
+:::
+:::
+
+[Photo : Neil Palmer]{.credit .left}
+
+[[Les groupes d'utilisateurs préfèrent-ils des variétés différentes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), voie B · [Fiche de décision sur l'hétérogénéité socio-économique (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+Le genre est une seule variable, et une approximation grossière des utilisateurs que vise un programme de sélection. Quand l'essai contient des données sur l'exploitation et le ménage, comme la taille de l'exploitation, la part de la récolte vendue ou la distance au marché, construisez d'abord des types d'utilisateurs à partir de ces données, puis testez si les types classent les options différemment. Les types sont construits sans les classements, donc le test n'est pas circulaire et les types se reconnaissent sur le terrain. Le cas d'usage regroupe avec VarSelLCM, qui déclare une variable non pertinente quand elle ne façonne pas les types. Un regroupement fondé sur les distances, avec des données mixtes, peut laisser une seule variable oui ou non, comme le genre du chef de ménage, prendre le dessus sur la partition. Des types qui ne diffèrent pas dans leurs préférences n'ont pas besoin d'une recommandation séparée.
+:::
+
 ## Là où il fait chaud, d'autres options gagnent {.figtext .wide}
 
 ::: {.fig}
@@ -143,6 +179,60 @@ L'arbre teste chaque indice climatique et sépare les exploitations là où le c
 
 ::: notes
 La fenêtre va du semis au stade visé, estimée avec les degrés-jours de croissance. La température de base et les degrés-jours jusqu'à la floraison doivent venir d'une source documentée pour la culture et les variétés. Le flux de travail s'arrête s'ils manquent, car une fenêtre devinée peut créer ou cacher un effet. La pluie et la température quotidiennes viennent d'une source documentée, comme CHIRPS et CHIRTS via environment-data dans maniva, ou NASA POWER via climatrends. Notez la source et la date de téléchargement.
+:::
+
+## Où peut-on recommander ? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Nuage des parcelles de l'essai selon le jour le plus chaud et la pluie de la fenêtre, dans un cadre pointillé de la plage vue par l'essai. Deux sites cibles, typical et warm, sont dedans, en sarcelle. Deux, hotter et wetter, sont dehors et signalés en orange."}
+:::
+
+::: {.right}
+- Chaque indice dans la plage vue par l'essai
+- La combinaison vue aussi, par distance de Mahalanobis
+- Hors de l'une ou l'autre, pas de recommandation
+:::
+
+[Données synthétiques · [Comment le climat façonne-t-il la performance ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Traduction en Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Un arbre appris sur les exploitations de l'essai ne prédit bien que là où les conditions ressemblent à ces exploitations. Le cas d'usage signale un site cible quand un indice sort de la plage observée, ou quand sa distance de Mahalanobis dépasse la limite du chi carré à 99 %. Le second contrôle repère les combinaisons que l'essai n'a jamais vues, comme chaud et humide, même quand chaque indice seul est dans la plage. Signalez les sites concernés, et prévoyez-y le prochain essai au lieu de recommander.
+:::
+
+## Des essais jamais conçus ensemble {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Champ de haricots avec les parcelles A, B et C délimitées à côté de la parcelle principale"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Trier]{.chev}
+
+Même caractère, dates, lieux, variétés communes
+:::
+
+::: {.step}
+[Classer]{.chev}
+
+Dans chaque bloc, quelle que soit la mesure
+:::
+
+::: {.step}
+[Réunir]{.chev}
+
+Un réseau, un arbre sur le climat
+:::
+
+:::
+:::
+
+[Photo : Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Peut-on combiner des essais hétérogènes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Les données d'essais dorment dans des rapports, des thèses et des fichiers de partenaires, notées avec des mesures et des plans différents. Transformer chaque bloc en classement enlève l'échelle, si bien qu'un indice de maladie, des jours jusqu'aux symptômes et un rendement peuvent entrer dans un seul modèle de Plackett-Luce. Gardez seulement les variétés du principal réseau connecté, puis laissez un arbre sur le climat de chaque évaluation montrer où le classement change. Les rangs perdent la taille des différences, et les variétés vues dans peu d'évaluations gardent une grande incertitude. Le cas d'usage suit Brown et al. (2023) sur la banane et la cercosporiose noire. Brown et al. (2022) ont fait de même pour le haricot commun en Amérique centrale.
 :::
 
 ## Des choix qui changent la réponse
@@ -195,7 +285,7 @@ Le climat sépare les exploitations, mais cela ne prouve pas que le climat soit 
 ::: {.step}
 [Groupes]{.chev}
 
-Séparation par genre sur les données de dégustation
+Séparation par genre, puis types d'utilisateurs
 :::
 
 ::: {.step}

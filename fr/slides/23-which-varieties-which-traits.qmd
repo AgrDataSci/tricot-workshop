@@ -168,6 +168,10 @@ La phrase nomme les options qui battent le témoin, le degré de certitude de l'
 [Code]{.kind} **[Tests consommateurs du gari et de l'eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 de gosset, fiabilité et tau de Kendall sur données réelles]{.muted}
 :::
 
+::: {.res .paper}
+[Article (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) dans Bellon et Reeves (éd.), CIMMYT]{.muted}
+:::
+
 ## Merci {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}

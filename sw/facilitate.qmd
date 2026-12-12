@@ -32,7 +32,7 @@ translation: draft
 Nyenzo hizi zinahudumia makundi mawili.
 
 - **Wataalamu walio katikati ya taaluma zao**, kama timu za mifumo ya kitaifa ya utafiti wa kilimo. Warsha mbili zinazojitegemea, usanifu kwanza na uchambuzi baadaye. Endesha warsha ya Kuchambua timu inapokuwa na data za jaribio lake la kwanza. Watu hujifunza uchambuzi vizuri zaidi kwenye jaribio walioliendesha wenyewe.
-- **Wanafunzi wenye wiki moja au mbili za kujifunza.** Kozi moja kamili, usanifu kwanza na uchambuzi baadaye, kwa majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Wiki ya pili inaongeza mradi, kuanzia swali la utafiti hadi uchambuzi ulioandikwa. Mwenyeji anaongeza alama za kozi na tathmini.
+- **Wanafunzi wenye wiki moja au mbili za kujifunza.** Kozi moja kamili, usanifu kwanza na uchambuzi baadaye, kwa majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Wiki ya pili inaongeza mradi, kuanzia swali la utafiti hadi uchambuzi ulioandikwa. Mwenyeji anaongeza alama za kozi na tathmini. [Maelezo ya kozi](course.qmd) yanatoa matokeo ya kujifunza.
 
 Uchambuzi ni kwa watakaochambua data, si kwa washiriki wote wa warsha ya usanifu. Kipindi 07 kinawapa wote toleo fupi. Omba kompyuta zenye R au Python zilizosakinishwa kabla ya kipindi cha kwanza cha uchambuzi (tazama kipindi 20).
 

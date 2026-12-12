@@ -263,6 +263,10 @@ Quien facilita comparte una clave API con acceso de lectura al proyecto de capac
 [Código]{.kind} **[rank_tricot() (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Referencia de gosset, con la comparación local]{.muted}
 :::
 
+::: {.res .paper}
+[Artículo (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
 ## Gracias {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}

@@ -168,6 +168,10 @@ La frase nombra las opciones que superan al testigo, qué tan seguro está el eq
 [Código]{.kind} **[Pruebas con consumidores de gari y eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Viñeta 2 de gosset, confiabilidad y tau de Kendall con datos reales]{.muted}
 :::
 
+::: {.res .paper}
+[Artículo (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) en Bellon y Reeves (eds.), CIMMYT]{.muted}
+:::
+
 ## Gracias {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}

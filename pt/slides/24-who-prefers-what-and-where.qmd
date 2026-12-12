@@ -110,6 +110,42 @@ Os dados vêm com o gosset e o pygosset, uma linha por agricultor com as três v
 Quando as mulheres foram recrutadas sobretudo em alguns distritos, uma diferença entre mulheres e homens pode ser uma diferença entre distritos. Verifique isso antes de reportar uma diferença de gênero.
 :::
 
+## Tipos de usuários a partir da propriedade {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Duas mulheres numa feira, uma segurando um grande maço de hortaliças folhosas"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Agrupar]{.chev}
+
+Dados da propriedade e do domicílio, sem os ranqueamentos
+:::
+
+::: {.step}
+[Escolher]{.chev}
+
+De dois a cinco tipos, nenhum abaixo de 10%
+:::
+
+::: {.step}
+[Testar]{.chev}
+
+Os tipos ranqueiam de forma diferente?
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), rota B · [Registro de decisão sobre heterogeneidade socioeconômica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+O gênero é uma só variável, e uma aproximação grosseira dos usuários que um programa de melhoramento quer atingir. Quando o ensaio tem dados da propriedade e do domicílio, como o tamanho da propriedade, a parte da colheita vendida ou a distância ao mercado, construa primeiro tipos de usuários com esses dados e depois teste se os tipos ranqueiam as opções de forma diferente. Os tipos são construídos sem os ranqueamentos, então o teste não é circular e os tipos podem ser reconhecidos no campo. O caso de uso agrupa com VarSelLCM, que declara uma variável irrelevante quando ela não dá forma aos tipos. Um agrupamento baseado em distâncias, com dados mistos, pode deixar uma única variável de sim ou não, como o gênero do chefe do domicílio, tomar conta da partição. Tipos que não diferem nas preferências não precisam de uma recomendação separada.
+:::
+
 ## Onde faz calor, outras opções vencem {.figtext .wide}
 
 ::: {.fig}
@@ -143,6 +179,60 @@ A árvore testa cada índice climático e divide as propriedades onde o ranqueam
 
 ::: notes
 A janela vai do plantio ao estádio-alvo, estimada com graus-dia de crescimento. A temperatura-base e os graus-dia até a floração devem vir de uma fonte documentada para a cultura e as variedades. O fluxo para se faltarem, porque uma janela adivinhada pode criar ou esconder um efeito. A chuva e a temperatura diárias vêm de uma fonte documentada, como CHIRPS e CHIRTS via environment-data no maniva, ou NASA POWER via climatrends. Registre a fonte e a data de download.
+:::
+
+## Onde podemos recomendar? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Dispersão das parcelas do ensaio pelo dia mais quente e pela chuva da janela, dentro de um quadro tracejado da faixa vista no ensaio. Dois locais-alvo, typical e warm, ficam dentro, em verde-azulado. Dois, hotter e wetter, ficam fora e são marcados em laranja."}
+:::
+
+::: {.right}
+- Cada índice dentro da faixa que o ensaio viu
+- A combinação também, pela distância de Mahalanobis
+- Fora de qualquer uma, sem recomendação
+:::
+
+[Dados sintéticos · [Como o clima molda o desempenho? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Tradução para Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Uma árvore aprendida nas propriedades do ensaio só prevê bem onde as condições se parecem com essas propriedades. O caso de uso marca um local-alvo quando algum índice sai da faixa observada, ou quando sua distância de Mahalanobis passa do limite do qui-quadrado a 99%. A segunda verificação pega combinações que o ensaio nunca viu, como quente e úmido, mesmo quando cada índice sozinho está na faixa. Relate os locais marcados e planeje ali o próximo ensaio em vez de recomendar.
+:::
+
+## Ensaios nunca delineados juntos {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de feijão com as parcelas A, B e C marcadas ao lado da parcela principal"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Filtrar]{.chev}
+
+Mesma característica, datas, locais, variedades em comum
+:::
+
+::: {.step}
+[Ranquear]{.chev}
+
+Dentro de cada bloco, qualquer métrica
+:::
+
+::: {.step}
+[Juntar]{.chev}
+
+Uma rede, uma árvore sobre o clima
+:::
+
+:::
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Ensaios heterogêneos podem ser combinados? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Os dados de ensaios estão em relatórios, teses e arquivos de parceiros, medidos com métricas e delineamentos diferentes. Transformar cada bloco num ranqueamento tira a escala, então um índice de doença, os dias até os sintomas e a produtividade podem entrar num só modelo de Plackett-Luce. Mantenha só as variedades da rede conectada principal, e deixe uma árvore sobre o clima de cada avaliação mostrar onde o ranqueamento muda. Os postos perdem o tamanho das diferenças, e as variedades vistas em poucas avaliações mantêm uma incerteza larga. O caso de uso segue Brown et al. (2023) em banana e sigatoka-negra. Brown et al. (2022) fizeram o mesmo com feijão-comum na América Central.
 :::
 
 ## Escolhas que mudam a resposta
@@ -195,7 +285,7 @@ O clima divide as propriedades, mas isso não prova que o clima seja a causa. O 
 ::: {.step}
 [Grupos]{.chev}
 
-Divisão por gênero com os dados de degustação
+Divisão por gênero, depois tipos de usuários
 :::
 
 ::: {.step}

@@ -32,7 +32,7 @@ La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días, el talle
 Los materiales sirven a dos públicos.
 
 - **Profesionales a mitad de carrera**, como los equipos de los sistemas nacionales de investigación agrícola. Dos talleres independientes, primero el diseño y más tarde el análisis. Haga el taller Analizar cuando el equipo ya tenga los datos de su primer ensayo. El análisis se aprende mejor con un ensayo que uno mismo condujo.
-- **Estudiantes con una o dos semanas para aprender.** Un curso completo, primero el diseño y después el análisis, con ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Una segunda semana agrega un proyecto, desde la pregunta de investigación hasta un análisis redactado. La institución anfitriona agrega los créditos y la evaluación.
+- **Estudiantes con una o dos semanas para aprender.** Un curso completo, primero el diseño y después el análisis, con ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Una segunda semana agrega un proyecto, desde la pregunta de investigación hasta un análisis redactado. La institución anfitriona agrega los créditos y la evaluación. La [descripción del curso](course.qmd) da los resultados de aprendizaje.
 
 El análisis es para quienes van a analizar los datos, no para toda la sala de un taller de diseño. La sesión 07 da a todos la versión corta. Pida computadoras con R o Python instalado antes de la primera sesión de análisis (vea la sesión 20).
 

@@ -168,6 +168,10 @@ A frase nomeia as opções que superam a testemunha, quão seguro o time está e
 [Código]{.kind} **[Testes com consumidores de gari e eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vinheta 2 do gosset, confiabilidade e tau de Kendall com dados reais]{.muted}
 :::
 
+::: {.res .paper}
+[Artigo (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) em Bellon e Reeves (orgs.), CIMMYT]{.muted}
+:::
+
 ## Obrigado {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}

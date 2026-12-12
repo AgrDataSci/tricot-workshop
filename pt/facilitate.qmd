@@ -32,7 +32,7 @@ A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias, a ofic
 Os materiais servem a dois públicos.
 
 - **Profissionais em meio de carreira**, como as equipes dos sistemas nacionais de pesquisa agropecuária. Duas oficinas independentes, primeiro o delineamento e mais tarde a análise. Faça a oficina Analisar quando a equipe já tiver os dados do seu primeiro ensaio. A análise se aprende melhor num ensaio que a própria pessoa conduziu.
-- **Estudantes com uma ou duas semanas para aprender.** Um curso completo, primeiro o delineamento e depois a análise, com ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Uma segunda semana acrescenta um projeto, da pergunta de pesquisa a uma análise redigida. A instituição anfitriã acrescenta os créditos e a avaliação.
+- **Estudantes com uma ou duas semanas para aprender.** Um curso completo, primeiro o delineamento e depois a análise, com ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Uma segunda semana acrescenta um projeto, da pergunta de pesquisa a uma análise redigida. A instituição anfitriã acrescenta os créditos e a avaliação. A [descrição do curso](course.qmd) traz os resultados de aprendizagem.
 
 A análise é para quem vai analisar os dados, não para a sala toda de uma oficina de delineamento. A sessão 07 dá a todos a versão curta. Peça computadores com R ou Python instalado antes da primeira sessão de análise (veja a sessão 20).
 

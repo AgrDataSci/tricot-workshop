@@ -98,7 +98,7 @@ Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada 
 
 ## Curso completo para estudiantes, una o dos semanas
 
-Primero el diseño y después el análisis, en un solo curso. Los estudiantes no tienen un ensayo propio, así que el análisis usa ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). La institución anfitriona agrega los créditos y la evaluación.
+Primero el diseño y después el análisis, en un solo curso. Los estudiantes no tienen un ensayo propio, así que el análisis usa ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). La institución anfitriona agrega los créditos y la evaluación, y la [descripción del curso](course.qmd) da los resultados de aprendizaje.
 
 ::: {.day-head}
 ### Semana 1. Diseño y análisis

@@ -110,6 +110,42 @@ Los datos vienen con gosset y pygosset, una fila por participante con las tres v
 Cuando las mujeres se reclutaron sobre todo en algunos distritos, una diferencia entre mujeres y hombres puede ser una diferencia entre distritos. Verifíquelo antes de reportar una diferencia de género.
 :::
 
+## Tipos de usuarios a partir de la finca {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Dos mujeres en un mercado, una sostiene un gran manojo de hortalizas de hoja"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Agrupar]{.chev}
+
+Datos de la finca y del hogar, sin las clasificaciones
+:::
+
+::: {.step}
+[Elegir]{.chev}
+
+De dos a cinco tipos, ninguno bajo 10 %
+:::
+
+::: {.step}
+[Probar]{.chev}
+
+¿Los tipos clasifican distinto?
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[[¿Prefieren distintos grupos de usuarios variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), ruta B · [Registro de decisión sobre heterogeneidad socioeconómica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+El género es una sola variable, y una aproximación gruesa a los usuarios que busca un programa de mejoramiento. Cuando el ensayo tiene datos de la finca y del hogar, como el tamaño de la finca, la parte de la cosecha que se vende o la distancia al mercado, construya primero tipos de usuarios con esos datos y luego pruebe si los tipos clasifican las opciones de forma diferente. Los tipos se construyen sin las clasificaciones, así que la prueba no es circular y los tipos se pueden reconocer en el campo. El caso de uso agrupa con VarSelLCM, que declara irrelevante una variable cuando no da forma a los tipos. Un agrupamiento basado en distancias, con datos mixtos, puede dejar que una sola variable de sí o no, como el género del jefe del hogar, se apodere de la partición. Los tipos que no difieren en sus preferencias no necesitan una recomendación aparte.
+:::
+
 ## Donde hace calor, ganan otras opciones {.figtext .wide}
 
 ::: {.fig}
@@ -143,6 +179,60 @@ El árbol prueba cada índice climático y divide las fincas donde la clasificac
 
 ::: notes
 La ventana va de la siembra a la etapa objetivo, estimada con grados-día de crecimiento. La temperatura base y los grados-día hasta la floración deben venir de una fuente documentada para el cultivo y las variedades. El flujo se detiene si faltan, porque una ventana adivinada puede crear u ocultar un efecto. La lluvia y la temperatura diarias vienen de una fuente documentada, como CHIRPS y CHIRTS a través de environment-data en maniva, o NASA POWER a través de climatrends. Registre la fuente y la fecha de descarga.
+:::
+
+## ¿Dónde podemos recomendar? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Dispersión de las parcelas del ensayo según el día más caluroso y la lluvia de la ventana, dentro de un recuadro punteado del rango que vio el ensayo. Dos sitios meta, typical y warm, quedan dentro, en verde azulado. Dos, hotter y wetter, quedan fuera y se marcan en naranja."}
+:::
+
+::: {.right}
+- Cada índice dentro del rango que vio el ensayo
+- La combinación también, por distancia de Mahalanobis
+- Fuera de cualquiera, sin recomendación
+:::
+
+[Datos sintéticos · [¿Cómo moldea el clima el desempeño? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Traducción a Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Un árbol aprendido en las fincas del ensayo predice bien solo donde las condiciones se parecen a esas fincas. El caso de uso marca un sitio meta cuando algún índice sale del rango observado, o cuando su distancia de Mahalanobis supera el límite de chi cuadrado al 99 %. El segundo control detecta combinaciones que el ensayo nunca vio, como caluroso y húmedo, aunque cada índice por separado esté en el rango. Informe los sitios marcados y planifique allí el próximo ensayo en lugar de recomendar.
+:::
+
+## Ensayos nunca diseñados juntos {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de frijol con las parcelas A, B y C marcadas junto a la parcela principal"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Filtrar]{.chev}
+
+Misma característica, fechas, lugares, variedades comunes
+:::
+
+::: {.step}
+[Clasificar]{.chev}
+
+Dentro de cada bloque, cualquier métrica
+:::
+
+::: {.step}
+[Unir]{.chev}
+
+Una red, un árbol sobre el clima
+:::
+
+:::
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [¿Se pueden combinar ensayos heterogéneos? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Los datos de ensayos están en informes, tesis y archivos de socios, medidos con métricas y diseños distintos. Convertir cada bloque en una clasificación quita la escala, así que un índice de enfermedad, los días hasta los síntomas y el rendimiento pueden entrar en un solo modelo de Plackett-Luce. Conserve solo las variedades de la red conectada principal, y deje que un árbol sobre el clima de cada evaluación muestre dónde cambia la clasificación. Los rangos pierden el tamaño de las diferencias, y las variedades vistas en pocas evaluaciones mantienen una incertidumbre amplia. El caso de uso sigue a Brown et al. (2023) en banano y sigatoka negra. Brown et al. (2022) hicieron lo mismo con frijol común en Centroamérica.
 :::
 
 ## Decisiones que cambian la respuesta
@@ -195,7 +285,7 @@ El clima divide las fincas, pero eso no prueba que el clima sea la causa. El cli
 ::: {.step}
 [Grupos]{.chev}
 
-División por género con los datos de degustación
+División por género, luego tipos de usuarios
 :::
 
 ::: {.step}

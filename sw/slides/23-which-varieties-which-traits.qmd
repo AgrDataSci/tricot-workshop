@@ -168,6 +168,10 @@ Sentensi inataja machaguo yanayoshinda kigezo, timu ina uhakika kiasi gani, na s
 [Msimbo]{.kind} **[Majaribio na walaji ya gari na eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Vignette 2 ya gosset, uaminifu na tau ya Kendall kwa data halisi]{.muted}
 :::
 
+::: {.res .paper}
+[Makala (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) katika Bellon na Reeves (wah.), CIMMYT]{.muted}
+:::
+
 ## Asanteni {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}

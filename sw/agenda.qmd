@@ -98,7 +98,7 @@ Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu k
 
 ## Kozi kamili kwa wanafunzi, wiki moja au mbili
 
-Usanifu kwanza na uchambuzi baadaye, katika kozi moja. Wanafunzi hawana jaribio lao, kwa hiyo uchambuzi unatumia majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Mwenyeji anaongeza alama za kozi na tathmini.
+Usanifu kwanza na uchambuzi baadaye, katika kozi moja. Wanafunzi hawana jaribio lao, kwa hiyo uchambuzi unatumia majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Mwenyeji anaongeza alama za kozi na tathmini, na [maelezo ya kozi](course.qmd) yanatoa matokeo ya kujifunza.
 
 ::: {.day-head}
 ### Wiki ya 1. Usanifu na uchambuzi

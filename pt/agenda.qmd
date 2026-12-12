@@ -98,7 +98,7 @@ Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equ
 
 ## Curso completo para estudantes, uma ou duas semanas
 
-Primeiro o delineamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação.
+Primeiro o delineamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação, e a [descrição do curso](course.qmd) traz os resultados de aprendizagem.
 
 ::: {.day-head}
 ### Semana 1. Delineamento e análise

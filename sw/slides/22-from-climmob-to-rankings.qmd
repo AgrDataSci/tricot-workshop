@@ -263,6 +263,10 @@ Mwezeshaji anashiriki ufunguo wa API wenye ruhusa ya kusoma kwenye mradi wa mafu
 [Msimbo]{.kind} **[rank_tricot() (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Marejeo ya gosset, pamoja na ulinganisho wa kienyeji]{.muted}
 :::
 
+::: {.res .paper}
+[Makala (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
 ## Asanteni {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}

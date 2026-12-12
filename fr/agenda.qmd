@@ -98,7 +98,7 @@ Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, 
 
 ## Cours complet pour étudiants, une ou deux semaines
 
-La conception d'abord, l'analyse ensuite, en un seul cours. Les étudiants n'ont pas d'essai à eux, l'analyse utilise donc des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). L'hôte ajoute les crédits et l'évaluation.
+La conception d'abord, l'analyse ensuite, en un seul cours. Les étudiants n'ont pas d'essai à eux, l'analyse utilise donc des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). L'hôte ajoute les crédits et l'évaluation, et la [description du cours](course.qmd) donne les acquis d'apprentissage.
 
 ::: {.day-head}
 ### Semaine 1. Conception et analyse

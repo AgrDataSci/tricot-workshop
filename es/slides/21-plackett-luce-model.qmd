@@ -85,6 +85,24 @@ Pregunte a la sala la probabilidad de la clasificación inversa, A antes que B a
 Reporte el log-valor relativo al testigo con cuasi errores estándar, para comparar cada opción con cualquier otra, no solo con la referencia. La probabilidad de que la opción i se prefiera al testigo es el valor de i dividido por la suma de ambos valores.
 :::
 
+## Cada finca es un bloque incompleto {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.es.svg){fig-alt="Cuadrícula de ocho fincas por seis opciones, de A a F. Cada finca tiene tres opciones marcadas, cada opción va a cuatro fincas, y cada par de opciones comparte al menos una finca."}
+:::
+
+::: {.right}
+- Una finca prueba tres opciones de muchas
+- Cada par coincide en alguna finca
+- ClimMob equilibra quién coincide con quién
+:::
+
+[Ilustración · [Diseño del ensayo en ClimMob, sesión 15](15-trial-design-on-climmob.qmd) · [Controles del diseño en el registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Un diseño clásico pone cada opción en cada bloque. Con diez opciones o más eso no cabe en una finca, así que tricot da a cada finca un bloque incompleto de tres. Cada opción va al mismo número de fincas, y cada par de opciones coincide en aproximadamente el mismo número de fincas, de modo que cada comparación tiene casi la misma precisión. La siguiente diapositiva muestra la red que forman estos bloques. La sesión 15 muestra cómo ClimMob aleatoriza los paquetes.
+:::
+
 ## Todas las clasificaciones se unen en una red {.gslide}
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Red de variedades de amaranto, con una línea por cada par que coincidió en la misma finca"}

@@ -1,0 +1,90 @@
+---
+title: "Maelezo ya kozi"
+subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
+source: course.qmd
+source-commit: HASH
+translation: draft
+---
+
+Vipindi vya warsha vinaunda kozi moja, usanifu kwanza na uchambuzi baadaye, kwa wiki moja au mbili. Kozi inafaa kupewa alama za kozi katika programu ya shahada ya uzamili au uzamivu. Mwenyeji huamua alama za kozi, tathmini na tarehe. [Ratiba ya mfano](agenda.qmd) inaonyesha wiki zote mbili.
+
+## Muhtasari
+
+Ubunifu wa kilimo unahitaji bidhaa zilizojaribiwa katika hali halisi, pamoja na utofauti wa watumiaji, mazingira na mbinu ambao huamua kama zitapokelewa. Majaribio ya vituo vya utafiti hukosa sehemu kubwa ya utofauti huo. Majaribio yaliyotawanywa hujaribu aina za mazao, bidhaa za chakula na mbinu moja kwa moja na watumiaji, na zana za kidijitali sasa zinayawezesha kufanyika kwa kiwango kikubwa.
+
+Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua tatizo na watumiaji, hueleza bidhaa na sehemu yake ya soko, na husanifu jaribio kwa mbinu ya tricot ndani ya ClimMob. Kisha huchambua data za tricot kwa modeli za madaraja na hugeuza matokeo kuwa maamuzi kwa uzalishaji wa mbegu, mifumo ya mbegu na bidhaa za chakula.
+
+## Maudhui
+
+| Sehemu | Vipindi | Maudhui |
+|---|---|---|
+| Kuelewa | 01 hadi 06 | Ushiriki katika uboreshaji wa mazao, mbinu ya tricot, mafunzo tuliyopata, tatizo nyuma ya tatizo, zoezi la kuonja |
+| Kufafanua | 07 hadi 13 | Matokeo na maamuzi, kile tricot inaweza kupima, malengo ya jaribio, maswali ya utafiti, bajeti |
+| Kuchagua na kusanifu | 14 hadi 19 | Usanifu wa jaribio ndani ya ClimMob, viwango na usimamizi wa data, data za FAIR, rasilimali za pamoja za majaribio shambani, zoezi la tathmini |
+| Kuchambua | 20 hadi 25 | Mtiririko wa kazi kwa mradi, modeli ya Plackett-Luce, upangaji wa daraja kutoka ClimMob, machaguo na sifa, makundi ya watumiaji, hali ya hewa na majaribio yaliyounganishwa, R-Instat |
+| Mradi, wa hiari | Wiki ya 2 | Jaribio kutoka tricot-data, kuanzia swali la utafiti hadi uchambuzi ulioandikwa na uwasilishaji wake |
+
+## Matokeo ya kujifunza
+
+### Maarifa
+
+Mwanafunzi
+
+- anaelewa majaribio shirikishi na yaliyotawanywa, na nafasi ya majaribio na watumiaji katika uzalishaji unaoongozwa na mahitaji na katika mchakato wa usanifu
+- anaelewa mbinu ya tricot, usanifu wake wa vitalu pungufu na matumizi yake na wakulima na walaji
+- anaelewa utofauti katika mifumo ya kilimo, ikiwemo mazingira lengwa, makundi ya watumiaji na mwingiliano wa jenotipu, mazingira na usimamizi
+- anaelewa jinsi malengo ya jaribio, sifa za bidhaa na sehemu za soko zinavyounda jaribio
+- anajua kanuni za maadili na za FAIR kwa data za washiriki
+- anajua modeli za madaraja kwa data za tricot na nafasi yake katika maamuzi
+
+### Ujuzi
+
+Mwanafunzi anaweza
+
+- kusanifu jaribio lililotawanywa kwa lengo maalum, na kuliandaa ndani ya ClimMob
+- kuchagua machaguo, vilinganishi na washiriki wa jaribio
+- kusimamia data za jaribio kwa kufuata kanuni za maadili na za FAIR
+- kuchambua data za tricot kwa R au Python kwa mtiririko wa kazi wa mradi, kuanzia upangaji wa daraja hadi modeli na miti ya Plackett-Luce
+- kuunganisha data za jaribio na hali ya hewa na data za shamba na kaya, na kueleza mahali matokeo yanaweza kupendekezwa
+- kufasiri matokeo kwa maamuzi kuhusu aina na bidhaa
+
+### Umahiri wa jumla
+
+Mwanafunzi anaweza
+
+- kueleza matokeo ya jaribio kwa wazalishaji wa mbegu, washirika na washiriki
+- kutafakari haki na nafasi ya washiriki kama wanasayansi raia
+
+## Mbinu za kufundisha na kufanya kazi
+
+Mihadhara mifupi, vyumba vya mazao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+
+## Mahitaji ya awali na programu
+
+Takwimu za msingi. Kwa uchambuzi, R au Python kwenye kompyuta mpakato, au R-Instat kwa njia isiyo na msimbo. ClimMob hufanya kazi ndani ya kivinjari. Ukusanyaji wa data hutumia ODK Collect kwenye Android na FormShare kwenye iPhone.
+
+## Tathmini
+
+Mwenyeji huiamua. Uchambuzi ulioandikwa na uwasilishaji wa mradi wa wiki ya 2 vinafaa kwa tathmini.
+
+## Masomo
+
+### Ya lazima
+
+- Chase R et al. (2026) Product testing with users in agriculture and food. Bioversity International. <https://learn.climmob.net>
+- de Sousa K et al. (2024) The tricot approach. An agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. <https://doi.org/10.1007/s13593-023-00937-1>
+- van Etten J et al. (2019) Crop variety management for climate adaptation supported by citizen science. PNAS 116(10), 4194–4199. <https://doi.org/10.1073/pnas.1813720116>
+- Turner HL et al. (2020) Modelling rankings in R. The PlackettLuce package. Computational Statistics 35, 1027–1057. <https://doi.org/10.1007/s00180-020-00959-3>
+
+### Yanayopendekezwa
+
+- van Etten J et al. (2019) First experiences with a novel farmer citizen science approach. Experimental Agriculture 55(S1), 275–296. <https://doi.org/10.1017/S0014479716000739>
+- Coe R (2002) Analyzing ranking and rating data from participatory on-farm trials. Katika Bellon MR, Reeves J (wah.) Quantitative analysis of data from participatory methods in plant breeding. CIMMYT, 44–65. <https://knowledgecenter.cimmyt.org/bib/5626>
+- de Sousa K et al. (2021) Data-driven decentralized breeding increases prediction accuracy in a challenging crop production environment. Communications Biology 4, 944. <https://doi.org/10.1038/s42003-021-02463-w>
+- Brown D et al. (2022) Rank-based data synthesis of common bean on-farm trials across four Central American countries. Crop Science 62(6), 2246–2266. <https://doi.org/10.1002/csc2.20817>
+- de Sousa K et al. (2023) gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. <https://doi.org/10.1016/j.softx.2023.101402>
+- de Sousa K et al. (2023) Climate variability indices for ecological and crop models in R. The climatrends package. Journal of Open Source Software 8(85), 4405. <https://doi.org/10.21105/joss.04405>
+
+## Inakotoka
+
+Kozi inajengwa juu ya maelezo mawili ya kozi yaliyoandikwa kwanza mwaka 2021, moja kuhusu kujaribu bidhaa na watumiaji na jingine kuhusu kilimo cha majaribio kinachoongozwa na data. Yote mawili yanaeleza kozi zinazofaa kupewa alama za kozi. Tazama [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md) (EN).

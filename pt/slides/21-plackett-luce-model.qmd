@@ -85,6 +85,24 @@ Pergunte à sala a probabilidade do ranqueamento inverso, A antes de B antes de 
 Reporte o log-valor em relação à testemunha com quase erros-padrão, para comparar cada opção com qualquer outra, não só com a referência. A probabilidade de a opção i ser preferida à testemunha é o valor de i dividido pela soma dos dois valores.
 :::
 
+## Cada propriedade é um bloco incompleto {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.pt.svg){fig-alt="Grade de oito propriedades por seis opções, de A a F. Cada propriedade tem três opções marcadas, cada opção vai para quatro propriedades, e cada par de opções compartilha pelo menos uma propriedade."}
+:::
+
+::: {.right}
+- Uma propriedade testa três opções entre muitas
+- Cada par se encontra em alguma propriedade
+- O ClimMob equilibra quem encontra quem
+:::
+
+[Ilustração · [Delineamento do ensaio no ClimMob, sessão 15](15-trial-design-on-climmob.qmd) · [Verificações do delineamento no registro de decisão sobre ranqueamento (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Um delineamento clássico coloca cada opção em cada bloco. Com dez opções ou mais isso não cabe numa propriedade, então o tricot dá a cada propriedade um bloco incompleto de três. Cada opção vai para o mesmo número de propriedades, e cada par de opções se encontra em aproximadamente o mesmo número de propriedades, de modo que cada comparação tem quase a mesma precisão. O próximo slide mostra a rede que esses blocos formam. A sessão 15 mostra como o ClimMob aleatoriza os pacotes.
+:::
+
 ## Todos os ranqueamentos se juntam numa rede {.gslide}
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Rede de variedades de amaranto, com uma linha para cada par que se encontrou na mesma propriedade"}

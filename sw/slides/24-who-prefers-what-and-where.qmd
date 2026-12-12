@@ -110,6 +110,42 @@ Data zinakuja na gosset na pygosset, safu moja kwa kila mkulima yenye aina tatu,
 Wanawake wanapochaguliwa zaidi katika wilaya fulani, tofauti kati ya wanawake na wanaume inaweza kuwa tofauti kati ya wilaya. Hakiki hili kabla ya kuripoti tofauti ya kijinsia.
 :::
 
+## Aina za watumiaji kutoka data za shamba {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Wanawake wawili sokoni, mmoja ameshika fungu kubwa la mboga za majani"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kundisha]{.chev}
+
+Data za shamba na kaya, bila upangaji wa daraja
+:::
+
+::: {.step}
+[Chagua]{.chev}
+
+Aina mbili hadi tano, hakuna chini ya 10%
+:::
+
+::: {.step}
+[Pima]{.chev}
+
+Je, aina hizo hupanga tofauti?
+:::
+
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), njia B · [Kumbukumbu ya maamuzi kuhusu tofauti za kijamii na kiuchumi (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+Jinsia ni kigezo kimoja tu, na ni kipimo kibovu cha watumiaji ambao programu ya uzalishaji wa mbegu inawalenga. Jaribio likiwa na data za shamba na kaya, kama ukubwa wa shamba, sehemu ya mavuno inayouzwa au umbali hadi sokoni, jenga kwanza aina za watumiaji kutoka data hizo, kisha pima kama aina hizo zinapanga machaguo tofauti. Aina hujengwa bila upangaji wa daraja, kwa hiyo jaribio la takwimu halizunguki lenyewe na aina zinaweza kutambulika shambani. Mfano wa matumizi unaunda makundi kwa VarSelLCM, ambayo hutangaza kigezo kuwa hakihusiki kisipounda aina. Kuunda makundi kwa umbali, kwa data mchanganyiko, kunaweza kuruhusu kigezo kimoja cha ndiyo au hapana, kama jinsia ya mkuu wa kaya, kutawala mgawanyo. Aina zisizotofautiana katika mapendeleo hazihitaji pendekezo tofauti.
+:::
+
 ## Mahali penye joto, machaguo mengine hushinda {.figtext .wide}
 
 ::: {.fig}
@@ -143,6 +179,60 @@ Mti unajaribu kila kiashiria cha hali ya hewa na kugawanya mashamba pale upangaj
 
 ::: notes
 Kipindi kinaanzia kupanda hadi hatua lengwa, kikikadiriwa kwa siku-nyuzi za ukuaji. Joto la msingi na siku-nyuzi hadi kutoa maua lazima zitoke kwenye chanzo kilichoandikwa kwa zao na aina hizo. Mtiririko unasimama zikikosekana, kwa sababu kipindi cha kubahatisha kinaweza kuunda au kuficha athari. Mvua na joto la kila siku vinatoka kwenye chanzo kilichoandikwa, kama CHIRPS na CHIRTS kupitia environment-data ndani ya maniva, au NASA POWER kupitia climatrends. Andika chanzo na tarehe ya kupakua.
+:::
+
+## Tunaweza kupendekeza wapi? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Mtawanyiko wa vitalu vya jaribio kwa siku yenye joto zaidi na mvua ya kipindi, ndani ya kisanduku cha vistari cha wigo ulioonekana kwenye jaribio. Maeneo lengwa mawili, typical na warm, yako ndani, kwa rangi ya kijani-samawati. Mawili, hotter na wetter, yako nje na yamewekewa alama ya machungwa."}
+:::
+
+::: {.right}
+- Kila kiashiria ndani ya wigo ulioonekana kwenye jaribio
+- Mchanganyiko pia ulionekana, kwa umbali wa Mahalanobis
+- Nje ya mojawapo, hakuna pendekezo
+:::
+
+[Data za kuiga · [Hali ya hewa inaathirije utendaji? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Tafsiri ya Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Mti uliofunzwa kwenye mashamba ya jaribio hutabiri vizuri tu pale hali zinapofanana na mashamba hayo. Mfano wa matumizi huweka alama kwenye eneo lengwa kiashiria chochote kikitoka nje ya wigo ulioonekana, au umbali wake wa Mahalanobis ukipita kikomo cha chi-mraba cha 99%. Ukaguzi wa pili hunasa michanganyiko ambayo jaribio halikuwahi kuona, kama joto na unyevu pamoja, hata kila kiashiria peke yake kikiwa ndani ya wigo. Ripoti maeneo yaliyowekewa alama, na panga jaribio lijalo hapo badala ya kupendekeza.
+:::
+
+## Majaribio yasiyosanifiwa pamoja {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Shamba la maharage lenye vitalu A, B na C vilivyowekewa mipaka karibu na kitalu kikuu"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Chuja]{.chev}
+
+Sifa ileile, tarehe, mahali, aina za pamoja
+:::
+
+::: {.step}
+[Panga]{.chev}
+
+Ndani ya kila kitalu, kipimo chochote
+:::
+
+::: {.step}
+[Unganisha]{.chev}
+
+Mtandao mmoja, mti mmoja wa hali ya hewa
+:::
+
+:::
+:::
+
+[Picha: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Je, majaribio yasiyofanana yanaweza kuunganishwa? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Data za majaribio ziko katika ripoti, tasnifu na mafaili ya washirika, zimepimwa kwa vipimo na usanifu tofauti. Kugeuza kila kitalu kuwa upangaji wa daraja huondoa kipimo, kwa hiyo fahirisi ya ugonjwa, siku hadi dalili na mavuno vinaweza kuingia katika modeli moja ya Plackett-Luce. Baki na aina zilizo katika mtandao mkuu uliounganika tu, kisha acha mti wa hali ya hewa ya kila tathmini uonyeshe mahali upangaji unapobadilika. Madaraja hupoteza ukubwa wa tofauti, na aina zilizoonekana katika tathmini chache hubaki na mashaka makubwa. Mfano wa matumizi unafuata Brown et al. (2023) kuhusu ndizi na ugonjwa wa madoa meusi ya majani. Brown et al. (2022) walifanya vivyo hivyo kwa maharage Amerika ya Kati.
 :::
 
 ## Machaguo yanayobadilisha jibu
@@ -195,7 +285,7 @@ Hali ya hewa inagawanya mashamba, lakini hilo halithibitishi kwamba hali ya hewa
 ::: {.step}
 [Makundi]{.chev}
 
-Mgawanyiko wa kijinsia kwa data za kuonja
+Mgawanyiko wa kijinsia, kisha aina za watumiaji
 :::
 
 ::: {.step}
