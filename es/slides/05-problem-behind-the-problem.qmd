@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: a30ad01
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [“¿Estamos trabajando en el problema correcto?”]{.band .center}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 El primer riesgo que menciona Erika Hall en Just Enough Research (2013). Pida un ejemplo a la sala.

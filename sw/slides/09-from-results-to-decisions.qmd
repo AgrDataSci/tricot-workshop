@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-roots.jpg" background-size="cover" background-position="center 25%" .photo}
 
 [Kutoka upangaji hadi mapendekezo, kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na upanuzi.]{.band .bottom}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: Kauê de Sousa]{.credit}
 
 ## Mnyororo mmoja, kutoka mahitaji ya soko hadi aina zilizoidhinishwa
 

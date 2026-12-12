@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-roots.jpg" background-size="cover" background-position="center 25%" .photo}
 
 [Dos rankings às recomendações, para o melhoramento, os sistemas de sementes e a ampliação de escala.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ## Uma só cadeia, da demanda do mercado às variedades lançadas
 

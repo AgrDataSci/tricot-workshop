@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-roots.jpg" background-size="cover" background-position="center 25%" .photo}
 
 [Des classements aux recommandations, pour la sélection, les systèmes semenciers et la mise à l'échelle.]{.band .bottom}
 
-[Photo : Neil Palmer]{.credit}
+[Photo : Kauê de Sousa]{.credit}
 
 ## Une seule chaîne, de la demande du marché aux variétés homologuées
 

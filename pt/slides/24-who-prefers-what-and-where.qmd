@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [Um só ranking raramente serve para cada agricultor e cada lugar.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ## Dois caminhos {.split}
 
@@ -151,7 +151,7 @@ O V de Cramér vai de 0, quando mulheres e homens se distribuem igual entre as a
 
 ## Tipos de usuários a partir da propriedade {.split}
 
-![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Duas mulheres numa feira, uma segurando um grande maço de hortaliças folhosas"}
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Vendedores de macaxeira sob a cobertura de uma grande feira, Brasil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -177,7 +177,7 @@ Os tipos ranqueiam de forma diferente?
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 [[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), rota B · [Registro de decisão sobre heterogeneidade socioeconômica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
@@ -304,11 +304,11 @@ Refazer com 30 e 90 dias. A divisão se mantém?
 O caso de uso usa alfa 0,01, a escolha conservadora para conjuntos de dados acima de cerca de 5.000 participantes ou uma revisão exigente. Na agricultura, o custo de não fazer nada pode superar um valor p logo acima de 0,05, então leia o valor p como evidência, não como um sim ou não. Reporte como a divisão muda com a janela.
 :::
 
-## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/laos-market.jpg" background-size="cover" background-position="center 80%" .photo}
 
 [Uma divisão não é uma causa. O clima vem junto com solos, manejo e pessoas.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ::: notes
 O clima divide as propriedades, mas isso não prova que o clima seja a causa. O clima anda junto com os solos, o manejo e quem são os agricultores. Antes de aplicar um resultado a um local novo, verifique se o local está dentro do clima que o ensaio cobriu. O caso de uso sinaliza os locais-alvo fora da faixa observada de algum índice, ou longe das combinações observadas.

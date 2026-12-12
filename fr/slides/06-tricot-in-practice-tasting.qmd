@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: c32eb47
+source-commit: 54a5d7f
 translation: draft
 ---
 
@@ -81,11 +81,11 @@ Utilisez du chocolat, un en-cas local ou un plat de la culture. Préparez 6 à 8
 | 8 | Teneur en cacao |
 | 9 | Préférence globale |
 
-## {background-image="../../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/vietnam-paddy-field.jpg" background-size="cover" background-position="center" .photo}
 
 [Les résultats reviennent à la séance suivante.]{.band .bottom}
 
-[Photo : Neil Palmer]{.credit}
+[Photo : Mohri, UN-CECAR (CC BY 2.0)]{.credit}
 
 ## Merci {.thanks background-color="#ffffff"}
 

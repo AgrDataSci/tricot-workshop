@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: c32eb47
+source-commit: 54a5d7f
 translation: draft
 ---
 
@@ -81,11 +81,11 @@ Use chocolate, un bocadillo local o un plato del cultivo. Prepare de 6 a 8 opcio
 | 8 | Contenido de cacao |
 | 9 | Preferencia general |
 
-## {background-image="../../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/vietnam-paddy-field.jpg" background-size="cover" background-position="center" .photo}
 
 [Los resultados vuelven en la próxima sesión.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Mohri, UN-CECAR (CC BY 2.0)]{.credit}
 
 ## Gracias {.thanks background-color="#ffffff"}
 

@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [Upangaji mmoja mara chache hufaa kila mkulima na kila mahali.]{.band .bottom}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: Kauê de Sousa]{.credit}
 
 ## Njia mbili za kuanza {.split}
 
@@ -151,7 +151,7 @@ V ya Cramér huanzia 0, wanawake na wanaume wanapogawanyika sawa katika vijiji, 
 
 ## Aina za watumiaji kutoka data za shamba {.split}
 
-![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Wanawake wawili sokoni, mmoja ameshika fungu kubwa la mboga za majani"}
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Wauzaji wa mihogo chini ya paa la soko kubwa, Brazil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -177,7 +177,7 @@ Je, aina hizo hupanga tofauti?
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 [[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), njia B · [Kumbukumbu ya maamuzi kuhusu tofauti za kijamii na kiuchumi (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
@@ -304,11 +304,11 @@ Rudia kwa siku 30 na 90. Je, mgawanyiko unabaki?
 Mfano wa matumizi unatumia alpha 0.01, chaguo la tahadhari kwa seti za data zenye zaidi ya takriban washiriki 5,000 au mapitio makali. Katika kilimo, gharama ya kutofanya chochote inaweza kuzidi thamani ya p iliyo juu kidogo ya 0.05, kwa hiyo soma thamani ya p kama ushahidi, si kama ndiyo au hapana. Ripoti jinsi mgawanyiko unavyobadilika na kipindi.
 :::
 
-## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/laos-market.jpg" background-size="cover" background-position="center 80%" .photo}
 
 [Mgawanyiko si sababu. Hali ya hewa huja na udongo, usimamizi na watu.]{.band .bottom}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: Kauê de Sousa]{.credit}
 
 ::: notes
 Hali ya hewa inagawanya mashamba, lakini hilo halithibitishi kwamba hali ya hewa ndiyo sababu. Hali ya hewa huenda pamoja na udongo, usimamizi na wakulima ni akina nani. Kabla ya kutumia matokeo kwenye eneo jipya, hakikisha eneo hilo liko ndani ya hali ya hewa iliyofunikwa na jaribio. Mfano wa matumizi unaweka alama maeneo lengwa yaliyo nje ya kiwango kilichoonekana cha kiashiria chochote, au mbali na michanganyiko iliyoonekana.

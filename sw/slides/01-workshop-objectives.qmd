@@ -2,7 +2,7 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: 0bdddfe
+source-commit: 54a5d7f
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/central-america-agroforest-landscape.jpg
@@ -11,11 +11,11 @@ title-slide-attributes:
   data-credit: "Picha: Kauê de Sousa"
 ---
 
-## {background-image="../../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}
 
 [tricot ni mbinu. Kesi yenu ndiyo kazi halisi.]{.band .bottom}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: Brad Collis, DFAT (CC BY 2.0)]{.credit}
 
 ## Kabla na wakati wa warsha
 
