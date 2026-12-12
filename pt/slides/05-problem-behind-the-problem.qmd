@@ -21,9 +21,9 @@ translation: draft
 O primeiro risco que Erika Hall lista em Just Enough Research (2013). Peça um exemplo à sala.
 :::
 
-## História 1. Eleusine (finger millet), Uganda {.split}
+## História 1. Milheto, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Eleusine (finger millet), Uganda"}
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Milheto, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -152,7 +152,7 @@ Os agricultores respondem primeiro, a equipe técnica depois. van Asten e colega
 | Por que no chão? | Não há lona à mão |
 | Por que não? | Ninguém testou opções de secagem com os agricultores |
 
-[Cadeia ilustrativa baseada na história da eleusine]{.cite}
+[Cadeia ilustrativa baseada na história do milheto]{.cite}
 
 ## Desenhar a árvore de problemas
 
@@ -220,7 +220,7 @@ Os agricultores respondem primeiro, a equipe técnica depois. van Asten e colega
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram ranqueamentos parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho por cultura, pergunte como cada explicação foi encontrada.
+Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram rankings parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho por cultura, pergunte como cada explicação foi encontrada.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}

@@ -173,7 +173,7 @@ Parcourez le modèle feuille par feuille. La vue d'ensemble additionne les coût
 Haricot en Tanzanie. Les parcelles comptaient 4 lignes de 22 plants, réduites ensuite à 4 lignes de 16 pour s'adapter aux semences disponibles. La feuille Semences nécessaires du modèle de budget fait ce calcul pour chaque variété.
 :::
 
-## Principaux postes de coût
+## Principaux postes de coût, pomme de terre au Rwanda
 
 | Poste | Coût de l'essai (USD) | Part | Par agriculteur (USD) |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Haricot en Tanzanie. Les parcelles comptaient 4 lignes de 22 plants, réduites e
 | Indemnité de déplacement | 764 | 4,9 % | 6,95 |
 | Total | 15 644 |  | 142,22 |
 
-[Exemple d'essai, 110 agriculteurs <https://hdl.handle.net/10568/182411>]{.cite}
+[Pomme de terre au Rwanda, 110 agriculteurs <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Pratique
 

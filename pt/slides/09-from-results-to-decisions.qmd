@@ -1,6 +1,6 @@
 ---
 title: "Dos resultados às decisões"
-description: "Amendoim na Tanzânia, dos ranqueamentos dos agricultores às decisões de melhoramento, sementes e ampliação de escala"
+description: "Amendoim na Tanzânia, dos rankings dos agricultores às decisões de melhoramento, sementes e ampliação de escala"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
@@ -13,7 +13,7 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
 
-[Dos ranqueamentos às recomendações, para o melhoramento, os sistemas de sementes e a ampliação de escala.]{.band .bottom}
+[Dos rankings às recomendações, para o melhoramento, os sistemas de sementes e a ampliação de escala.]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
 
@@ -49,12 +49,12 @@ TARIKA 1 e 2 lançadas, sementes por zona
 
 [Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
 
-## Cinco verificações entre um ranqueamento e uma decisão {.numbered-list}
+## Cinco verificações entre um ranking e uma decisão {.numbered-list}
 
 1. **Delineamento.** Quais entradas, qual testemunha, quantos agricultores?
 2. **Superar a testemunha.** Os agricultores a preferem à variedade que plantam?
 3. **Fatores.** Quais características movem a escolha geral?
-4. **Se mantém.** Mesmo ranqueamento entre safras e zonas?
+4. **Se mantém.** Mesmo ranking entre safras e zonas?
 5. **Filtro do perfil.** Atende ao perfil de produto?
 
 [Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
@@ -297,7 +297,7 @@ Menos de 50 agricultores em uma característica significa sem conclusão. A maio
 
 :::
 
-[As decisões vêm dos ranqueamentos, não de dados de adoção ou de mercado]{.cite}
+[As decisões vêm dos rankings, não de dados de adoção ou de mercado]{.cite}
 
 ## A mesma cadeia serve bancos de germoplasma e sistemas de sementes
 
@@ -328,7 +328,7 @@ Menos de 50 agricultores em uma característica significa sem conclusão. A maio
 [Números de acesso a sementes de Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
 
 ::: notes
-Bancos de germoplasma. Os agricultores triam muitos acessos, cada um ranqueado ao menos 10 vezes, e o melhor quarto vai para os melhoristas, como no trigo duro na Etiópia (400 acessos na estação, depois 100 na propriedade), no amendoim bambara na Tanzânia e no fonio no Benin. Sistemas de sementes. Nove em cada dez produtores de amendoim comprariam sementes se houvesse, mas 61% as obtêm de vizinhos e 31% de mercados locais. Em seis países e 40 culturas, McGuire e Sperling viram que os agricultores obtêm 90,2% das sementes de sistemas informais, metade em mercados locais. Extensão. Os ranqueamentos por característica dão a mensagem de cada zona, como a resistência a doenças para a TARIKA 1 ou a comercialização para a TARIKA 2. Devolva os resultados aos agricultores que conduziram os ensaios.
+Bancos de germoplasma. Os agricultores triam muitos acessos, cada um ranqueado ao menos 10 vezes, e o melhor quarto vai para os melhoristas, como no trigo duro na Etiópia (400 acessos na estação, depois 100 na propriedade), no amendoim bambara na Tanzânia e no fonio no Benin. Sistemas de sementes. Nove em cada dez produtores de amendoim comprariam sementes se houvesse, mas 61% as obtêm de vizinhos e 31% de mercados locais. Em seis países e 40 culturas, McGuire e Sperling viram que os agricultores obtêm 90,2% das sementes de sistemas informais, metade em mercados locais. Extensão. Os rankings por característica dão a mensagem de cada zona, como a resistência a doenças para a TARIKA 1 ou a comercialização para a TARIKA 2. Devolva os resultados aos agricultores que conduziram os ensaios.
 :::
 
 ## Das decisões ao uso, em números

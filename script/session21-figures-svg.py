@@ -76,7 +76,7 @@ LABELS = {
         'answer': 'Uma resposta', 'pairs': 'Três pares separados',
         'lost': 'O vínculo entre os pares se perde',
         'first': 'Primeiro, entre três', 'then': 'Depois, entre dois',
-        'kept': 'Um ranqueamento, inteiro',
+        'kept': 'Um ranking, inteiro',
         'indep': 'Independência', 'indep_t': 'Uma resposta por participante',
         'iia': 'Sem terceira opção', 'iia_t': 'A contra B, seja qual for a terceira',
         'same': 'mesmas chances',

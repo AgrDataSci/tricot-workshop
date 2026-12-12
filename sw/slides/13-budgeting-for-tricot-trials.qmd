@@ -173,7 +173,7 @@ Pitia kiolezo karatasi kwa karatasi. Muhtasari hujumlisha gharama, na karatasi y
 Maharage nchini Tanzania. Vipande vilikuwa na mistari 4 ya mimea 22, baadaye ikapunguzwa hadi mistari 4 ya 16 ili ilingane na mbegu zilizopo. Karatasi ya Mbegu zinazohitajika katika kiolezo cha gharama hufanya hesabu hii kwa kila aina.
 :::
 
-## Vichocheo vikuu vya gharama
+## Vichocheo vikuu vya gharama, viazi nchini Rwanda
 
 | Kipengele | Gharama ya jaribio (USD) | Sehemu | Kwa mkulima (USD) |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Maharage nchini Tanzania. Vipande vilikuwa na mistari 4 ya mimea 22, baadaye ika
 | Posho ya safari | 764 | 4.9% | 6.95 |
 | Jumla | 15,644 |  | 142.22 |
 
-[Mfano wa jaribio, wakulima 110 <https://hdl.handle.net/10568/182411>]{.cite}
+[Viazi nchini Rwanda, wakulima 110 <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Kwa vitendo
 

@@ -338,11 +338,11 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 É uma amostra estratificada. Primeiro descubra quem forma o segmento de mercado, por exemplo com uma pesquisa ou o perfil de produto. Se 70% de quem planta e processa a cultura para esse segmento são mulheres, cerca de 70% dos agricultores do ensaio devem ser mulheres. Uma taxa fixa de 50-50 sobrerrepresenta um grupo e sub-representa o outro, e os resultados descrevem uma população que não existe. Use a mesma lógica para outros grupos que importam, como idade ou tarefa, e registre o grupo de cada agricultor para que a análise possa compará-los.
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Quer apoio para escolher testemunhas, locais e participantes? Pergunte ao maniva.]{.lead}
+[Quer apoio para escolher testemunhas, locais e participantes? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -351,7 +351,7 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Para aprender mais

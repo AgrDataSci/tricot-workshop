@@ -61,7 +61,7 @@ Dos resultados às decisões, objetivos do ensaio e perguntas de pesquisa.
 
 | Sessão | Min | Slides |
 |---|---|---|
-| **Como analisar os dados do tricot**<br>[Como o modelo de Plackett-Luce transforma ranqueamentos parciais em respostas, com o pacote R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| **Como analisar os dados do tricot**<br>[Como o modelo de Plackett-Luce transforma rankings parciais em respostas, com o pacote R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
 | **Interpretação dos resultados**<br>[Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
 | **Dos resultados às decisões**<br>[Amendoim na Tanzânia, das preferências dos agricultores às decisões sobre melhoramento genético, sistemas de sementes e ampliação de escala.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **O que o tricot pode e não pode testar**<br>[Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
@@ -89,8 +89,8 @@ Uma trilha opcional para analistas, gestores de dados e estudantes, como um dia 
 | Sessão | Min | Slides |
 |---|---|---|
 | **Preparar um projeto de análise**<br>[Uma pasta por análise, R ou Python, e de onde vêm os dados.]{.muted} | 30 | [abrir](slides/20-analysis-project-setup.qmd) |
-| **O modelo de Plackett-Luce**<br>[Como os ranqueamentos parciais de muitas propriedades se juntam numa só escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
-| **Do ClimMob aos ranqueamentos**<br>[Obter os dados do ClimMob ou do tricot-data, construir os ranqueamentos e verificá-los antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| **O modelo de Plackett-Luce**<br>[Como os rankings parciais de muitas propriedades se juntam numa só escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
+| **Do ClimMob aos rankings**<br>[Obter os dados do ClimMob ou do tricot-data, construir os rankings e verificá-los antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-climmob-to-rankings.qmd) |
 | **Quais opções, e quais características**<br>[O valor relativo à testemunha, a incerteza na ordem de preferência e as características que orientam a escolha.]{.muted} | 45 | [abrir](slides/23-which-varieties-which-traits.qmd) |
 | **Quem prefere o quê, e onde**<br>[Grupos de usuários e clima, com testes da razão de verossimilhança e árvores de Plackett-Luce.]{.muted} | 60 | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | **Análise sem código no R-Instat**<br>[O menu Tricot do R-Instat, da importação do ClimMob aos modelos de Plackett-Luce, para equipes que não escrevem código.]{.muted} | 30 | [abrir](slides/25-analysis-in-r-instat.qmd) |
@@ -103,7 +103,7 @@ As equipes encerram a oficina com um plano de ação para o seu caso. Quem faz o
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-A oficina se apoia no [maniva](https://agrdatasci.github.io/maniva/), os bens comuns abertos para a pesquisa agrícola. Cada camada responde a uma pergunta que as equipes fazem durante a oficina.
+A oficina se apoia na [maniva](https://agrdatasci.github.io/maniva/), os bens comuns abertos para a pesquisa agrícola. Cada camada responde a uma pergunta que as equipes fazem durante a oficina.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Cole isto em qualquer assistente de IA com acesso à web e depois faça a sua pe
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
 ```
 
-Ou visite o [site do maniva](https://agrdatasci.github.io/maniva/).
+Ou visite o [site da maniva](https://agrdatasci.github.io/maniva/).
 
 ## Como citar estes materiais
 

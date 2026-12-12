@@ -173,7 +173,7 @@ Percorra o modelo planilha por planilha. A visão geral soma os custos, e a últ
 Feijão na Tanzânia. As parcelas tinham 4 linhas de 22 plantas, depois reduzidas a 4 linhas de 16 para caber nas sementes disponíveis. A planilha Sementes necessárias do modelo de orçamento faz este cálculo para cada variedade.
 :::
 
-## Principais fatores de custo
+## Principais fatores de custo, batata em Ruanda
 
 | Componente | Custo do ensaio (USD) | Parte | Por agricultor (USD) |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Feijão na Tanzânia. As parcelas tinham 4 linhas de 22 plantas, depois reduzida
 | Ajuda de custo de viagem | 764 | 4,9% | 6,95 |
 | Total | 15.644 |  | 142,22 |
 
-[Ensaio de exemplo, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
+[Batata em Ruanda, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Prática
 

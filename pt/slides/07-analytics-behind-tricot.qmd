@@ -1,6 +1,6 @@
 ---
 title: "Como analisar os dados do tricot"
-description: "Como o modelo de Plackett-Luce transforma ranqueamentos parciais em respostas, com o pacote R gosset"
+description: "Como o modelo de Plackett-Luce transforma rankings parciais em respostas, com o pacote R gosset"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-27.jpg
   data-background-size: cover
@@ -11,13 +11,13 @@ source-commit: 302ff18
 translation: draft
 ---
 
-## De ranqueamentos parciais a uma só escala {.split}
+## De rankings parciais a uma só escala {.split}
 
-![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="De ranqueamentos parciais a uma só escala"}
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="De rankings parciais a uma só escala"}
 
 ::: {.right}
 - Cada propriedade ranqueia três opções
-- O modelo de Plackett-Luce junta todos os ranqueamentos
+- O modelo de Plackett-Luce junta todos os rankings
 - O *worth* mede a preferência relativa por uma opção
 :::
 
@@ -30,9 +30,9 @@ translation: draft
 - $p_i$ é o worth da opção $i$, um escore positivo
 - $i \succ j$ lê-se a opção $i$ é preferida à opção $j$
 
-## Todos os ranqueamentos formam uma só rede {.gslide}
+## Todos os rankings formam uma só rede {.gslide}
 
-![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Todos os ranqueamentos formam uma só rede"}
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Todos os rankings formam uma só rede"}
 
 [Variedades de amaranto, três ensaios tricot combinados, então a rede não é balanceada]{.cite}
 
@@ -54,7 +54,7 @@ Cada linha é um par de variedades que se encontraram na mesma propriedade. O Pl
 [[gosset, pacote R](https://agrdatasci.github.io/gosset/) · [pygosset, versão em Python](https://github.com/AgrDataSci/pygosset)]{.cite}
 
 ::: notes
-Cada um dos próximos slides responde a uma pergunta com uma função. As figuras vêm das duas vinhetas do gosset, com dados tricot reais. Quem trabalha em Python usa os mesmos nomes de funções no pygosset e no pyPlackettLuce, as versões em Python do maniva.
+Cada um dos próximos slides responde a uma pergunta com uma função. As figuras vêm das duas vinhetas do gosset, com dados tricot reais. Quem trabalha em Python usa os mesmos nomes de funções no pygosset e no pyPlackettLuce, as versões em Python da maniva.
 :::
 
 ## Quais opções as pessoas preferem? {.gslide}
@@ -102,7 +102,7 @@ Correlação de Kendall de cada característica com a aceitação geral. O sabor
 [Feijão comum, 10 variedades, cinco safras na Nicarágua, vinheta 1 do gosset<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-Uma árvore Plackett-Luce divide as propriedades pela chuva nos primeiros 45 dias. O ranqueamento muda entre os dois grupos.
+Uma árvore Plackett-Luce divide as propriedades pela chuva nos primeiros 45 dias. O ranking muda entre os dois grupos.
 :::
 
 ## O mesmo vencedor em cada característica? {.gslide}
@@ -134,7 +134,7 @@ Concordância entre a apreciação geral e a produtividade. Os pontos longe de z
 ::: {.flow}
 
 ::: {.step}
-[Ranqueamento]{.chev}
+[Ranking]{.chev}
 
 Quais opções estão no topo?
 :::
@@ -164,7 +164,7 @@ Melhor que a testemunha?
 :::
 
 ::: {.res .code}
-[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte do maniva]{.muted}
+[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}

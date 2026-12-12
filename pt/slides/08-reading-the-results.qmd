@@ -47,7 +47,7 @@ Qual opção venceu? O geral segue o sabor ou a textura? Onde os intervalos se s
 [Em um ensaio completo, também]{.ch}
 
 - Quanto melhor, com medições de produtividade dos agricultores
-- Por quê, com ranqueamentos por característica e dados de laboratório
+- Por quê, com rankings por característica e dados de laboratório
 - Resultados confiáveis, com cerca de 30 repetições por opção
 :::
 

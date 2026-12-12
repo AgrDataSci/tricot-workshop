@@ -15,7 +15,7 @@
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
   footer: context [
     #set text(size: 7.5pt, fill: gry)
-    Oficina de Delineamento Experimental #h(0.4em)·#h(0.4em) agrdatasci.github.io/tricot-workshop #h(0.4em)·#h(0.4em) Parte de maniva #h(0.4em)·#h(0.4em) CC BY 4.0
+    Oficina de Delineamento Experimental #h(0.4em)·#h(0.4em) agrdatasci.github.io/tricot-workshop #h(0.4em)·#h(0.4em) Parte da maniva #h(0.4em)·#h(0.4em) CC BY 4.0
     #h(1fr) #counter(page).display() de #counter(page).final().first()
   ],
 )

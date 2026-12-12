@@ -230,7 +230,7 @@ peso real do boi
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos ranqueamentos parciais.
+A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos rankings parciais.
 :::
 
 ## Cada abordagem responde a uma pergunta diferente

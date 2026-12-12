@@ -79,7 +79,7 @@ O caso de uso escreve os três em output/variety-preference.csv. Superar a teste
 [Dados sintéticos · [Script em R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/01-analysis.R) · [Tradução para Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/python/01-analysis.py)]{.cite}
 
 ::: notes
-O tau de Kendall compara o ranqueamento de cada característica com o ranqueamento geral do mesmo agricultor. Uma característica pode parecer importante só porque anda junto com outra. A correlação parcial leva em conta as demais características. Aqui a cor tem um vínculo pequeno com a preferência geral que desaparece quando produtividade e sabor entram no modelo.
+O tau de Kendall compara o ranking de cada característica com o ranking geral do mesmo agricultor. Uma característica pode parecer importante só porque anda junto com outra. A correlação parcial leva em conta as demais características. Aqui a cor tem um vínculo pequeno com a preferência geral que desaparece quando produtividade e sabor entram no modelo.
 :::
 
 ## Só os dados necessários {.split}
@@ -157,7 +157,7 @@ A frase nomeia as opções que superam a testemunha, quão seguro o time está e
 ## Para aprender mais
 
 ::: {.res .code}
-[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Caso de uso e registro de decisão sobre ranqueamento, em R e Python]{.muted}
+[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Caso de uso e registro de decisão sobre ranking, em R e Python]{.muted}
 :::
 
 ::: {.res .code}

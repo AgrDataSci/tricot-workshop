@@ -1,6 +1,6 @@
 en,fr,es,pt,sw,note
 tricot,tricot,tricot,tricot,tricot,"Always lowercase, never translated. triadic comparison of technology options"
-maniva,maniva,maniva,maniva,maniva,"Always lowercase, never translated"
+maniva,maniva,maniva,maniva,maniva,"Always lowercase, never translated. Feminine in pt (a maniva, da maniva, à maniva). In es and fr it stands without article"
 ClimMob,ClimMob,ClimMob,ClimMob,ClimMob,"Product name, never translated"
 Experimental Design Workshop,Atelier de conception expérimentale,Taller de Diseño Experimental,Oficina de Delineamento Experimental,Warsha ya Usanifu wa Majaribio,"Short name of the workshop. In pt the short name keeps delineamento and the full title uses planejamento, by decision of the owner"
 Design of agrifood experiments with farmers and consumers,Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs,Diseño de experimentos agroalimentarios con agricultores y consumidores,Planejamento de experimentos agroalimentares com agricultores e consumidores,Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji,"Full title. pt subtitle: Uma oficina com a abordagem tricot"
@@ -13,7 +13,7 @@ variety,variété,variedad,variedade,aina,"sw: aina ya zao where aina alone is a
 local variety,variété locale,variedad local,variedade local,aina ya kienyeji,
 check (benchmark),témoin,testigo,testemunha,chaguo la marejeo,"sw: aina ya marejeo for a check variety. Kigezo means criterion. Provisional, native review"
 package (trial package),lot,paquete,pacote,kifurushi,
-ranking,classement,clasificación,ranqueamento,upangaji wa daraja,"rank (verb): classer, clasificar, ranquear, kupanga kwa daraja"
+ranking,classement,clasificación,ranking,upangaji wa daraja,"rank (verb): classer, clasificar, ranquear, kupanga kwa daraja. pt: the noun is ranking, as in Brazil, not ranqueamento"
 trait,caractère,característica,característica,sifa,
 overall performance,performance globale,desempeño general,desempenho geral,utendaji wa jumla,
 target product profile,profil de produit cible,perfil de producto objetivo,perfil de produto-alvo,wasifu wa bidhaa lengwa,
@@ -47,7 +47,7 @@ task group approach,approche par groupes de tâches,enfoque de grupo de tarea,ab
 dyad,dyade,díada,díade,jozi,"One woman and one man per trial"
 free riders,resquilleurs,aprovechados,caronas,wanaonufaika bila kuchangia,
 balanced incomplete block design,plan en blocs incomplets équilibrés,diseño de bloques incompletos balanceados,delineamento em blocos incompletos balanceados,usanifu wa vitalu pungufu vilivyosawazishwa,
-citizen science,science citoyenne,ciencia ciudadana,ciência cidadã,sayansi ya wananchi,
+citizen science,science citoyenne,ciencia ciudadana,ciência cidadã,sayansi ya wananchi,"Research with the participation of the general public, as amateur or non-professional researchers (Wikipedia). Not a matter of having no degree"
 breeder,sélectionneur,mejorador,melhorista,mtaalamu wa uboreshaji wa mazao,"sw: not mzalishaji wa mbegu, a seed producer. Provisional, native review"
 dry matter,matière sèche,materia seca,matéria seca,maada kavu,
 peeling,épluchage,pelado,descascamento,kumenya,"Cassava processing"
@@ -61,7 +61,7 @@ experimental design (statistical sense),dispositif expérimental,diseño experim
 trial planning,planification de l'essai,planificación del ensayo,planejamento do ensaio,upangaji wa jaribio,"Candidate from the 2026 translation review, native review pending"
 design process,processus de conception,proceso de diseño,processo de planejamento,mchakato wa usanifu,"Candidate from the 2026 translation review, native review pending"
 crop improvement,amélioration des plantes,mejoramiento de cultivos,melhoramento de plantas,uboreshaji wa mazao,"Candidate from the 2026 translation review, native review pending"
-partial ranking,classement partiel,clasificación parcial,ranqueamento parcial,upangaji wa baadhi ya machaguo,"Candidate from the 2026 translation review, native review pending"
+partial ranking,classement partiel,clasificación parcial,ranking parcial,upangaji wa baadhi ya machaguo,"Candidate from the 2026 translation review, native review pending"
 confidence interval,intervalle de confiance,intervalo de confianza,intervalo de confiança,confidence interval,"Candidate from the 2026 translation review, native review pending. sw: keep the English term and explain it at first use"
 likelihood ratio test,test du rapport de vraisemblance,prueba de razón de verosimilitud,teste da razão de verossimilhança,likelihood ratio test,"Candidate from the 2026 translation review, native review pending. sw: keep the English term and explain it at first use"
 replication,répétition,repetición,repetição,marudio,"Candidate from the 2026 translation review, native review pending"

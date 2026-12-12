@@ -85,7 +85,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 2. Eles julgam a diferença em uma safra ou um uso
 3. Pelo menos três opções que valham a comparação
 4. A resposta depende do ambiente ou do usuário
-5. Um ranqueamento orienta uma decisão real
+5. Um ranking orienta uma decisão real
 
 ## Onde o tricot tem dificuldade {.split}
 
@@ -105,7 +105,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 | Caso | Categoria | Opção | Adequação |
 |---|---|---|---|
-| Eleusine | Pós-colheita | Secagem em lonas | Sim |
+| Milheto | Pós-colheita | Secagem em lonas | Sim |
 | Fonio | Manejo | Árvores quebra-vento | Não sozinho, leva anos |
 | Pupunha | Manejo | Fertilidade e densidade | Em parte |
 
@@ -139,11 +139,11 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Não sabe se o tricot serve para a sua pergunta? Pergunte ao maniva.]{.lead}
+[Não sabe se o tricot serve para a sua pergunta? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -152,7 +152,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

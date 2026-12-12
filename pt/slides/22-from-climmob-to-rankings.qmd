@@ -1,6 +1,6 @@
 ---
-title: "Do ClimMob aos ranqueamentos"
-description: "Obter os dados do ClimMob ou do tricot-data, transformar a melhor e a pior em ranqueamentos, e verificá-los antes de ajustar o modelo"
+title: "Do ClimMob aos rankings"
+description: "Obter os dados do ClimMob ou do tricot-data, transformar a melhor e a pior em rankings, e verificá-los antes de ajustar o modelo"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-36.jpg
   data-background-size: cover
@@ -25,10 +25,10 @@ translation: draft
 | 2 | Variedade 01 | Variedade 05 | Variedade 02 | A | B |
 | 3 | Testemunha | Variedade 04 | Variedade 06 | Empate | B |
 
-[[Dados de entrada, no caso de uso sobre ranqueamento (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer#input-data)]{.cite}
+[[Dados de entrada, no caso de uso sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer#input-data)]{.cite}
 
 ::: notes
-Uma linha por participante, três opções e a letra da melhor e da pior para cada característica. A linha 3 tem um empate, então não traz ranqueamento para essa característica. Os nomes são inventados para o slide. Nos dados do ClimMob, as colunas levam os códigos das perguntas do seu projeto.
+Uma linha por participante, três opções e a letra da melhor e da pior para cada característica. A linha 3 tem um empate, então não traz ranking para essa característica. Os nomes são inventados para o slide. Nos dados do ClimMob, as colunas levam os códigos das perguntas do seu projeto.
 :::
 
 ## Obter seu próprio projeto {.codeslide}
@@ -118,10 +118,10 @@ R = rank_tricot2(ov, id="site_id", items="genotype_name", input="value")
 [Batata no Nigéria, CIP, 300 agricultores. tricot-data, CC0 <https://doi.org/10.5281/zenodo.17112491><br>[Carregar um ensaio, na skill de tricot-data (EN)](https://github.com/AgrDataSci/tricot-data/blob/main/SKILL.md)]{.cite}
 
 ::: notes
-datasets.csv lista cada ensaio público com a cultura, o país, o produtor dos dados e as características ranqueadas. Cada arquivo de ensaio tem os dados de locais e parcelas em formato longo, uma linha por parcela, característica e momento de coleta, então rank_tricot2() constrói os ranqueamentos. Este ensaio perguntou duas vezes pelo desempenho geral, em Vegetative 2 e em Post-harvest 2. Seguindo o registro de decisão sobre ranqueamento, o código usa a mais recente. Com o port em Python isso dá 297 ranqueamentos válidos.
+datasets.csv lista cada ensaio público com a cultura, o país, o produtor dos dados e as características ranqueadas. Cada arquivo de ensaio tem os dados de locais e parcelas em formato longo, uma linha por parcela, característica e momento de coleta, então rank_tricot2() constrói os rankings. Este ensaio perguntou duas vezes pelo desempenho geral, em Vegetative 2 e em Post-harvest 2. Seguindo o registro de decisão sobre ranking, o código usa a mais recente. Com o port em Python isso dá 297 rankings válidos.
 :::
 
-## Da melhor e da pior a um ranqueamento {.codeslide}
+## Da melhor e da pior a um ranking {.codeslide}
 
 ::: {.panel-tabset}
 
@@ -160,12 +160,12 @@ mod = pl.PlackettLuce(R)
 [Feijão comum na Nicarágua, van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
 
 ::: notes
-validate.rankings zera as linhas com empates, valores ausentes ou letras diferentes de A, B e C. As linhas ficam, então os ranqueamentos mantêm o vínculo com as covariáveis de cada propriedade. Conte quantas foram deixadas de lado e reporte.
+validate.rankings zera as linhas com empates, valores ausentes ou letras diferentes de A, B e C. As linhas ficam, então os rankings mantêm o vínculo com as covariáveis de cada propriedade. Conte quantas foram deixadas de lado e reporte.
 :::
 
-## A variedade do próprio agricultor entra no ranqueamento {.gslide}
+## A variedade do próprio agricultor entra no ranking {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Três etapas. O que a agricultora diz, B a melhor e a testemunha a pior, com A e B melhores que sua própria variedade. O que o ClimMob constrói, um ranqueamento por propriedade mais três pares com a variedade local. Todas as propriedades juntas, um modelo com o log-valor de cada opção, a variedade local em roxo e a testemunha em laranja."}
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Três etapas. O que a agricultora diz, B a melhor e a testemunha a pior, com A e B melhores que sua própria variedade. O que o ClimMob constrói, um ranking por propriedade mais três pares com a variedade local. Todas as propriedades juntas, um modelo com o log-valor de cada opção, a variedade local em roxo e a testemunha em laranja."}
 
 [Da sessão 11, números ilustrativos]{.cite}
 
@@ -210,7 +210,7 @@ G = pg.rank_tricot(beans,
 [[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>Sessão 11, a variedade local como referência]{.cite}
 
 ::: notes
-Cada agricultor disse também se cada opção era melhor ou pior que a variedade que cultiva. Essas respostas entram como três pares a mais por propriedade, com a variedade local como mais um item. group = TRUE mantém juntos todos os ranqueamentos de uma propriedade, o que as árvores da sessão 24 precisam.
+Cada agricultor disse também se cada opção era melhor ou pior que a variedade que cultiva. Essas respostas entram como três pares a mais por propriedade, com a variedade local como mais um item. group = TRUE mantém juntos todos os rankings de uma propriedade, o que as árvores da sessão 24 precisam.
 :::
 
 ## Verificar antes de ajustar {.inset}
@@ -227,7 +227,7 @@ Cada agricultor disse também se cada opção era melhor ou pior que a variedade
 - Verifique se cada opção está ligada às outras
 :::
 
-[[Registro de decisão sobre ranqueamento, tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[[Registro de decisão sobre ranking, tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
 Um projeto do ClimMob só pode ter uma pergunta com o código overall. As perguntas gerais posteriores levam códigos como generalappreciation ou generalpreference. Use a pergunta geral mais recente como preferência geral, e diga qual usou. Use grownext só quando não houver nenhuma pergunta geral.
@@ -272,11 +272,11 @@ O facilitador compartilha uma chave de API com acesso de leitura ao projeto de t
 ## Para aprender mais
 
 ::: {.res .code}
-[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Caso de uso com verificações, em R e Python, parte do maniva]{.muted}
+[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Caso de uso com verificações, em R e Python, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}
-[Código]{.kind} **[tricot-data (EN)](https://github.com/AgrDataSci/tricot-data)**<br>[Ensaios tricot públicos e como carregá-los, parte do maniva]{.muted}
+[Código]{.kind} **[tricot-data (EN)](https://github.com/AgrDataSci/tricot-data)**<br>[Ensaios tricot públicos e como carregá-los, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}

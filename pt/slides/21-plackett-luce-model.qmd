@@ -1,6 +1,6 @@
 ---
 title: "O modelo de Plackett-Luce"
-description: "Como os ranqueamentos parciais de muitas propriedades se juntam numa só escala de valor"
+description: "Como os rankings parciais de muitas propriedades se juntam numa só escala de valor"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-26.jpg
   data-background-size: cover
@@ -13,11 +13,11 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
 
-[A melhor e a pior de três. Isso já é um ranqueamento completo.]{.band .bottom}
+[A melhor e a pior de três. Isso já é um ranking completo.]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
 
-## Uma resposta, um ranqueamento {.figtext}
+## Uma resposta, um ranking {.figtext}
 
 ::: {.fig}
 ![](../../assets/img/figures/03/observation-card.pt.svg){fig-alt="Cartão de observação do pacote FR-35. Melhor desenvolvimento foliar C, pior A. Melhor enrolamento B, pior C."}
@@ -26,26 +26,26 @@ translation: draft
 ::: {.right}
 - Melhor desenvolvimento foliar C, pior A
 - Então B fica no meio
-- $C \succ B \succ A$, um ranqueamento completo das três
+- $C \succ B \succ A$, um ranking completo das três
 :::
 
 [Cartão de observação da sessão 03<br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
-Com três opções, a melhor e a pior fixam a do meio. Assim, cada resposta tricot é um ranqueamento completo das três opções que o agricultor recebeu. A propriedade é um bloco incompleto, porque viu três opções entre muitas.
+Com três opções, a melhor e a pior fixam a do meio. Assim, cada resposta tricot é um ranking completo das três opções que o agricultor recebeu. A propriedade é um bloco incompleto, porque viu três opções entre muitas.
 :::
 
-## De pares a ranqueamentos {.gslide}
+## De pares a rankings {.gslide}
 
-![](../../assets/img/figures/21/pairs-vs-rankings.pt.svg){.gfig fig-alt="Dois painéis. À esquerda, Bradley-Terry divide uma resposta, C antes de B antes de A, em três pares separados, e o vínculo entre eles se perde. À direita, Plackett-Luce mantém o ranqueamento inteiro, como a escolha de C entre três opções e depois de B entre as duas restantes."}
+![](../../assets/img/figures/21/pairs-vs-rankings.pt.svg){.gfig fig-alt="Dois painéis. À esquerda, Bradley-Terry divide uma resposta, C antes de B antes de A, em três pares separados, e o vínculo entre eles se perde. À direita, Plackett-Luce mantém o ranking inteiro, como a escolha de C entre três opções e depois de B entre as duas restantes."}
 
 [Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
 
 ::: notes
-Bradley-Terry é o caso particular de Plackett-Luce para pares. Dividir um ranqueamento de três em três pares os trata como respostas independentes, e não são. Plackett-Luce mantém o ranqueamento inteiro.
+Bradley-Terry é o caso particular de Plackett-Luce para pares. Dividir um ranking de três em três pares os trata como respostas independentes, e não são. Plackett-Luce mantém o ranking inteiro.
 :::
 
-## Um ranqueamento é uma sequência de escolhas {.big-list}
+## Um ranking é uma sequência de escolhas {.big-list}
 
 [$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
 
@@ -61,10 +61,10 @@ Bradley-Terry é o caso particular de Plackett-Luce para pares. Dividir um ranqu
 
 [$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
 
-- O modelo encontra os valores que tornam mais prováveis os ranqueamentos observados
+- O modelo encontra os valores que tornam mais prováveis os rankings observados
 
 ::: notes
-Pergunte à sala a probabilidade do ranqueamento inverso, A antes de B antes de C. É 0,2 vezes 0,3 sobre 0,8, cerca de 0,08. As opções de valor alto têm mais chance de ficar em primeiro, mas qualquer ordem pode acontecer. Por isso uma só propriedade nunca decide, e muitas propriedades juntas decidem.
+Pergunte à sala a probabilidade do ranking inverso, A antes de B antes de C. É 0,2 vezes 0,3 sobre 0,8, cerca de 0,08. As opções de valor alto têm mais chance de ficar em primeiro, mas qualquer ordem pode acontecer. Por isso uma só propriedade nunca decide, e muitas propriedades juntas decidem.
 :::
 
 ## Valor e log-valor {.figtext .wide}
@@ -79,7 +79,7 @@ Pergunte à sala a probabilidade do ranqueamento inverso, A antes de B antes de 
 - Acima de zero supera a testemunha
 :::
 
-[Ensaio simulado, 300 participantes, seis opções · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Registro de decisão sobre ranqueamento (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+[Ensaio simulado, 300 participantes, seis opções · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Registro de decisão sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
 
 ::: notes
 Reporte o log-valor em relação à testemunha com quase erros-padrão, para comparar cada opção com qualquer outra, não só com a referência. A probabilidade de a opção i ser preferida à testemunha é o valor de i dividido pela soma dos dois valores.
@@ -97,13 +97,13 @@ Reporte o log-valor em relação à testemunha com quase erros-padrão, para com
 - O ClimMob equilibra quem encontra quem
 :::
 
-[Ilustração · [Planejamento do ensaio no ClimMob, sessão 15](15-trial-design-on-climmob.qmd) · [Verificações do delineamento no registro de decisão sobre ranqueamento (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Ilustração · [Planejamento do ensaio no ClimMob, sessão 15](15-trial-design-on-climmob.qmd) · [Verificações do delineamento no registro de decisão sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
 Um delineamento clássico coloca cada opção em cada bloco. Com dez opções ou mais isso não cabe numa propriedade, então o tricot dá a cada propriedade um bloco incompleto de três. Cada opção vai para o mesmo número de propriedades, e cada par de opções se encontra em aproximadamente o mesmo número de propriedades, de modo que cada comparação tem quase a mesma precisão. O próximo slide mostra a rede que esses blocos formam. A sessão 15 mostra como o ClimMob aleatoriza os pacotes.
 :::
 
-## Todos os ranqueamentos se juntam numa rede {.gslide}
+## Todos os rankings se juntam numa rede {.gslide}
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Rede de variedades de amaranto, com uma linha para cada par que se encontrou na mesma propriedade"}
 
@@ -117,7 +117,7 @@ Cada linha é um par de opções que se encontraram na mesma propriedade. O mode
 
 ![](../../assets/img/figures/21/assumptions.pt.svg){.gfig fig-alt="Três painéis. Independência, três participantes com suas próprias três opções. Sem terceira opção, A contra B tem as mesmas chances seja C ou D a terceira opção. Uma só escala, um grupo de pessoas e uma só linha onde ficam as opções A, B e C."}
 
-[[Pressupostos, no registro de decisão sobre ranqueamento (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
+[[Pressupostos, no registro de decisão sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
 
 ::: notes
 O terceiro pressuposto é o que mais falha. Mulheres e homens, distritos e climas podem preferir opções diferentes. A sessão 24 o flexibiliza com grupos e árvores de Plackett-Luce.
@@ -130,7 +130,7 @@ O terceiro pressuposto é o que mais falha. Mulheres e homens, distritos e clima
 :::
 
 ::: {.res .code}
-[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[O modelo com dados tricot, com verificações, em R e Python, parte do maniva]{.muted}
+[Código]{.kind} **[Quais variedades os participantes preferem? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[O modelo com dados tricot, com verificações, em R e Python, parte da maniva]{.muted}
 :::
 
 ::: {.res .paper}

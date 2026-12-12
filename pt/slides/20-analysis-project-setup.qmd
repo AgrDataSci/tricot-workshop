@@ -42,7 +42,7 @@ my-trial-analysis/
 [Modelo FAIR, de Sousa e Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
 
 ::: notes
-É a estrutura de template-repo-data-analysis no maniva. Crie um repositório novo a partir dela no GitHub, ou copie as pastas. Os registros de decisão guardam o raciocínio, para que um revisor, um colega ou um assistente de IA veja por que uma escolha foi feita.
+É a estrutura de template-repo-data-analysis na maniva. Crie um repositório novo a partir dela no GitHub, ou copie as pastas. Os registros de decisão guardam o raciocínio, para que um revisor, um colega ou um assistente de IA veja por que uma escolha foi feita.
 :::
 
 ## R ou Python
@@ -159,11 +159,11 @@ Use "Quais variedades os participantes preferem? (EN)" como primeiro caso de uso
 ## Para aprender mais
 
 ::: {.res .code}
-[Código]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Modelo FAIR e orientado a projetos, parte do maniva]{.muted}
+[Código]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Modelo FAIR e orientado a projetos, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}
-[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte do maniva]{.muted}
+[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}

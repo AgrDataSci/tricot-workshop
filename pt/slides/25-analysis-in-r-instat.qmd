@@ -92,7 +92,7 @@ Equipes que não programam, no Windows, aprendendo a análise passo a passo
 ::: {.card .alt}
 [R ou Python]{.ch}
 
-Projetos reprodutíveis, os casos de uso do maniva, assistentes de IA
+Projetos reprodutíveis, os casos de uso da maniva, assistentes de IA
 :::
 
 :::
