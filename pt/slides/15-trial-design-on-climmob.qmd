@@ -1,5 +1,5 @@
 ---
-title: "Delineamento do ensaio no ClimMob"
+title: "Planejamento do ensaio no ClimMob"
 description: "Prática. Cada equipe prepara o seu próprio projeto no ClimMob"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-19.jpg

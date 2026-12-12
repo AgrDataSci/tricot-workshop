@@ -1,5 +1,5 @@
 ---
-title: "ClimMob avançado, delineamento e operação"
+title: "ClimMob avançado, planejamento e operação"
 description: "Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-18.jpg

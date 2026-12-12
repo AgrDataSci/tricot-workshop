@@ -62,7 +62,7 @@
   card[
     #text(weight: "bold", fill: dkg)[Resultados esperados]
     - O problema em uma frase, validado com os agricultores
-    - As evidências a reunir antes de delinear um ensaio
+    - As evidências a reunir antes de planejar um ensaio
   ],
   card(fill: ltg2)[
     #text(weight: "bold", fill: dkg)[Quem participa]

@@ -4,7 +4,7 @@
 <line x1="25.0" y1="80.0" x2="25.0" y2="115.0" stroke="#3d683a" stroke-width="5" stroke-linecap="square"/>
 <line x1="875.0" y1="80.0" x2="875.0" y2="115.0" stroke="#3d683a" stroke-width="5" stroke-linecap="square"/>
 <rect x="155.0" y="34.0" width="590.0" height="92.0" rx="46.0" fill="#e3996a" stroke="#96552d" stroke-width="4"/>
-<text x="450.0" y="80.0" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="600" fill="white" text-anchor="middle" dominant-baseline="central">DELINEAMENTO</text>
+<text x="450.0" y="80.0" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="600" fill="white" text-anchor="middle" dominant-baseline="central">PLANEJAMENTO</text>
 <line x1="925.0" y1="80.0" x2="2225.0" y2="80.0" stroke="#3d683a" stroke-width="5" stroke-linecap="square"/>
 <line x1="925.0" y1="80.0" x2="925.0" y2="115.0" stroke="#3d683a" stroke-width="5" stroke-linecap="square"/>
 <line x1="2225.0" y1="80.0" x2="2225.0" y2="115.0" stroke="#3d683a" stroke-width="5" stroke-linecap="square"/>

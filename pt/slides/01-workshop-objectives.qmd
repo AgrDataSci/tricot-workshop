@@ -33,7 +33,7 @@ title-slide-attributes:
 
 - Encontrar o problema real
 - Definir as perguntas de pesquisa
-- Delinear o ensaio e o plano de dados
+- Planejar o ensaio e o plano de dados
 :::
 
 :::
@@ -55,9 +55,9 @@ De problemas validados a perguntas de pesquisa
 :::
 
 ::: {.step}
-[Delinear]{.chev}
+[Estruturar]{.chev}
 
-ClimMob, delineamento do ensaio, protocolos de levantamento e governança de dados
+ClimMob, planejamento do ensaio, protocolos de levantamento e governança de dados
 :::
 
 ::: {.step}
@@ -97,7 +97,7 @@ Cada dia avança um caso em uma etapa. A programação se adapta à duração da
 :::
 
 ::: {.card}
-[Delineamento do ensaio]{.ch}
+[Planejamento do ensaio]{.ch}
 
 
 :::

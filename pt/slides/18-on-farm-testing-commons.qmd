@@ -168,7 +168,7 @@ Características padrão
 ::: {.step}
 [ClimMob]{.chev}
 
-Delinear e coletar
+Planejar e coletar
 :::
 
 ::: {.step}

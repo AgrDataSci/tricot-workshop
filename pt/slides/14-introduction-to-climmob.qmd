@@ -24,7 +24,7 @@ A abordagem para ensaios descentralizados na propriedade
 ::: {.card}
 [ClimMob]{.ch}
 
-Software on-line gratuito para delinear, conduzir e analisar um ensaio tricot
+Software on-line gratuito para planejar, conduzir e analisar um ensaio tricot
 :::
 
 :::
