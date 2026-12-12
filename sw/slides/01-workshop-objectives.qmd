@@ -2,12 +2,12 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: 54a5d7f
+source-commit: 5b7fc39
 translation: draft
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/central-america-agroforest-landscape.jpg
+  data-background-image: ../../assets/img/photos/ecuador-workshop-05.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 30%"
   data-credit: "Picha: Kauê de Sousa"
 ---
 

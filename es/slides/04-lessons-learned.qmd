@@ -2,12 +2,12 @@
 title: "Lecciones aprendidas de tricot"
 description: "Lo que una década de ensayos tricot ha mostrado, con ejemplos de Tanzania y otros países"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/nepal-rice-terraces.jpg
+  data-background-image: ../../assets/img/photos/benin-30.jpg
   data-background-size: cover
-  data-background-position: "center 58%"
-  data-credit: "Foto: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 0bdddfe
+source-commit: 5b7fc39
 translation: draft
 ---
 

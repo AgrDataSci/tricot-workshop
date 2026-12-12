@@ -2,12 +2,12 @@
 title: "O modelo de Plackett-Luce"
 description: "Como os rankings parciais de muitas propriedades se juntam numa só escala de valor"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
+  data-background-image: ../../assets/img/photos/haiti-sorghum-compost.jpg
   data-background-size: cover
-  data-background-position: "center 40%"
-  data-credit: "Foto: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Foto: Vic Hinterlang, SOIL (CC BY 2.0)"
 source: slides/21-plackett-luce-model.qmd
-source-commit: 2103768
+source-commit: 5b7fc39
 translation: draft
 ---
 
