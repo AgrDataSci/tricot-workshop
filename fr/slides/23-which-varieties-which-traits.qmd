@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Abolore Bello"
 source: slides/23-which-varieties-which-traits.qmd
-source-commit: c7823e6
+source-commit: 992dfe3
 translation: draft
 ---
 
