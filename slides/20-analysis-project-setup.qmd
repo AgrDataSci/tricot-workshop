@@ -2,10 +2,10 @@
 title: "Setting up an analysis project"
 description: "One folder per analysis, R or Python, and where the data come from"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../assets/img/photos/laptop-notebook.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Nenad Stojković (CC BY 2.0)"
 ---
 
 ## {background-image="../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}
@@ -107,7 +107,6 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
-pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -115,7 +114,7 @@ pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 [[R and Python, in the tricot-analysis-workflows skill](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with. The third line adds pyClimMobTools, to read ClimMob projects in Python.
+Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with. They include pyClimMobTools, to read ClimMob projects in Python.
 :::
 
 ## Hands-on {.split}

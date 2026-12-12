@@ -2,12 +2,12 @@
 title: "Lendo os resultados"
 description: "Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-21.jpg
+  data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 018da3a
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -47,7 +47,7 @@ Qual opção venceu? O geral segue o sabor ou a textura? Onde os intervalos se s
 [Em um ensaio completo, também]{.ch}
 
 - Quanto melhor, com medições de produtividade dos agricultores
-- Por quê, com ranqueamentos por característica e dados de laboratório
+- Por quê, com rankings por característica e dados de laboratório
 - Resultados confiáveis, com cerca de 30 repetições por opção
 :::
 

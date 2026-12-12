@@ -21,7 +21,7 @@ O curso segue o caminho de um ensaio com usuários. Os estudantes partem de um c
 | Compreender | 01 a 06 | A participação no melhoramento de cultivos, a abordagem tricot, lições aprendidas, o problema por trás do problema, um exercício de degustação |
 | Enquadrar | 07 a 13 | Resultados e decisões, o que o tricot pode testar, objetivos do ensaio, perguntas de pesquisa, orçamentos |
 | Escolher e estruturar | 14 a 19 | O planejamento do ensaio no ClimMob, padrões e governança de dados, dados FAIR, os bens comuns dos ensaios em propriedade, um exercício de avaliação |
-| Analisar | 20 a 25 | Um fluxo de trabalho por projeto, o modelo de Plackett-Luce, ranqueamentos a partir do ClimMob, opções e características, grupos de usuários, clima e ensaios combinados, R-Instat |
+| Analisar | 20 a 25 | Um fluxo de trabalho por projeto, o modelo de Plackett-Luce, rankings a partir do ClimMob, opções e características, grupos de usuários, clima e ensaios combinados, R-Instat |
 | Projeto, opcional | Semana 2 | Um ensaio do tricot-data, da pergunta de pesquisa a uma análise redigida e sua apresentação |
 
 A instituição anfitriã também pode oferecer o curso como dois cursos com créditos, Testes de produtos com usuários para as sessões 01 a 19, e Agricultura experimental baseada em dados para as sessões 20 a 25 e o projeto.
@@ -46,7 +46,7 @@ O estudante sabe
 - planejar um ensaio descentralizado para um objetivo definido, e configurá-lo no ClimMob
 - escolher as opções, as testemunhas e os participantes de um ensaio
 - gerir os dados de um ensaio segundo os princípios éticos e FAIR
-- analisar dados tricot em R ou Python com um fluxo de trabalho por projeto, dos ranqueamentos aos modelos e árvores de Plackett-Luce
+- analisar dados tricot em R ou Python com um fluxo de trabalho por projeto, dos rankings aos modelos e árvores de Plackett-Luce
 - ligar os dados de um ensaio ao clima e a dados da propriedade e do domicílio, e dizer onde os resultados podem ser recomendados
 - interpretar os resultados para decisões sobre variedades e produtos
 

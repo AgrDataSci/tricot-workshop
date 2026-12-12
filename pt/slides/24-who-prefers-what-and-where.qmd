@@ -2,20 +2,20 @@
 title: "Quem prefere o quê, e onde"
 description: "Grupos de usuários e clima como covariáveis, com testes da razão de verossimilhança e árvores de Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-33.jpg
+  data-background-image: ../../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 80%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 6e961d4
+source-commit: d03adbf
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
-[Um só ranqueamento raramente serve para cada agricultor e cada lugar.]{.band .bottom}
+[Um só ranking raramente serve para cada agricultor e cada lugar.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ## Dois caminhos {.split}
 
@@ -151,7 +151,7 @@ O V de Cramér vai de 0, quando mulheres e homens se distribuem igual entre as a
 
 ## Tipos de usuários a partir da propriedade {.split}
 
-![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Duas mulheres numa feira, uma segurando um grande maço de hortaliças folhosas"}
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Vendedores de macaxeira sob a cobertura de uma grande feira, Brasil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -159,7 +159,7 @@ O V de Cramér vai de 0, quando mulheres e homens se distribuem igual entre as a
 ::: {.step}
 [Agrupar]{.chev}
 
-Dados da propriedade e do domicílio, sem os ranqueamentos
+Dados da propriedade e do domicílio, sem os rankings
 :::
 
 ::: {.step}
@@ -177,12 +177,12 @@ Os tipos ranqueiam de forma diferente?
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 [[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), rota B · [Registro de decisão sobre heterogeneidade socioeconômica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
 ::: notes
-O gênero é uma só variável, e uma aproximação grosseira dos usuários que um programa de melhoramento quer atingir. Quando o ensaio tem dados da propriedade e do domicílio, como o tamanho da propriedade, a parte da colheita vendida ou a distância ao mercado, construa primeiro tipos de usuários com esses dados e depois teste se os tipos ranqueiam as opções de forma diferente. Os tipos são construídos sem os ranqueamentos, então o teste não é circular e os tipos podem ser reconhecidos no campo. O caso de uso agrupa com VarSelLCM, que declara uma variável irrelevante quando ela não dá forma aos tipos. Um agrupamento baseado em distâncias, com dados mistos, pode deixar uma única variável de sim ou não, como o gênero do chefe do domicílio, tomar conta da partição. Tipos que não diferem nas preferências não precisam de uma recomendação separada.
+O gênero é uma só variável, e uma aproximação grosseira dos usuários que um programa de melhoramento quer atingir. Quando o ensaio tem dados da propriedade e do domicílio, como o tamanho da propriedade, a parte da colheita vendida ou a distância ao mercado, construa primeiro tipos de usuários com esses dados e depois teste se os tipos ranqueiam as opções de forma diferente. Os tipos são construídos sem os rankings, então o teste não é circular e os tipos podem ser reconhecidos no campo. O caso de uso agrupa com VarSelLCM, que declara uma variável irrelevante quando ela não dá forma aos tipos. Um agrupamento baseado em distâncias, com dados mistos, pode deixar uma única variável de sim ou não, como o gênero do chefe do domicílio, tomar conta da partição. Tipos que não diferem nas preferências não precisam de uma recomendação separada.
 :::
 
 ## Onde faz calor, outras opções vencem {.figtext .wide}
@@ -199,7 +199,7 @@ O gênero é uma só variável, e uma aproximação grosseira dos usuários que 
 [Dados sintéticos · [Script em R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/01-analysis.R) · [Tradução para Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
 
 ::: notes
-A árvore testa cada índice climático e divide as propriedades onde o ranqueamento muda mais. Com estes dados sintéticos, divide pelo dia mais quente entre o plantio e a floração. Um só ranqueamento para todas as propriedades teria escondido as duas variedades que vão bem em lugares quentes.
+A árvore testa cada índice climático e divide as propriedades onde o ranking muda mais. Com estes dados sintéticos, divide pelo dia mais quente entre o plantio e a floração. Um só ranking para todas as propriedades teria escondido as duas variedades que vão bem em lugares quentes.
 :::
 
 ## O clima segundo o calendário da cultura {.figtext .wide}
@@ -217,7 +217,7 @@ A árvore testa cada índice climático e divide as propriedades onde o ranqueam
 [de Sousa et al. (2023) climatrends, JOSS <https://doi.org/10.21105/joss.04405><br>[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
 
 ::: notes
-A janela vai do plantio ao estádio-alvo, estimada com graus-dia de crescimento. A temperatura-base e os graus-dia até a floração devem vir de uma fonte documentada para a cultura e as variedades. O fluxo para se faltarem, porque uma janela adivinhada pode criar ou esconder um efeito. A chuva e a temperatura diárias vêm de uma fonte documentada, como CHIRPS e CHIRTS via environment-data no maniva, ou NASA POWER via climatrends. Registre a fonte e a data de download.
+A janela vai do plantio ao estádio-alvo, estimada com graus-dia de crescimento. A temperatura-base e os graus-dia até a floração devem vir de uma fonte documentada para a cultura e as variedades. O fluxo para se faltarem, porque uma janela adivinhada pode criar ou esconder um efeito. A chuva e a temperatura diárias vêm de uma fonte documentada, como CHIRPS e CHIRTS via environment-data na maniva, ou NASA POWER via climatrends. Registre a fonte e a data de download.
 :::
 
 ## Onde podemos recomendar? {.figtext .wide}
@@ -238,42 +238,6 @@ A janela vai do plantio ao estádio-alvo, estimada com graus-dia de crescimento.
 Uma árvore aprendida nas propriedades do ensaio só prevê bem onde as condições se parecem com essas propriedades. O caso de uso marca um local-alvo quando algum índice sai da faixa observada, ou quando sua distância de Mahalanobis passa do limite do qui-quadrado a 99%. A segunda verificação pega combinações que o ensaio nunca viu, como quente e úmido, mesmo quando cada índice sozinho está na faixa. Relate os locais marcados e planeje ali o próximo ensaio em vez de recomendar.
 :::
 
-## Ensaios nunca delineados juntos {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de feijão com as parcelas A, B e C marcadas ao lado da parcela principal"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Filtrar]{.chev}
-
-Mesma característica, datas, locais, variedades em comum
-:::
-
-::: {.step}
-[Ranquear]{.chev}
-
-Dentro de cada bloco, qualquer métrica
-:::
-
-::: {.step}
-[Juntar]{.chev}
-
-Uma rede, uma árvore sobre o clima
-:::
-
-:::
-:::
-
-[Foto: Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Ensaios heterogêneos podem ser combinados? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Os dados de ensaios estão em relatórios, teses e arquivos de parceiros, medidos com métricas e delineamentos diferentes. Transformar cada bloco num ranqueamento tira a escala, então um índice de doença, os dias até os sintomas e a produtividade podem entrar num só modelo de Plackett-Luce. Mantenha só as variedades da rede conectada principal, e deixe uma árvore sobre o clima de cada avaliação mostrar onde o ranqueamento muda. Os postos perdem o tamanho das diferenças, e as variedades vistas em poucas avaliações mantêm uma incerteza larga. O caso de uso segue Brown et al. (2023) em banana e sigatoka-negra. Brown et al. (2022) fizeram o mesmo com feijão-comum na América Central.
-:::
-
 ## Escolhas que mudam a resposta
 
 ::: {.cards}
@@ -287,7 +251,7 @@ Os dados de ensaios estão em relatórios, teses e arquivos de parceiros, medido
 ::: {.card .alt}
 [Tamanho do nó]{.ch}
 
-Pelo menos 100 ranqueamentos em cada grupo que a árvore forma.
+Pelo menos 100 rankings em cada grupo que a árvore forma.
 :::
 
 ::: {.card}
@@ -304,11 +268,11 @@ Refazer com 30 e 90 dias. A divisão se mantém?
 O caso de uso usa alfa 0,01, a escolha conservadora para conjuntos de dados acima de cerca de 5.000 participantes ou uma revisão exigente. Na agricultura, o custo de não fazer nada pode superar um valor p logo acima de 0,05, então leia o valor p como evidência, não como um sim ou não. Reporte como a divisão muda com a janela.
 :::
 
-## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Uma divisão não é uma causa. O clima vem junto com solos, manejo e pessoas.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ::: notes
 O clima divide as propriedades, mas isso não prova que o clima seja a causa. O clima anda junto com os solos, o manejo e quem são os agricultores. Antes de aplicar um resultado a um local novo, verifique se o local está dentro do clima que o ensaio cobriu. O caso de uso sinaliza os locais-alvo fora da faixa observada de algum índice, ou longe das combinações observadas.

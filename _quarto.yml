@@ -10,6 +10,7 @@ project:
     - agenda.qmd
     - facilitate.qmd
     - course.qmd
+    - glossary.qmd
     - slides/*.qmd
     - fr/*.qmd
     - fr/slides/*.qmd

@@ -2,12 +2,12 @@
 title: "La participación en el mejoramiento de cultivos"
 description: "De Fisher y Gosset a la participación de agricultores y los ensayos descentralizados"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 68691bd
+source-commit: 0cdf6f5
 translation: draft
 ---
 
@@ -81,7 +81,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 
 ## Agricultura experimental {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agricultura experimental"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Agricultura experimental"}
 
 ::: {.right}
 - Conocimiento que mejora la práctica agrícola
@@ -89,7 +89,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 - Los agricultores y consumidores son los usuarios
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## Desafío 1: la renovación de variedades
 
@@ -213,13 +213,13 @@ Suppe, filósofo de la ciencia que también era agricultor, explicó en 1987 por
 :::: {.stats}
 
 ::: {.stat}
-[1,197]{.num}
+[1.197]{.num}
 
 promedio de 800 estimaciones
 :::
 
 ::: {.stat}
-[1,198]{.num}
+[1.198]{.num}
 
 peso real del buey
 :::

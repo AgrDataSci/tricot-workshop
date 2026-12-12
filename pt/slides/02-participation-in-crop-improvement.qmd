@@ -2,12 +2,12 @@
 title: "A participação no melhoramento de culturas"
 description: "De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 68691bd
+source-commit: 0cdf6f5
 translation: draft
 ---
 
@@ -81,7 +81,7 @@ O pacote R gosset leva o nome dele. De Fisher tiramos as comparações justas, d
 
 ## Agricultura experimental {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agricultura experimental"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Agricultura experimental"}
 
 ::: {.right}
 - Conhecimento que melhora a prática agrícola
@@ -89,7 +89,7 @@ O pacote R gosset leva o nome dele. De Fisher tiramos as comparações justas, d
 - Os agricultores e consumidores são os usuários
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## Desafio 1: a renovação de variedades
 
@@ -213,13 +213,13 @@ Suppe, filósofo da ciência que também era agricultor, explicou em 1987 por qu
 :::: {.stats}
 
 ::: {.stat}
-[1,197]{.num}
+[1.197]{.num}
 
 média de 800 palpites
 :::
 
 ::: {.stat}
-[1,198]{.num}
+[1.198]{.num}
 
 peso real do boi
 :::
@@ -230,7 +230,7 @@ peso real do boi
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos ranqueamentos parciais.
+A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos rankings parciais.
 :::
 
 ## Cada abordagem responde a uma pergunta diferente

@@ -2,12 +2,12 @@
 title: "ClimMob avançado, planejamento e operação"
 description: "Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-image: ../../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/16-climmob-advanced.qmd
-source-commit: 40cb9d8
+source-commit: a30ad01
 translation: draft
 ---
 
@@ -102,7 +102,7 @@ Um levantamento de Wiggins e colegas com projetos de ciência cidadã mostrou qu
 | [gosset](https://github.com/AgrDataSci/gosset) | Análise de dados de ensaios, da síntese à seleção de modelos e à visualização | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
 | [climatrends](https://github.com/AgrDataSci/climatrends) | Índices climáticos para tendências, ecologia e modelagem de culturas | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
 | [chirps](https://github.com/AgrDataSci/chirps) | Chuva e temperatura diárias do CHIRPS e do CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
-| [PlackettLuce](https://github.com/hturner/PlackettLuce) | O modelo de Plackett-Luce para ranqueamentos | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | O modelo de Plackett-Luce para rankings | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
 
 [As equipes sem R usam as versões em Python [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) e [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools).]{.lead}
 
@@ -138,11 +138,11 @@ Agricultores que ficam com uma opção
 
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Travou durante um ensaio em andamento? Pergunte ao maniva.]{.lead}
+[Travou durante um ensaio em andamento? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -151,7 +151,7 @@ Agricultores que ficam com uma opção
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

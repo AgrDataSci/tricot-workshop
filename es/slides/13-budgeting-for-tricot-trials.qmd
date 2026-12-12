@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 5002e09
+source-commit: 671bf54
 translation: draft
 ---
 
@@ -173,7 +173,7 @@ Recorra la plantilla hoja por hoja. El resumen suma los costos, y la última hoj
 Frijol en Tanzania. Las parcelas tenían 4 surcos de 22 plantas, luego reducidos a 4 surcos de 16 para ajustarse a la semilla disponible. La hoja Semilla requerida de la plantilla de costos hace este cálculo para cada variedad.
 :::
 
-## Principales factores de costo
+## Principales factores de costo, papa en Ruanda
 
 | Componente | Costo del ensayo (USD) | Parte | Por agricultor (USD) |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Frijol en Tanzania. Las parcelas tenían 4 surcos de 22 plantas, luego reducidos
 | Viático de viaje | 764 | 4,9% | 6,95 |
 | Total | 15.644 |  | 142,22 |
 
-[Ensayo de ejemplo, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
+[Papa en Ruanda, 110 agricultores <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Práctica
 

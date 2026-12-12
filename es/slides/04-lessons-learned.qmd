@@ -2,12 +2,12 @@
 title: "Lecciones aprendidas de tricot"
 description: "Lo que una década de ensayos tricot ha mostrado, con ejemplos de Tanzania y otros países"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-35.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-terraces.jpg
   data-background-size: cover
-  data-background-position: "center 100%"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 58%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/04-lessons-learned.qmd
-source-commit: 992dfe3
+source-commit: 0bdddfe
 translation: draft
 ---
 
@@ -54,7 +54,7 @@ Honduras, frijol común, 35 agricultores frente a un agrónomo con experiencia. 
 
 ## Costo
 
-| Rwanda | tricot | RCBD |
+| Ruanda | tricot | RCBD |
 |---|---|---|
 | Fincas | 155 | 50 |
 | Variedades | 11 | 6 |
@@ -180,44 +180,6 @@ recuperación ante choques
 Bihar, India, Seeds for Needs, 600 hogares. Fig. 3 de Gotor et al. (2021), índice de diversidad de Simpson según el número de variedades introducidas de arroz y trigo que adoptó un hogar. Los participantes ganaron 5% en diversidad de arroz y 11% en trigo, y cerca de 7% en capacidad de recuperación ante choques. Sin línea de base ni aleatorización, los autores usaron un estimador doblemente robusto.
 :::
 
-## Las características de mercado guían la elección
-
-::: {.stats}
-
-::: {.stat}
-[1,203]{.num}
-
-productores de maní
-:::
-
-::: {.stat}
-[372]{.num}
-
-productores de frijol
-:::
-
-::: {.stat}
-[300]{.num}
-
-productores de amaranto
-:::
-
-::: {.stat}
-[2]{.num}
-
-variedades de maní liberadas
-:::
-
-:::
-
-[Las preferencias varían por zona, género y segmento.]{.lead}
-
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Ensayos de maní, frijol y amaranto en Tanzania. Sustitúyalos por datos del país del taller si existen.
-:::
-
 ## Amaranto en Benín, Malí y Tanzania
 
 ::: {.figtab}
@@ -279,12 +241,12 @@ Los segmentos vienen de un análisis de conglomerados de siete variables de encu
 
 | Variedad | Probabilidad de ganar | Peor arrepentimiento |
 |---|---|---|
-| Variedad local | **0.130** | 0.023 |
-| INTA Fuerte Sequía | 0.125 | **0.021** |
-| INTA Centro Sur | 0.098 | 0.057 |
-| BRT 103-182 | 0.092 | 0.068 |
-| INTA Rojo | 0.088 | 0.082 |
-| INTA Matagalpa | 0.087 | 0.057 |
+| Variedad local | **0,130** | 0,023 |
+| INTA Fuerte Sequía | 0,125 | **0,021** |
+| INTA Centro Sur | 0,098 | 0,057 |
+| BRT 103-182 | 0,092 | 0,068 |
+| INTA Rojo | 0,088 | 0,082 |
+| INTA Matagalpa | 0,087 | 0,057 |
 
 ![](../../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="Las dos mejores variedades por zona, Nicaragua"}
 :::
@@ -396,17 +358,17 @@ Tanzania, frijol común. Fig. 3A de Nabateregga et al. (2025). Conteos de latas 
 
 | Variedad | Liberada | Estimación | quasiSE |  |
 |---|---|---|---|---|
-| *Kirundo* | 1989 | 0.000 | 0.173 | a |
-| *Cruza* | 1985 | −0.381 | 0.166 | ab |
-| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
-| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
-| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
-| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
-| *Seka* | 2020 | −0.710 | 0.175 | bcd |
-| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
-| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
-| *Ndeze* | 2019 | −1.064 | 0.175 | de |
-| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+| *Kirundo* | 1989 | 0,000 | 0,173 | a |
+| *Cruza* | 1985 | −0,381 | 0,166 | ab |
+| *Gisubizo* | 2020 | −0,464 | 0,175 | abc |
+| *Kazeneza* | 2019 | −0,499 | 0,170 | bc |
+| *Ndamira* | 2020 | −0,541 | 0,160 | bc |
+| *Izihirwe* | 2019 | −0,630 | 0,162 | bcd |
+| *Seka* | 2020 | −0,710 | 0,175 | bcd |
+| *Twihaze* | 2019 | −0,893 | 0,176 | cd |
+| *Jyambere* | 2020 | −0,942 | 0,173 | cd |
+| *Ndeze* | 2019 | −1,064 | 0,175 | de |
+| *Nkunganire* | 2019 | −1,506 | 0,191 | e |
 
 - Papa en Ruanda, 460 agricultores, 11 variedades
 - Dos variedades anteriores a 1990 quedaron primeras
@@ -435,13 +397,13 @@ repeticiones por genotipo dan medias confiables
 :::
 
 ::: {.stat}
-[0.96+]{.num}
+[0,96+]{.num}
 
 correlación entre efectos de clasificación y de rendimiento
 :::
 
 ::: {.stat}
-[0.45]{.num}
+[0,45]{.num}
 
 heredabilidad de la apreciación de los agricultores, trigo duro
 :::
@@ -488,15 +450,15 @@ Ghana, camote cocido. Fig. 4A y B de Moyo et al. (2021), estimaciones Plackett-L
 
 | Propiedad | Hausa, Ibo, Igbira, Tiv | Idoma, Igede, Yoruba |
 |---|---|---|
-| Solubilidad | −16.16 &ast;&ast; | −3.61 &ast; |
-| L&ast; gari | 0.34 | 1.04 &ast;&ast;&ast; |
-| a&ast; gari | 1.48 &ast; | 1.70 &ast;&ast;&ast; |
-| b&ast; gari | 0.08 | −0.10 &ast;&ast;&ast; |
-| Cohesividad | −43.12 | 31.82 &ast;&ast;&ast; |
-| Gomosidad | 0.10 | −0.07 |
-| Masticabilidad | 0.13 | −0.09 |
-| Dureza | −0.08 | 0.03 &ast; |
-| Adhesividad | −0.02 | −0.03 |
+| Solubilidad | −16,16 &ast;&ast; | −3,61 &ast; |
+| L&ast; gari | 0,34 | 1,04 &ast;&ast;&ast; |
+| a&ast; gari | 1,48 &ast; | 1,70 &ast;&ast;&ast; |
+| b&ast; gari | 0,08 | −0,10 &ast;&ast;&ast; |
+| Cohesividad | −43,12 | 31,82 &ast;&ast;&ast; |
+| Gomosidad | 0,10 | −0,07 |
+| Masticabilidad | 0,13 | −0,09 |
+| Dureza | −0,08 | 0,03 &ast; |
+| Adhesividad | −0,02 | −0,03 |
 :::
 
 [El árbol muestra quién prefiere qué. El cuadro muestra por qué.]{.lead}

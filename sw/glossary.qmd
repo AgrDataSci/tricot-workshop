@@ -1,0 +1,57 @@
+---
+title: "Istilahi muhimu"
+subtitle: "Maana fupi za istilahi zinazotumika katika vipindi, pamoja na viungo vya Wikipedia"
+source: glossary.qmd
+source-commit: 71de0b6
+translation: draft
+---
+
+Maana fupi za istilahi zinazotumika katika vipindi, zimeandikwa kwa ajili ya warsha hii. Kila mstari una kiungo cha Wikipedia kwa maelezo zaidi. Viungo vinaelekeza kwenye makala ya Kiswahili ikiwepo, la sivyo kwenye Kiingereza, iliyowekwa alama (EN). Maana zimeandikwa upya kwa maneno yetu. Maandishi ya Wikipedia yako chini ya CC BY-SA, kwa hiyo hayanakiliwi katika nyenzo hizi za CC BY.
+
+Kwa tricot, ClimMob na maniva, angalia [faharasa ya maniva](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) (EN).
+
+## Utafiti na ushiriki
+
+| Istilahi | Maana | Wikipedia |
+|---|---|---|
+| **sayansi ya wananchi** | Utafiti unaofanywa kwa ushiriki wa umma, kama watafiti wa kujitolea wasio wataalamu. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Citizen_science>) |
+| **uboreshaji shirikishi wa mazao** | Uboreshaji wa mazao ambapo wakulima hushiriki katika maamuzi na katika utafiti kwenye hatua kadhaa. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Plant_breeding#Participatory_plant_breeding>) |
+| **tatizo la wanaonufaika bila kuchangia** | Watu hunufaika na rasilimali ya pamoja bila kuchangia, hivyo rasilimali hiyo hupungua. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Free-rider_problem>) |
+
+## Uboreshaji wa mazao na kilimo
+
+| Istilahi | Maana | Wikipedia |
+|---|---|---|
+| **uboreshaji wa kijenetiki wa mazao** | Kubadilisha sifa za kijenetiki za zao ili kukidhi mahitaji ya watu, hasa kwa kuchagua na kuvusha mimea. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Plant_breeding>) |
+| **aina ya asili** | Aina ya jadi, iliyozoea mazingira ya eneo, ambayo wakulima wenyewe, si programu rasmi za uboreshaji, wameichagua na kuitunza. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Landrace>) |
+| **benki ya jeni** | Kituo kinachohifadhi utofauti wa kijenetiki wa mazao na jamaa zao wa porini, mara nyingi kama mbegu zilizohifadhiwa kwenye baridi. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Seed_bank>) |
+| **kilimo mseto** | Kupanda mazao mawili au zaidi kwenye shamba moja kwa wakati mmoja. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Intercropping>) |
+| **mwingiliano wa jenotipu na mazingira (G×E)** | Aina hujibu mazingira kwa namna tofauti, hivyo mpangilio wake unaweza kubadilika kutoka mazingira moja hadi mengine. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Gene%E2%80%93environment_interaction>) |
+
+## Usanifu wa majaribio na takwimu
+
+| Istilahi | Maana | Wikipedia |
+|---|---|---|
+| **usanifu wa majaribio** | Kupanga utafiti ili athari ya kinachobadilishwa ipimwe kwa haki, kwa upangaji kwa nasibu, marudio na vitalu. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Design_of_experiments>) · [Glossary of experimental design (EN)](<https://en.wikipedia.org/wiki/Glossary_of_experimental_design>) |
+| **vitalu** | Kuweka vipimo vya majaribio vinavyofanana katika vitalu, ili chaguo zilinganishwe ndani ya kila kitalu. Katika tricot, kila shamba ni kitalu. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Blocking_%28statistics%29>) |
+| **usanifu wa vitalu pungufu vilivyosawazishwa** | Kila kitalu kina sehemu tu ya chaguo, na kila jozi ya chaguo huonekana pamoja idadi sawa ya mara. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Block_design>) |
+| **upangaji kwa nasibu** | Kugawa chaguo kwa vipande au mashamba kwa nasibu, ili tofauti zilizofichika zisipendelee chaguo lolote. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Random_assignment>) |
+| **modeli za Bradley–Terry na Plackett–Luce** | Modeli zinazompa kila chaguo thamani na kutabiri uwezekano wa kushinda mengine. Bradley–Terry hushughulikia jozi, Plackett–Luce hushughulikia upangaji wa chaguo tatu au zaidi. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model>) · [Pairwise comparison (EN)](<https://en.wikipedia.org/wiki/Pairwise_comparison_%28psychology%29>) |
+
+## Ufundishaji
+
+| Istilahi | Maana | Wikipedia |
+|---|---|---|
+| **matokeo ya kujifunza** | Kile mwanafunzi anachojua, anachoelewa na anachoweza kufanya mwishoni mwa kozi. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Outcome-based_education>) |
+| **alama za ECTS** | Mfumo wa Ulaya wa alama za masomo. Mwaka mmoja wa masomo ni alama 60, takriban saa 1,500 hadi 1,800 za kazi ya mwanafunzi. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/European_Credit_Transfer_and_Accumulation_System>) |
+| **mwezeshaji** | Mtu anayeongoza kazi ya kikundi ili kila mtu ashiriki na kikundi kifikie malengo yake. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Facilitator>) |
+
+## Mazao katika mifano
+
+| Zao | Jina la kisayansi | Wikipedia |
+|---|---|---|
+| **ulezi** | *Eleusine coracana* | [Wikipedia](<https://sw.wikipedia.org/wiki/Mwimbi_%28mmea%29>) |
+| **njugu mawe** | *Vigna subterranea* | [Wikipedia](<https://sw.wikipedia.org/wiki/Mnjugu-mawe>) |
+| **fonio** | *Digitaria exilis* | [Wikipedia](<https://sw.wikipedia.org/wiki/Mfonio>) |
+| **kunde** | *Vigna unguiculata* | [Wikipedia](<https://sw.wikipedia.org/wiki/Mkunde>) |
+| **chontaduro** | *Bactris gasipaes* | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Bactris_gasipaes>) |

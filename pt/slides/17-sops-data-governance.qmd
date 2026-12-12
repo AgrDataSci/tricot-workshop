@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: 17f1590
+source-commit: a30ad01
 translation: draft
 ---
 
@@ -90,7 +90,7 @@ Manter as que guiam o geral, retirar as que repetem outra
 [Quais características guiam a preferência geral? tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
 
 ::: notes
-Depois de uma ou duas safras, os dados mostram quais características guiam o ranqueamento geral. Pergunte essas nas safras seguintes. O tau de Kendall marginal sozinho mantém características que só repetem outra, como a cor do grão que acompanha a comercialização no exemplo do feijão. O fluxo usa correlações parciais, então uma característica só fica se acrescentar algo além das outras. Uma característica com tau perto de zero ou não importa para os agricultores ou não pode ser julgada na propriedade. Nos dois casos, leve-a para a estação ou retire-a, a menos que o perfil de produto-alvo a exija.
+Depois de uma ou duas safras, os dados mostram quais características guiam o ranking geral. Pergunte essas nas safras seguintes. O tau de Kendall marginal sozinho mantém características que só repetem outra, como a cor do grão que acompanha a comercialização no exemplo do feijão. O fluxo usa correlações parciais, então uma característica só fica se acrescentar algo além das outras. Uma característica com tau perto de zero ou não importa para os agricultores ou não pode ser julgada na propriedade. Nos dois casos, leve-a para a estação ou retire-a, a menos que o perfil de produto-alvo a exija.
 :::
 
 ## Feijão comum na Tanzânia {.figtext}
@@ -108,7 +108,7 @@ Depois de uma ou duas safras, os dados mostram quais características guiam o ra
 [Fatores da escolha · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Fluxo de análise <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ::: notes
-Dados abertos dos ensaios tricot de feijão comum do CIAT, do TARI e da One Acre Fund na Tanzânia. Só ficam as propriedades que ranquearam o desempenho geral e as seis características, então cada característica é comparada nas mesmas propriedades. Cada característica usa seu último ranqueamento da safra, e o desempenho geral é o ranqueamento pós-colheita. Sozinha, a cor do grão está tão ligada à escolha geral quanto a comercialização. As duas dão quase a mesma resposta, com tau de Kendall de 0,77 entre elas, então com a comercialização no modelo a cor do grão não acrescenta nada e sai. A maturação e a germinação também saem. A sobrevivência das plantas fica quando a germinação, sua parceira próxima, sai. As barras são intervalos de 95% de 500 reamostragens bootstrap das propriedades. O resultado vale para este conjunto de seis características, outro conjunto pode dar outra resposta.
+Dados abertos dos ensaios tricot de feijão comum do CIAT, do TARI e da One Acre Fund na Tanzânia. Só ficam as propriedades que ranquearam o desempenho geral e as seis características, então cada característica é comparada nas mesmas propriedades. Cada característica usa seu último ranking da safra, e o desempenho geral é o ranking pós-colheita. Sozinha, a cor do grão está tão ligada à escolha geral quanto a comercialização. As duas dão quase a mesma resposta, com tau de Kendall de 0,77 entre elas, então com a comercialização no modelo a cor do grão não acrescenta nada e sai. A maturação e a germinação também saem. A sobrevivência das plantas fica quando a germinação, sua parceira próxima, sai. As barras são intervalos de 95% de 500 reamostragens bootstrap das propriedades. O resultado vale para este conjunto de seis características, outro conjunto pode dar outra resposta.
 :::
 
 ## Sorgo no Quênia e na Tanzânia {.figtext}
@@ -126,7 +126,7 @@ Dados abertos dos ensaios tricot de feijão comum do CIAT, do TARI e da One Acre
 [Fatores da escolha · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ::: notes
-Ensaios tricot de sorgo da Bioversity International no Quênia e na Tanzânia e da Universidade de Maseno no Quênia, combinados. Só ficam as propriedades que ranquearam o desempenho geral e as seis características, então cada característica é comparada nas mesmas propriedades. Cada característica usa seu último ranqueamento da safra. Sozinha, a resistência a doenças está claramente ligada à escolha geral. Os agricultores a ranqueiam quase como a produtividade, com tau de Kendall de 0,58 entre elas, então com a produtividade no modelo a resistência a doenças não acrescenta nada e sai. A resistência a pragas também sai. Produtividade, comercialização, sabor e maturação ficam. Nas duas culturas, produtividade e comercialização são o núcleo. As barras são intervalos de 95% de 500 reamostragens bootstrap das propriedades. Esses ensaios entram nos dados abertos do tricot-data com a versão v2.0.0.
+Ensaios tricot de sorgo da Bioversity International no Quênia e na Tanzânia e da Universidade de Maseno no Quênia, combinados. Só ficam as propriedades que ranquearam o desempenho geral e as seis características, então cada característica é comparada nas mesmas propriedades. Cada característica usa seu último ranking da safra. Sozinha, a resistência a doenças está claramente ligada à escolha geral. Os agricultores a ranqueiam quase como a produtividade, com tau de Kendall de 0,58 entre elas, então com a produtividade no modelo a resistência a doenças não acrescenta nada e sai. A resistência a pragas também sai. Produtividade, comercialização, sabor e maturação ficam. Nas duas culturas, produtividade e comercialização são o núcleo. As barras são intervalos de 95% de 500 reamostragens bootstrap das propriedades. Esses ensaios entram nos dados abertos do tricot-data com a versão v2.0.0.
 :::
 
 ## Dados de agricultores e parcelas que rendem muito
@@ -155,7 +155,7 @@ Ensaios tricot de sorgo da Bioversity International no Quênia e na Tanzânia e 
 [Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
-Com GPS e datas de plantio, o ensaio se liga a dados de clima e solo. O uso anterior da parcela explica parte da variação do desempenho. Gênero, idade e tomada de decisão mostram de quem são as preferências nos ranqueamentos. As medições de laboratório e estação são ligadas pelos nomes das variedades e pelos identificadores das características, como no trabalho com mandioca de Alamu e colegas e na integração entre estação e propriedade de Kang e colegas.
+Com GPS e datas de plantio, o ensaio se liga a dados de clima e solo. O uso anterior da parcela explica parte da variação do desempenho. Gênero, idade e tomada de decisão mostram de quem são as preferências nos rankings. As medições de laboratório e estação são ligadas pelos nomes das variedades e pelos identificadores das características, como no trabalho com mandioca de Alamu e colegas e na integração entre estação e propriedade de Kang e colegas.
 :::
 
 ## Protocolo de coleta de dados {.iconcards .dense}
@@ -306,7 +306,7 @@ O protocolo não é só um documento. As redes de melhoramento primeiro acordam 
 
 | Característica | Método | Escala |
 |---|---|---|
-| Formato da raiz tuberosa | Ranqueamento comparativo pelos usuários | Posição em 3 |
+| Formato da raiz tuberosa | Ranking comparativo pelos usuários | Posição em 3 |
 | Formato da raiz tuberosa | Nota visual | Escala de 6 pontos |
 
 [O mesmo identificador de característica, então os dados da propriedade e da estação se alinham.]{.lead}
@@ -465,7 +465,7 @@ Regra prática. Se uma agência de cooperação de um país financia o projeto, 
 [Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
-O maniva ajuda com a sobrecarga de tarefas, da checagem de dados à análise. Os projetos financiados via CGIAR ou Crop Trust comprometem os implementadores com esses termos. Em troca, eles entram em uma grande rede e são creditados pelo que fizeram. Os agricultores muitas vezes querem outra coisa, como sementes ou resultados, mas podem entrar como autores. Em Mancini et al. (2017), a comunidade de agricultores de Melfa e Workaye aparece entre os autores.
+A maniva ajuda com a sobrecarga de tarefas, da checagem de dados à análise. Os projetos financiados via CGIAR ou Crop Trust comprometem os implementadores com esses termos. Em troca, eles entram em uma grande rede e são creditados pelo que fizeram. Os agricultores muitas vezes querem outra coisa, como sementes ou resultados, mas podem entrar como autores. Em Mancini et al. (2017), a comunidade de agricultores de Melfa e Workaye aparece entre os autores.
 :::
 
 ## O crédito viaja com os dados
@@ -506,7 +506,7 @@ Metadados de um arquivo de ensaio, data/cowpea/cowpea-GHA-057fab8893c4.json, res
 
 ## Os parceiros lideram os artigos {.split}
 
-![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Os parceiros lideram os artigos"}
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Os parceiros lideram os artigos"}
 
 ::: {.right}
 ::: {.stats}
@@ -521,7 +521,7 @@ Quem gera os dados publica seus próprios casos de uso.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Contagem da base de conhecimento tricot, artigos de pesquisa revisados por pares que analisam dados tricot. Parceiros significa qualquer primeiro autor além de Jacob van Etten e Kauê de Sousa, de programas nacionais, centros do CGIAR, universidades e estudantes. A base é curada, então a literatura completa é maior. Revisões, artigos de software e perspectivas ficam de fora.
@@ -597,11 +597,11 @@ Lista de autores do artigo de dados em preparação para a Scientific Data. Entr
 O mapa mostra a densidade de registros de ocorrência publicados pelo GBIF, do site do GBIF. Os pesquisadores publicam registros pelo GBIF e recebem crédito quando outros os baixam e citam. O tricot-data funciona do mesmo jeito para dados de ensaios, então cada equipe é creditada e os dados combinados dão percepções que nenhum ensaio sozinho dá.
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Quer apoio para planejar os seus dados e o consentimento? Pergunte ao maniva.]{.lead}
+[Quer apoio para planejar os seus dados e o consentimento? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -610,7 +610,7 @@ O mapa mostra a densidade de registros de ocorrência publicados pelo GBIF, do s
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Para aprender mais

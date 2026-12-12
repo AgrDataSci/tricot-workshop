@@ -2,12 +2,12 @@
 title: "Le modèle de Plackett-Luce"
 description: "Comment les classements partiels de nombreuses exploitations se rejoignent sur une seule échelle de valeur"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-background-position: "center 40%"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: d3e9f8e
+source-commit: 2103768
 translation: draft
 ---
 
@@ -57,9 +57,9 @@ Bradley-Terry est le cas particulier de Plackett-Luce pour les paires. Découper
 
 ## Un exemple chiffré {.big-list}
 
-[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
 
-[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
 
 - Le modèle trouve les valeurs qui rendent les classements observés les plus probables
 

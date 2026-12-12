@@ -2,12 +2,12 @@
 title: "ClimMob ya hali ya juu, usanifu na uendeshaji"
 description: "Kuendesha jaribio linaloendelea, kutatua matatizo, kuweka kumbukumbu, kushirikisha na API"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-18.jpg
+  data-background-image: ../../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/16-climmob-advanced.qmd
-source-commit: 40cb9d8
+source-commit: a30ad01
 translation: draft
 ---
 

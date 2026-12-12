@@ -2,12 +2,12 @@
 title: "Ushiriki katika uboreshaji wa mazao"
 description: "Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 68691bd
+source-commit: 0cdf6f5
 translation: draft
 ---
 
@@ -81,7 +81,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 
 ## Kilimo cha majaribio {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Kilimo cha majaribio"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Kilimo cha majaribio"}
 
 ::: {.right}
 - Maarifa yanayoboresha kilimo
@@ -89,7 +89,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 - Wakulima na walaji ndio watumiaji
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ## Changamoto 1: kubadilisha aina
 

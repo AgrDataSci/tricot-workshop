@@ -2,12 +2,12 @@
 title: "Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti"
 description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-06.jpg
+  data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/12-crop-rooms-II.qmd
-source-commit: c32fc1a
+source-commit: a30ad01
 translation: draft
 ---
 

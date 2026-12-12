@@ -1,0 +1,57 @@
+---
+title: "Términos clave"
+subtitle: "El significado breve de los términos usados en las sesiones, con enlaces a Wikipedia"
+source: glossary.qmd
+source-commit: 71de0b6
+translation: draft
+---
+
+El significado breve de los términos usados en las sesiones, escrito para este taller. Cada fila enlaza a Wikipedia para saber más. Los enlaces llevan al artículo en español cuando existe, si no al inglés, marcado (EN). Los significados están parafraseados. El texto de Wikipedia está bajo CC BY-SA, por eso no se copia en este material bajo CC BY.
+
+Para tricot, ClimMob y maniva, vea el [glosario de maniva](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) (EN).
+
+## Investigación y participación
+
+| Término | Significado | Wikipedia |
+|---|---|---|
+| **ciencia ciudadana** | Investigación con la participación del público en general, como investigadores aficionados o no profesionales. | [Wikipedia](<https://es.wikipedia.org/wiki/Ciencia_ciudadana>) |
+| **fitomejoramiento participativo** | Fitomejoramiento en el que los agricultores participan en las decisiones y en la investigación en varias etapas. | [Wikipedia](<https://es.wikipedia.org/wiki/Agricultura_andina#Fitomejoramiento_participativo>) |
+| **problema del polizón** | Personas que se benefician de un recurso compartido sin contribuir a él, de modo que el recurso termina escaseando. | [Wikipedia](<https://es.wikipedia.org/wiki/Problema_del_poliz%C3%B3n>) |
+
+## Mejoramiento y agronomía
+
+| Término | Significado | Wikipedia |
+|---|---|---|
+| **mejoramiento genético** | Cambiar la genética de un cultivo para responder a las necesidades de las personas, sobre todo mediante selección y cruzamiento. | [Wikipedia](<https://es.wikipedia.org/wiki/Mejora_vegetal>) |
+| **variedad criolla** | Variedad tradicional, adaptada a las condiciones locales, que seleccionan y conservan los agricultores y no los programas formales de mejoramiento. | [Wikipedia](<https://es.wikipedia.org/wiki/Variedad_cultivar>) |
+| **banco de germoplasma** | Instalación que conserva la diversidad genética de los cultivos y de sus parientes silvestres, a menudo como semillas a baja temperatura. | [Wikipedia](<https://es.wikipedia.org/wiki/Banco_de_germoplasma>) |
+| **cultivo asociado** | Cultivar dos o más cultivos en la misma parcela al mismo tiempo. | [Wikipedia](<https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_cultivos>) |
+| **interacción genotipo × ambiente (G×E)** | Las variedades responden de forma distinta a cada ambiente, por eso su orden puede cambiar de un ambiente a otro. | [Wikipedia](<https://es.wikipedia.org/wiki/Interacci%C3%B3n_gen-ambiente>) |
+
+## Diseño experimental y estadística
+
+| Término | Significado | Wikipedia |
+|---|---|---|
+| **diseño experimental** | Planificar un estudio para medir sin sesgo el efecto de lo que se cambia, mediante aleatorización, repetición y bloques. | [Wikipedia](<https://es.wikipedia.org/wiki/Dise%C3%B1o_experimental>) |
+| **bloques** | Agrupar unidades experimentales parecidas en bloques, para comparar las opciones dentro de cada bloque. En tricot, cada finca es un bloque. | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Blocking_%28statistics%29>) |
+| **diseño de bloques incompletos balanceados** | Cada bloque contiene solo una parte de las opciones, y cada par de opciones aparece junto el mismo número de veces. | [Wikipedia](<https://es.wikipedia.org/wiki/Dise%C3%B1o_de_bloque>) |
+| **aleatorización** | Asignar las opciones a parcelas o fincas al azar, para que ninguna diferencia oculta favorezca a una opción. | [Wikipedia](<https://es.wikipedia.org/wiki/Asignaci%C3%B3n_aleatoria>) |
+| **modelos de Bradley–Terry y Plackett–Luce** | Modelos que asignan a cada opción un valor y predicen la probabilidad de que supere a las demás. Bradley–Terry trata pares, Plackett–Luce clasificaciones de tres o más. | [Wikipedia](<https://es.wikipedia.org/wiki/Modelo_de_Bradley%E2%80%93Terry>) · [Comparación por pares](<https://es.wikipedia.org/wiki/Comparaci%C3%B3n_por_pares>) |
+
+## Enseñanza
+
+| Término | Significado | Wikipedia |
+|---|---|---|
+| **resultados de aprendizaje** | Lo que el estudiante sabe, comprende y es capaz de hacer al final de un curso. | [Wikipedia](<https://es.wikipedia.org/wiki/Educaci%C3%B3n_basada_en_resultados>) |
+| **créditos ECTS** | El sistema europeo de créditos. Un año de estudios equivale a 60 créditos, unas 1.500 a 1.800 horas de trabajo del estudiante. | [Wikipedia](<https://es.wikipedia.org/wiki/Sistema_Europeo_de_Transferencia_y_Acumulaci%C3%B3n_de_Cr%C3%A9ditos>) |
+| **facilitador, facilitadora** | Persona que guía el trabajo de un grupo para que todos participen y el grupo alcance sus objetivos. | [Wikipedia](<https://es.wikipedia.org/wiki/Facilitaci%C3%B3n_%28de_reuniones%29>) |
+
+## Cultivos de los ejemplos
+
+| Cultivo | Nombre científico | Wikipedia |
+|---|---|---|
+| **mijo africano** | *Eleusine coracana* | [Wikipedia](<https://es.wikipedia.org/wiki/Eleusine_coracana>) |
+| **maní bambara** | *Vigna subterranea* | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Vigna_subterranea>) |
+| **fonio** | *Digitaria exilis* | [Wikipedia (EN)](<https://en.wikipedia.org/wiki/Fonio>) |
+| **caupí** | *Vigna unguiculata* | [Wikipedia](<https://es.wikipedia.org/wiki/Vigna_unguiculata>) |
+| **chontaduro** | *Bactris gasipaes* | [Wikipedia](<https://es.wikipedia.org/wiki/Pejibaye>) |

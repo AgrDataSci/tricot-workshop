@@ -1,7 +1,7 @@
 ---
 title: "Antes del taller"
 source: prepare.qmd
-source-commit: a097385
+source-commit: 71de0b6
 translation: draft
 ---
 
@@ -48,3 +48,7 @@ Cada equipo por cultivo y país trae un resumen de una página.
 ## La agenda
 
 La [agenda de ejemplo](agenda.qmd) cubre todas las sesiones en cuatro días. Adáptela a su sede, sus fechas y sus responsables.
+
+## Términos clave
+
+El significado breve de los términos usados en las sesiones, del mejoramiento a la estadística, está en [términos clave](glossary.qmd), con enlaces a Wikipedia.

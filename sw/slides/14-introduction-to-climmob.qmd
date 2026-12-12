@@ -2,12 +2,12 @@
 title: "Utangulizi wa ClimMob"
 description: "ClimMob inafanya nini katika jaribio lote, nani anafanya nini, na awamu tatu za mradi"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-06.jpg
+  data-background-image: ../../assets/img/photos/training-petunias-climmob.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 20%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/14-introduction-to-climmob.qmd
-source-commit: c1dbe84
+source-commit: 2103768
 translation: draft
 ---
 

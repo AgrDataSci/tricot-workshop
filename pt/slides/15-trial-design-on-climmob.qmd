@@ -2,12 +2,12 @@
 title: "Planejamento do ensaio no ClimMob"
 description: "Prática. Cada equipe prepara o seu próprio projeto no ClimMob"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-19.jpg
+  data-background-image: ../../assets/img/photos/workshop-laptops-icraf.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 65%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/15-trial-design-on-climmob.qmd
-source-commit: 0a80b33
+source-commit: 2103768
 translation: draft
 ---
 
@@ -167,11 +167,11 @@ Os técnicos de campo cadastram os agricultores antes do plantio, sem semente em
 Prática. Os facilitadores circulam entre as equipes.
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Quer apoio para montar o seu projeto no ClimMob? Pergunte ao maniva.]{.lead}
+[Quer apoio para montar o seu projeto no ClimMob? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -180,7 +180,7 @@ Prática. Os facilitadores circulam entre as equipes.
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

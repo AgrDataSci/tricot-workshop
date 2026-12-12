@@ -2,12 +2,12 @@
 title: "O que o tricot pode e não pode testar"
 description: "Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/mexico-milpa.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: fd53965
+source-commit: 0bdddfe
 translation: draft
 ---
 
@@ -85,11 +85,11 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 2. Eles julgam a diferença em uma safra ou um uso
 3. Pelo menos três opções que valham a comparação
 4. A resposta depende do ambiente ou do usuário
-5. Um ranqueamento orienta uma decisão real
+5. Um ranking orienta uma decisão real
 
 ## Onde o tricot tem dificuldade {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Onde o tricot tem dificuldade"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Onde o tricot tem dificuldade"}
 
 ::: {.right}
 - Práticas, mais difíceis que variedades
@@ -99,7 +99,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## De volta às três histórias
 
@@ -139,11 +139,11 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Não sabe se o tricot serve para a sua pergunta? Pergunte ao maniva.]{.lead}
+[Não sabe se o tricot serve para a sua pergunta? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -152,7 +152,7 @@ Oito conceitos de produto para sementes de milho híbrido. Cada conceito represe
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

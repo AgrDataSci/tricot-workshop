@@ -2,17 +2,17 @@
 title: "Who prefers what, and where"
 description: "Groups of users and climate as covariates, with likelihood ratio tests and Plackett-Luce trees"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-33.jpg
+  data-background-image: ../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-background-position: "center 80%"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [One ranking rarely fits every farmer and every place.]{.band .bottom}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: Kauê de Sousa]{.credit}
 
 ## Two ways in {.split}
 
@@ -148,7 +148,7 @@ Cramér's V runs from 0, when women and men spread alike across villages, to 1, 
 
 ## User types from farm data {.split}
 
-![](../assets/img/photos/tanzania-35.jpg){.half fig-alt="Two women at a market, one holding up a large bunch of leafy vegetables"}
+![](../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Cassava sellers under the roof of a large market, Brazil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -174,7 +174,7 @@ Do the types rank differently?
 :::
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 [[Do user groups prefer different varieties?, route B](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties) · [Socioeconomic heterogeneity decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
@@ -235,42 +235,6 @@ The window runs from planting to the target stage, estimated with growing degree
 A tree learned on the trial farms predicts well only where conditions look like those farms. The use case flags a target site when any index falls outside the observed range, or when its Mahalanobis distance passes the 99% chi-squared limit. The second check catches combinations the trial never saw, such as hot and wet, even when each index alone is in range. Report flagged sites, and plan the next trial there instead of recommending.
 :::
 
-## Trials never designed together {.split}
-
-![](../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Bean field with plots A, B and C outlined next to the main plot"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Screen]{.chev}
-
-Same trait, dates, places, shared varieties
-:::
-
-::: {.step}
-[Rank]{.chev}
-
-Within each block, any metric
-:::
-
-::: {.step}
-[Pool]{.chev}
-
-One network, one tree on climate
-:::
-
-:::
-:::
-
-[Photo: Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Can heterogeneous trials be combined?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Trial data sit in reports, theses and partner files, scored with different metrics and designs. Turning each block into a ranking removes the scale, so a disease index, days to symptoms and yield can enter one Plackett-Luce model. Keep only varieties in the main connected network, then let a tree on the climate of each evaluation show where the ranking changes. Ranks lose the size of differences, and varieties seen in few evaluations keep wide uncertainty. The use case follows Brown et al. (2023) on banana and black leaf streak. Brown et al. (2022) did the same for common bean in Central America.
-:::
-
 ## Choices that change the answer
 
 ::: {.cards}
@@ -301,11 +265,11 @@ Refit with 30 and 90 days. Does the split hold?
 The use case runs alpha 0.01, the conservative choice for data sets above about 5,000 participants or a demanding review. In agriculture the cost of doing nothing can outweigh a p-value just above 0.05, so read the p-value as evidence, not as a go or no-go. Report how the split changes with the window.
 :::
 
-## {background-image="../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [A split is not a cause. Climate comes with soils, management and people.]{.band .bottom}
 
-[Photo: Neil Palmer]{.credit}
+[Photo: Kauê de Sousa]{.credit}
 
 ::: notes
 Climate splits the farms, but it does not prove that climate is the cause. Climate goes with soils, management and who the farmers are. Before applying a result to a new site, check that the site falls within the climate the trial covered. The use case flags target sites outside the observed range of any index, or far from the combinations observed.

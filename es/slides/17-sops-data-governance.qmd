@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: 17f1590
+source-commit: a30ad01
 translation: draft
 ---
 
@@ -506,7 +506,7 @@ Metadatos de un archivo de ensayo, data/cowpea/cowpea-GHA-057fab8893c4.json, abr
 
 ## Los socios lideran los artículos {.split}
 
-![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Los socios lideran los artículos"}
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Los socios lideran los artículos"}
 
 ::: {.right}
 ::: {.stats}
@@ -521,7 +521,7 @@ Quienes crean los datos publican sus propios casos de uso.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Conteo de la base de conocimiento tricot, artículos de investigación revisados por pares que analizan datos tricot. Socios significa cualquier primer autor distinto de Jacob van Etten y Kauê de Sousa, de programas nacionales, centros del CGIAR, universidades y estudiantes. La base está curada, así que la literatura completa es mayor. Se excluyen revisiones, artículos de software y perspectivas.

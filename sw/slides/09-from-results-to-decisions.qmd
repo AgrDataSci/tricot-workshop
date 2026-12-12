@@ -2,20 +2,20 @@
 title: "Kutoka matokeo hadi maamuzi"
 description: "Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uboreshaji wa kijenetiki wa mazao, mfumo wa mbegu na upanuzi"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-field.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 24544a2
+source-commit: 54a5d7f
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-roots.jpg" background-size="cover" background-position="center 25%" .photo}
 
 [Kutoka upangaji hadi mapendekezo, kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na upanuzi.]{.band .bottom}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: Kauê de Sousa]{.credit}
 
 ## Mnyororo mmoja, kutoka mahitaji ya soko hadi aina zilizoidhinishwa
 

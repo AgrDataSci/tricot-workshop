@@ -2,12 +2,12 @@
 title: "L'analyse derrière les données tricot"
 description: "Comment le modèle de Plackett-Luce transforme des classements partiels en réponses, avec le package R gosset"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-27.jpg
+  data-background-image: ../../assets/img/photos/haiti-sorghum-compost.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-credit: "Photo : Vic Hinterlang, SOIL (CC BY 2.0)"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 302ff18
+source-commit: 4b42a76
 translation: draft
 ---
 
@@ -63,7 +63,7 @@ Chacune des diapositives suivantes répond à une question avec une fonction. Le
 
 [`PlackettLuce()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth avec intervalles. Les options à droite sont préférées. Des intervalles qui se chevauchent signifient pas de différence claire.
@@ -75,7 +75,7 @@ Log-worth avec intervalles. Les options à droite sont préférées. Des interva
 
 [`reliability()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Probabilité d'être préférée au témoin, Obasanjo-2. Au-dessus de 0,5, l'option bat le témoin, par marché.
@@ -87,7 +87,7 @@ Probabilité d'être préférée au témoin, Obasanjo-2. Au-dessus de 0,5, l'opt
 
 [`kendallTau()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Corrélation de Kendall de chaque caractère avec l'acceptation globale. Le goût arrive en tête sur les deux marchés.

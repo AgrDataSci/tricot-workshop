@@ -2,12 +2,12 @@
 title: "Preparar um projeto de análise"
 description: "Uma pasta por análise, R ou Python, e de onde vêm os dados"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/laptop-notebook.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 40cb9d8
+source-commit: 4b42a76
 translation: draft
 ---
 
@@ -42,7 +42,7 @@ my-trial-analysis/
 [Modelo FAIR, de Sousa e Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
 
 ::: notes
-É a estrutura de template-repo-data-analysis no maniva. Crie um repositório novo a partir dela no GitHub, ou copie as pastas. Os registros de decisão guardam o raciocínio, para que um revisor, um colega ou um assistente de IA veja por que uma escolha foi feita.
+É a estrutura de template-repo-data-analysis na maniva. Crie um repositório novo a partir dela no GitHub, ou copie as pastas. Os registros de decisão guardam o raciocínio, para que um revisor, um colega ou um assistente de IA veja por que uma escolha foi feita.
 :::
 
 ## R ou Python
@@ -110,7 +110,6 @@ install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
 ```sh
 pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
 pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
-pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 ```
 
 :::
@@ -118,7 +117,7 @@ pip install "pyclimmobtools @ git+https://github.com/AgrDataSci/pyClimMobTools"
 [[R e Python, na skill de tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
 
 ::: notes
-Instale antes da sessão, com uma boa conexão. Os ports em Python se instalam a partir do GitHub em duas etapas, porque o pygosset pede a versão mais recente do pyPlackettLuce. Os dois arquivos fixam os commits com que todos os testes de paridade passaram. A terceira linha acrescenta o pyClimMobTools, para ler projetos do ClimMob em Python.
+Instale antes da sessão, com uma boa conexão. Os ports em Python se instalam a partir do GitHub em duas etapas, porque o pygosset pede a versão mais recente do pyPlackettLuce. Os dois arquivos fixam os commits com que todos os testes de paridade passaram. Eles incluem o pyClimMobTools, para ler projetos do ClimMob em Python.
 :::
 
 ## Prática {.split}
@@ -160,11 +159,11 @@ Use "Quais variedades os participantes preferem? (EN)" como primeiro caso de uso
 ## Para aprender mais
 
 ::: {.res .code}
-[Código]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Modelo FAIR e orientado a projetos, parte do maniva]{.muted}
+[Código]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Modelo FAIR e orientado a projetos, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}
-[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte do maniva]{.muted}
+[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso com registros de decisão, em R e Python, parte da maniva]{.muted}
 :::
 
 ::: {.res .code}

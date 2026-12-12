@@ -2,20 +2,20 @@
 title: "Qui préfère quoi, et où"
 description: "Préférences selon les groupes d'utilisateurs et le climat comme covariables, avec des tests du rapport de vraisemblance et des arbres de Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-33.jpg
+  data-background-image: ../../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-background-position: "center 80%"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 6e961d4
+source-commit: d03adbf
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [Un seul classement convient rarement à chaque agriculteur et à chaque lieu.]{.band .bottom}
 
-[Photo : Neil Palmer]{.credit}
+[Photo : Kauê de Sousa]{.credit}
 
 ## Deux portes d'entrée {.split}
 
@@ -151,7 +151,7 @@ Le V de Cramér va de 0, quand femmes et hommes se répartissent de la même fa�
 
 ## Types d'utilisateurs selon les exploitations {.split}
 
-![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Deux femmes au marché, l'une tenant une grosse botte de légumes-feuilles"}
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Vendeurs de manioc sous le toit d'un grand marché, Brésil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -177,7 +177,7 @@ Les types classent-ils différemment ?
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 [[Les groupes d'utilisateurs préfèrent-ils des variétés différentes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), voie B · [Fiche de décision sur l'hétérogénéité socio-économique (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
@@ -238,42 +238,6 @@ La fenêtre va du semis au stade visé, estimée avec les degrés-jours de crois
 Un arbre appris sur les exploitations de l'essai ne prédit bien que là où les conditions ressemblent à ces exploitations. Le cas d'usage signale un site cible quand un indice sort de la plage observée, ou quand sa distance de Mahalanobis dépasse la limite du chi carré à 99 %. Le second contrôle repère les combinaisons que l'essai n'a jamais vues, comme chaud et humide, même quand chaque indice seul est dans la plage. Signalez les sites concernés, et prévoyez-y le prochain essai au lieu de recommander.
 :::
 
-## Des essais jamais conçus ensemble {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Champ de haricots avec les parcelles A, B et C délimitées à côté de la parcelle principale"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Trier]{.chev}
-
-Même caractère, dates, lieux, variétés communes
-:::
-
-::: {.step}
-[Classer]{.chev}
-
-Dans chaque bloc, quelle que soit la mesure
-:::
-
-::: {.step}
-[Réunir]{.chev}
-
-Un réseau, un arbre sur le climat
-:::
-
-:::
-:::
-
-[Photo : Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Peut-on combiner des essais hétérogènes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Les données d'essais dorment dans des rapports, des thèses et des fichiers de partenaires, notées avec des mesures et des plans différents. Transformer chaque bloc en classement enlève l'échelle, si bien qu'un indice de maladie, des jours jusqu'aux symptômes et un rendement peuvent entrer dans un seul modèle de Plackett-Luce. Gardez seulement les variétés du principal réseau connecté, puis laissez un arbre sur le climat de chaque évaluation montrer où le classement change. Les rangs perdent la taille des différences, et les variétés vues dans peu d'évaluations gardent une grande incertitude. Le cas d'usage suit Brown et al. (2023) sur la banane et la cercosporiose noire. Brown et al. (2022) ont fait de même pour le haricot commun en Amérique centrale.
-:::
-
 ## Des choix qui changent la réponse
 
 ::: {.cards}
@@ -301,14 +265,14 @@ Refaire avec 30 et 90 jours. La séparation tient-elle ?
 [[Fiche de décision sur le climat et l'environnement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
 
 ::: notes
-Le cas d'usage utilise alpha 0,01, le choix prudent pour des jeux de données de plus de 5 000 participants environ ou une évaluation exigeante. En agriculture, le coût de l'inaction peut dépasser celui d'une valeur p juste au-dessus de 0,05, lisez donc la valeur p comme un élément de preuve, pas comme un feu vert ou rouge. Indiquez comment la séparation change avec la fenêtre.
+Le cas d'usage utilise alpha 0,01, le choix prudent pour des jeux de données de plus de 5 000 participants environ ou une évaluation exigeante. En agriculture, le coût de l'inaction peut dépasser celui d'une valeur p juste au-dessus de 0,05, lisez donc la valeur p comme un élément de preuve, pas comme un feu vert ou rouge. Indiquez comment la séparation change avec la fenêtre.
 :::
 
-## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Une séparation n'est pas une cause. Le climat va avec les sols, la conduite et les gens.]{.band .bottom}
 
-[Photo : Neil Palmer]{.credit}
+[Photo : Kauê de Sousa]{.credit}
 
 ::: notes
 Le climat sépare les exploitations, mais cela ne prouve pas que le climat soit la cause. Le climat va avec les sols, la conduite et le profil des agriculteurs. Avant d'appliquer un résultat à un nouveau site, vérifiez que le site entre dans le climat couvert par l'essai. Le cas d'usage signale les sites cibles hors de la plage observée d'un indice, ou loin des combinaisons observées.

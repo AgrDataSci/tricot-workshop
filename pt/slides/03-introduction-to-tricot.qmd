@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 7ee3e10
+source-commit: 671bf54
 translation: draft
 ---
 
@@ -27,7 +27,7 @@ translation: draft
 
 [Ciência cidadã]{.cap}
 
-Grandes volumes de dados de pessoas sem formação no tema
+Pesquisa com a participação do público em geral, como pesquisadores amadores ou não profissionais
 :::
 ::: {}
 ![](../../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Vaca Norwegian Red pastando acima de um fiorde"}
@@ -58,7 +58,7 @@ Os agricultores como participantes ativos da pesquisa
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>[Citizen science, Wikipédia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
 
 ::: notes
 A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de culturas pelo celular, inspirado na ciência cidadã on-line, para que muitos agricultores avaliem e compartilhem sementes.
@@ -69,7 +69,7 @@ A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de 
 ![](../../assets/img/figures/03/tricot-workflow.pt.svg){.full-fig fig-alt="Fluxo de trabalho tricot do planejamento ao retorno"}
 
 ::: notes
-Delineie no ClimMob, adicione as opções e deixe o ClimMob atribuir três opções a cada propriedade de forma balanceada. Os pacotes às cegas vão para os agricultores cadastrados, que conduzem o ensaio e ranqueiam as opções. O ClimMob junta os ranqueamentos a outros dados, e os resultados voltam a cada agricultor, que descobre qual opção era A, B e C.
+Delineie no ClimMob, adicione as opções e deixe o ClimMob atribuir três opções a cada propriedade de forma balanceada. Os pacotes às cegas vão para os agricultores cadastrados, que conduzem o ensaio e ranqueiam as opções. O ClimMob junta os rankings a outros dados, e os resultados voltam a cada agricultor, que descobre qual opção era A, B e C.
 :::
 
 ## Delineamento em blocos incompletos
@@ -269,7 +269,7 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 
 ## Relatório do ensaio para os agricultores {.figonly}
 
-![](../../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Certificado de participação e um relatório de uma página para um agricultor, com o ranqueamento dele, o da comunidade, os ranqueamentos por característica e recomendações"}
+![](../../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Certificado de participação e um relatório de uma página para um agricultor, com o ranking dele, o da comunidade, os rankings por característica e recomendações"}
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
@@ -364,7 +364,7 @@ Parcelas na época de de Sousa et al. (2024). Os 27% comparam o custo por unidad
 ::: {.askmaniva}
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Quer apoio para definir o seu delineamento experimental? Pergunte ao maniva.]{.ask}
+[Quer apoio para definir o seu delineamento experimental? Pergunte à maniva.]{.ask}
 
 ```{=html}
 <div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -375,7 +375,7 @@ Parcelas na época de de Sousa et al. (2024). Os 27% comparam o custo por unidad
 [Foto: Neil Palmer]{.credit .left}
 
 ::: notes
-Passe ao delineamento completo na segunda safra, quando a equipe e os agricultores já conhecerem a rotina. Cole o link em qualquer assistente de IA com acesso à web e descreva o seu ensaio. Ele responde a partir dos protocolos, dos dados e dos fluxos de análise do maniva.
+Passe ao delineamento completo na segunda safra, quando a equipe e os agricultores já conhecerem a rotina. Cole o link em qualquer assistente de IA com acesso à web e descreva o seu ensaio. Ele responde a partir dos protocolos, dos dados e dos fluxos de análise da maniva.
 :::
 
 ## Para aprender mais

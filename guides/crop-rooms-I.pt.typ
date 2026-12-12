@@ -14,7 +14,7 @@
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
   footer: context [
     #set text(size: 7.5pt, fill: gry)
-    Oficina de Delineamento Experimental #h(0.4em)·#h(0.4em) agrdatasci.github.io/tricot-workshop #h(0.4em)·#h(0.4em) Parte de maniva #h(0.4em)·#h(0.4em) CC BY 4.0
+    Oficina de Delineamento Experimental #h(0.4em)·#h(0.4em) agrdatasci.github.io/tricot-workshop #h(0.4em)·#h(0.4em) Parte da maniva #h(0.4em)·#h(0.4em) CC BY 4.0
     #h(1fr) #counter(page).display() de #counter(page).final().first()
   ],
 )
@@ -98,7 +98,7 @@
   Desenhem a árvore do problema. Coloquem o problema no tronco, os efeitos acima e as possíveis causas abaixo. Usem uma raiz por categoria: *genética*, *manejo*, *pós-colheita* e *mercados*. Perguntem cinco vezes «por quê?» a partir da causa mais provável. O melhoramento genético é uma das quatro categorias.
   #v(0.1em)
   #card[
-    #text(size: 8.5pt)[*Exemplo, milheto-dedo em Uganda.* Os agricultores relatam perdas de grãos e pedem espigas mais compactas. As espigas secam sobre o solo descoberto. Uma lona para a secagem pode resolver o problema.]
+    #text(size: 8.5pt)[*Exemplo, eleusine em Uganda.* Os agricultores relatam perdas de grãos e pedem espigas mais compactas. As espigas secam sobre o solo descoberto. Uma lona para a secagem pode resolver o problema.]
   ]
 ]
 

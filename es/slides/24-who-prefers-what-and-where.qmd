@@ -2,20 +2,20 @@
 title: "Quién prefiere qué, y dónde"
 description: "Grupos de usuarios y clima como covariables, con pruebas de razón de verosimilitud y árboles de Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-33.jpg
+  data-background-image: ../../assets/img/photos/laos-market.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 80%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 6e961d4
+source-commit: d03adbf
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [Una sola clasificación rara vez sirve para cada agricultor y cada lugar.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ## Dos caminos {.split}
 
@@ -151,7 +151,7 @@ La V de Cramér va de 0, cuando mujeres y hombres se reparten igual entre aldeas
 
 ## Tipos de usuarios a partir de la finca {.split}
 
-![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Dos mujeres en un mercado, una sostiene un gran manojo de hortalizas de hoja"}
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Vendedores de yuca bajo el techo de un gran mercado, Brasil"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -177,7 +177,7 @@ De dos a cinco tipos, ninguno bajo 10 %
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 [[¿Prefieren distintos grupos de usuarios variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), ruta B · [Registro de decisión sobre heterogeneidad socioeconómica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
 
@@ -238,42 +238,6 @@ La ventana va de la siembra a la etapa objetivo, estimada con grados-día de cre
 Un árbol aprendido en las fincas del ensayo predice bien solo donde las condiciones se parecen a esas fincas. El caso de uso marca un sitio meta cuando algún índice sale del rango observado, o cuando su distancia de Mahalanobis supera el límite de chi cuadrado al 99 %. El segundo control detecta combinaciones que el ensayo nunca vio, como caluroso y húmedo, aunque cada índice por separado esté en el rango. Informe los sitios marcados y planifique allí el próximo ensayo en lugar de recomendar.
 :::
 
-## Ensayos nunca diseñados juntos {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de frijol con las parcelas A, B y C marcadas junto a la parcela principal"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Filtrar]{.chev}
-
-Misma característica, fechas, lugares, variedades comunes
-:::
-
-::: {.step}
-[Clasificar]{.chev}
-
-Dentro de cada bloque, cualquier métrica
-:::
-
-::: {.step}
-[Unir]{.chev}
-
-Una red, un árbol sobre el clima
-:::
-
-:::
-:::
-
-[Foto: Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [¿Se pueden combinar ensayos heterogéneos? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Los datos de ensayos están en informes, tesis y archivos de socios, medidos con métricas y diseños distintos. Convertir cada bloque en una clasificación quita la escala, así que un índice de enfermedad, los días hasta los síntomas y el rendimiento pueden entrar en un solo modelo de Plackett-Luce. Conserve solo las variedades de la red conectada principal, y deje que un árbol sobre el clima de cada evaluación muestre dónde cambia la clasificación. Los rangos pierden el tamaño de las diferencias, y las variedades vistas en pocas evaluaciones mantienen una incertidumbre amplia. El caso de uso sigue a Brown et al. (2023) en banano y sigatoka negra. Brown et al. (2022) hicieron lo mismo con frijol común en Centroamérica.
-:::
-
 ## Decisiones que cambian la respuesta
 
 ::: {.cards}
@@ -304,11 +268,11 @@ Repetir con 30 y 90 días. ¿Se mantiene la división?
 El caso de uso usa alfa 0,01, la elección conservadora para conjuntos de datos de más de unos 5.000 participantes o una revisión exigente. En agricultura, el costo de no hacer nada puede superar un valor p apenas mayor que 0,05, así que lea el valor p como evidencia, no como un sí o un no. Reporte cómo cambia la división con la ventana.
 :::
 
-## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Una división no es una causa. El clima viene con suelos, manejo y personas.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Kauê de Sousa]{.credit}
 
 ::: notes
 El clima divide las fincas, pero eso no prueba que el clima sea la causa. El clima va junto con los suelos, el manejo y quiénes son las personas que cultivan. Antes de aplicar un resultado a un sitio nuevo, verifique que el sitio esté dentro del clima que cubrió el ensayo. El caso de uso señala los sitios objetivo fuera del rango observado de algún índice, o lejos de las combinaciones observadas.

@@ -1,0 +1,54 @@
+---
+title: "Key terms"
+subtitle: "Short meanings of terms used in the sessions, with links to Wikipedia"
+---
+
+Short meanings of terms used in the sessions, written for this workshop. Each row links to Wikipedia for more. Links go to the article in this language where one exists, otherwise to English, marked (EN). The meanings are paraphrased. Wikipedia text is under CC BY-SA, so it is not copied into these CC BY materials.
+
+For tricot, ClimMob and maniva themselves, see the [maniva glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md).
+
+## Research and participation
+
+| Term | Meaning | Wikipedia |
+|---|---|---|
+| **citizen science** | Research with the participation of the general public, as amateur or non-professional researchers. | [Wikipedia](<https://en.wikipedia.org/wiki/Citizen_science>) |
+| **participatory plant breeding** | Breeding in which farmers take part in the decisions and in the research at several stages. | [Wikipedia](<https://en.wikipedia.org/wiki/Plant_breeding#Participatory_plant_breeding>) |
+| **free-rider problem** | People benefit from a shared resource without contributing to it, so the resource ends up short. | [Wikipedia](<https://en.wikipedia.org/wiki/Free-rider_problem>) |
+
+## Breeding and agronomy
+
+| Term | Meaning | Wikipedia |
+|---|---|---|
+| **plant breeding** | Changing the genetic makeup of a crop to meet people's needs, mostly by selecting and crossing plants. | [Wikipedia](<https://en.wikipedia.org/wiki/Plant_breeding>) |
+| **landrace** | A traditional variety, adapted to local conditions, that farmers rather than formal breeding programmes have selected and kept. | [Wikipedia](<https://en.wikipedia.org/wiki/Landrace>) |
+| **genebank** | A facility that conserves the genetic diversity of crops and their wild relatives, often as seed stored at low temperature. | [Wikipedia](<https://en.wikipedia.org/wiki/Seed_bank>) |
+| **intercropping** | Growing two or more crops on the same plot at the same time. | [Wikipedia](<https://en.wikipedia.org/wiki/Intercropping>) |
+| **genotype by environment interaction (G×E)** | Varieties respond differently to environments, so their ranking can change from one environment to another. | [Wikipedia](<https://en.wikipedia.org/wiki/Gene%E2%80%93environment_interaction>) |
+
+## Experimental design and statistics
+
+| Term | Meaning | Wikipedia |
+|---|---|---|
+| **design of experiments** | Planning a study so that the effect of what is changed can be measured fairly, through randomization, replication and blocking. | [Wikipedia](<https://en.wikipedia.org/wiki/Design_of_experiments>) · [Glossary of experimental design](<https://en.wikipedia.org/wiki/Glossary_of_experimental_design>) |
+| **blocking** | Grouping similar experimental units into blocks, so that options are compared within each block. In tricot each farm is a block. | [Wikipedia](<https://en.wikipedia.org/wiki/Blocking_%28statistics%29>) |
+| **balanced incomplete block design** | Each block holds only some of the options, and every pair of options appears together equally often. | [Wikipedia](<https://en.wikipedia.org/wiki/Block_design>) |
+| **randomization** | Assigning options to plots or farms by chance, so that hidden differences do not favour any option. | [Wikipedia](<https://en.wikipedia.org/wiki/Random_assignment>) |
+| **Bradley–Terry and Plackett–Luce models** | Models that give each option a worth and predict the chance that it beats the others. Bradley–Terry handles pairs, Plackett–Luce handles rankings of three or more. | [Wikipedia](<https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model>) · [Pairwise comparison](<https://en.wikipedia.org/wiki/Pairwise_comparison_%28psychology%29>) |
+
+## Teaching
+
+| Term | Meaning | Wikipedia |
+|---|---|---|
+| **learning outcomes** | What a learner knows, understands and can do at the end of a course. | [Wikipedia](<https://en.wikipedia.org/wiki/Outcome-based_education>) |
+| **ECTS credits** | The European credit system. A full year of study is 60 credits, roughly 1,500 to 1,800 hours of student work. | [Wikipedia](<https://en.wikipedia.org/wiki/European_Credit_Transfer_and_Accumulation_System>) |
+| **facilitator** | Someone who guides a group's work so that everyone takes part and the group reaches its goals. | [Wikipedia](<https://en.wikipedia.org/wiki/Facilitator>) |
+
+## Crops in the examples
+
+| Crop | Scientific name | Wikipedia |
+|---|---|---|
+| **finger millet** | *Eleusine coracana* | [Wikipedia](<https://en.wikipedia.org/wiki/Eleusine_coracana>) |
+| **Bambara groundnut** | *Vigna subterranea* | [Wikipedia](<https://en.wikipedia.org/wiki/Vigna_subterranea>) |
+| **fonio** | *Digitaria exilis* | [Wikipedia](<https://en.wikipedia.org/wiki/Fonio>) |
+| **cowpea** | *Vigna unguiculata* | [Wikipedia](<https://en.wikipedia.org/wiki/Cowpea>) |
+| **peach palm** | *Bactris gasipaes* | [Wikipedia](<https://en.wikipedia.org/wiki/Bactris_gasipaes>) |

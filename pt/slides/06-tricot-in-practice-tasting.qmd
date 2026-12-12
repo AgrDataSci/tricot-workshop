@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 68%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: c32eb47
+source-commit: 34e158d
 translation: draft
 ---
 
@@ -81,11 +81,11 @@ Use chocolate, um petisco local ou um prato da cultura. Prepare de 6 a 8 opçõe
 | 8 | Teor de cacau |
 | 9 | Preferência geral |
 
-## {background-image="../../assets/img/photos/tanzania-12.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 100%" .photo}
 
 [Os resultados voltam na próxima sessão.]{.band .bottom}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: Mabel Nabateregga]{.credit}
 
 ## Obrigado {.thanks background-color="#ffffff"}
 

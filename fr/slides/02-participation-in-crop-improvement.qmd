@@ -2,12 +2,12 @@
 title: "La participation dans l'amélioration des cultures"
 description: "De Fisher et Gosset à la participation des agriculteurs et aux essais décentralisés"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-credit: "Photo : Jonathan Steinke"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 68691bd
+source-commit: 0cdf6f5
 translation: draft
 ---
 
@@ -81,7 +81,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 
 ## L'agriculture expérimentale {.split}
 
-![](../../assets/img/photos/benin-25.jpg){.half fig-alt="Agriculture expérimentale"}
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Agriculture expérimentale"}
 
 ::: {.right}
 - Des connaissances qui améliorent les pratiques agricoles
@@ -89,7 +89,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 - Les agriculteurs et les consommateurs sont les utilisateurs
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ## Défi 1 : le renouvellement des variétés
 
@@ -213,13 +213,13 @@ Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pour
 :::: {.stats}
 
 ::: {.stat}
-[1,197]{.num}
+[1 197]{.num}
 
 moyenne de 800 estimations
 :::
 
 ::: {.stat}
-[1,198]{.num}
+[1 198]{.num}
 
 poids réel du bœuf
 :::

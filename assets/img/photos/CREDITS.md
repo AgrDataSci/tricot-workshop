@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials and workshops. The other photos come from CGIAR centres and partners, credited as below. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0 or CC BY 3.0 Brazil, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -45,8 +45,16 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | benin-34.jpg | Man watering seedlings in a tricot plot with a watering can, woman and man behind, plot label B | Neil Palmer | any | yes |
 | benin-35.jpg | Two hands beside cards A, B and C and three leaves, laid on a solar panel | Neil Palmer | any | yes |
 | benin-36.jpg | Hands holding three ClimMob seed packages with QR codes | Neil Palmer | any | yes |
+| brazil-eggplant.jpg | Eggplant fruit under insect-damaged leaves in an organic plantation, Brazil | José Cruz, Agência Brasil, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:P%C3%A9_de_berinjela.jpg) (CC BY 3.0 BR) | any | yes |
+| brazil-market-cara.jpg | Market stall with yam (cará), one cut to show purple flesh, sweet potato, guava and limes, Brazil, portrait | Kauê de Sousa | any | no |
+| brazil-market-cassava.jpg | Cassava (macaxeira) sellers under the roof of a large market, Brazil, portrait | Kauê de Sousa | any | no |
+| brazil-market-roots.jpg | Market stall with sweet potato, yam (cará) and limes, shoppers behind, Brazil, portrait | Kauê de Sousa | any | no |
 | brazil-peach-palm-market.jpg | Bunches of peach palm fruit, yellow, green and red, at a market in Belém, Brazil | Kauê de Sousa | any | no |
+| cambodia-rice-transplanting.jpg | Farmers transplanting rice seedlings side by side, Cambodia | Brad Collis, DFAT photo library, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cambodian_farmers_planting_rice.jpg) (CC BY 2.0) | any | yes |
 | cassava-farmer.jpg | Man smiling, holding cassava roots in a cassava field | Georgina Smith (CIAT) | small | yes |
+| central-america-agroforest-landscape.jpg | Agroforestry landscape with shade trees and a forested hill under cloud, Honduras | Kauê de Sousa | any | no |
+| central-america-agroforest-understory.jpg | Agroforestry plot, broad-leaved crop under thin trees on a slope, Honduras | Kauê de Sousa | any | no |
+| central-america-banana-agroforest.jpg | Banana in an agroforestry system with bamboo props, Honduras, portrait | Kauê de Sousa | half | no |
 | citizen-science-kinglet.jpg | Kinglet on a twig, cropped from a BirdWise course image | Cornell Lab Bird Academy | small | ask |
 | colombia-chontaduro-tasting.jpg | Peach palm (chontaduro) tasting, cups A, B and C with ClimMob package labels, Colombia | Kauê de Sousa | any | no |
 | counting-beans-abc.jpg | Researcher weighing beans from each plot, labels B and C behind | Kauê de Sousa | small | no |
@@ -68,27 +76,48 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
 | groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | yes |
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
+| haiti-sorghum-compost.jpg | Sorghum (pitimi) harvests from four compost doses laid out side by side on a tarp, with labels and four people behind, Haiti | Vic Hinterlang, SOIL, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comparing_pitimi_(sorghum)_harvest_from_different_growing_conditions._Photo_credit-_Vic_Hinterlang_(16407057498).jpg) (CC BY 2.0) | any | yes |
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
-| honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
+| honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
 | honduras-seed-packages.jpg | Three seed bags A, B and C for package FR-35, with an observation card and a leaflet in Spanish | Jonathan Steinke | any | yes |
 | india-abc.jpg | Woman between bean plots labelled A, B and C | Rashmi Yadav (ICAR) | small | yes |
 | india-horsegram.jpg | Man squatting in a horsegram field (very small) | Rashmi Yadav (ICAR) | small | yes |
+| india-pearl-millet.jpg | Pearl millet field ready for harvest, India, black frame cropped | J'ram DJ, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_millet_crop_ready_for_harvest_rural_farm_India.jpg) (CC BY 2.0) | half | yes |
 | india-winged-bean.jpg | Winged bean rows on poles (very small) | Rashmi Yadav (ICAR) | small | yes |
+| india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
+| laos-market.jpg | Roadside fruit market under umbrellas below forested hills, Laos, portrait | Kauê de Sousa | any | no |
+| laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
+| laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
+| laos-workshop-web.jpg | tricot workshop in Laos, participants holding a web of string | Kauê de Sousa | any | no |
+| laptop-notebook.jpg | Hands writing in a notebook beside a laptop, from above | Nenad Stojković, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg) (CC BY 2.0) | any | yes |
 | lead-farmer-training.jpg | Two views of a lead farmer training in a classroom, flip charts | Béla Teeken (IITA) | small | ask |
 | maize-farmer.jpg | Man in white showing a maize plot | Anne Wangalachi (CIMMYT) | small | yes |
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
 | maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
+| mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
+| mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
+| nepal-rice-field.jpg | Rice field before harvest below a forested slope and a suspension bridge, Nepal | Kauê de Sousa | any | no |
+| nepal-rice-seedbank.jpg | Rice landrace panicles labelled in Nepali at a community seed bank, Nepal | Kauê de Sousa | any | no |
+| nepal-rice-terraces.jpg | Rice terraces above a lake and valley, Nepal, portrait | Kauê de Sousa | any | no |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
+| norway-barley-height.jpg | Ripe barley plot with a marked stick for plant height, Norway, portrait | Kauê de Sousa | any | no |
+| norway-ley-field.jpg | Grass ley field under cloud, Norway, portrait | Kauê de Sousa | any | no |
+| norway-oat-field.jpg | Ripe oat field, Norway | Kauê de Sousa | any | no |
+| norway-potato-rows.jpg | Potato rows at a research station, Norway, cropped to the field | Kauê de Sousa | any | no |
+| norway-potato-trial.jpg | Potato field with station buildings, Norway, portrait | Kauê de Sousa | half | no |
+| norway-spring-farm.jpg | Stubble field with snow in spring, red barn and forested hills, Norway, portrait | Kauê de Sousa | any | no |
+| peru-potato-huayro.jpg | Tubers of the Peruvian potato cultivar Huayro | Steven Damron, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papa_huayro_1.jpg) (CC BY 2.0) | small | yes |
 | rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
 | rice-panicles-03.jpg | Rice panicles in a ripening field, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-hand.jpg | Rice panicles resting on an open hand | Kauê de Sousa | small | no |
+| rstudio-tricot-code.jpg | RStudio on a laptop with R code that turns tricot data into rankings, portrait | Kauê de Sousa | any | no |
 | smart-phone.jpg | Woman smiling, using a tablet | Georgina Smith (CIAT) | small | yes |
 | soil-hand.jpg | Hand holding a seedling in soil, close | Georgina Smith (CIAT) | small | yes |
 | station-trial-groundnut.jpg | On-station groundnut trial with its sign, 54 plots, 18 treatments, 3 reps | Kauê de Sousa | any | no |
@@ -139,12 +168,17 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | terraced-rice-02.jpg | Ripening terraced rice, forest and mountains, landscape | Kauê de Sousa | small | no |
 | terraced-rice-shrine-01.jpg | Terraced rice with a small pagoda shrine and trees, hills behind | Kauê de Sousa | small | no |
 | terraced-rice-shrine-02.jpg | Wide view of terraced rice hills with a pagoda shrine and a stone house | Kauê de Sousa | small | no |
+| training-petunias-climmob.jpg | Three potted petunias labelled A, B and C beside a laptop and a tablet showing a ClimMob project, training course, participant name on screen blurred, portrait | Kauê de Sousa | any | no |
+| training-petunias-team.jpg | Training participants at laptops and tablets recording a petunia evaluation, a package QR label on the table, portrait | Kauê de Sousa | any | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
+| uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
+| vietnam-paddy-field.jpg | Paddy fields after transplanting, farmers at work, Vietnam | Mohri, UN-CECAR, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paddy_field,_Vietnam.jpg) (CC BY 2.0) | any | yes |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small | yes |
+| workshop-laptops-icraf.jpg | Workshop participants at laptops around a long table at ICRAF, a speaker standing, portrait | Kauê de Sousa | any | no |
 
 `maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

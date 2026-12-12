@@ -2,12 +2,12 @@
 title: "Modeli ya Plackett-Luce"
 description: "Jinsi upangaji wa daraja wa sehemu kutoka mashamba mengi unavyoungana katika kipimo kimoja cha thamani"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 40%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: d3e9f8e
+source-commit: 2103768
 translation: draft
 ---
 

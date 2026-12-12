@@ -2,12 +2,12 @@
 title: "tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula"
 description: "Tathmini ya sifa nyingi ambapo timu huchagua sifa na kurekodi mazingira"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-29.jpg
+  data-background-image: ../../assets/img/photos/norway-barley-height.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 30%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 3a40198
+source-commit: 0bdddfe
 translation: draft
 ---
 

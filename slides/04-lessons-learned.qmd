@@ -2,10 +2,10 @@
 title: "Lessons learned from tricot"
 description: "What a decade of tricot trials has shown, with examples from Tanzania and other countries"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-35.jpg
+  data-background-image: ../assets/img/photos/nepal-rice-terraces.jpg
   data-background-size: cover
-  data-background-position: "center 100%"
-  data-credit: "Photo: Neil Palmer"
+  data-background-position: "center 58%"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
 ## {background-image="../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Map of tricot trial sites by crop group"}
@@ -175,44 +175,6 @@ recovery from shocks
 
 ::: notes
 Bihar, India, Seeds for Needs, 600 households. Fig. 3 of Gotor et al. (2021), Simpson diversity index by the number of introduced rice and wheat varieties a household adopted. Participants gained 5% in rice and 11% in wheat diversity, and about 7% in recovery capacity from shocks. No baseline or randomization, so the authors used a doubly robust estimator.
-:::
-
-## Market traits drive choice
-
-::: {.stats}
-
-::: {.stat}
-[1,203]{.num}
-
-groundnut farmers
-:::
-
-::: {.stat}
-[372]{.num}
-
-bean farmers
-:::
-
-::: {.stat}
-[300]{.num}
-
-amaranth farmers
-:::
-
-::: {.stat}
-[2]{.num}
-
-groundnut releases
-:::
-
-:::
-
-[Preferences differ by zone, gender and segment.]{.lead}
-
-[Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Kadege et al. (2026) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2025.1639680><br>Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
-
-::: notes
-Groundnut, bean and amaranth trials in Tanzania. Swap in data from the country of the workshop where they exist.
 :::
 
 ## Amaranth in Benin, Mali and Tanzania

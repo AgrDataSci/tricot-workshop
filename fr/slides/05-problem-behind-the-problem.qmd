@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: c32fc1a
+source-commit: 34e158d
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [« Travaillons-nous sur le bon problème ? »]{.band .center}
 
-[Photo : Neil Palmer]{.credit}
+[Photo : José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 Le premier risque cité par Erika Hall dans Just Enough Research (2013). Demandez un exemple à la salle.
@@ -23,7 +23,7 @@ Le premier risque cité par Erika Hall dans Just Enough Research (2013). Demande
 
 ## Histoire 1. Éleusine, Ouganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Histoire 1. Éleusine, Ouganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Histoire 1. Éleusine, Ouganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,15 +49,15 @@ Post-récolte. Une bâche pour le séchage, pas un programme de sélection.
 :::
 :::
 
-[Photo : Kauê de Sousa]{.credit .left}
+[Photo : Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-La demande de caractère était réelle. La cause se trouvait après la récolte. La photo donne le contexte et ne montre pas la culture de l'histoire.
+La demande de caractère était réelle. La cause se trouvait après la récolte. La photo montre une agricultrice qui récolte de l'éleusine dans le nord de l'Ouganda.
 :::
 
 ## Histoire 2. Fonio, Nigeria et Bénin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Histoire 2. Fonio, Nigeria et Bénin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio moissonné et entassé au champ, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Conduite. Des arbres en brise-vent, avec d'autres bénéfices.
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 La réponse par la sélection n'est pas fausse, ce n'est simplement pas l'option la moins chère. La photo donne le contexte et ne montre pas la culture de l'histoire.
@@ -125,7 +125,7 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 
 ## Questionner le problème signalé {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionner le problème signalé"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Questionner le problème signalé"}
 
 ::: {.right}
 - Le problème de qui ?
@@ -134,7 +134,7 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 - Qu'ont essayé les agriculteurs ?
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

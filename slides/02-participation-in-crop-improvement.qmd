@@ -2,10 +2,10 @@
 title: "Participation in crop improvement"
 description: "From Fisher and Gosset to farmer participation and decentralized testing"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/tanzania-05.jpg
+  data-background-image: ../assets/img/photos/honduras-feedback-meeting.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Jonathan Steinke"
 ---
 
 ## {background-image="../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
@@ -78,7 +78,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ## Experimental agriculture {.split}
 
-![](../assets/img/photos/benin-25.jpg){.half fig-alt="Experimental agriculture"}
+![](../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Experimental agriculture"}
 
 ::: {.right}
 - Knowledge that improves farming practice
@@ -86,7 +86,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 - Farmers and consumers are the users
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## Challenge 1: variety turnover
 

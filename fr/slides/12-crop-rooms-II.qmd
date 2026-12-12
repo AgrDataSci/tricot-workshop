@@ -2,12 +2,12 @@
 title: "Groupes de travail par culture II. Espace des solutions et questions de recherche"
 description: "Situer les options sur quatre catégories, choisir les caractères et écrire la question de recherche"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-06.jpg
+  data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-credit: "Photo : Kauê de Sousa"
 source: slides/12-crop-rooms-II.qmd
-source-commit: c32fc1a
+source-commit: a30ad01
 translation: draft
 ---
 

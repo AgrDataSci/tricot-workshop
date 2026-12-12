@@ -38,5 +38,5 @@
 <rect x="1010" y="310" width="56" height="56" rx="12" fill="#1b9e77"/><text x="1038.0" y="348.08" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
 <rect x="1076" y="310" width="56" height="56" rx="12" fill="#cfdcca"/><text x="1104.0" y="348.08" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
 <rect x="1006" y="306" width="64" height="64" rx="14" fill="none" stroke="#34512f" stroke-width="4"/>
-<text x="780" y="480" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="normal" fill="#34512f" text-anchor="start">Um ranqueamento, inteiro</text>
+<text x="780" y="480" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="normal" fill="#34512f" text-anchor="start">Um ranking, inteiro</text>
 </svg>

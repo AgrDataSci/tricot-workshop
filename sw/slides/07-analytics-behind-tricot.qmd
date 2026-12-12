@@ -2,12 +2,12 @@
 title: "Uchambuzi nyuma ya data ya tricot"
 description: "Jinsi modeli ya Plackett-Luce inavyogeuza upangaji wa daraja usio kamili kuwa majibu, kwa kifurushi cha R gosset"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-27.jpg
+  data-background-image: ../../assets/img/photos/haiti-sorghum-compost.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Vic Hinterlang, SOIL (CC BY 2.0)"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 302ff18
+source-commit: 4b42a76
 translation: draft
 ---
 

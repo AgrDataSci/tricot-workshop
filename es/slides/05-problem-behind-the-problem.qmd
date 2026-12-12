@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: c32fc1a
+source-commit: 34e158d
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [“¿Estamos trabajando en el problema correcto?”]{.band .center}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 El primer riesgo que menciona Erika Hall en Just Enough Research (2013). Pida un ejemplo a la sala.
@@ -23,7 +23,7 @@ El primer riesgo que menciona Erika Hall en Just Enough Research (2013). Pida un
 
 ## Historia 1. Mijo africano, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Historia 1. Mijo africano, Uganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Historia 1. Mijo africano, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,15 +49,15 @@ Poscosecha. Una lona para secar, no un programa de mejoramiento.
 :::
 :::
 
-[Foto: Kauê de Sousa]{.credit .left}
+[Foto: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-La demanda de característica era real. La causa estaba después de la cosecha. La foto da el contexto y no muestra el cultivo de la historia.
+La demanda de característica era real. La causa estaba después de la cosecha. La foto muestra a una agricultora cosechando mijo africano en el norte de Uganda.
 :::
 
 ## Historia 2. Fonio, Nigeria y Benín {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Historia 2. Fonio, Nigeria y Benín"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio cosechado y apilado en el campo, Malí"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Manejo. Árboles como cortavientos, con otros beneficios.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 La respuesta del mejoramiento no está mal, solo no es la opción más barata. La foto da el contexto y no muestra el cultivo de la historia.
@@ -125,7 +125,7 @@ Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en u
 
 ## Cuestionar el problema reportado {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Cuestionar el problema reportado"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Cuestionar el problema reportado"}
 
 ::: {.right}
 - ¿De quién es el problema?
@@ -134,7 +134,7 @@ Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en u
 - ¿Qué han probado los agricultores?
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

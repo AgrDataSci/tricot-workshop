@@ -124,6 +124,38 @@ Provisional, for WorldVeg to confirm.
 - Overflow scan of every translated slide (Playwright, 1600 by 900), no text wider than its box. Title and group slides checked by eye in Portuguese and Swahili.
 - Group guides rebuilt, pages checked by eye in English, Portuguese and Swahili.
 
+## Second round, 12 December 2026
+
+Changes from Kauê's read of the Portuguese site.
+
+- pt. The noun is now "ranking", as used in Brazil, in place of "ranqueamento" (88 places, one figure label). The verbs "ranquear" and "ranqueiam" stay.
+- pt. maniva is feminine ("a maniva", "da maniva", "à maniva"), 35 places. The es and fr texts already use maniva without an article.
+- pt. "Oficina Analisar" is now "Oficina de análise de dados" in the agenda and the facilitator guide. "Faça-a" is rewritten.
+- pt. Finger millet is "milheto" in session 05, session 10 and the group guide I.
+- All languages. Citizen science now follows the Wikipedia definition, research with the participation of the general public as amateur or non-professional researchers, with the Wikipedia link in the session 03 references. The earlier caption read as a lack of training.
+- All languages. The session 13 cost table names its case, potato in Rwanda.
+- All languages. The session 04 slide "Market traits drive choice" is removed.
+- sw. The new citizen science caption needs a WorldVeg check.
+
+## Wikipedia term check, 12 December 2026
+
+Glossary and deck terms compared with the French, Spanish, Portuguese and Swahili Wikipedias, about 40 terms across crops, statistics and design, agronomy and teaching.
+
+- pt. Finger millet is "eleusine". In Brazil "milheto" names pearl millet, so it would mislead.
+- es. Free riders are "polizones", the term Wikipedia uses for the free-rider problem.
+- Glossary. "local variety" is the local check, the farmer's own variety. Landrace stays es "criolla", pt "crioula", as the decks already have it. Finger millet added as a row.
+- Matching Wikipedia, no change. Crops (éleusine, mijo africano, ulezi, pois bambara, njugu mawe, kunde, caupí, feijão-caupi, pupunha, chontaduro, fonio). Design (plan en blocs incomplets équilibrés, delineamento em blocos casualizados, diseño de bloques incompletos, casualização, interacción genotipo-ambiente). Agronomy (culture associée, cultivo asociado, consórcio, mejoramiento genético, amélioration des plantes, banco de germoplasma, ugani). Teaching (acquis d'apprentissage, resultados de aprendizaje, resultados de aprendizagem, facilitateur, facilitador, ECTS).
+- For reviewers. fr Wikipedia titles citizen science "sciences participatives" (Rachel). sw Wikipedia writes fonio as "mfonio" (WorldVeg). Swahili statistics terms have no Wikipedia articles.
+
+## Wikipedia follow-up, 12 December 2026
+
+- Place names. es and pt write Ruanda in the session 04 cost table. sw writes Ecuador, while Swahili Wikipedia lists the country as Ekuador. WorldVeg to choose.
+- Numbers. fr, es and pt tables, big numbers and formulas now use the decimal comma. Thousands use a non-breaking space in fr and a point in es and pt. Two figures (session 11 checks analysis, session 24 climate window) have decimal-comma ticks in those languages. sw keeps the English style.
+- French typography. Spaces before ? ! : ; and guillemets already follow French usage. Spanish opening ¿ and ¡ already present.
+- pt. "classificação" for a farmer's ranking became "ranking" in session 04, session 11 and the session 11 figures.
+- New page, glossary.qmd in five languages, linked from the preparation page. Meanings are paraphrased, since Wikipedia is CC BY-SA, and each row links to the article in that language or to English.
+- Photos. Commons candidates with checked licences are listed for Kauê. Nothing downloaded.
+
 ## Not reviewed in this round
 
 - A line-by-line read of the 25 decks, their notes and figure labels in each language.

@@ -7,23 +7,23 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: c32fc1a
+source-commit: 34e158d
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [“Estamos trabalhando no problema certo?”]{.band .center}
 
-[Foto: Neil Palmer]{.credit}
+[Foto: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 O primeiro risco que Erika Hall lista em Just Enough Research (2013). Peça um exemplo à sala.
 :::
 
-## História 1. Eleusine (finger millet), Uganda {.split}
+## História 1. Eleusine, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="História 1. Eleusine (finger millet), Uganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="História 1. Eleusine, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,15 +49,15 @@ Pós-colheita. Uma lona para secagem, não um programa de melhoramento.
 :::
 :::
 
-[Foto: Kauê de Sousa]{.credit .left}
+[Foto: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-A demanda pela característica era real. A causa estava depois da colheita. A foto dá o contexto e não mostra a cultura da história.
+A demanda pela característica era real. A causa estava depois da colheita. A foto mostra uma agricultora colhendo eleusine no norte de Uganda.
 :::
 
 ## História 2. Fonio, Nigéria e Benin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="História 2. Fonio, Nigéria e Benin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio colhido e empilhado no campo, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Manejo. Árvores como quebra-ventos, com outros benefícios.
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 A resposta do melhoramento não está errada, só não é a opção mais barata. A foto dá o contexto e não mostra a cultura da história.
@@ -125,7 +125,7 @@ Os biopesticidas tratam o sintoma. A foto mostra frutos de pupunha em uma feira 
 
 ## Questionar o problema relatado {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionar o problema relatado"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Questionar o problema relatado"}
 
 ::: {.right}
 - De quem é o problema?
@@ -134,7 +134,7 @@ Os biopesticidas tratam o sintoma. A foto mostra frutos de pupunha em uma feira 
 - O que os agricultores já tentaram?
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 
@@ -220,7 +220,7 @@ Os agricultores respondem primeiro, a equipe técnica depois. van Asten e colega
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram ranqueamentos parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho por cultura, pergunte como cada explicação foi encontrada.
+Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram rankings parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho por cultura, pergunte como cada explicação foi encontrada.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}

@@ -2,12 +2,12 @@
 title: "El modelo de Plackett-Luce"
 description: "Cómo las clasificaciones parciales de muchas fincas se unen en una sola escala de valor"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 40%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: d3e9f8e
+source-commit: 2103768
 translation: draft
 ---
 
@@ -57,9 +57,9 @@ Bradley-Terry es el caso particular de Plackett-Luce para pares. Dividir una cla
 
 ## Un ejemplo resuelto {.big-list}
 
-[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
 
-[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
 
 - El modelo encuentra los valores que hacen más probables las clasificaciones observadas
 

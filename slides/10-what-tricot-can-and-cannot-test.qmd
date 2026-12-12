@@ -2,10 +2,10 @@
 title: "What tricot can and cannot test"
 description: "Varieties, practices, food products and concepts, the fit check, and the alternatives"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-26.jpg
+  data-background-image: ../assets/img/photos/mexico-milpa.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-credit: "Photo: Feria de Productores (CC BY 2.0)"
 ---
 
 ## Four kinds of options
@@ -86,7 +86,7 @@ Eight product concepts for hybrid maize seed. Each concept stands for a change i
 
 ## Where tricot struggles {.split}
 
-![](../assets/img/photos/tanzania-28.jpg){.half fig-alt="Where tricot struggles"}
+![](../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Where tricot struggles"}
 
 ::: {.right}
 - Practices, harder than varieties
@@ -96,7 +96,7 @@ Eight product concepts for hybrid maize seed. Each concept stands for a change i
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## Back to the three stories
 

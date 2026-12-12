@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: 17f1590
+source-commit: a30ad01
 translation: draft
 ---
 
@@ -92,7 +92,7 @@ translation: draft
 [[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
 
 ::: notes
-Uma testemunha é uma variedade já conhecida, que serve de régua para as novas opções. O tricot usa dois tipos. As testemunhas integradas fazem parte das opções. O agricultor não sabe qual parcela tem a testemunha e a classifica junto com as outras duas, então cada propriedade traz evidência de como as novas opções se comparam com a mesma testemunha. A testemunha local é a variedade do agricultor, plantada como quarta parcela ao lado das três. Ela muda de uma propriedade para outra, por isso não é classificada com A, B e C. Em vez disso, o agricultor diz, para cada opção, se foi melhor ou pior que a variedade local. O manual pede para não tratar a variedade local como uma quarta opção D na classificação.
+Uma testemunha é uma variedade já conhecida, que serve de régua para as novas opções. O tricot usa dois tipos. As testemunhas integradas fazem parte das opções. O agricultor não sabe qual parcela tem a testemunha e a classifica junto com as outras duas, então cada propriedade traz evidência de como as novas opções se comparam com a mesma testemunha. A testemunha local é a variedade do agricultor, plantada como quarta parcela ao lado das três. Ela muda de uma propriedade para outra, por isso não é classificada com A, B e C. Em vez disso, o agricultor diz, para cada opção, se foi melhor ou pior que a variedade local. O manual pede para não tratar a variedade local como uma quarta opção D no ranking.
 :::
 
 ## Escolher as testemunhas integradas
@@ -133,14 +133,14 @@ Parta do perfil de produto-alvo. Suas referências são as variedades que um nov
 
 ## Como a análise usa as testemunhas {.gslide}
 
-![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Uma propriedade de 300 em destaque. Cada propriedade dá uma classificação de três e três pares com Local, e todas entram num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
+![](../../assets/img/figures/11/checks-analysis.pt.svg){.gfig fig-alt="Uma propriedade de 300 em destaque. Cada propriedade dá um ranking de três e três pares com Local, e todas entram num só modelo. O resultado mostra o log-valor de cada opção e de Local, com a testemunha fixada em zero"}
 
 [As duas testemunhas entram num só modelo. Local é mais um item, então cada opção é comparada com a testemunha e com o que os agricultores plantam.]{.lead}
 
 [[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
 
 ::: notes
-Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá uma classificação de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira uma classificação de dois, a opção contra um item chamado Local, e as quatro classificações entram no mesmo objeto de classificações. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe as quatro classificações por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas. O gráfico mostra o log-valor com a testemunha fixada em zero. As opções à direita da linha são preferidas à testemunha, e as barras mostram a incerteza.
+Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Cada agricultor dá um ranking de três, da melhor à pior, e três comparações com a variedade local. Cada comparação vira um ranking de dois, a opção contra um item chamado Local, e os quatro rankings entram no mesmo objeto de rankings. Local é então estimado como qualquer variedade, na mesma escala de valor das opções e das testemunhas integradas, e pode ser usado como referência. Para modelar o efeito do ambiente com uma árvore de Plackett-Luce, agrupe os quatro rankings por agricultor, para que a árvore separe agricultores e não comparações soltas. gosset::rank_tricot() faz essa preparação com o argumento additional.rank, e gosset::reliability() dá então a probabilidade de uma opção ser preferida à testemunha ou a Local, sendo 0,5 empate. Como Local é uma variedade diferente em cada propriedade, ele representa o que os agricultores plantam hoje, não uma variedade específica. No exemplo, B fica em primeiro, Local fica acima da testemunha de mercado e C fica abaixo de ambas. O gráfico mostra o log-valor com a testemunha fixada em zero. As opções à direita da linha são preferidas à testemunha, e as barras mostram a incerteza.
 :::
 
 ## Escolher os ambientes
@@ -175,7 +175,7 @@ Alguns participantes acham o exemplo da altitude abstrato. Use duas agroecologia
 
 ## Quem participa {.split}
 
-![](../../assets/img/photos/tanzania-05.jpg){.half fig-alt="Quem participa"}
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Quem participa"}
 
 ::: {.right}
 - Planejar a amostra, não sorteá-la ao acaso
@@ -183,7 +183,7 @@ Alguns participantes acham o exemplo da altitude abstrato. Use duas agroecologia
 - Depois atribuir as opções ao acaso
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Asian Development Bank (CC BY 2.0)]{.credit .left}
 
 [Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
 
@@ -262,7 +262,7 @@ Uma mulher e um homem classificam cada momento do mesmo ensaio
 [Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
-A abordagem de grupo de tarefa, dos ensaios de mandioca do IITA e do NRCRI na Nigéria. As plantas foram classificadas pelo agricultor que conduzia o ensaio, o gari e o eba pela processadora ou pelo processador da família, incluindo pessoas pagas para processar. Depois, a família escolheu junta qual variedade plantar de novo. As díades, uma mulher e um homem por ensaio, comparam as classificações de mulheres e homens nas mesmas parcelas, com a propriedade constante.
+A abordagem de grupo de tarefa, dos ensaios de mandioca do IITA e do NRCRI na Nigéria. As plantas foram classificadas pelo agricultor que conduzia o ensaio, o gari e o eba pela processadora ou pelo processador da família, incluindo pessoas pagas para processar. Depois, a família escolheu junta qual variedade plantar de novo. As díades, uma mulher e um homem por ensaio, comparam os rankings de mulheres e homens nas mesmas parcelas, com a propriedade constante.
 :::
 
 ## O agricultor líder {.inset}
@@ -338,11 +338,11 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 É uma amostra estratificada. Primeiro descubra quem forma o segmento de mercado, por exemplo com uma pesquisa ou o perfil de produto. Se 70% de quem planta e processa a cultura para esse segmento são mulheres, cerca de 70% dos agricultores do ensaio devem ser mulheres. Uma taxa fixa de 50-50 sobrerrepresenta um grupo e sub-representa o outro, e os resultados descrevem uma população que não existe. Use a mesma lógica para outros grupos que importam, como idade ou tarefa, e registre o grupo de cada agricultor para que a análise possa compará-los.
 :::
 
-## Pergunte ao maniva {.askslide}
+## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Quer apoio para escolher testemunhas, locais e participantes? Pergunte ao maniva.]{.lead}
+[Quer apoio para escolher testemunhas, locais e participantes? Pergunte à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
@@ -351,7 +351,7 @@ Hauser e colegas mostram que os agricultores que entram na pesquisa participativ
 [Cole o link em um assistente de IA com acesso à web e descreva o seu ensaio.]{.paste}
 
 ::: notes
-O maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
+A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da sua base de conhecimento e dos seus fluxos de análise. Mostre ao vivo se houver conexão.
 :::
 
 ## Para aprender mais

@@ -2,16 +2,16 @@
 title: "Análise sem código no R-Instat"
 description: "O menu Tricot do R-Instat, uma interface gratuita para o R, para equipes que não escrevem código"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-34.jpg
+  data-background-image: ../../assets/img/photos/norway-ley-field.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 60%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: 7519fcc
+source-commit: 2103768
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/ecuador-workshop-05.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/training-petunias-team.jpg" background-size="cover" background-position="center 45%" .photo}
 
 [Os mesmos modelos, com menus em vez de código.]{.band .bottom}
 
@@ -92,7 +92,7 @@ Equipes que não programam, no Windows, aprendendo a análise passo a passo
 ::: {.card .alt}
 [R ou Python]{.ch}
 
-Projetos reprodutíveis, os casos de uso do maniva, assistentes de IA
+Projetos reprodutíveis, os casos de uso da maniva, assistentes de IA
 :::
 
 :::

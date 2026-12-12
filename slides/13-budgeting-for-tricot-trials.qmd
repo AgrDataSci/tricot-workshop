@@ -170,7 +170,7 @@ Walk through the template sheet by sheet. The overview sums the costs, and the l
 Beans in Tanzania. Plots had 4 rows of 22 plants, later cut to 4 rows of 16 to match the seed available. The Seed required sheet of the costing template runs this calculation for each variety.
 :::
 
-## Main cost drivers
+## Main cost drivers, potato in Rwanda
 
 | Component | Trial cost (USD) | Share | Per farmer (USD) |
 |---|---|---|---|
@@ -182,7 +182,7 @@ Beans in Tanzania. Plots had 4 rows of 22 plants, later cut to 4 rows of 16 to m
 | Travel allowance | 764 | 4.9% | 6.95 |
 | Total | 15,644 |  | 142.22 |
 
-[Example trial, 110 farmers <https://hdl.handle.net/10568/182411>]{.cite}
+[Potato in Rwanda, 110 farmers <https://hdl.handle.net/10568/182411>]{.cite}
 
 ## Hands-on
 

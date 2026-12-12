@@ -2,12 +2,12 @@
 title: "Kile ambacho tricot inaweza na haiwezi kupima"
 description: "Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-image: ../../assets/img/photos/mexico-milpa.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: fd53965
+source-commit: 0bdddfe
 translation: draft
 ---
 
@@ -89,7 +89,7 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 
 ## Pale tricot inapopata shida {.split}
 
-![](../../assets/img/photos/tanzania-28.jpg){.half fig-alt="Pale tricot inapopata shida"}
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Pale tricot inapopata shida"}
 
 ::: {.right}
 - Mbinu, ngumu kuliko aina
@@ -99,7 +99,7 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 [Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ## Turudi kwenye hadithi tatu
 

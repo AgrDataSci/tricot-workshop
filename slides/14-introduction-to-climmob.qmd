@@ -2,10 +2,10 @@
 title: "Introduction to ClimMob"
 description: "What ClimMob does across the trial, who does what, and the three phases of a project"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/benin-06.jpg
+  data-background-image: ../assets/img/photos/training-petunias-climmob.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo: Neil Palmer"
+  data-background-position: "center 20%"
+  data-credit: "Photo: Kauê de Sousa"
 ---
 
 ## ClimMob and tricot

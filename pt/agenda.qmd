@@ -11,7 +11,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | Programa | Para | Duração | Sessões | Quando |
 |---|---|---|---|---|
 | Oficina de planejamento | Equipes de projeto e profissionais | 4 dias | 01 a 19 | Antes do ensaio |
-| Oficina Analisar | Analistas e gestores de dados | 1 ou 2 dias | 20 a 25 | Depois do primeiro ensaio |
+| Oficina de análise de dados | Analistas e gestores de dados | 1 ou 2 dias | 20 a 25 | Depois do primeiro ensaio |
 | Curso completo | Estudantes | 1 ou 2 semanas | 01 a 25, e um projeto | A qualquer momento |
 
 ::: {.panel-tabset}
@@ -73,9 +73,9 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 
 Planejamento do projeto e avaliação da oficina, só para as equipes do projeto.
 
-## Oficina Analisar
+## Oficina de análise de dados
 
-**Agricultura experimental baseada em dados.** Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
+**Agricultura experimental baseada em dados.** Realize a oficina quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
 
 ::: {.day-head}
 ### Dia 1. Analisar
@@ -85,7 +85,7 @@ Planejamento do projeto e avaliação da oficina, só para as equipes do projeto
 |---|---|---|---|
 | 09:00 | Preparar um projeto de análise | FacilitadorOficina | [abrir](slides/20-analysis-project-setup.qmd) |
 | 09:45 | O modelo de Plackett-Luce | FacilitadorOficina | [abrir](slides/21-plackett-luce-model.qmd) |
-| 10:45 | Do ClimMob aos ranqueamentos | FacilitadorOficina | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 10:45 | Do ClimMob aos rankings | FacilitadorOficina | [abrir](slides/22-from-climmob-to-rankings.qmd) |
 | 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-varieties-which-traits.qmd) |
 | 14:30 | Quem prefere o quê, e onde | FacilitadorOficina | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Análise sem código no R-Instat | FacilitadorOficina | [abrir](slides/25-analysis-in-r-instat.qmd) |
@@ -127,7 +127,7 @@ A semana 1 segue os horários das outras duas abas, com a análise distribuída 
 | Dia | Trabalho |
 |---|-----------------|
 | 1 | Escolher um ensaio do tricot-data, sozinho ou em dupla, e definir a pergunta de pesquisa |
-| 2 | Construir os ranqueamentos e ajustar o modelo |
+| 2 | Construir os rankings e ajustar o modelo |
 | 3 | Comparar opções e características, e depois testar grupos e clima |
 | 4 | Redigir a análise |
 | 5 | Apresentações e encerramento |

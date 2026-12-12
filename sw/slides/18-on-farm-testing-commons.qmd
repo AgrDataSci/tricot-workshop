@@ -2,12 +2,12 @@
 title: "Rasilimali za pamoja za majaribio shambani"
 description: "maniva, data huria ya tricot, mtiririko wa uchambuzi, hazina ya maarifa na kitabu cha mwongozo"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
-source-commit: 3a40198
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -117,17 +117,25 @@ nchi
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
-## Kitabu cha mwongozo {.split}
+## Kitabu cha mwongozo
 
-![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Kitabu cha mwongozo"}
+::: {.stats}
 
-::: {.right}
-- Sura kumi na tatu, hatua kumi
-- Vikokotoo na SOP
-- [learn.climmob.net](https://learn.climmob.net)
+::: {.stat}
+[13]{.num}
+
+sura
 :::
 
-[Picha: Mabel Nabateregga]{.credit .left}
+::: {.stat}
+[10]{.num}
+
+hatua
+:::
+
+:::
+
+Vikokotoo na SOP kwenye [learn.climmob.net](https://learn.climmob.net)
 
 ## Jaribu na kesi yako
 

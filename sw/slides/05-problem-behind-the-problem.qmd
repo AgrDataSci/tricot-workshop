@@ -7,15 +7,15 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: c32fc1a
+source-commit: 34e158d
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/tanzania-08.jpg" background-size="cover" background-position="center" .photo}
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
 
 [“Je, tunashughulikia tatizo sahihi?”]{.band .center}
 
-[Picha: Neil Palmer]{.credit}
+[Picha: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
 
 ::: notes
 Hatari ya kwanza anayoitaja Erika Hall katika Just Enough Research (2013). Waombe washiriki mfano mmoja.
@@ -23,7 +23,7 @@ Hatari ya kwanza anayoitaja Erika Hall katika Just Enough Research (2013). Waomb
 
 ## Hadithi 1. Ulezi, Uganda {.split}
 
-![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Hadithi 1. Ulezi, Uganda"}
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Hadithi 1. Ulezi, Uganda"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -49,15 +49,15 @@ Baada ya mavuno. Turubai la kukaushia, si mpango wa uboreshaji wa kijenetiki wa 
 :::
 :::
 
-[Picha: Kauê de Sousa]{.credit .left}
+[Picha: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
 
 ::: notes
-Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inatoa muktadha na haionyeshi zao la hadithi.
+Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inaonyesha mkulima akivuna ulezi kaskazini mwa Uganda.
 :::
 
 ## Hadithi 2. Fonio, Nigeria na Benin {.split}
 
-![](../../assets/img/photos/benin-24.jpg){.half fig-alt="Hadithi 2. Fonio, Nigeria na Benin"}
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio iliyovunwa na kurundikwa shambani, Mali"}
 
 ::: {.right}
 ::: {.flow .vertical}
@@ -83,7 +83,7 @@ Usimamizi. Miti ya kuzuia upepo, yenye faida nyingine.
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Toujours Passages (CC BY 2.0)]{.credit .left}
 
 ::: notes
 Jibu la uboreshaji wa kijenetiki wa mazao si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
@@ -125,7 +125,7 @@ Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pic
 
 ## Hoji tatizo lililoripotiwa {.split}
 
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
 
 ::: {.right}
 - Ni tatizo la nani?
@@ -134,7 +134,7 @@ Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pic
 - Wakulima wamejaribu nini?
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: J'ram DJ (CC BY 2.0)]{.credit .left}
 
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 

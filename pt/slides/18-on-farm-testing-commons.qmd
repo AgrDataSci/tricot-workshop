@@ -2,12 +2,12 @@
 title: "Os bens comuns dos ensaios na propriedade"
 description: "maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-16.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
-source-commit: 3a40198
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -117,17 +117,25 @@ países
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
-## O manual {.split}
+## O manual
 
-![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="O manual"}
+::: {.stats}
 
-::: {.right}
-- Treze capítulos, dez passos
-- Calculadoras e SOPs
-- [learn.climmob.net](https://learn.climmob.net)
+::: {.stat}
+[13]{.num}
+
+capítulos
 :::
 
-[Foto: Mabel Nabateregga]{.credit .left}
+::: {.stat}
+[10]{.num}
+
+passos
+:::
+
+:::
+
+Calculadoras e SOPs em [learn.climmob.net](https://learn.climmob.net)
 
 ## Experimente com o seu caso
 
