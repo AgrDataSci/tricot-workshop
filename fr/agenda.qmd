@@ -2,7 +2,7 @@
 title: "Programme type"
 subtitle: "Lieu, du JJ/MM au JJ/MM AAAA, Ville, Pays"
 source: agenda.qmd
-source-commit: e6a63f5
+source-commit: a02f7ef
 translation: draft
 ---
 

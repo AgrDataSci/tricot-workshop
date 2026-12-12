@@ -2,7 +2,7 @@
 title: "Agenda de ejemplo"
 subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
 source: agenda.qmd
-source-commit: e6a63f5
+source-commit: a02f7ef
 translation: draft
 ---
 
