@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 992dfe3
+source-commit: 671bf54
 translation: draft
 ---
 

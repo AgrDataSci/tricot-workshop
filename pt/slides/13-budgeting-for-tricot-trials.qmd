@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 5002e09
+source-commit: 671bf54
 translation: draft
 ---
 

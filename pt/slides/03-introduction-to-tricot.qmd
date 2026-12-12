@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 7ee3e10
+source-commit: 671bf54
 translation: draft
 ---
 
