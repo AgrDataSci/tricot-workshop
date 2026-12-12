@@ -122,6 +122,16 @@ mod = pl.PlackettLuce(R)
 validate.rankings sets to zero the rows with ties, missing values or letters other than A, B and C. The rows stay, so the rankings keep their link with the covariates of each farm. Count how many were set aside and report it.
 :::
 
+## The farmer's own variety joins the ranking {.gslide}
+
+![](../assets/img/figures/11/checks-analysis.svg){.gfig fig-alt="Three steps. What the farmer says, best B and worst the check, with A and B better than her own variety. What ClimMob builds, one ranking per farm plus three pairs with Local. All farms together, one model with log-worth for each option, Local in purple and the check in orange."}
+
+[From session 11, illustrative numbers]{.cite}
+
+::: notes
+Each farmer also says whether each option is better or worse than the variety she grows. ClimMob adds these answers as three extra pairs per farm, with Local as one more item, and one model then places the farmer's own variety on the same scale as the options and the check.
+:::
+
 ## Add the comparison with the local variety {.codeslide}
 
 ::: {.panel-tabset}
@@ -152,28 +162,18 @@ G = pg.rank_tricot(beans,
 Each farmer also said whether each option was better or worse than the variety they grow. These answers enter as three extra pairs per farm, with Local as one more item. group = TRUE keeps all rankings of one farm together, which the trees in session 24 need.
 :::
 
-## Check before you fit
+## Check before you fit {.inset}
 
-::: {.flow}
+::: {.pic}
+![](../assets/img/photos/honduras-observation-card.jpg){fig-alt="Hand marking a Spanish observation card, close"}
 
-::: {.step}
-[Count]{.chev}
-
-Rows set aside for ties or missing values
+[Photo: Jonathan Steinke]{.credit-small}
 :::
 
-::: {.step}
-[Overall]{.chev}
-
-The most recent overall question
-:::
-
-::: {.step}
-[Network]{.chev}
-
-Every option linked to the others
-:::
-
+::: {.right}
+- Count the rows set aside for ties or missing values
+- Use the most recent overall question
+- Check every option links to the others
 :::
 
 [Ranking decision record, tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md>]{.cite}
@@ -182,9 +182,12 @@ Every option linked to the others
 A ClimMob project can hold only one question coded overall. Later overall questions carry codes such as generalappreciation or generalpreference. Use the most recent overall question as overall preference, and say which one you used. Use grownext only when there is no overall question.
 :::
 
-## Hands-on
+## Hands-on {.split}
 
-::: {.flow}
+![](../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Chocolate tasting packages with ClimMob QR labels, pieces coded A, B and C, Arusha"}
+
+::: {.right}
+::: {.flow .vertical}
 
 ::: {.step}
 [Get]{.chev}
@@ -205,6 +208,9 @@ Valid rows and participants per option
 :::
 
 :::
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
 The facilitator shares an API key with read access to the ClimMob training project of the tasting exercise. Teams without a connection use a trial of their crop from tricot-data.

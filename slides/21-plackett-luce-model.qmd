@@ -14,31 +14,17 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
-## One answer, one ranking
+## One answer, one ranking {.figtext}
 
-::: {.flow}
-
-::: {.step}
-[Best]{.chev}
-
-C
+::: {.fig}
+![](../assets/img/figures/03/observation-card.svg){fig-alt="Observation card of package FR-35. Best leaf development C, worst A. Best in winding B, worst C."}
 :::
 
-::: {.step}
-[Middle]{.chev}
-
-B
+::: {.right}
+- Best leaf development is C, worst is A
+- So B is in the middle
+- $C \succ B \succ A$, a full ranking of three
 :::
-
-::: {.step}
-[Worst]{.chev}
-
-A
-:::
-
-:::
-
-[$C \succ B \succ A$, read as C is preferred over B, and B over A]{.lead}
 
 ::: notes
 With three options, the best and the worst fix the middle. So each tricot answer is a complete ranking of the three options the farmer received. The farm is an incomplete block, because it saw three options out of many.

@@ -77,9 +77,12 @@ The use case writes all three to output/variety-preference.csv. Beating the chec
 Kendall tau compares each trait ranking with the overall ranking of the same farmer. A trait can look important only because it goes with another one. The partial correlation takes the other traits into account. Here colour has a small link with overall that disappears once yield and taste are in the model.
 :::
 
-## Just enough data
+## Just enough data {.split}
 
-::: {.flow}
+![](../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="Farmer holding an observation card among bean plots A, B and C"}
+
+::: {.right}
+::: {.flow .vertical}
 
 ::: {.step}
 [Season 1]{.chev}
@@ -100,14 +103,20 @@ Keep those, plus overall
 :::
 
 :::
+:::
+
+[Photo: Jonathan Steinke]{.credit .left}
 
 ::: notes
 After one or two seasons, the correlation with overall shows which traits drive preference. Keep those and the core traits, overall, marketability and yield, and drop the rest. Fewer questions mean better answers. See session 17.
 :::
 
-## Hands-on
+## Hands-on {.split}
 
-::: {.flow}
+![](../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Facilitator speaking to a seated group, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
 
 ::: {.step}
 [Run]{.chev}
@@ -128,6 +137,9 @@ One sentence for a breeder
 :::
 
 :::
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
 The sentence names the options that beat the check, how sure the team is, and the traits behind the choice. For example, which options a breeder should test again next season, and on which traits.

@@ -14,25 +14,31 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
-## Two ways in
+## Two ways in {.split}
 
-::: {.cards}
+![](../assets/img/photos/tanzania-03.jpg){.half fig-alt="Woman showing amaranth plots to three visitors"}
 
-::: {.card}
-[Groups in the design]{.ch}
+::: {.right}
+::: {.flow .vertical}
 
-Women and men, districts. Split and compare with a likelihood ratio.
+::: {.step}
+[Groups]{.chev}
+
+Women and men, districts. Split and compare
 :::
 
-::: {.card .alt}
-[Covariates of each farm]{.ch}
+::: {.step}
+[Farm data]{.chev}
 
-Climate, soil, how people farm. Let a Plackett-Luce tree find the split.
+Climate, soil, how people farm. A tree finds the split
 :::
 
 :::
+:::
 
-[Socioeconomic heterogeneity and climate decision records, tricot-analysis-workflows <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions>]{.cite}
+[Photo: Neil Palmer]{.credit .left}
+
+[Socioeconomic heterogeneity and climate decision records <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions>]{.cite}
 
 ## Do women and men rank differently? {.codeslide}
 
@@ -60,28 +66,18 @@ pg.likelihood_ratio(G, split=gender)
 The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the ClimMob report. Report the size of every group, including those left out. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
 :::
 
-## A group, or a place?
+## A group, or a place? {.inset}
 
-::: {.flow}
+::: {.pic}
+![](../assets/img/photos/farmers-maize-group.jpg){fig-alt="Group of farmers discussing in a dry maize field"}
 
-::: {.step}
-[Cross]{.chev}
-
-Group against site or district
+[Photo: Stephanie Malyon (CIAT)]{.credit-small}
 :::
 
-::: {.step}
-[Flag]{.chev}
-
-Cramér's V above 0.3
-:::
-
-::: {.step}
-[Test within]{.chev}
-
-Compare groups inside each site
-:::
-
+::: {.right}
+- Cross the group with site or district
+- Flag a Cramér's V above 0.3
+- Compare groups inside each site
 :::
 
 [Do user groups prefer different varieties? <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties>]{.cite}
@@ -107,28 +103,16 @@ When women were recruited mostly in some districts, a difference between women a
 The tree tests every climate index and splits the farms where the ranking changes most. On these synthetic data it splits on the hottest day between planting and flowering. A single ranking for all farms would have hidden the two varieties that do well in hot places.
 :::
 
-## Climate from the crop's own calendar
+## Climate from the crop's own calendar {.figtext .wide}
 
-::: {.flow}
-
-::: {.step}
-[Planting]{.chev}
-
-Date of each plot
+::: {.fig}
+![](../assets/img/figures/24/climate-window.svg){fig-alt="Daily maximum temperature of one plot in grey, from ten days before planting to ninety days after. A shaded window runs from planting to flowering at 900 degree days, 60 days. A black dot marks the hottest day in the window, maxDT."}
 :::
 
-::: {.step}
-[Window]{.chev}
-
-Degree days to flowering
-:::
-
-::: {.step}
-[Indices]{.chev}
-
-Heat, temperature range, rain
-:::
-
+::: {.right}
+- The window runs from planting to flowering
+- Its length comes from degree days
+- Indices are computed inside it
 :::
 
 [[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
@@ -165,15 +149,22 @@ Refit with 30 and 90 days. Does the split hold?
 The use case runs alpha 0.01, the conservative choice for data sets above about 5,000 participants or a demanding review. In agriculture the cost of doing nothing can outweigh a p-value just above 0.05, so read the p-value as evidence, not as a go or no-go. Report how the split changes with the window.
 :::
 
-## A split is not a cause {.statement}
+## {background-image="../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+
+[A split is not a cause. Climate comes with soils, management and people.]{.band .bottom}
+
+[Photo: Neil Palmer]{.credit}
 
 ::: notes
 Climate splits the farms, but it does not prove that climate is the cause. Climate goes with soils, management and who the farmers are. Before applying a result to a new site, check that the site falls within the climate the trial covered. The use case flags target sites outside the observed range of any index, or far from the combinations observed.
 :::
 
-## Hands-on
+## Hands-on {.split}
 
-::: {.flow}
+![](../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Farmers and staff in a discussion circle, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
 
 ::: {.step}
 [Groups]{.chev}
@@ -194,6 +185,9 @@ Who should grow what, and where
 :::
 
 :::
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## Further learning
 
