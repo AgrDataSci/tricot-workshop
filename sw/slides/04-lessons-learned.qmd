@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 58%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/04-lessons-learned.qmd
-source-commit: 671bf54
+source-commit: 0bdddfe
 translation: draft
 ---
 

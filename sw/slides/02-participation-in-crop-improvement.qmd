@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 100%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: a30ad01
+source-commit: 0bdddfe
 translation: draft
 ---
 

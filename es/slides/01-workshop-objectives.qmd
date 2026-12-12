@@ -2,7 +2,7 @@
 title: "Objetivos del taller y el proceso de diseño"
 description: "Por qué el taller es un proceso de diseño con tricot integrado, y con qué se va cada equipo"
 source: slides/01-workshop-objectives.qmd
-source-commit: 7df7d00
+source-commit: 0bdddfe
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/central-america-agroforest-landscape.jpg
