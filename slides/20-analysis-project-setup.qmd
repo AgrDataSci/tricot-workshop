@@ -14,23 +14,11 @@ title-slide-attributes:
 
 [Photo: Jonathan Steinke]{.credit}
 
-## A project, not a script
+## A project, not a script {.gslide}
 
-::: {.cards}
+![](../assets/img/figures/20/project-vs-script.svg){.gfig fig-alt="Two panels. Left, a script with files spread over Desktop, Downloads and Documents and a setwd() call, which breaks on another computer. Right, one project folder holding data, script, output, decisions and a README, which runs anywhere."}
 
-::: {.card}
-[Script]{.ch}
-
-One file, paths that point to your computer. It breaks when the folder moves.
-:::
-
-::: {.card .alt}
-[Project]{.ch}
-
-One folder per analysis, paths relative to it. It runs on any computer.
-:::
-
-:::
+[Bryan J. (2017) Project-oriented workflow <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/><br>FAIR template, de Sousa and Laporte <https://doi.org/10.5281/zenodo.15224388>]{.cite}
 
 ::: notes
 Run every script from a fresh session with the project folder as the working directory. In R, open the .Rproj file. In Python, run from the project root. Never use setwd() or absolute paths.
@@ -80,29 +68,29 @@ Teams choose the language they already use. The Python ports mirror the R functi
 
 ## Three sources of data
 
-::: {.flow}
+::: {.trio}
+::: {}
+![](../assets/img/photos/benin-36.jpg){fig-alt="Hands holding three ClimMob seed packages with QR codes"}
 
-::: {.step}
-[ClimMob]{.chev}
+[ClimMob. Your own project, through the API]{.cap}
 
-Your own project, through the API
+[Photo: Neil Palmer]{.credit-small}
 :::
+::: {}
+![](../assets/img/maps/trial-locations.jpg){.contain fig-alt="Map of the sites of the public tricot trials"}
 
-::: {.step}
-[tricot-data]{.chev}
+[tricot-data. Public trials, CC0]{.cap}
 
-Public trials, CC0, one file per trial
+[Map: tricot-data <https://doi.org/10.5281/zenodo.17112491>]{.credit-small}
 :::
+::: {}
+![](../assets/img/figures/23/log-worth.svg){.contain fig-alt="Log-worth of nine varieties and the check, from the synthetic data of a use case"}
 
-::: {.step}
-[Synthetic]{.chev}
+[Synthetic. Shipped with each use case, to learn]{.cap}
 
-Shipped with each use case, to learn
+[Figure: tricot-analysis-workflows]{.credit-small}
 :::
-
 :::
-
-[[tricot-data](https://github.com/AgrDataSci/tricot-data) <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ## Get ready {.codeslide}
 
@@ -123,13 +111,18 @@ pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-ana
 
 :::
 
+[[R and Python, in the tricot-analysis-workflows skill](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
+
 ::: notes
 Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with.
 :::
 
-## Hands-on
+## Hands-on {.split}
 
-::: {.flow}
+![](../assets/img/photos/ecuador-workshop-02.jpg){.half fig-alt="Facilitator drawing on a whiteboard, group around, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
 
 ::: {.step}
 [Create]{.chev}
@@ -150,6 +143,11 @@ One use case on its synthetic data
 :::
 
 :::
+:::
+
+[Photo: Kauê de Sousa]{.credit .left}
+
+[[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
 
 ::: notes
 Use "Which varieties do participants prefer?" as the first use case. In R, open the .Rproj of the use case and run script/01-analysis.R. In Python, run script/python/01-analysis.py from the use case folder. Each team checks that its output/ folder fills with the table and the figure.

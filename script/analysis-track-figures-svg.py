@@ -9,6 +9,11 @@ tests/test_python_parity.py.
     23/log-worth.svg         which-varieties-do-participants-prefer
     23/trait-drivers.svg     which-traits-drive-preference
     24/climate-tree.svg      how-does-climate-shape-performance
+    24/climate-window.svg    how-does-climate-shape-performance, one plot
+    20/project-vs-script.svg an illustration, no data
+
+Figures with words keep their labels in LABELS or PROJECT, one entry per
+language, so translated decks can get figure.<lang>.svg.
 
 Install the ports at the commits the parity tests passed with, then run from
 the repository root:
@@ -132,3 +137,93 @@ for ax, (col, lab, n) in zip(axes, panels):
 axes[0].set_yticks(list(y))
 axes[0].set_yticklabels(w['item'])
 save(fig, '24', 'climate-tree')
+
+
+# ---- Session 24, the climate window of one plot -----------------------------
+# Methods: climate-window.svg
+# 1. Daily maximum temperature of plot 1 in the synthetic data of the use case.
+# 2. Window from planting to 900 degree days above a base of 10 °C, as the use
+#    case computes it with GDD(). The hottest day in the window is maxDT.
+# Labels are text, kept per language in LABELS, so the figure can be translated.
+LABELS = {
+    'en': {'y': 'Daily maximum\ntemperature (°C)', 'x': 'Days after planting',
+           'plant': 'Planting', 'flower': 'Flowering\n900 degree days', 'hot': 'Hottest day, maxDT',
+           'window': 'Window'},
+}
+tmax = pd.read_csv(os.path.join(uc(name), 'data/synthetic-tmax.csv.gz'))
+idx = pd.read_csv(os.path.join(uc(name), 'output/climate-indices.csv'))
+p0 = idx.iloc[0]
+days = pd.to_datetime(tmax.columns)
+start = days.get_loc(pd.Timestamp(p0.planting))
+win = int(p0.window)
+series = tmax.iloc[0].to_numpy()
+rel = range(-10, win + 30)
+vals = [series[start + d] for d in rel]
+inwin = series[start:start + win]
+# the hottest day in the window is the maxDT of the use case
+assert abs(inwin.max() - p0.maxDT) < 0.01, 'window does not match the use case'
+dhot = int(inwin.argmax())
+for lang, L in LABELS.items():
+    fig, ax = plt.subplots(figsize=(12, 5.6))
+    ax.axvspan(0, win, color='#ececec', zorder=0)
+    ax.plot(list(rel), vals, color=GREY, lw=2)
+    ax.scatter([dhot], [inwin.max()], s=160, color='#000000', zorder=3)
+    ax.annotate(L['hot'], (dhot, inwin.max()), xytext=(4, inwin.max() + 0.9), fontsize=20,
+                arrowprops={'arrowstyle': '-', 'color': '#000000', 'lw': 1})
+    top = max(vals) + 5
+    ax.set_ylim(min(vals) - 1, top)
+    ax.text(0, top - 0.4, L['plant'], ha='center', va='top', fontsize=20)
+    ax.text(win, top - 0.4, L['flower'], ha='center', va='top', fontsize=20)
+    ax.text(win / 2, min(vals) - 0.6, L['window'] + f', {win} d', ha='center', va='bottom', fontsize=20)
+    ax.set_xlabel(L['x'])
+    ax.set_ylabel(L['y'])
+    save(fig, '24', 'climate-window' + ('' if lang == 'en' else '.' + lang))
+
+
+# ---- Session 20, a project, not a script ------------------------------------
+# project-vs-script.svg, an illustration drawn as SVG with text kept as text.
+# House colours frame the illustration. It carries no data.
+PROJECT = {
+    'en': {'script': 'Script', 'project': 'Project',
+           'files': ['Desktop/analysis_v3.R', 'Downloads/data_final2.csv', 'Documents/plot.png'],
+           'setwd': 'setwd("C:/Users/me/...")', 'breaks': 'Breaks on another computer',
+           'folder': 'my-trial-analysis/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Runs anywhere'},
+}
+# Green for the project, grey for the script. Paired panels never set green
+# against burgundy, which reads as opposition and is hard for colour-blind readers.
+GREEN, GREY2, LIGHT = '#34512f', '#4b5a4e', '#e6ede3'
+
+
+def text(x, y, s, size=26, weight='normal', fill='#18231a', anchor='start', mono=False):
+    fam = "'DejaVu Sans Mono', monospace" if mono else "Inter, Arial, sans-serif"
+    s = s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return (f'<text x="{x}" y="{y}" font-family="{fam}" font-size="{size}" font-weight="{weight}" '
+            f'fill="{fill}" text-anchor="{anchor}">{s}</text>')
+
+
+for lang, L in PROJECT.items():
+    W, H = 1400, 560
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">']
+    # left panel, files scattered over the computer
+    out.append(f'<rect x="10" y="10" width="660" height="540" rx="26" fill="#f3f4f2" stroke="{GREY2}" stroke-width="3"/>')
+    out.append(text(340, 70, L['script'], 38, 'bold', GREY2, 'middle'))
+    for k, (f, (x, y)) in enumerate(zip(L['files'], [(60, 150), (190, 250), (90, 350)])):
+        out.append(f'<rect x="{x}" y="{y - 40}" width="430" height="60" rx="10" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>')
+        out.append(text(x + 20, y, f, 24, mono=True))
+    out.append(text(60, 450, L['setwd'], 24, fill=GREY2, mono=True))
+    out.append(text(60, 505, L['breaks'], 26, 'bold', GREY2))
+    # right panel, one folder
+    out.append(f'<rect x="730" y="10" width="660" height="540" rx="26" fill="{LIGHT}" stroke="{GREEN}" stroke-width="3"/>')
+    out.append(text(1060, 70, L['project'], 38, 'bold', GREEN, 'middle'))
+    out.append(f'<path d="M780 105 h120 l20 22 h220 v40 h-360 z" fill="{GREEN}"/>')
+    out.append(text(800, 155, L['folder'], 24, 'bold', '#ffffff', mono=True))
+    for k, s in enumerate(L['sub']):
+        y = 215 + k * 52
+        out.append(f'<path d="M820 {y - 30} v{38} h30" fill="none" stroke="{GREEN}" stroke-width="2"/>')
+        out.append(text(862, y + 2, s, 24, mono=True))
+    out.append(text(780, 505, L['runs'], 26, 'bold', GREEN))
+    out.append('</svg>')
+    suffix = '' if lang == 'en' else '.' + lang
+    os.makedirs(os.path.join(root, '20'), exist_ok=True)
+    open(os.path.join(root, '20', 'project-vs-script' + suffix + '.svg'), 'w').write('\n'.join(out) + '\n')

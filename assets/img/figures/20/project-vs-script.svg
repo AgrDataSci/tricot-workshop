@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" width="1400" height="560">
+<rect x="10" y="10" width="660" height="540" rx="26" fill="#f3f4f2" stroke="#4b5a4e" stroke-width="3"/>
+<text x="340" y="70" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="bold" fill="#4b5a4e" text-anchor="middle">Script</text>
+<rect x="60" y="110" width="430" height="60" rx="10" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="80" y="150" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">Desktop/analysis_v3.R</text>
+<rect x="190" y="210" width="430" height="60" rx="10" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="210" y="250" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">Downloads/data_final2.csv</text>
+<rect x="90" y="310" width="430" height="60" rx="10" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="110" y="350" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">Documents/plot.png</text>
+<text x="60" y="450" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#4b5a4e" text-anchor="start">setwd("C:/Users/me/...")</text>
+<text x="60" y="505" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#4b5a4e" text-anchor="start">Breaks on another computer</text>
+<rect x="730" y="10" width="660" height="540" rx="26" fill="#e6ede3" stroke="#34512f" stroke-width="3"/>
+<text x="1060" y="70" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="bold" fill="#34512f" text-anchor="middle">Project</text>
+<path d="M780 105 h120 l20 22 h220 v40 h-360 z" fill="#34512f"/>
+<text x="800" y="155" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="start">my-trial-analysis/</text>
+<path d="M820 185 v38 h30" fill="none" stroke="#34512f" stroke-width="2"/>
+<text x="862" y="217" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">data/</text>
+<path d="M820 237 v38 h30" fill="none" stroke="#34512f" stroke-width="2"/>
+<text x="862" y="269" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">script/</text>
+<path d="M820 289 v38 h30" fill="none" stroke="#34512f" stroke-width="2"/>
+<text x="862" y="321" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">output/</text>
+<path d="M820 341 v38 h30" fill="none" stroke="#34512f" stroke-width="2"/>
+<text x="862" y="373" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">decisions/</text>
+<path d="M820 393 v38 h30" fill="none" stroke="#34512f" stroke-width="2"/>
+<text x="862" y="425" font-family="'DejaVu Sans Mono', monospace" font-size="24" font-weight="normal" fill="#18231a" text-anchor="start">README.md</text>
+<text x="780" y="505" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#34512f" text-anchor="start">Runs anywhere</text>
+</svg>
