@@ -38,7 +38,7 @@ Climate, soil, how people farm. A tree finds the split
 
 [Photo: Neil Palmer]{.credit .left}
 
-[Socioeconomic heterogeneity and climate decision records <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions>]{.cite}
+[[Socioeconomic heterogeneity and climate decision records](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions)]{.cite}
 
 ## Do women and men rank differently? {.codeslide}
 
@@ -101,7 +101,7 @@ The data ship with gosset and pygosset, one row per farmer with the three variet
 - Compare groups inside each site
 :::
 
-[Do user groups prefer different varieties? <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties>]{.cite}
+[[Do user groups prefer different varieties?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
 
 ::: notes
 When women were recruited mostly in some districts, a difference between women and men can be a difference between districts. Check this before reporting a gender difference.
@@ -136,7 +136,7 @@ The tree tests every climate index and splits the farms where the ranking change
 - Indices are computed inside it
 :::
 
-[[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
+[de Sousa et al. (2023) climatrends, JOSS <https://doi.org/10.21105/joss.04405><br>[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
 
 ::: notes
 The window runs from planting to the target stage, estimated with growing degree days. The base temperature and the degree days to flowering must come from a documented source for the crop and varieties. The workflow stops if they are missing, because a guessed window can create or hide an effect. Daily rainfall and temperature come from a documented source, such as CHIRPS and CHIRTS through environment-data in maniva, or NASA POWER through climatrends. Record the source and the download date.
@@ -165,6 +165,8 @@ Refit with 30 and 90 days. Does the split hold?
 :::
 
 :::
+
+[[Climate and environment decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
 
 ::: notes
 The use case runs alpha 0.01, the conservative choice for data sets above about 5,000 participants or a demanding review. In agriculture the cost of doing nothing can outweigh a p-value just above 0.05, so read the p-value as evidence, not as a go or no-go. Report how the split changes with the window.
@@ -209,6 +211,8 @@ Who should grow what, and where
 :::
 
 [Photo: Kauê de Sousa]{.credit .left}
+
+[[Do user groups prefer different varieties?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)<br>[How does climate shape performance?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)]{.cite}
 
 ## Further learning
 

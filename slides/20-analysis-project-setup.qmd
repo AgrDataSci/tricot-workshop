@@ -18,6 +18,8 @@ title-slide-attributes:
 
 ![](../assets/img/figures/20/project-vs-script.svg){.gfig fig-alt="Two panels. Left, a script with files spread over Desktop, Downloads and Documents and a setwd() call, which breaks on another computer. Right, one project folder holding data, script, output, decisions and a README, which runs anywhere."}
 
+[Bryan J. (2017) Project-oriented workflow <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/><br>FAIR template, de Sousa and Laporte <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
 ::: notes
 Run every script from a fresh session with the project folder as the working directory. In R, open the .Rproj file. In Python, run from the project root. Never use setwd() or absolute paths.
 :::
@@ -109,6 +111,8 @@ pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-ana
 
 :::
 
+[[R and Python, in the tricot-analysis-workflows skill](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
+
 ::: notes
 Install before the session, over a good connection. The Python ports install from GitHub in two steps, because pygosset asks for the newest pyPlackettLuce. The two files pin the commits that every parity test passed with.
 :::
@@ -142,6 +146,8 @@ One use case on its synthetic data
 :::
 
 [Photo: Kauê de Sousa]{.credit .left}
+
+[[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
 
 ::: notes
 Use "Which varieties do participants prefer?" as the first use case. In R, open the .Rproj of the use case and run script/01-analysis.R. In Python, run script/python/01-analysis.py from the use case folder. Each team checks that its output/ folder fills with the table and the figure.
