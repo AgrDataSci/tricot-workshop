@@ -2,12 +2,12 @@
 title: "Préparer un projet d'analyse"
 description: "Organisation des dossiers d'analyse, choix de R ou Python et sources de données"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/norway-potato-rows.jpg
+  data-background-image: ../../assets/img/photos/laptop-notebook.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo : Kauê de Sousa"
+  data-credit: "Photo : Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: a30ad01
+source-commit: 4b42a76
 translation: draft
 ---
 

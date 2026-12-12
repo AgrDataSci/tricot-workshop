@@ -2,12 +2,12 @@
 title: "Como analisar os dados do tricot"
 description: "Como o modelo de Plackett-Luce transforma rankings parciais em respostas, com o pacote R gosset"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/central-america-agroforest-understory.jpg
+  data-background-image: ../../assets/img/photos/haiti-sorghum-compost.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Kauê de Sousa"
+  data-credit: "Foto: Vic Hinterlang, SOIL (CC BY 2.0)"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 0bdddfe
+source-commit: 4b42a76
 translation: draft
 ---
 

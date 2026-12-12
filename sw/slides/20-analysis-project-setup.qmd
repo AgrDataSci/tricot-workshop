@@ -2,12 +2,12 @@
 title: "Kuandaa mradi wa uchambuzi"
 description: "Folda moja kwa kila uchambuzi, R au Python, na data zinatoka wapi"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/norway-potato-rows.jpg
+  data-background-image: ../../assets/img/photos/laptop-notebook.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Kauê de Sousa"
+  data-credit: "Picha: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: a30ad01
+source-commit: 4b42a76
 translation: draft
 ---
 
