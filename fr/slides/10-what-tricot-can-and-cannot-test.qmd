@@ -68,7 +68,7 @@ translation: draft
 | Nutrition familiale | Provitamine A pour les jeunes enfants |
 
 - Chaque agriculteur regarde trois vidéos et les classe
-- 2 400 agriculteurs au Kenya et en Ouganda
+- 2 400 agriculteurs au Kenya et en Ouganda
 :::
 
 [Photo : Rutsaert et al. (2023), CIMMYT]{.credit}

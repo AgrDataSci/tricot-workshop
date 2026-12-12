@@ -211,6 +211,9 @@ for lang, L in LABELS.items():
     ax.text(win / 2, min(vals) - 0.6, f"{L['window']}, {win} {L['days']}", ha='center', va='bottom', fontsize=20)
     ax.set_xlabel(L['x'])
     ax.set_ylabel(L['y'])
+    if lang in ('fr', 'es', 'pt'):
+        from matplotlib.ticker import FuncFormatter
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, p: f'{v:.1f}'.replace('.', ',')))
     save(fig, '24', 'climate-window' + ('' if lang == 'en' else '.' + lang))
 
 

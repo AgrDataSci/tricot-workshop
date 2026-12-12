@@ -213,13 +213,13 @@ Suppe, filósofo da ciência que também era agricultor, explicou em 1987 por qu
 :::: {.stats}
 
 ::: {.stat}
-[1,197]{.num}
+[1.197]{.num}
 
 média de 800 palpites
 :::
 
 ::: {.stat}
-[1,198]{.num}
+[1.198]{.num}
 
 peso real do boi
 :::

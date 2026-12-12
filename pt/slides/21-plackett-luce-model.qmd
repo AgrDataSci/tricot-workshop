@@ -57,9 +57,9 @@ Bradley-Terry é o caso particular de Plackett-Luce para pares. Dividir um ranki
 
 ## Um exemplo resolvido {.big-list}
 
-[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
 
-[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
 
 - O modelo encontra os valores que tornam mais prováveis os rankings observados
 

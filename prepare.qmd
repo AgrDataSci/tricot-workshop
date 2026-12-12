@@ -45,3 +45,7 @@ Each crop and country team brings a one-page brief.
 ## The agenda
 
 The [example agenda](agenda.qmd) runs all the sessions over four days. Adapt it to your venue, dates and leads.
+
+## Key terms
+
+Short meanings of the terms used in the sessions, from plant breeding to statistics, are in [key terms](glossary.qmd), with links to Wikipedia.

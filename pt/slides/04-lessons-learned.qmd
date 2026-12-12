@@ -54,7 +54,7 @@ Honduras, feijão comum, 35 agricultores contra um agrônomo experiente. A conco
 
 ## Custo
 
-| Rwanda | tricot | RCBD |
+| Ruanda | tricot | RCBD |
 |---|---|---|
 | Propriedades | 155 | 50 |
 | Variedades | 11 | 6 |
@@ -106,7 +106,7 @@ menor custo que a seleção participativa em grupo, mesma adoção
 Etiópia, Seeds for Needs. Duas variedades de agricultores caracterizadas com eles em 2011 e 2012 foram lançadas em 2017, o que Fadda et al. (2020) chamam de 4 anos mais rápido que a média. A figura, de Occelli et al. (2024), mostra como o tricot e a seleção participativa em grupo levam à adoção. Em um ensaio aleatorizado com 1.978 produtores de feijão na América Central, ambos deram diversificação e adoção semelhantes, o tricot com custo total 28% menor.
 :::
 
-## Das classificações dos agricultores ao catálogo nacional
+## Dos rankings dos agricultores ao catálogo nacional
 
 ::: {.stats}
 
@@ -241,12 +241,12 @@ Os segmentos vêm de uma análise de agrupamento de sete variáveis de question�
 
 | Variedade | Probabilidade de vencer | Pior arrependimento |
 |---|---|---|
-| Variedade local | **0.130** | 0.023 |
-| INTA Fuerte Sequía | 0.125 | **0.021** |
-| INTA Centro Sur | 0.098 | 0.057 |
-| BRT 103-182 | 0.092 | 0.068 |
-| INTA Rojo | 0.088 | 0.082 |
-| INTA Matagalpa | 0.087 | 0.057 |
+| Variedade local | **0,130** | 0,023 |
+| INTA Fuerte Sequía | 0,125 | **0,021** |
+| INTA Centro Sur | 0,098 | 0,057 |
+| BRT 103-182 | 0,092 | 0,068 |
+| INTA Rojo | 0,088 | 0,082 |
+| INTA Matagalpa | 0,087 | 0,057 |
 
 ![](../../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="As duas melhores variedades por área, Nicarágua"}
 :::
@@ -358,17 +358,17 @@ Tanzânia, feijão comum. Fig. 3A de Nabateregga et al. (2025). Contagens de lat
 
 | Variedade | Lançada | Estimativa | quasiSE |  |
 |---|---|---|---|---|
-| *Kirundo* | 1989 | 0.000 | 0.173 | a |
-| *Cruza* | 1985 | −0.381 | 0.166 | ab |
-| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
-| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
-| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
-| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
-| *Seka* | 2020 | −0.710 | 0.175 | bcd |
-| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
-| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
-| *Ndeze* | 2019 | −1.064 | 0.175 | de |
-| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+| *Kirundo* | 1989 | 0,000 | 0,173 | a |
+| *Cruza* | 1985 | −0,381 | 0,166 | ab |
+| *Gisubizo* | 2020 | −0,464 | 0,175 | abc |
+| *Kazeneza* | 2019 | −0,499 | 0,170 | bc |
+| *Ndamira* | 2020 | −0,541 | 0,160 | bc |
+| *Izihirwe* | 2019 | −0,630 | 0,162 | bcd |
+| *Seka* | 2020 | −0,710 | 0,175 | bcd |
+| *Twihaze* | 2019 | −0,893 | 0,176 | cd |
+| *Jyambere* | 2020 | −0,942 | 0,173 | cd |
+| *Ndeze* | 2019 | −1,064 | 0,175 | de |
+| *Nkunganire* | 2019 | −1,506 | 0,191 | e |
 
 - Batata em Ruanda, 460 agricultores, 11 variedades
 - Duas variedades de antes de 1990 ficaram em primeiro
@@ -397,13 +397,13 @@ repetições por genótipo dão médias confiáveis
 :::
 
 ::: {.stat}
-[0.96+]{.num}
+[0,96+]{.num}
 
 correlação entre efeitos de ranking e de produtividade
 :::
 
 ::: {.stat}
-[0.45]{.num}
+[0,45]{.num}
 
 herdabilidade da apreciação dos agricultores, trigo duro
 :::
@@ -450,15 +450,15 @@ Gana, batata-doce cozida. Fig. 4A e B de Moyo et al. (2021), estimativas Placket
 
 | Propriedade | Hausa, Ibo, Igbira, Tiv | Idoma, Igede, Yoruba |
 |---|---|---|
-| Solubilidade | −16.16 &ast;&ast; | −3.61 &ast; |
-| L&ast; gari | 0.34 | 1.04 &ast;&ast;&ast; |
-| a&ast; gari | 1.48 &ast; | 1.70 &ast;&ast;&ast; |
-| b&ast; gari | 0.08 | −0.10 &ast;&ast;&ast; |
-| Coesividade | −43.12 | 31.82 &ast;&ast;&ast; |
-| Gomosidade | 0.10 | −0.07 |
-| Mastigabilidade | 0.13 | −0.09 |
-| Dureza | −0.08 | 0.03 &ast; |
-| Adesividade | −0.02 | −0.03 |
+| Solubilidade | −16,16 &ast;&ast; | −3,61 &ast; |
+| L&ast; gari | 0,34 | 1,04 &ast;&ast;&ast; |
+| a&ast; gari | 1,48 &ast; | 1,70 &ast;&ast;&ast; |
+| b&ast; gari | 0,08 | −0,10 &ast;&ast;&ast; |
+| Coesividade | −43,12 | 31,82 &ast;&ast;&ast; |
+| Gomosidade | 0,10 | −0,07 |
+| Mastigabilidade | 0,13 | −0,09 |
+| Dureza | −0,08 | 0,03 &ast; |
+| Adesividade | −0,02 | −0,03 |
 :::
 
 [A árvore mostra quem prefere o quê. A tabela mostra por quê.]{.lead}

@@ -48,3 +48,7 @@ Kila timu ya zao na nchi inaleta muhtasari wa ukurasa mmoja.
 ## Ratiba
 
 [Ratiba ya mfano](agenda.qmd) inashughulikia vipindi vyote kwa siku nne. Ibadilishe kulingana na ukumbi, tarehe na viongozi wenu.
+
+## Istilahi muhimu
+
+Maana fupi za istilahi zinazotumika katika vipindi, kuanzia uboreshaji wa mazao hadi takwimu, ziko katika [istilahi muhimu](glossary.qmd), pamoja na viungo vya Wikipedia.

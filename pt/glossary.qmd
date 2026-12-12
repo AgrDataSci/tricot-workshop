@@ -1,0 +1,59 @@
+---
+title: "Termos-chave"
+subtitle: "O significado curto dos termos usados nas sessões, com links para a Wikipédia"
+source: glossary.qmd
+source-commit: 0368dbd
+translation: draft
+---
+
+O significado curto dos termos usados nas sessões, escrito para esta oficina. Cada linha leva à Wikipédia para saber mais. Os links levam ao artigo em português quando existe, senão ao inglês, marcado (EN). Os significados são parafraseados. O texto da Wikipédia está sob CC BY-SA, por isso não é copiado neste material sob CC BY.
+
+Para tricot, ClimMob e maniva, veja o [glossário da maniva](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) (EN).
+
+## Pesquisa e participação
+
+| Termo | Significado | Wikipédia |
+|---|---|---|
+| **ciência cidadã** | Pesquisa com a participação do público em geral, como pesquisadores amadores ou não profissionais. | [Wikipédia](<https://pt.wikipedia.org/wiki/Ci%C3%AAncia_cidad%C3%A3>) |
+| **melhoramento participativo** | Melhoramento em que os agricultores participam das decisões e da pesquisa em várias etapas. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Plant_breeding#Participatory_plant_breeding>) |
+| **problema do carona** | Pessoas se beneficiam de um recurso compartilhado sem contribuir para ele, e o recurso acaba faltando. | [Wikipédia](<https://pt.wikipedia.org/wiki/Clandestinidade_%28economia%29>) |
+
+## Melhoramento e agronomia
+
+| Termo | Significado | Wikipédia |
+|---|---|---|
+| **melhoramento genético** | Mudar a composição genética de uma cultura para atender às necessidades das pessoas, sobretudo por seleção e cruzamento. | [Wikipédia](<https://pt.wikipedia.org/wiki/Melhoramento_gen%C3%A9tico>) |
+| **variedade crioula** | Variedade tradicional, adaptada às condições locais, selecionada e mantida pelos agricultores e não por programas formais de melhoramento. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Landrace>) |
+| **banco de germoplasma** | Instalação que conserva a diversidade genética das culturas e de seus parentes silvestres, muitas vezes como sementes guardadas a baixa temperatura. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Seed_bank>) |
+| **consórcio** | Cultivar duas ou mais culturas na mesma área ao mesmo tempo. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Intercropping>) |
+| **interação genótipo × ambiente (G×E)** | As variedades respondem de forma diferente aos ambientes, e o ranking delas pode mudar de um ambiente para outro. | [Wikipédia](<https://pt.wikipedia.org/wiki/Intera%C3%A7%C3%A3o_gene-ambiente>) |
+
+## Delineamento experimental e estatística
+
+| Termo | Significado | Wikipédia |
+|---|---|---|
+| **delineamento experimental** | Planejar um estudo para medir sem viés o efeito do que se altera, por casualização, repetição e blocos. | [Wikipédia](<https://pt.wikipedia.org/wiki/Projetos_de_experimentos>) |
+| **blocagem** | Agrupar unidades experimentais parecidas em blocos, para comparar as opções dentro de cada bloco. No tricot, cada propriedade é um bloco. | [Wikipédia](<https://pt.wikipedia.org/wiki/Blocagem_%28estat%C3%ADstica%29>) |
+| **delineamento em blocos incompletos balanceados** | Cada bloco contém apenas parte das opções, e cada par de opções aparece junto o mesmo número de vezes. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Block_design>) |
+| **casualização** | Atribuir as opções às parcelas ou propriedades ao acaso, para que nenhuma diferença oculta favoreça uma opção. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Random_assignment>) |
+| **modelos de Bradley–Terry e Plackett–Luce** | Modelos que dão a cada opção um valor e predizem a chance de ela superar as outras. Bradley–Terry trata pares, Plackett–Luce trata rankings de três ou mais. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model>) · [Pairwise comparison (EN)](<https://en.wikipedia.org/wiki/Pairwise_comparison_%28psychology%29>) |
+
+## Ensino
+
+| Termo | Significado | Wikipédia |
+|---|---|---|
+| **resultados de aprendizagem** | O que o estudante sabe, compreende e é capaz de fazer ao fim de um curso. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Outcome-based_education>) |
+| **créditos ECTS** | O sistema europeu de créditos. Um ano de estudos corresponde a 60 créditos, cerca de 1.500 a 1.800 horas de trabalho do estudante. | [Wikipédia](<https://pt.wikipedia.org/wiki/Sistema_Europeu_de_Transfer%C3%AAncia_e_Acumula%C3%A7%C3%A3o_de_Cr%C3%A9ditos>) |
+| **facilitador, facilitadora** | Pessoa que conduz o trabalho de um grupo para que todos participem e o grupo alcance seus objetivos. | [Wikipédia](<https://pt.wikipedia.org/wiki/Facilita%C3%A7%C3%A3o_de_grupos>) |
+
+## Culturas dos exemplos
+
+| Cultura | Nome científico | Wikipédia |
+|---|---|---|
+| **eleusine** | *Eleusine coracana* | [Wikipédia](<https://pt.wikipedia.org/wiki/Eleusine_coracana>) |
+| **amendoim bambara** | *Vigna subterranea* | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Vigna_subterranea>) |
+| **fonio** | *Digitaria exilis* | [Wikipédia](<https://pt.wikipedia.org/wiki/Fonio>) |
+| **feijão-caupi** | *Vigna unguiculata* | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Cowpea>) |
+| **pupunha** | *Bactris gasipaes* | [Wikipédia](<https://pt.wikipedia.org/wiki/Pupunha>) |
+
+No Brasil, milheto é outra espécie, o milheto-pérola ([*Pennisetum glaucum*](https://pt.wikipedia.org/wiki/Pennisetum_glaucum)). Por isso os slides usam eleusine para *Eleusine coracana*.

@@ -74,7 +74,7 @@ As cinco verificações funcionam como os portões de etapa que Egesi e colegas 
 ::: {.stats}
 
 ::: {.stat}
-[1,186]{.num}
+[1.186]{.num}
 
 agricultores ranquearam a preferência geral
 :::

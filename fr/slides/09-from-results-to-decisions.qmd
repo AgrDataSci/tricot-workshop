@@ -36,7 +36,7 @@ GloMIP précoce beige, moyen rouge, moyen beige
 ::: {.step}
 [Essais]{.chev}
 
-tricot, 1 186 agriculteurs, cinq saisons
+tricot, 1 186 agriculteurs, cinq saisons
 :::
 
 ::: {.step}
@@ -74,7 +74,7 @@ Les cinq vérifications fonctionnent comme les portes d'étape qu'Egesi et ses c
 ::: {.stats}
 
 ::: {.stat}
-[1,186]{.num}
+[1 186]{.num}
 
 agriculteurs ont classé la préférence globale
 :::
@@ -105,7 +105,7 @@ zones avec 100 agriculteurs ou plus
 [[Carte](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/map_groundnut_tanzania.py)<br>Données du TARI (Happy Daudi et Joachim Madeni) dans tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
 ::: notes
-Centre (Dodoma, Tabora), Hautes terres du Sud (Songwe, Katavi, Iringa), Sud (Mtwara, Ruvuma, Lindi) et Ouest (Kigoma, Shinyanga, Simiyu). Agriculteurs ayant classé la préférence globale par saison : 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Huit n'ont pas de coordonnées publiées, d'où 1 178 points. Seule la saison 2024-25 enregistre la région. Les sites antérieurs prennent la région du site le plus proche dont la région est connue. Lac (74 agriculteurs) et Est (17) sont trop petites pour être analysées seules. Les régions hors du tableau du TARI prennent leur zone habituelle sur la carte. D'autres cartes publiées regroupent certaines régions autrement, par exemple Tabora dans l'Ouest.
+Centre (Dodoma, Tabora), Hautes terres du Sud (Songwe, Katavi, Iringa), Sud (Mtwara, Ruvuma, Lindi) et Ouest (Kigoma, Shinyanga, Simiyu). Agriculteurs ayant classé la préférence globale par saison : 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Huit n'ont pas de coordonnées publiées, d'où 1 178 points. Seule la saison 2024-25 enregistre la région. Les sites antérieurs prennent la région du site le plus proche dont la région est connue. Lac (74 agriculteurs) et Est (17) sont trop petites pour être analysées seules. Les régions hors du tableau du TARI prennent leur zone habituelle sur la carte. D'autres cartes publiées regroupent certaines régions autrement, par exemple Tabora dans l'Ouest.
 :::
 
 ## Quatre variétés récentes sont dans les essais
@@ -168,7 +168,7 @@ Mnanje 2009 est un témoin exigeant. Beaucoup de lignées en cours de sélection
 **La résistance aux maladies** (0,13) fait à peine bouger le choix global.
 :::
 
-[Étape 3 · gosset::kendallTau() avec la préférence globale, 492 à 1 135 agriculteurs par caractère<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
+[Étape 3 · gosset::kendallTau() avec la préférence globale, 492 à 1 135 agriculteurs par caractère<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figure](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
 
 ::: notes
 Le rendement en gousses, la teneur en huile et le rendement en fanes suivent le rendement. La vigueur (0,12) fait aussi à peine bouger le choix global. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> et le rapport d'intelligence de marché, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, ont trouvé la même chose.
@@ -235,7 +235,7 @@ Agriculteurs par zone : Hautes terres du Sud 340, Centre 318, Sud 283, Ouest 146
 [Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Photos tirées du même rapport]{.cite}
 
 ::: notes
-Les segments viennent de 300 commerçants et 1 100 agriculteurs. Le beige petit à moyen est précoce, le beige gros est intermédiaire. Dans les Hautes terres du Sud, où domine le beige gros, les TARIKA à petites graines sont moins bien classées au global, comme le prévoient les segments. Plus de 70 % des agriculteurs laissent les résidus en paillis, donc le rendement en fanes reflète plutôt la biomasse qu'un marché du fourrage.
+Les segments viennent de 300 commerçants et 1 100 agriculteurs. Le beige petit à moyen est précoce, le beige gros est intermédiaire. Dans les Hautes terres du Sud, où domine le beige gros, les TARIKA à petites graines sont moins bien classées au global, comme le prévoient les segments. Plus de 70 % des agriculteurs laissent les résidus en paillis, donc le rendement en fanes reflète plutôt la biomasse qu'un marché du fourrage.
 :::
 
 ## Le profil et les priorités des agriculteurs diffèrent

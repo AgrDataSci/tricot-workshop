@@ -301,7 +301,7 @@ Refaire avec 30 et 90 jours. La séparation tient-elle ?
 [[Fiche de décision sur le climat et l'environnement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
 
 ::: notes
-Le cas d'usage utilise alpha 0,01, le choix prudent pour des jeux de données de plus de 5 000 participants environ ou une évaluation exigeante. En agriculture, le coût de l'inaction peut dépasser celui d'une valeur p juste au-dessus de 0,05, lisez donc la valeur p comme un élément de preuve, pas comme un feu vert ou rouge. Indiquez comment la séparation change avec la fenêtre.
+Le cas d'usage utilise alpha 0,01, le choix prudent pour des jeux de données de plus de 5 000 participants environ ou une évaluation exigeante. En agriculture, le coût de l'inaction peut dépasser celui d'une valeur p juste au-dessus de 0,05, lisez donc la valeur p comme un élément de preuve, pas comme un feu vert ou rouge. Indiquez comment la séparation change avec la fenêtre.
 :::
 
 ## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}

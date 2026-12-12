@@ -213,13 +213,13 @@ Suppe, filósofo de la ciencia que también era agricultor, explicó en 1987 por
 :::: {.stats}
 
 ::: {.stat}
-[1,197]{.num}
+[1.197]{.num}
 
 promedio de 800 estimaciones
 :::
 
 ::: {.stat}
-[1,198]{.num}
+[1.198]{.num}
 
 peso real del buey
 :::

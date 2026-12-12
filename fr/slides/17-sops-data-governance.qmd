@@ -118,7 +118,7 @@ Données ouvertes des essais tricot de haricot commun du CIAT, du TARI et de One
 :::
 
 ::: {.right}
-- 1 719 fermes, 13 essais, 2018 à 2022
+- 1 719 fermes, 13 essais, 2018 à 2022
 - La résistance aux maladies semble utile, mais n'est que l'écho du rendement
 - Rendement, valeur marchande, goût et maturité portent le choix global
 :::

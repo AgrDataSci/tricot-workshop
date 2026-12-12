@@ -30,7 +30,7 @@ T = {
             best='Best', worst='Worst', mine='than mine', bt='better', wo='worse',
             ranking='Ranking', pairs='Pairs with Local', p1='Chance of beating the check', p2='Better than own variety',
             illus='Illustrative numbers'),
- 'fr': dict(agro=(('Zone centrale', 'Semi-aride'), ('Zone des lacs', 'Subhumide')), loc='Site', farm1='Ferme', zones=('Basse altitude', 'Altitude moyenne', 'Haute altitude'), route='Itinéraire le plus court entre les sites', nfarms='{n} fermes', seg='Segment de marché', seg_sub='70 % de femmes', samp='Échantillon', samp_sub='70 % de femmes, comme dans le segment', women='Femmes', men='Hommes', of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
+ 'fr': dict(dec=',', agro=(('Zone centrale', 'Semi-aride'), ('Zone des lacs', 'Subhumide')), loc='Site', farm1='Ferme', zones=('Basse altitude', 'Altitude moyenne', 'Haute altitude'), route='Itinéraire le plus court entre les sites', nfarms='{n} fermes', seg='Segment de marché', seg_sub='70 % de femmes', samp='Échantillon', samp_sub='70 % de femmes, comme dans le segment', women='Femmes', men='Hommes', of='sur', tot1='300 fermes × 4 classements', tot2='= 1 200 classements, un modèle', plus3='+ 3 paires avec Local', c3b='Toutes les fermes ensemble', k4='4 classements par agriculteur, un modèle', worth='Log-valeur, témoin = 0', colon=' : ', farm='Ferme', check='Témoin', own='Sa variété', ranked='Classées de la meilleure à la pire', better='Meilleure ou pire ?',
             k_new='Nouvelle option', k_check='Témoin intégré', k_own='Témoin local, la variété de l’agriculteur',
             pool='Dix options, dont trois témoins', market='Témoin du marché', landrace='Variété locale populaire', release='Homologuée 2022',
             new='Nouv.', from_tpp='Les témoins viennent des références du TPP',
@@ -38,7 +38,7 @@ T = {
             best='Meilleure', worst='Pire', mine='que la mienne', bt='meilleure', wo='pire',
             ranking='Classement', pairs='Paires avec Local', p1='Probabilité de battre le témoin', p2='Meilleure que sa variété',
             illus='Chiffres d’illustration'),
- 'es': dict(agro=(('Zona central', 'Semiárida'), ('Zona del lago', 'Subhúmeda')), loc='Sitio', farm1='Finca', zones=('Tierras bajas', 'Zona media', 'Tierras altas'), route='Ruta más corta entre los sitios', nfarms='{n} fincas', seg='Segmento de mercado', seg_sub='70% mujeres', samp='Muestra', samp_sub='70% mujeres, como en el segmento', women='Mujeres', men='Hombres', of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
+ 'es': dict(dec=',', agro=(('Zona central', 'Semiárida'), ('Zona del lago', 'Subhúmeda')), loc='Sitio', farm1='Finca', zones=('Tierras bajas', 'Zona media', 'Tierras altas'), route='Ruta más corta entre los sitios', nfarms='{n} fincas', seg='Segmento de mercado', seg_sub='70% mujeres', samp='Muestra', samp_sub='70% mujeres, como en el segmento', women='Mujeres', men='Hombres', of='de', tot1='300 fincas × 4 clasificaciones', tot2='= 1.200 clasificaciones, un modelo', plus3='+ 3 pares con Local', c3b='Todas las fincas juntas', k4='4 clasificaciones por agricultor, un modelo', worth='Log-valor, testigo = 0', farm='Finca', check='Testigo', own='Su variedad', ranked='Clasificadas de mejor a peor', better='¿Mejor o peor?',
             k_new='Opción nueva', k_check='Testigo integrado', k_own='Testigo local, la variedad del agricultor',
             pool='Diez opciones, tres de ellas testigos', market='Testigo de mercado', landrace='Criolla popular', release='Liberada 2022',
             new='Nueva', from_tpp='Los testigos salen de las referencias del TPP',
@@ -46,13 +46,13 @@ T = {
             best='Mejor', worst='Peor', mine='que la mía', bt='mejor', wo='peor',
             ranking='Clasificación', pairs='Pares con Local', p1='Probabilidad de superar al testigo', p2='Mejor que su variedad',
             illus='Números ilustrativos'),
- 'pt': dict(agro=(('Zona central', 'Semiárida'), ('Zona do lago', 'Subúmida')), loc='Local', farm1='Propriedade', zones=('Baixada', 'Altitude média', 'Terras altas'), route='Rota mais curta entre os locais', nfarms='{n} propriedades', seg='Segmento de mercado', seg_sub='70% mulheres', samp='Amostra', samp_sub='70% mulheres, como no segmento', women='Mulheres', men='Homens', of='de', tot1='300 propriedades × 4 classificações', tot2='= 1.200 classificações, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 classificações por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
+ 'pt': dict(dec=',', agro=(('Zona central', 'Semiárida'), ('Zona do lago', 'Subúmida')), loc='Local', farm1='Propriedade', zones=('Baixada', 'Altitude média', 'Terras altas'), route='Rota mais curta entre os locais', nfarms='{n} propriedades', seg='Segmento de mercado', seg_sub='70% mulheres', samp='Amostra', samp_sub='70% mulheres, como no segmento', women='Mulheres', men='Homens', of='de', tot1='300 propriedades × 4 rankings', tot2='= 1.200 rankings, um modelo', plus3='+ 3 pares com Local', c3b='Todas as propriedades juntas', k4='4 rankings por agricultor, um modelo', worth='Log-valor, testemunha = 0', check_plot='Testem.', farm='Propriedade', check='Testemunha', own='Sua variedade', ranked='Classificadas da melhor à pior', better='Melhor ou pior?',
             k_new='Opção nova', k_check='Testemunha integrada', k_own='Testemunha local, a variedade do agricultor',
             pool='Dez opções, três delas testemunhas', market='Testemunha de mercado', landrace='Crioula popular', release='Lançada 2022',
             new='Nova', from_tpp='As testemunhas vêm das referências do TPP',
             c1='O que o agricultor diz', c2='O que o ClimMob monta', c3='O que você lê',
             best='Melhor', worst='Pior', mine='que a minha', bt='melhor', wo='pior',
-            ranking='Classificação', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
+            ranking='Ranking', pairs='Pares com Local', p1='Chance de superar a testemunha', p2='Melhor que a sua variedade',
             illus='Números ilustrativos'),
  'sw': dict(agro=(('Kanda ya Kati', 'Nusu kame'), ('Kanda ya Ziwa', 'Unyevu wa wastani')), loc='Eneo', farm1='Shamba', zones=('Nyanda za chini', 'Nyanda za kati', 'Nyanda za juu'), route='Njia fupi zaidi kati ya maeneo', nfarms='mashamba {n}', seg='Kundi la soko', seg_sub='Wanawake 70%', samp='Sampuli', samp_sub='Wanawake 70%, kama katika kundi', women='Wanawake', men='Wanaume', of='kati ya', tot1='Mashamba 300 × upangaji 4', tot2='= upangaji 1,200, modeli moja', plus3='+ jozi 3 na Local', c3b='Mashamba yote pamoja', k4='Upangaji 4 kwa kila mkulima, modeli moja', worth='Log ya thamani, kigezo = 0', farm='Shamba', check='Kigezo', own='Aina yake', ranked='Zimepangwa bora hadi mbaya', better='Bora au mbaya?',
             k_new='Chaguo jipya', k_check='Kigezo ndani ya usanifu', k_own='Kigezo cha kienyeji, aina ya mkulima',
@@ -188,7 +188,7 @@ def analysis(L):
     b += f'<line x1="{sx(0):.1f}" y1="{top}" x2="{sx(0):.1f}" y2="{bot}" stroke="#bbbbbb" stroke-width="2"/>'
     for t in (-0.5, 0, 0.5):
         b += f'<line x1="{sx(t):.1f}" y1="{bot}" x2="{sx(t):.1f}" y2="{bot + 6}" stroke="{INK}" stroke-width="1.5"/>'
-        b += txt(sx(t), bot + 30, f'{t:g}', 22, INK, 400, 'middle')
+        b += txt(sx(t), bot + 30, f'{t:g}'.replace('.', L.get('dec', '.')).replace('-', '−'), 22, INK, 400, 'middle')
     for k, (o, v, se, c) in enumerate(items):
         yy = top + 32 + k * 60
         b += txt(x0 - 10, yy + 8, o, min(23, 23 * 6 / len(o)), INK, 700, 'end')

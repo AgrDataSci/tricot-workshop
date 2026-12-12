@@ -59,7 +59,7 @@ Honduras, haricot commun, 35 agriculteurs face à un agronome expérimenté. L'a
 | Fermes | 155 | 50 |
 | Variétés | 11 | 6 |
 | Unités expérimentales équivalentes | 341 | 300 |
-| Coût total (USD) | 1 517 | 1 829 |
+| Coût total (USD) | 1 517 | 1 829 |
 | Coût par unité équivalente (USD) | 4,45 | 6,10 |
 
 [tricot a coûté 27 % de moins que l'essai en blocs complets.]{.lead}
@@ -103,7 +103,7 @@ de coût en moins que la sélection participative en groupe, même adoption
 [Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ::: notes
-Éthiopie, Seeds for Needs. Deux variétés paysannes caractérisées avec les agriculteurs en 2011 et 2012 ont été homologuées en 2017, soit 4 ans plus vite que la moyenne selon Fadda et al. (2020). La figure, tirée d'Occelli et al. (2024), montre comment tricot et la sélection participative en groupe mènent à l'adoption. Dans un essai randomisé avec 1 978 producteurs de haricot en Amérique centrale, les deux ont donné une diversification et une adoption semblables, tricot pour un coût total inférieur de 28 %.
+Éthiopie, Seeds for Needs. Deux variétés paysannes caractérisées avec les agriculteurs en 2011 et 2012 ont été homologuées en 2017, soit 4 ans plus vite que la moyenne selon Fadda et al. (2020). La figure, tirée d'Occelli et al. (2024), montre comment tricot et la sélection participative en groupe mènent à l'adoption. Dans un essai randomisé avec 1 978 producteurs de haricot en Amérique centrale, les deux ont donné une diversification et une adoption semblables, tricot pour un coût total inférieur de 28 %.
 :::
 
 ## Des classements paysans au catalogue national
@@ -195,7 +195,7 @@ Bihar, Inde, Seeds for Needs, 600 ménages. Fig. 3 de Gotor et al. (2021), indic
 | Contact avec la vulgarisation | 86 % | 45 % | 80 % |
 :::
 
-[14 variétés de banque de gènes, 2 063 agriculteurs.]{.lead}
+[14 variétés de banque de gènes, 2 063 agriculteurs.]{.lead}
 
 [Voss et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70035>]{.cite}
 
@@ -241,12 +241,12 @@ Les segments viennent d'une analyse de classification sur sept variables d'enqu�
 
 | Variété | Probabilité de gagner | Pire regret |
 |---|---|---|
-| Variété locale | **0.130** | 0.023 |
-| INTA Fuerte Sequía | 0.125 | **0.021** |
-| INTA Centro Sur | 0.098 | 0.057 |
-| BRT 103-182 | 0.092 | 0.068 |
-| INTA Rojo | 0.088 | 0.082 |
-| INTA Matagalpa | 0.087 | 0.057 |
+| Variété locale | **0,130** | 0,023 |
+| INTA Fuerte Sequía | 0,125 | **0,021** |
+| INTA Centro Sur | 0,098 | 0,057 |
+| BRT 103-182 | 0,092 | 0,068 |
+| INTA Rojo | 0,088 | 0,082 |
+| INTA Matagalpa | 0,087 | 0,057 |
 
 ![](../../assets/img/figures/04/vanetten-map-nicaragua.png){fig-alt="Les deux meilleures variétés par zone, Nicaragua"}
 :::
@@ -315,7 +315,7 @@ saisons
 :::
 
 ::: {.stat}
-[~1 100]{.num}
+[~1 100]{.num}
 
 agriculteurs
 :::
@@ -358,17 +358,17 @@ Tanzanie, haricot commun. Fig. 3A de Nabateregga et al. (2025). Comptages de bo�
 
 | Variété | Homologuée | Estimation | quasiSE |  |
 |---|---|---|---|---|
-| *Kirundo* | 1989 | 0.000 | 0.173 | a |
-| *Cruza* | 1985 | −0.381 | 0.166 | ab |
-| *Gisubizo* | 2020 | −0.464 | 0.175 | abc |
-| *Kazeneza* | 2019 | −0.499 | 0.170 | bc |
-| *Ndamira* | 2020 | −0.541 | 0.160 | bc |
-| *Izihirwe* | 2019 | −0.630 | 0.162 | bcd |
-| *Seka* | 2020 | −0.710 | 0.175 | bcd |
-| *Twihaze* | 2019 | −0.893 | 0.176 | cd |
-| *Jyambere* | 2020 | −0.942 | 0.173 | cd |
-| *Ndeze* | 2019 | −1.064 | 0.175 | de |
-| *Nkunganire* | 2019 | −1.506 | 0.191 | e |
+| *Kirundo* | 1989 | 0,000 | 0,173 | a |
+| *Cruza* | 1985 | −0,381 | 0,166 | ab |
+| *Gisubizo* | 2020 | −0,464 | 0,175 | abc |
+| *Kazeneza* | 2019 | −0,499 | 0,170 | bc |
+| *Ndamira* | 2020 | −0,541 | 0,160 | bc |
+| *Izihirwe* | 2019 | −0,630 | 0,162 | bcd |
+| *Seka* | 2020 | −0,710 | 0,175 | bcd |
+| *Twihaze* | 2019 | −0,893 | 0,176 | cd |
+| *Jyambere* | 2020 | −0,942 | 0,173 | cd |
+| *Ndeze* | 2019 | −1,064 | 0,175 | de |
+| *Nkunganire* | 2019 | −1,506 | 0,191 | e |
 
 - Pomme de terre au Rwanda, 460 agriculteurs, 11 variétés
 - Deux variétés d'avant 1990 classées en tête
@@ -397,13 +397,13 @@ répétitions par génotype donnent des moyennes fiables
 :::
 
 ::: {.stat}
-[0.96+]{.num}
+[0,96+]{.num}
 
 corrélation entre effets des classements et du rendement
 :::
 
 ::: {.stat}
-[0.45]{.num}
+[0,45]{.num}
 
 héritabilité de l'appréciation des agriculteurs, blé dur
 :::
@@ -428,7 +428,7 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. 
 [Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
-1 433 consommateurs de patate douce bouillie au Ghana et en Ouganda. Le goût guidait la préférence en Ouganda.
+1 433 consommateurs de patate douce bouillie au Ghana et en Ouganda. Le goût guidait la préférence en Ouganda.
 :::
 
 ## Dégustation à domicile et centrale concordent {.gslide}
@@ -450,15 +450,15 @@ Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Pl
 
 | Propriété | Hausa, Ibo, Igbira, Tiv | Idoma, Igede, Yoruba |
 |---|---|---|
-| Solubilité | −16.16 &ast;&ast; | −3.61 &ast; |
-| L&ast; gari | 0.34 | 1.04 &ast;&ast;&ast; |
-| a&ast; gari | 1.48 &ast; | 1.70 &ast;&ast;&ast; |
-| b&ast; gari | 0.08 | −0.10 &ast;&ast;&ast; |
-| Cohésion | −43.12 | 31.82 &ast;&ast;&ast; |
-| Gomminess | 0.10 | −0.07 |
-| Mâchabilité | 0.13 | −0.09 |
-| Dureté | −0.08 | 0.03 &ast; |
-| Adhésivité | −0.02 | −0.03 |
+| Solubilité | −16,16 &ast;&ast; | −3,61 &ast; |
+| L&ast; gari | 0,34 | 1,04 &ast;&ast;&ast; |
+| a&ast; gari | 1,48 &ast; | 1,70 &ast;&ast;&ast; |
+| b&ast; gari | 0,08 | −0,10 &ast;&ast;&ast; |
+| Cohésion | −43,12 | 31,82 &ast;&ast;&ast; |
+| Gomminess | 0,10 | −0,07 |
+| Mâchabilité | 0,13 | −0,09 |
+| Dureté | −0,08 | 0,03 &ast; |
+| Adhésivité | −0,02 | −0,03 |
 :::
 
 [L'arbre montre qui préfère quoi. Le tableau montre pourquoi.]{.lead}
@@ -486,7 +486,7 @@ Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Pl
 | Nutrition familiale | Provitamine A pour les jeunes enfants |
 
 - Chaque agriculteur regarde trois vidéos et les classe
-- 2 400 agriculteurs au Kenya et en Ouganda
+- 2 400 agriculteurs au Kenya et en Ouganda
 :::
 
 [Photo : Rutsaert et al. (2023), CIMMYT]{.credit}

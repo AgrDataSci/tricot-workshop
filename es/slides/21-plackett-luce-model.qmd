@@ -57,9 +57,9 @@ Bradley-Terry es el caso particular de Plackett-Luce para pares. Dividir una cla
 
 ## Un ejemplo resuelto {.big-list}
 
-[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
 
-[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
 
 - El modelo encuentra los valores que hacen más probables las clasificaciones observadas
 

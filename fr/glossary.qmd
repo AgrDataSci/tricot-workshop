@@ -1,0 +1,57 @@
+---
+title: "Termes clés"
+subtitle: "Le sens court des termes utilisés dans les séances, avec des liens vers Wikipédia"
+source: glossary.qmd
+source-commit: 0368dbd
+translation: draft
+---
+
+Le sens court des termes utilisés dans les séances, rédigé pour cet atelier. Chaque ligne renvoie à Wikipédia pour en savoir plus. Les liens mènent à l'article en français quand il existe, sinon à l'anglais, marqué (EN). Les sens sont reformulés. Le texte de Wikipédia est sous CC BY-SA, il n'est donc pas copié dans ce matériel sous CC BY.
+
+Pour tricot, ClimMob et maniva, voir le [glossaire de maniva](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) (EN).
+
+## Recherche et participation
+
+| Terme | Sens | Wikipédia |
+|---|---|---|
+| **science citoyenne** | Recherche menée avec la participation du grand public, en tant que chercheurs amateurs ou non professionnels. | [Wikipédia](<https://fr.wikipedia.org/wiki/Sciences_participatives>) |
+| **sélection participative** | Sélection où les agriculteurs prennent part aux décisions et à la recherche à plusieurs étapes. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Plant_breeding#Participatory_plant_breeding>) |
+| **problème du resquilleur** | Des personnes profitent d'une ressource partagée sans y contribuer, et la ressource finit par manquer. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Free-rider_problem>) |
+
+## Sélection et agronomie
+
+| Terme | Sens | Wikipédia |
+|---|---|---|
+| **amélioration des plantes** | Modifier le patrimoine génétique d'une culture pour répondre aux besoins des gens, surtout par la sélection et le croisement. | [Wikipédia](<https://fr.wikipedia.org/wiki/Culture_s%C3%A9lective_des_plantes>) |
+| **variété de pays** | Variété traditionnelle, adaptée aux conditions locales, que les agriculteurs ont sélectionnée et conservée, hors des programmes de sélection formels. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Landrace>) |
+| **banque de gènes** | Installation qui conserve la diversité génétique des cultures et de leurs apparentés sauvages, souvent sous forme de semences gardées au froid. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Seed_bank>) |
+| **culture associée** | Cultiver deux espèces ou plus sur la même parcelle en même temps. | [Wikipédia](<https://fr.wikipedia.org/wiki/Culture_associ%C3%A9e>) |
+| **interaction génotype × environnement (G×E)** | Les variétés réagissent différemment selon les milieux, et leur classement peut changer d'un milieu à l'autre. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Gene%E2%80%93environment_interaction>) |
+
+## Dispositif expérimental et statistique
+
+| Terme | Sens | Wikipédia |
+|---|---|---|
+| **dispositif expérimental** | Planifier une étude pour mesurer sans biais l'effet de ce que l'on fait varier, par la randomisation, les répétitions et les blocs. | [Wikipédia](<https://fr.wikipedia.org/wiki/M%C3%A9thode_exp%C3%A9rimentale>) |
+| **blocs** | Regrouper des unités expérimentales semblables en blocs, pour comparer les options à l'intérieur de chaque bloc. Avec tricot, chaque ferme est un bloc. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Blocking_%28statistics%29>) |
+| **plan en blocs incomplets équilibrés** | Chaque bloc ne contient qu'une partie des options, et chaque paire d'options apparaît ensemble le même nombre de fois. | [Wikipédia](<https://fr.wikipedia.org/wiki/Plan_en_blocs>) |
+| **randomisation** | Attribuer les options aux parcelles ou aux fermes au hasard, pour qu'aucune différence cachée ne favorise une option. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Random_assignment>) |
+| **modèles de Bradley–Terry et de Plackett–Luce** | Modèles qui donnent à chaque option une valeur et prédisent la probabilité qu'elle l'emporte sur les autres. Bradley–Terry traite les paires, Plackett–Luce les classements de trois options ou plus. | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model>) · [Pairwise comparison (EN)](<https://en.wikipedia.org/wiki/Pairwise_comparison_%28psychology%29>) |
+
+## Enseignement
+
+| Terme | Sens | Wikipédia |
+|---|---|---|
+| **acquis d'apprentissage** | Ce que l'apprenant sait, comprend et sait faire à la fin d'un cours. | [Wikipédia](<https://fr.wikipedia.org/wiki/Acquis_d'apprentissage>) |
+| **crédits ECTS** | Le système européen de crédits. Une année d'études compte 60 crédits, soit environ 1 500 à 1 800 heures de travail de l'étudiant. | [Wikipédia](<https://fr.wikipedia.org/wiki/Syst%C3%A8me_europ%C3%A9en_de_transfert_et_d'accumulation_de_cr%C3%A9dits>) |
+| **facilitateur, facilitatrice** | Personne qui guide le travail d'un groupe pour que chacun participe et que le groupe atteigne ses objectifs. | [Wikipédia](<https://fr.wikipedia.org/wiki/Animation_de_groupe>) |
+
+## Cultures des exemples
+
+| Culture | Nom scientifique | Wikipédia |
+|---|---|---|
+| **éleusine** | *Eleusine coracana* | [Wikipédia](<https://fr.wikipedia.org/wiki/%C3%89leusine>) |
+| **pois bambara** | *Vigna subterranea* | [Wikipédia](<https://fr.wikipedia.org/wiki/Pois_bambara>) |
+| **fonio** | *Digitaria exilis* | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Fonio>) |
+| **niébé** | *Vigna unguiculata* | [Wikipédia](<https://fr.wikipedia.org/wiki/Vigna_unguiculata>) |
+| **palmier pêche** | *Bactris gasipaes* | [Wikipédia (EN)](<https://en.wikipedia.org/wiki/Bactris_gasipaes>) |

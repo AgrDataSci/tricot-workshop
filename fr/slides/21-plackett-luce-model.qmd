@@ -57,9 +57,9 @@ Bradley-Terry est le cas particulier de Plackett-Luce pour les paires. Découper
 
 ## Un exemple chiffré {.big-list}
 
-[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
 
-[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
 
 - Le modèle trouve les valeurs qui rendent les classements observés les plus probables
 

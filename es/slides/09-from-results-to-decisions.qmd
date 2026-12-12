@@ -74,7 +74,7 @@ Las cinco verificaciones funcionan como las compuertas de etapa que Egesi y sus 
 ::: {.stats}
 
 ::: {.stat}
-[1,186]{.num}
+[1.186]{.num}
 
 agricultores clasificaron la preferencia general
 :::

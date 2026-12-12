@@ -165,7 +165,7 @@ Parcourez le modèle feuille par feuille. La vue d'ensemble additionne les coût
 | Parcelles, trois par essai | 600 |
 | Parcelles par variété, 8 variétés | 75 |
 | Semences par parcelle, 4 lignes de 22 | 88 |
-| Semences par variété | 6 600, commander 7 000 |
+| Semences par variété | 6 600, commander 7 000 |
 
 [[ClimMob trial dimensions](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
@@ -177,13 +177,13 @@ Haricot en Tanzanie. Les parcelles comptaient 4 lignes de 22 plants, réduites e
 
 | Poste | Coût de l'essai (USD) | Part | Par agriculteur (USD) |
 |---|---|---|---|
-| Per diem | 5 752 | 36,8 % | 52,29 |
-| Matériel | 4 474 | 28,6 % | 40,67 |
-| Main-d'œuvre au champ | 2 236 | 14,3 % | 20,33 |
-| Carburant et entretien | 1 445 | 9,2 % | 13,13 |
+| Per diem | 5 752 | 36,8 % | 52,29 |
+| Matériel | 4 474 | 28,6 % | 40,67 |
+| Main-d'œuvre au champ | 2 236 | 14,3 % | 20,33 |
+| Carburant et entretien | 1 445 | 9,2 % | 13,13 |
 | Communication | 973 | 6,2 % | 8,84 |
 | Indemnité de déplacement | 764 | 4,9 % | 6,95 |
-| Total | 15 644 |  | 142,22 |
+| Total | 15 644 |  | 142,22 |
 
 [Pomme de terre au Rwanda, 110 agriculteurs <https://hdl.handle.net/10568/182411>]{.cite}
 
