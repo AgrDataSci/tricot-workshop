@@ -1,0 +1,181 @@
+---
+title: "Preparar un proyecto de análisis"
+description: "Una carpeta por análisis, R o Python, y de dónde vienen los datos"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/20-analysis-project-setup.qmd
+source-commit: 992dfe3
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}
+
+[Un análisis que cualquiera puede repetir, incluso usted en la próxima temporada.]{.band .bottom}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Un proyecto, no un script {.gslide}
+
+![](../../assets/img/figures/20/project-vs-script.es.svg){.gfig fig-alt="Dos paneles. A la izquierda, un script con archivos repartidos entre Escritorio, Descargas y Documentos y una llamada a setwd(), que falla en otra computadora. A la derecha, una sola carpeta de proyecto con data, script, output, decisions y un README, que funciona en cualquier lugar."}
+
+[Bryan J. (2017) Project-oriented workflow (EN) <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/><br>Plantilla FAIR, de Sousa y Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Ejecute cada script en una sesión nueva, con la carpeta del proyecto como directorio de trabajo. En R, abra el archivo .Rproj. En Python, ejecute desde la raíz del proyecto. No use nunca setwd() ni rutas absolutas.
+:::
+
+## Una misma estructura para cada análisis {.codeslide}
+
+```text
+my-trial-analysis/
+├── data/        raw data, never edited by hand
+├── metadata/    what each column means, licence, provenance
+├── script/      01-..., 02-..., run in order
+├── output/      tables and figures, rebuilt by the scripts
+├── decisions/   why each analysis choice was made
+└── README.md    how to run it and how to cite it
+```
+
+[Plantilla FAIR, de Sousa y Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Es la estructura de template-repo-data-analysis en maniva. Cree un repositorio nuevo a partir de ella en GitHub, o copie las carpetas. Los registros de decisión guardan el razonamiento, para que una persona revisora, un colega o un asistente de IA vea por qué se tomó una decisión.
+:::
+
+## R o Python
+
+::: {.cards}
+
+::: {.card}
+[R]{.ch}
+
+La fuente de referencia. gosset, PlackettLuce, ClimMobTools y climatrends.
+:::
+
+::: {.card .alt}
+[Python]{.ch}
+
+pygosset, pyPlackettLuce y pyclimatrends, verificados frente a R.
+:::
+
+:::
+
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+
+::: notes
+Los equipos eligen el lenguaje que ya usan. Los ports de Python reproducen las funciones, los argumentos y los valores por defecto de R, y cada caso de uso de tricot-analysis-workflows verifica su traducción a Python frente a R. Los asistentes de IA en general no pueden ejecutar R, así que usan la traducción a Python por defecto.
+:::
+
+## Tres fuentes de datos
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Manos con tres paquetes de semillas de ClimMob con códigos QR"}
+
+[ClimMob. Su propio proyecto, por la API]{.cap}
+
+[Foto: Neil Palmer]{.credit-small}
+:::
+::: {}
+![](../../assets/img/maps/trial-locations.jpg){.contain fig-alt="Mapa de los sitios de los ensayos tricot públicos"}
+
+[tricot-data. Ensayos públicos, CC0]{.cap}
+
+[Mapa: tricot-data <https://doi.org/10.5281/zenodo.17112491>]{.credit-small}
+:::
+::: {}
+![](../../assets/img/figures/23/log-worth.svg){.contain fig-alt="Log-valor de nueve variedades y el testigo, con los datos sintéticos de un caso de uso"}
+
+[Sintéticos. Incluidos en cada caso de uso, para aprender]{.cap}
+
+[Figura: tricot-analysis-workflows]{.credit-small}
+:::
+:::
+
+## Prepararse {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
+```
+
+### Python
+
+```sh
+pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
+pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+```
+
+:::
+
+[[R y Python, en la skill de tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
+
+::: notes
+Instale antes de la sesión, con una buena conexión. Los ports de Python se instalan desde GitHub en dos pasos, porque pygosset pide la versión más reciente de pyPlackettLuce. Los dos archivos fijan los commits con los que pasaron todas las pruebas de paridad.
+:::
+
+## Práctica {.split}
+
+![](../../assets/img/photos/ecuador-workshop-02.jpg){.half fig-alt="Facilitador dibujando en una pizarra, el grupo alrededor, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Crear]{.chev}
+
+Un proyecto a partir de la plantilla
+:::
+
+::: {.step}
+[Instalar]{.chev}
+
+Los paquetes de R o Python
+:::
+
+::: {.step}
+[Ejecutar]{.chev}
+
+Un caso de uso con sus datos sintéticos
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[¿Qué variedades prefieren los participantes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Use «¿Qué variedades prefieren los participantes? (EN)» como primer caso de uso. En R, abra el .Rproj del caso de uso y ejecute script/01-analysis.R. En Python, ejecute script/python/01-analysis.py desde la carpeta del caso de uso. Cada equipo verifica que su carpeta output/ se llene con la tabla y la figura.
+:::
+
+## Para aprender más
+
+::: {.res .code}
+[Código]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Plantilla FAIR y orientada a proyectos, parte de maniva]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Casos de uso con registros de decisión, en R y Python, parte de maniva]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[Project-oriented workflow (EN)](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/)**<br>[Jenny Bryan, por qué los proyectos son mejores que setwd()]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

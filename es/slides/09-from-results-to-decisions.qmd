@@ -226,16 +226,16 @@ Agricultores por zona: Tierras altas del sur 340, Centro 318, Sur 283, Oeste 146
 
 |  | Segmento | Parte del comercio | Zona principal | Prioridades |
 |---|---|---|---|---|
-| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Granos pequeños color canela"} | Canela pequeño a mediano | más del 45% | Lago y Centro | aceite para mantequilla de maní |
-| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Granos grandes color canela"} | Canela grande | más del 20% | Tierras altas del sur | tamaño grande |
+| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Granos pequeños color canela"} | Color canela, pequeño a mediano | más del 45% | Lago y Centro | aceite para mantequilla de maní |
+| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Granos grandes color canela"} | Color canela, grande | más del 20% | Tierras altas del sur | tamaño grande |
 | ![](../../assets/img/photos/groundnut-kernels-large-red.jpg){.thumb fig-alt="Granos grandes rojos"} | Rojo grande | menos del 20% | | tamaño, sabor |
 
-[TARIKA 1 y 2 son canela pequeño. Los agricultores las prefieren más en el Centro, donde está el segmento más grande.]{.lead}
+[TARIKA 1 y 2 son de color canela y grano pequeño. Los agricultores las prefieren más en el Centro, donde está el segmento más grande.]{.lead}
 
 [Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Fotos del mismo informe]{.cite}
 
 ::: notes
-Los segmentos vienen de 300 comerciantes y 1.100 agricultores. El canela pequeño a mediano es precoz, el canela grande es intermedio. En las Tierras altas del sur, donde domina el canela grande, las TARIKA de grano pequeño quedan más bajas en general, como predicen los segmentos. Más del 70% de los agricultores dejan los residuos como cobertura, así que el rendimiento de follaje refleja más la biomasa que un mercado de forraje.
+Los segmentos vienen de 300 comerciantes y 1.100 agricultores. El color canela de grano pequeño a mediano es precoz, el color canela de grano grande es intermedio. En las Tierras altas del sur, donde domina el color canela de grano grande, las TARIKA de grano pequeño quedan más bajas en general, como predicen los segmentos. Más del 70% de los agricultores dejan los residuos como cobertura, así que el rendimiento de follaje refleja más la biomasa que un mercado de forraje.
 :::
 
 ## El perfil y las prioridades de los agricultores difieren

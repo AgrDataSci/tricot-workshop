@@ -3,7 +3,7 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: f671cb3
+source-commit: 7519fcc
 translation: draft
 ---
 
@@ -34,6 +34,8 @@ ClimMob, diseño del ensayo, protocolos y gobernanza
 Acciones, roles y apoyo
 :::
 :::
+
+Un recorrido opcional **Analizar** lleva a analistas y estudiantes de un proyecto de ClimMob a resultados que pueden defender, en R o Python.
 
 Las siguientes sesiones son módulos independientes. Elíjalas y ordénelas según su taller, vea [organizar un taller](facilitate.qmd) y la [agenda de ejemplo](agenda.qmd).
 
@@ -80,6 +82,19 @@ ClimMob, diseño del ensayo, gobernanza de datos y comunes.
 | **Los comunes de los ensayos en finca**<br>[maniva, datos tricot abiertos, flujos de análisis, la base de conocimiento y el manual.]{.muted} | 45 | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | **tricot en la práctica II. Evaluación de plantas o productos alimentarios**<br>[Una evaluación de varias características donde los equipos eligen las características y registran el contexto.]{.muted} | 60 | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 
+## Analizar
+
+Un recorrido opcional para analistas, gestores de datos y estudiantes, como un día extra o como un curso aparte. Cada sesión cierra con práctica sobre los casos de uso de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), en R o Python, y la última muestra el mismo análisis en R-Instat.
+
+| Sesión | Min | Diapositivas |
+|---|---|---|
+| **Preparar un proyecto de análisis**<br>[Una carpeta por análisis, R o Python, y de dónde vienen los datos.]{.muted} | 30 | [abrir](slides/20-analysis-project-setup.qmd) |
+| **El modelo de Plackett-Luce**<br>[Cómo las clasificaciones parciales de muchas fincas se unen en una sola escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
+| **De ClimMob a las clasificaciones**<br>[Obtener los datos de ClimMob o de tricot-data, construir las clasificaciones y verificarlas antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| **Qué opciones, y qué características**<br>[El valor frente al testigo, qué tan seguro es el orden, y las características que impulsan la elección.]{.muted} | 45 | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| **Quién prefiere qué, y dónde**<br>[Grupos de usuarios y clima, con pruebas de razón de verosimilitud y árboles de Plackett-Luce.]{.muted} | 60 | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| **Análisis sin código en R-Instat**<br>[El menú Tricot de R-Instat, de la importación desde ClimMob a los modelos de Plackett-Luce, para equipos que no escriben código.]{.muted} | 30 | [abrir](slides/25-analysis-in-r-instat.qmd) |
+
 ## Planificar
 
 Los equipos cierran el taller con un plan de acción para su caso. Quién hace qué, para cuándo y con qué apoyo. Esta parte no tiene diapositivas. Use la plantilla del estudio de caso de la primera sesión.
@@ -109,7 +124,7 @@ Sesiones 04, 16 y 18
 ::: {}
 **Análisis**
 *¿Cómo razonamos con los datos?*
-Sesiones 07, 08 y 09
+Sesiones 07, 08 y 09, y el recorrido Analizar
 :::
 :::
 

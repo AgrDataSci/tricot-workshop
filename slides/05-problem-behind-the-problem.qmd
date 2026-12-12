@@ -120,6 +120,25 @@ Management. Soil fertility and spacing.
 Biopesticides treat the symptom. The photo shows peach palm fruit at a market in Belém, Brazil.
 :::
 
+## Challenge the reported problem {.split}
+
+![](../assets/img/photos/tanzania-19.jpg){.half fig-alt="Challenge the reported problem"}
+
+::: {.right}
+- Whose problem is it?
+- When and where does it happen?
+- How much is lost?
+- What have farmers tried?
+:::
+
+[Photo: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Farmers answer first, technical staff second. van Asten and colleagues show three reasons why farmer and researcher observations differ. Neither side sees the whole system, they use different reference frames, and the way we ask can lead farmers to give the answer they think brings a benefit.
+:::
+
 ## Ask why, five times
 
 | Why | Answer |
@@ -174,25 +193,6 @@ Biopesticides treat the symptom. The photo shows peach palm fruit at a market in
 :::
 
 [Hall (2013) Just Enough Research]{.cite}
-
-## Challenge the reported problem {.split}
-
-![](../assets/img/photos/tanzania-19.jpg){.half fig-alt="Challenge the reported problem"}
-
-::: {.right}
-- Whose problem is it?
-- When and where does it happen?
-- How much is lost?
-- What have farmers tried?
-:::
-
-[Photo: Neil Palmer]{.credit .left}
-
-[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
-
-::: notes
-Farmers answer first, technical staff second. van Asten and colleagues show three reasons why farmer and researcher observations differ. Neither side sees the whole system, they use different reference frames, and the way we ask can lead farmers to give the answer they think brings a benefit.
-:::
 
 ## The method shapes the problem you find
 

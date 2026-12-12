@@ -1,0 +1,152 @@
+---
+title: "Le modèle de Plackett-Luce"
+description: "Comment les classements partiels de nombreuses exploitations se rejoignent sur une seule échelle de valeur"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/21-plackett-luce-model.qmd
+source-commit: d3e9f8e
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
+
+[Le meilleur et le moins bon parmi trois. C'est déjà un classement complet.]{.band .bottom}
+
+[Photo : Neil Palmer]{.credit}
+
+## Une réponse, un classement {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/03/observation-card.fr.svg){fig-alt="Fiche d'observation du lot FR-35. Meilleur développement foliaire C, moins bon A. Meilleur enroulement B, moins bon C."}
+:::
+
+::: {.right}
+- Meilleur développement foliaire C, moins bon A
+- Donc B est au milieu
+- $C \succ B \succ A$, un classement complet des trois
+:::
+
+[Fiche d'observation de la séance 03<br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Avec trois options, le meilleur et le moins bon fixent celle du milieu. Chaque réponse tricot est donc un classement complet des trois options reçues par l'agriculteur. L'exploitation est un bloc incomplet, car elle n'a vu que trois options parmi beaucoup.
+:::
+
+## Des paires aux classements {.gslide}
+
+![](../../assets/img/figures/21/pairs-vs-rankings.fr.svg){.gfig fig-alt="Deux panneaux. À gauche, Bradley-Terry découpe une réponse, C devant B devant A, en trois paires séparées, et le lien entre elles se perd. À droite, Plackett-Luce garde le classement entier, comme le choix de C parmi trois options, puis de B parmi les deux restantes."}
+
+[Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+::: notes
+Bradley-Terry est le cas particulier de Plackett-Luce pour les paires. Découper un classement de trois en trois paires les traite comme des réponses indépendantes, ce qu'elles ne sont pas. Plackett-Luce garde le classement entier.
+:::
+
+## Un classement est une suite de choix {.big-list}
+
+[$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
+
+- D'abord, C est choisi parmi les trois
+- Puis B est choisi parmi les deux restantes
+- $p$ est la valeur de chaque option
+
+[Plackett (1975) Applied Statistics <https://doi.org/10.2307/2346567><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+## Un exemple chiffré {.big-list}
+
+[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+
+[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+
+- Le modèle trouve les valeurs qui rendent les classements observés les plus probables
+
+::: notes
+Demandez à la salle la probabilité du classement inverse, A devant B devant C. C'est 0,2 fois 0,3 sur 0,8, environ 0,08. Les options de forte valeur ont plus de chances d'arriver en tête, mais tout ordre peut se produire. C'est pourquoi une seule exploitation ne décide jamais, alors que beaucoup ensemble le font.
+:::
+
+## Valeur et log-valeur {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/21/worth.svg){fig-alt="Deux panneaux pour six options d'un essai simulé. À gauche, la valeur en barres dont la somme fait un, Option 1 en tête. À droite, la log-valeur avec des intervalles à 95 %, le témoin en orange à zéro, trois options en bleu-vert au-dessus et deux en dessous."}
+:::
+
+::: {.right}
+- La somme des valeurs fait un
+- La log-valeur place le témoin à zéro
+- Au-dessus de zéro, mieux que le témoin
+:::
+
+[Essai simulé, 300 participants, six options · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Fiche de décision sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Rapportez la log-valeur par rapport au témoin avec des quasi-erreurs types, pour comparer chaque option à n'importe quelle autre, et pas seulement à la référence. La probabilité que l'option i soit préférée au témoin est la valeur de i divisée par la somme des deux valeurs.
+:::
+
+## Chaque exploitation est un bloc incomplet {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.fr.svg){fig-alt="Grille de huit exploitations par six options, de A à F. Chaque exploitation a trois options remplies, chaque option va à quatre exploitations, et chaque paire d'options partage au moins une exploitation."}
+:::
+
+::: {.right}
+- Une exploitation teste trois options parmi beaucoup
+- Chaque paire se rencontre dans une exploitation
+- ClimMob équilibre qui rencontre qui
+:::
+
+[Illustration · [Concevoir un essai dans ClimMob, séance 15](15-trial-design-on-climmob.qmd) · [Contrôles du plan dans la fiche de décision sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Un plan classique met chaque option dans chaque bloc. Avec dix options ou plus, cela ne tient pas dans une exploitation, donc tricot donne à chaque exploitation un bloc incomplet de trois. Chaque option va au même nombre d'exploitations, et chaque paire d'options se rencontre dans à peu près le même nombre d'exploitations, si bien que chaque comparaison a à peu près la même précision. La diapositive suivante montre le réseau que ces blocs construisent. La séance 15 montre comment ClimMob randomise les lots.
+:::
+
+## Tous les classements se rejoignent dans un réseau {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Réseau de variétés d'amarante, avec une ligne pour chaque paire qui s'est rencontrée dans la même exploitation"}
+
+[Variétés d'amarante, trois essais tricot réunis, donc le réseau n'est pas équilibré]{.cite}
+
+::: notes
+Chaque ligne est une paire d'options qui se sont rencontrées dans la même exploitation. Le modèle a besoin d'un réseau connecté, pour que chaque option puisse être comparée à toutes les autres par une chaîne d'exploitations. La randomisation dans ClimMob construit un réseau connecté et équilibré pour un essai. Réunir des essais peut rompre l'équilibre, comme ici.
+:::
+
+## Ce que le modèle suppose {.gslide}
+
+![](../../assets/img/figures/21/assumptions.fr.svg){.gfig fig-alt="Trois panneaux. Indépendance, trois participants avec chacun leurs trois options. Pas de troisième option, A face à B a les mêmes chances que la troisième option soit C ou D. Une seule échelle, un groupe de personnes et une seule ligne où se placent les options A, B et C."}
+
+[[Hypothèses, dans la fiche de décision sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
+
+::: notes
+La troisième hypothèse est celle qui échoue le plus souvent. Femmes et hommes, districts et climats peuvent préférer des options différentes. La séance 24 l'assouplit avec des groupes et des arbres de Plackett-Luce.
+:::
+
+## Pour aller plus loin
+
+::: {.res .code}
+[Code]{.kind} **[PlackettLuce, paquet R (EN)](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth et Kosmidis, avec l'exemple du haricot]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[Quelles variétés les participants préfèrent-ils ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Le modèle sur des données tricot, avec contrôles, en R et en Python, partie de maniva]{.muted}
+:::
+
+::: {.res .paper}
+[Article (EN)]{.kind} **[Modelling rankings in R. The PlackettLuce package](https://doi.org/10.1007/s00180-020-00959-3)**<br>[Turner et al. (2020) Computational Statistics]{.muted}
+:::
+
+::: {.res .video}
+[Vidéo (EN)]{.kind} **[Cours enregistrés de 2021](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Analyse des données tricot, versions antérieures des paquets]{.muted}
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

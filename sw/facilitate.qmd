@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: 9b7d7a9
+source-commit: de0ffe6
 translation: draft
 ---
 
@@ -22,8 +22,19 @@ translation: draft
 | Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
+| Warsha ya Kuchambua | Vipindi 20 hadi 25 kwa siku moja baada ya jaribio la kwanza, na siku ya pili ya hiari kwa jaribio la timu |
+| Kozi kamili kwa wanafunzi | Wiki moja ya usanifu na uchambuzi, na wiki ya pili ya hiari kwa mradi kwenye jaribio kutoka tricot-data |
 
-[Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne.
+[Ratiba ya mfano](agenda.qmd) inaonyesha toleo la siku nne, warsha ya Kuchambua na kozi kamili kwa wanafunzi.
+
+## Njia ya Kuchambua
+
+Nyenzo hizi zinahudumia makundi mawili.
+
+- **Wataalamu walio katikati ya taaluma zao**, kama timu za mifumo ya kitaifa ya utafiti wa kilimo. Warsha mbili zinazojitegemea, usanifu kwanza na uchambuzi baadaye. Endesha warsha ya Kuchambua, yenye jina Kilimo cha majaribio kinachoongozwa na data, timu inapokuwa na data za jaribio lake la kwanza. Watu hujifunza uchambuzi vizuri zaidi kwenye jaribio walioliendesha wenyewe.
+- **Wanafunzi wenye wiki moja au mbili za kujifunza.** Kozi moja kamili, usanifu kwanza na uchambuzi baadaye, kwa majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Wiki ya pili inaongeza mradi, kuanzia swali la utafiti hadi uchambuzi ulioandikwa. Mwenyeji anaongeza alama za kozi na tathmini. [Maelezo ya kozi](course.qmd) yanatoa matokeo ya kujifunza.
+
+Uchambuzi ni kwa watakaochambua data, si kwa washiriki wote wa warsha ya usanifu. Kipindi 07 kinawapa wote toleo fupi. Omba kompyuta zenye R au Python zilizosakinishwa kabla ya kipindi cha kwanza cha uchambuzi (tazama kipindi 20).
 
 ## Vipindi vya vikundi
 

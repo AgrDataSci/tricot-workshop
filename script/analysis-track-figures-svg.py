@@ -10,6 +10,7 @@ tests/test_python_parity.py.
     23/trait-drivers.svg     which-traits-drive-preference
     24/climate-tree.svg      how-does-climate-shape-performance
     24/climate-window.svg    how-does-climate-shape-performance, one plot
+    24/extrapolation.svg     how-does-climate-shape-performance, target sites
     20/project-vs-script.svg an illustration, no data
 
 Figures with words keep their labels in LABELS or PROJECT, one entry per
@@ -138,6 +139,32 @@ axes[0].set_yticks(list(y))
 axes[0].set_yticklabels(w['item'])
 save(fig, '24', 'climate-tree')
 
+# Methods: extrapolation.svg
+# Trial plots on the two indices most people read first, the hottest day and
+# total rainfall in the window, with the four target sites of the use case and
+# their flag from extrapolation_check(), the range check and the Mahalanobis
+# distance on all four indices at the 99% chi-squared quantile.
+ex = pd.read_csv(os.path.join(uc(name), 'output/extrapolation-check.csv'))
+ex.index = ['typical', 'warm', 'hotter', 'wetter']
+tr = ci[keep]
+fig, ax = plt.subplots(figsize=(11, 6.6))
+ax.scatter(tr['maxDT'], tr['Rtotal'], s=14, color='#b3b3b3', zorder=2, label='Trial plots')
+ax.add_patch(plt.Rectangle((tr['maxDT'].min(), tr['Rtotal'].min()), tr['maxDT'].max() - tr['maxDT'].min(),
+                           tr['Rtotal'].max() - tr['Rtotal'].min(), fill=False, ls='--', lw=1.6,
+                           ec='#4d4d4d', zorder=3, label='Range seen in the trial'))
+for site, r in ex.iterrows():
+    flag = bool(r['extrapolation'])
+    ax.scatter(r['maxDT'], r['Rtotal'], s=240, zorder=4, marker='X' if flag else 'o',
+               color='#d95f02' if flag else '#1b9e77', edgecolor='white', linewidth=1.5)
+    ax.annotate(site + (', flagged' if flag else ''), (r['maxDT'], r['Rtotal']), xytext=(12, 8),
+                textcoords='offset points', fontsize=17, color='#18231a')
+ax.scatter([], [], s=200, marker='o', color='#1b9e77', label='Target site, in range')
+ax.scatter([], [], s=200, marker='X', color='#d95f02', label='Target site, extrapolation')
+ax.set_xlabel('Hottest day in the window, maxDT (°C)')
+ax.set_ylabel('Rainfall in the window (mm)')
+ax.legend(frameon=False, fontsize=14, loc='upper left')
+save(fig, '24', 'extrapolation')
+
 
 # ---- Session 24, the climate window of one plot -----------------------------
 # Methods: climate-window.svg
@@ -146,9 +173,16 @@ save(fig, '24', 'climate-tree')
 #    case computes it with GDD(). The hottest day in the window is maxDT.
 # Labels are text, kept per language in LABELS, so the figure can be translated.
 LABELS = {
-    'en': {'y': 'Daily maximum\ntemperature (°C)', 'x': 'Days after planting',
-           'plant': 'Planting', 'flower': 'Flowering\n900 degree days', 'hot': 'Hottest day, maxDT',
-           'window': 'Window'},
+    'en': {'y': 'Daily maximum\ntemperature (°C)', 'x': 'Days after planting', 'plant': 'Planting',
+           'flower': 'Flowering\n900 degree days', 'hot': 'Hottest day, maxDT', 'window': 'Window', 'days': 'd'},
+    'fr': {'y': 'Température maximale\nquotidienne (°C)', 'x': 'Jours après le semis', 'plant': 'Semis',
+           'flower': 'Floraison\n900 degrés-jours', 'hot': 'Jour le plus chaud, maxDT', 'window': 'Fenêtre', 'days': 'j'},
+    'es': {'y': 'Temperatura máxima\ndiaria (°C)', 'x': 'Días después de la siembra', 'plant': 'Siembra',
+           'flower': 'Floración\n900 grados-día', 'hot': 'Día más caluroso, maxDT', 'window': 'Ventana', 'days': 'd'},
+    'pt': {'y': 'Temperatura máxima\ndiária (°C)', 'x': 'Dias após o plantio', 'plant': 'Plantio',
+           'flower': 'Floração\n900 graus-dia', 'hot': 'Dia mais quente, maxDT', 'window': 'Janela', 'days': 'd'},
+    'sw': {'y': 'Joto la juu la\nkila siku (°C)', 'x': 'Siku baada ya kupanda', 'plant': 'Kupanda',
+           'flower': 'Kutoa maua\nsiku-nyuzi 900', 'hot': 'Siku yenye joto zaidi, maxDT', 'window': 'Kipindi', 'days': 'siku'},
 }
 tmax = pd.read_csv(os.path.join(uc(name), 'data/synthetic-tmax.csv.gz'))
 idx = pd.read_csv(os.path.join(uc(name), 'output/climate-indices.csv'))
@@ -174,7 +208,7 @@ for lang, L in LABELS.items():
     ax.set_ylim(min(vals) - 1, top)
     ax.text(0, top - 0.4, L['plant'], ha='center', va='top', fontsize=20)
     ax.text(win, top - 0.4, L['flower'], ha='center', va='top', fontsize=20)
-    ax.text(win / 2, min(vals) - 0.6, L['window'] + f', {win} d', ha='center', va='bottom', fontsize=20)
+    ax.text(win / 2, min(vals) - 0.6, f"{L['window']}, {win} {L['days']}", ha='center', va='bottom', fontsize=20)
     ax.set_xlabel(L['x'])
     ax.set_ylabel(L['y'])
     save(fig, '24', 'climate-window' + ('' if lang == 'en' else '.' + lang))
@@ -189,9 +223,27 @@ PROJECT = {
            'setwd': 'setwd("C:/Users/me/...")', 'breaks': 'Breaks on another computer',
            'folder': 'my-trial-analysis/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
            'runs': 'Runs anywhere'},
+    'fr': {'script': 'Script', 'project': 'Projet',
+           'files': ['Bureau/analyse_v3.R', 'Téléchargements/donnees2.csv', 'Documents/graphique.png'],
+           'setwd': 'setwd("C:/Users/moi/...")', 'breaks': 'Ne marche plus sur un autre ordinateur',
+           'folder': 'mon-analyse-essai/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Marche partout'},
+    'es': {'script': 'Script', 'project': 'Proyecto',
+           'files': ['Escritorio/analisis_v3.R', 'Descargas/datos_final2.csv', 'Documentos/grafico.png'],
+           'setwd': 'setwd("C:/Users/yo/...")', 'breaks': 'Falla en otra computadora',
+           'folder': 'mi-analisis-ensayo/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Funciona en cualquier lugar'},
+    'pt': {'script': 'Script', 'project': 'Projeto',
+           'files': ['Área de Trabalho/analise.R', 'Downloads/dados_final2.csv', 'Documentos/grafico.png'],
+           'setwd': 'setwd("C:/Users/eu/...")', 'breaks': 'Quebra em outro computador',
+           'folder': 'minha-analise-ensaio/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Funciona em qualquer lugar'},
+    'sw': {'script': 'Hati', 'project': 'Mradi',
+           'files': ['Desktop/uchambuzi_v3.R', 'Downloads/data_mwisho2.csv', 'Documents/grafu.png'],
+           'setwd': 'setwd("C:/Users/mimi/...")', 'breaks': 'Inashindwa kwenye kompyuta nyingine',
+           'folder': 'uchambuzi-wa-jaribio/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Inafanya kazi popote'},
 }
-# Green for the project, grey for the script. Paired panels never set green
-# against burgundy, which reads as opposition and is hard for colour-blind readers.
 GREEN, GREY2, LIGHT = '#34512f', '#4b5a4e', '#e6ede3'
 
 

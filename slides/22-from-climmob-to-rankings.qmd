@@ -260,6 +260,10 @@ The facilitator shares an API key with read access to the ClimMob training proje
 [Code]{.kind} **[rank_tricot()](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[gosset reference, with the local comparison]{.muted}
 :::
 
+::: {.res .paper}
+[Paper]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
 ## Thank you {.thanks background-color="#ffffff"}
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}

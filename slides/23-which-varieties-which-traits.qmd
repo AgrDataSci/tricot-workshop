@@ -165,6 +165,10 @@ The sentence names the options that beat the check, how sure the team is, and th
 [Code]{.kind} **[Consumer testing of gari and eba](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[gosset vignette 2, reliability and Kendall tau with real data]{.muted}
 :::
 
+::: {.res .paper}
+[Paper]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) in Bellon and Reeves (eds), CIMMYT]{.muted}
+:::
+
 ## Thank you {.thanks background-color="#ffffff"}
 
 ![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}

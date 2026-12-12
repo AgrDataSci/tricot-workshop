@@ -2,11 +2,11 @@
 title: "Ratiba ya mfano"
 subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
 source: agenda.qmd
-source-commit: e6a63f5
+source-commit: de0ffe6
 translation: draft
 ---
 
-Ratiba ya siku nne inayotumia vipindi vyote. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
+Ratiba ya siku nne kwa vipindi 01 hadi 19, kisha warsha ya Kuchambua, vipindi 20 hadi 25, na kozi kamili kwa wanafunzi. Ichukue kama mwongozo wa muda na mpangilio, si ratiba isiyobadilika. Badilisha alama kwa mahali, tarehe na viongozi wenu, na uone [kuendesha warsha](facilitate.qmd) ili kuirekebisha.
 
 ::: {.day-head}
 ### Siku ya 1, Jumanne. Kuelewa
@@ -62,3 +62,64 @@ Ratiba ya siku nne inayotumia vipindi vyote. Ichukue kama mwongozo wa muda na mp
 :::
 
 Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.
+
+## Njia ya Kuchambua
+
+Vipindi 20 hadi 25 vinahudumia makundi mawili. Wataalamu walio katikati ya taaluma zao, kama timu za mifumo ya kitaifa ya utafiti wa kilimo, huchukua uchambuzi kama warsha peke yake, wanapokuwa na data za jaribio lao la kwanza. Wanafunzi wenye wiki moja au mbili za kujifunza huchukua usanifu na uchambuzi katika kozi moja. Yote mawili yako katika [kuendesha warsha](facilitate.qmd#njia-ya-kuchambua).
+
+## Warsha ya Kuchambua. Kilimo cha majaribio kinachoongozwa na data
+
+Iendeshe timu inapokuwa na data za jaribio lake la kwanza. Siku moja inashughulikia vipindi 20 hadi 25. Siku ya pili, ya hiari, inaruhusu kila timu kuchambua jaribio lake na wawezeshaji na kuwasilisha matokeo.
+
+::: {.day-head}
+### Siku ya 1. Kuchambua
+:::
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:00 | Kuandaa mradi wa uchambuzi | MwezeshajiWarsha | [fungua](slides/20-analysis-project-setup.qmd) |
+| 09:45 | Modeli ya Plackett-Luce | MwezeshajiWarsha | [fungua](slides/21-plackett-luce-model.qmd) |
+| 10:45 | Kutoka ClimMob hadi upangaji wa daraja | MwezeshajiWarsha | [fungua](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Machaguo yapi, na sifa zipi | MwezeshajiWarsha | [fungua](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Nani anapendelea nini, na wapi | MwezeshajiWarsha | [fungua](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Uchambuzi bila msimbo katika R-Instat | MwezeshajiWarsha | [fungua](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Kufunga | | |
+
+::: {.day-head}
+### Siku ya 2, ya hiari. Jaribio lenu
+:::
+
+| Saa | Kipindi | Kiongozi | Slaidi |
+|---|---|---|---|
+| 09:00 | Timu zinachambua jaribio lao na wawezeshaji | Timu, MwezeshajiWarsha | |
+| 13:30 | Timu zinamaliza uchambuzi na kuandaa matokeo yao | Timu | |
+| 15:00 | Kila timu inawasilisha matokeo yake | Timu | |
+| 16:00 | Kufunga |  | |
+
+## Kozi kamili kwa wanafunzi, wiki moja au mbili
+
+Usanifu kwanza na uchambuzi baadaye, katika kozi moja. Wanafunzi hawana jaribio lao, kwa hiyo uchambuzi unatumia majaribio kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Mwenyeji anaongeza alama za kozi na tathmini, na [maelezo ya kozi](course.qmd) yanatoa matokeo ya kujifunza.
+
+::: {.day-head}
+### Wiki ya 1. Usanifu na uchambuzi
+:::
+
+| Siku | Mada | Vipindi |
+|---|---|---|
+| 1 | Kuelewa | 01 hadi 06 |
+| 2 | Kufafanua | 07 hadi 13 |
+| 3 | Kuchagua na kusanifu | 14 hadi 19 |
+| 4 | Kuchambua I | 20 hadi 22 |
+| 5 | Kuchambua II | 23 hadi 25 |
+
+::: {.day-head}
+### Wiki ya 2, ya hiari. Mradi
+:::
+
+| Siku | Kazi |
+|---|---|
+| 1 | Chagua jaribio kutoka tricot-data, peke yako au wawili wawili, na weka swali la utafiti |
+| 2 | Jenga upangaji wa daraja na utumie modeli |
+| 3 | Linganisha machaguo na sifa, kisha pima makundi na hali ya hewa |
+| 4 | Andika uchambuzi |
+| 5 | Mawasilisho na kufunga |

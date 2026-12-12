@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: fd53965
+source-commit: 992dfe3
 translation: draft
 ---
 
@@ -123,6 +123,25 @@ Conduite. Fertilité du sol et espacement.
 Les biopesticides traitent le symptôme. La photo montre des fruits de palmier pêche sur un marché de Belém, au Brésil.
 :::
 
+## Questionner le problème signalé {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionner le problème signalé"}
+
+::: {.right}
+- Le problème de qui ?
+- Quand et où se produit-il ?
+- Combien est perdu ?
+- Qu'ont essayé les agriculteurs ?
+:::
+
+[Photo : Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten et ses collègues montrent trois raisons pour lesquelles les observations des agriculteurs et des chercheurs diffèrent. Aucun des deux ne voit tout le système, ils utilisent des cadres de référence différents, et la façon de poser la question peut pousser les agriculteurs à donner la réponse qui, pensent-ils, leur apportera un avantage.
+:::
+
 ## Demander pourquoi, cinq fois
 
 | Pourquoi | Réponse |
@@ -177,25 +196,6 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 :::
 
 [Hall (2013) Just Enough Research]{.cite}
-
-## Questionner le problème signalé {.split}
-
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Questionner le problème signalé"}
-
-::: {.right}
-- Le problème de qui ?
-- Quand et où se produit-il ?
-- Combien est perdu ?
-- Qu'ont essayé les agriculteurs ?
-:::
-
-[Photo : Neil Palmer]{.credit .left}
-
-[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
-
-::: notes
-Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten et ses collègues montrent trois raisons pour lesquelles les observations des agriculteurs et des chercheurs diffèrent. Aucun des deux ne voit tout le système, ils utilisent des cadres de référence différents, et la façon de poser la question peut pousser les agriculteurs à donner la réponse qui, pensent-ils, leur apportera un avantage.
-:::
 
 ## La méthode façonne le problème que l'on trouve
 

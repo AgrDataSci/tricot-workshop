@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700">
+<text x="478" y="50" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold" fill="#34512f" text-anchor="middle">Options</text>
+<text x="288.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">A</text>
+<text x="364.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">B</text>
+<text x="440.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">C</text>
+<text x="516.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">D</text>
+<text x="592.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">E</text>
+<text x="668.0" y="92" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="bold" fill="#18231a" text-anchor="middle">F</text>
+<text x="40" y="359.28" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="bold" fill="#34512f" text-anchor="start">Exploitations</text>
+<text x="230" y="152.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">1</text>
+<rect x="258" y="114.0" width="54" height="54" rx="12" fill="#1b9e77"/><text x="285.0" y="150.72" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<rect x="334" y="114.0" width="54" height="54" rx="12" fill="#1b9e77"/><text x="361.0" y="150.72" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<rect x="410" y="114.0" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="486" y="114.0" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="562" y="114.0" width="54" height="54" rx="12" fill="#1b9e77"/><text x="589.0" y="150.72" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">E</text>
+<rect x="638" y="114.0" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="230" y="214.32" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">2</text>
+<rect x="258" y="176.32" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="334" y="176.32" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="410" y="176.32" width="54" height="54" rx="12" fill="#1b9e77"/><text x="437.0" y="213.04" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<rect x="486" y="176.32" width="54" height="54" rx="12" fill="#1b9e77"/><text x="513.0" y="213.04" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<rect x="562" y="176.32" width="54" height="54" rx="12" fill="#1b9e77"/><text x="589.0" y="213.04" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">E</text>
+<rect x="638" y="176.32" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="230" y="276.64" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">3</text>
+<rect x="258" y="238.64" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="334" y="238.64" width="54" height="54" rx="12" fill="#1b9e77"/><text x="361.0" y="275.36" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<rect x="410" y="238.64" width="54" height="54" rx="12" fill="#1b9e77"/><text x="437.0" y="275.36" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<rect x="486" y="238.64" width="54" height="54" rx="12" fill="#1b9e77"/><text x="513.0" y="275.36" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<rect x="562" y="238.64" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="638" y="238.64" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="230" y="338.96" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">4</text>
+<rect x="258" y="300.96" width="54" height="54" rx="12" fill="#1b9e77"/><text x="285.0" y="337.68" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<rect x="334" y="300.96" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="410" y="300.96" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="486" y="300.96" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="562" y="300.96" width="54" height="54" rx="12" fill="#1b9e77"/><text x="589.0" y="337.68" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">E</text>
+<rect x="638" y="300.96" width="54" height="54" rx="12" fill="#1b9e77"/><text x="665.0" y="337.68" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">F</text>
+<text x="230" y="401.28" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">5</text>
+<rect x="258" y="363.28" width="54" height="54" rx="12" fill="#1b9e77"/><text x="285.0" y="400.0" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<rect x="334" y="363.28" width="54" height="54" rx="12" fill="#1b9e77"/><text x="361.0" y="400.0" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<rect x="410" y="363.28" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="486" y="363.28" width="54" height="54" rx="12" fill="#1b9e77"/><text x="513.0" y="400.0" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<rect x="562" y="363.28" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="638" y="363.28" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<text x="230" y="463.59999999999997" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">6</text>
+<rect x="258" y="425.59999999999997" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="334" y="425.59999999999997" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="410" y="425.59999999999997" width="54" height="54" rx="12" fill="#1b9e77"/><text x="437.0" y="462.32" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<rect x="486" y="425.59999999999997" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="562" y="425.59999999999997" width="54" height="54" rx="12" fill="#1b9e77"/><text x="589.0" y="462.32" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">E</text>
+<rect x="638" y="425.59999999999997" width="54" height="54" rx="12" fill="#1b9e77"/><text x="665.0" y="462.32" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">F</text>
+<text x="230" y="525.92" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">7</text>
+<rect x="258" y="487.91999999999996" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="334" y="487.91999999999996" width="54" height="54" rx="12" fill="#1b9e77"/><text x="361.0" y="524.64" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+<rect x="410" y="487.91999999999996" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="486" y="487.91999999999996" width="54" height="54" rx="12" fill="#1b9e77"/><text x="513.0" y="524.64" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">D</text>
+<rect x="562" y="487.91999999999996" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="638" y="487.91999999999996" width="54" height="54" rx="12" fill="#1b9e77"/><text x="665.0" y="524.64" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">F</text>
+<text x="230" y="588.24" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="normal" fill="#666666" text-anchor="end">8</text>
+<rect x="258" y="550.24" width="54" height="54" rx="12" fill="#1b9e77"/><text x="285.0" y="586.96" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<rect x="334" y="550.24" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="410" y="550.24" width="54" height="54" rx="12" fill="#1b9e77"/><text x="437.0" y="586.96" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">C</text>
+<rect x="486" y="550.24" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="562" y="550.24" width="54" height="54" rx="12" fill="#ffffff" stroke="#b8bdb6" stroke-width="2"/>
+<rect x="638" y="550.24" width="54" height="54" rx="12" fill="#1b9e77"/><text x="665.0" y="586.96" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff" text-anchor="middle">F</text>
+<text x="478" y="648.56" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="normal" fill="#18231a" text-anchor="middle">Chaque exploitation, un bloc de 3 options sur 6</text>
+</svg>

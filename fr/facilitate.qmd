@@ -1,7 +1,7 @@
 ---
 title: "Organiser un atelier"
 source: facilitate.qmd
-source-commit: 9b7d7a9
+source-commit: de0ffe6
 translation: draft
 ---
 
@@ -22,8 +22,19 @@ translation: draft
 | Une demi-journée | 01, 03, 05 et une salle par culture |
 | Deux jours | Comprendre et Cadrer, avec une séance ClimMob |
 | Quatre jours | Toutes les séances en trois jours, et une demi-journée de planification pour les équipes de projet |
+| Atelier Analyser | Séances 20 à 25 en une journée après le premier essai, et une deuxième journée facultative sur l'essai de l'équipe |
+| Cours complet pour étudiants | Une semaine de conception et d'analyse, et une deuxième semaine facultative pour un projet sur un essai de tricot-data |
 
-Le [programme type](agenda.qmd) montre la version sur quatre jours.
+Le [programme type](agenda.qmd) montre la version sur quatre jours, l'atelier Analyser et le cours complet pour étudiants.
+
+## Le parcours Analyser
+
+Les supports servent deux publics.
+
+- **Professionnels en milieu de carrière**, comme les équipes des systèmes nationaux de recherche agricole. Deux ateliers indépendants, la conception d'abord et l'analyse plus tard. Organisez l'atelier Analyser, intitulé Agriculture expérimentale fondée sur les données, une fois que l'équipe dispose des données de son premier essai. On apprend le mieux l'analyse sur un essai qu'on a conduit soi-même.
+- **Étudiants qui ont une ou deux semaines pour apprendre.** Un cours complet, la conception d'abord et l'analyse ensuite, sur des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Une deuxième semaine ajoute un projet, de la question de recherche à une analyse rédigée. L'hôte ajoute les crédits et l'évaluation. La [description du cours](course.qmd) donne les acquis d'apprentissage.
+
+L'analyse s'adresse aux personnes qui analyseront les données, pas à toute la salle d'un atelier de conception. La séance 07 donne à tous la version courte. Demandez des ordinateurs avec R ou Python installé avant la première séance d'analyse (voir la séance 20).
 
 ## Séances de groupe
 

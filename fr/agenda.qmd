@@ -2,11 +2,11 @@
 title: "Programme type"
 subtitle: "Lieu, du JJ/MM au JJ/MM AAAA, Ville, Pays"
 source: agenda.qmd
-source-commit: e6a63f5
+source-commit: de0ffe6
 translation: draft
 ---
 
-Un programme de quatre jours qui utilise toutes les séances. Prenez-le comme un guide de durée et d'ordre, pas comme un programme figé. Remplacez les marqueurs par votre lieu, vos dates et vos responsables, et voyez [organiser un atelier](facilitate.qmd) pour l'adapter.
+Un programme de quatre jours pour les séances 01 à 19, puis l'atelier Analyser, séances 20 à 25, et un cours complet pour étudiants. Prenez-le comme un guide de durée et d'ordre, pas comme un programme figé. Remplacez les marqueurs par votre lieu, vos dates et vos responsables, et voyez [organiser un atelier](facilitate.qmd) pour l'adapter.
 
 ::: {.day-head}
 ### Jour 1, mardi. Comprendre
@@ -62,3 +62,64 @@ Un programme de quatre jours qui utilise toutes les séances. Prenez-le comme un
 :::
 
 Planification du projet et évaluation de l'atelier, réservées aux équipes de projet.
+
+## Le parcours Analyser
+
+Les séances 20 à 25 servent deux publics. Les professionnels en milieu de carrière, comme les équipes des systèmes nationaux de recherche agricole, suivent l'analyse dans un atelier à part, une fois qu'ils disposent des données de leur premier essai. Les étudiants qui ont une ou deux semaines pour apprendre suivent la conception et l'analyse en un seul cours. Les deux sont décrits dans [animer un atelier](facilitate.qmd#le-parcours-analyser).
+
+## Atelier Analyser. Agriculture expérimentale fondée sur les données
+
+Organisez-le une fois que l'équipe dispose des données de son premier essai. Une journée couvre les séances 20 à 25. Une deuxième journée, facultative, permet à chaque équipe d'analyser son propre essai avec les facilitateurs et d'en présenter les résultats.
+
+::: {.day-head}
+### Jour 1. Analyser
+:::
+
+| Heure | Séance | Responsable | Diapositives |
+|---|---|---|---|
+| 09:00 | Préparer un projet d'analyse | FacilitateurAtelier | [ouvrir](slides/20-analysis-project-setup.qmd) |
+| 09:45 | Le modèle de Plackett-Luce | FacilitateurAtelier | [ouvrir](slides/21-plackett-luce-model.qmd) |
+| 10:45 | De ClimMob aux classements | FacilitateurAtelier | [ouvrir](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Quelles options, et quels caractères | FacilitateurAtelier | [ouvrir](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Qui préfère quoi, et où | FacilitateurAtelier | [ouvrir](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Analyser sans code dans R-Instat | FacilitateurAtelier | [ouvrir](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Clôture | | |
+
+::: {.day-head}
+### Jour 2, facultatif. Votre propre essai
+:::
+
+| Heure | Séance | Responsable | Diapositives |
+|---|---|---|---|
+| 09:00 | Les équipes analysent leur propre essai avec les facilitateurs | Équipes, FacilitateurAtelier | |
+| 13:30 | Les équipes terminent l'analyse et préparent leurs résultats | Équipes | |
+| 15:00 | Chaque équipe présente ses résultats | Équipes | |
+| 16:00 | Clôture |  | |
+
+## Cours complet pour étudiants, une ou deux semaines
+
+La conception d'abord, l'analyse ensuite, en un seul cours. Les étudiants n'ont pas d'essai à eux, l'analyse utilise donc des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). L'hôte ajoute les crédits et l'évaluation, et la [description du cours](course.qmd) donne les acquis d'apprentissage.
+
+::: {.day-head}
+### Semaine 1. Conception et analyse
+:::
+
+| Jour | Thème | Séances |
+|---|---|---|
+| 1 | Comprendre | 01 à 06 |
+| 2 | Cadrer | 07 à 13 |
+| 3 | Choisir et concevoir | 14 à 19 |
+| 4 | Analyser I | 20 à 22 |
+| 5 | Analyser II | 23 à 25 |
+
+::: {.day-head}
+### Semaine 2, facultative. Un projet
+:::
+
+| Jour | Travail |
+|---|---|
+| 1 | Choisir un essai dans tricot-data, seul ou en binôme, et poser la question de recherche |
+| 2 | Construire les classements et ajuster le modèle |
+| 3 | Comparer options et caractères, puis tester groupes et climat |
+| 4 | Rédiger l'analyse |
+| 5 | Présentations et clôture |

@@ -190,7 +190,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 ::: {.figside}
 ![](../assets/img/figures/03/climmob-data-collection.png){fig-alt="World map with lines from ClimMob to farmer groups in Central America, West Africa, East Africa and South Asia"}
 
-- ODK App (Android and iOS)
+- ODK Collect on [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android), [FormShare](https://apps.apple.com/app/id6790811013) on iPhone
 - Data collected on paper and submitted via Enketo or Excel template
 - QR code farmer-led (tested in Norway)
 :::

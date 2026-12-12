@@ -32,25 +32,11 @@ title-slide-attributes:
 With three options, the best and the worst fix the middle. So each tricot answer is a complete ranking of the three options the farmer received. The farm is an incomplete block, because it saw three options out of many.
 :::
 
-## From pairs to rankings
+## From pairs to rankings {.gslide}
 
-::: {.cards}
+![](../assets/img/figures/21/pairs-vs-rankings.svg){.gfig fig-alt="Two panels. Left, Bradley-Terry splits one answer, C over B over A, into three separate pairs, and the link between them is lost. Right, Plackett-Luce keeps the ranking whole, as a choice of C from three options, then B from the two left."}
 
-::: {.card}
-[Bradley-Terry]{.ch}
-
-Two options at a time. A tricot answer becomes three pairs, and their link is lost.
-:::
-
-::: {.card .alt}
-[Plackett-Luce]{.ch}
-
-Rankings of any length, partial rankings and ties, in one model.
-:::
-
-:::
-
-[Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+[Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
 
 ::: notes
 Bradley-Terry is the special case of Plackett-Luce for pairs. Splitting a ranking of three into three pairs treats them as independent answers, which they are not. Plackett-Luce keeps the ranking whole.
@@ -78,28 +64,40 @@ Bradley-Terry is the special case of Plackett-Luce for pairs. Splitting a rankin
 Ask the room for the probability of the reverse ranking, A over B over C. It is 0.2 times 0.3 over 0.8, about 0.08. Options with a high worth are more likely to come first, but any order can happen. That is why one farm never decides, and many farms together do.
 :::
 
-## Worth and log-worth
+## Worth and log-worth {.figtext .wide}
 
-::: {.cards}
-
-::: {.card}
-[Worth]{.ch}
-
-Sums to one. The chance an option is preferred over all the others.
+::: {.fig}
+![](../assets/img/figures/21/worth.svg){fig-alt="Two panels for six options of a simulated trial. Left, worth as bars that sum to one, Option 1 highest. Right, log-worth with 95% intervals, the check in orange at zero, three options in teal above it and two below."}
 :::
 
-::: {.card .alt}
-[Log-worth]{.ch}
-
-Relative to the check, set at zero. Above zero beats the check.
+::: {.right}
+- Worth sums to one
+- Log-worth puts the check at zero
+- Above zero beats the check
 :::
 
-:::
-
-[[Ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+[Simulated trial, 300 participants, six options · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
 
 ::: notes
 Report log-worth relative to the check with quasi standard errors, so each option can be compared with any other, not only with the reference. The probability that option i is preferred over the check is the worth of i over the sum of both worths.
+:::
+
+## Each farm is an incomplete block {.figtext}
+
+::: {.fig}
+![](../assets/img/figures/21/incomplete-blocks.svg){fig-alt="Grid of eight farms by six options, A to F. Each farm has three options filled in, each option goes to four farms, and every pair of options shares at least one farm."}
+:::
+
+::: {.right}
+- A farm tests three options out of many
+- Every pair meets on some farm
+- ClimMob balances who meets whom
+:::
+
+[Illustration · [Trial design on ClimMob, session 15](15-trial-design-on-climmob.qmd) · [Design checks in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+A classical design puts every option in every block. With ten or more options that cannot fit on one farm, so tricot gives each farm an incomplete block of three. Each option goes to the same number of farms, and each pair of options meets on about the same number of farms, so every comparison has about the same precision. The next slide shows the network these blocks build. Session 15 shows how ClimMob randomises the packages.
 :::
 
 ## All rankings join in one network {.gslide}
@@ -112,31 +110,11 @@ Report log-worth relative to the check with quasi standard errors, so each optio
 Each line is a pair of options that met on the same farm. The model needs the network to be connected, so every option can be compared with every other through a chain of farms. The randomisation in ClimMob builds a connected and balanced network for one trial. Pooling trials can break the balance, as here.
 :::
 
-## What the model assumes
+## What the model assumes {.gslide}
 
-::: {.flow}
+![](../assets/img/figures/21/assumptions.svg){.gfig fig-alt="Three panels. Independent, three participants each with their own three options. No third option, A over B has the same odds whether the third option is C or D. One scale, a group of people and a single line where options A, B and C sit."}
 
-::: {.step}
-[Independent]{.chev}
-
-Each answer comes from a different participant
-:::
-
-::: {.step}
-[No third option]{.chev}
-
-A over B does not depend on C
-:::
-
-::: {.step}
-[One scale]{.chev}
-
-One worth per option for everyone
-:::
-
-:::
-
-[[Assumptions, in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[[Assumptions, in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
 
 ::: notes
 The third assumption is the one that fails most often. Women and men, districts and climates can prefer different options. Session 24 relaxes it with groups and Plackett-Luce trees.
@@ -146,10 +124,6 @@ The third assumption is the one that fails most often. Women and men, districts 
 
 ::: {.res .code}
 [Code]{.kind} **[PlackettLuce, R package](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth and Kosmidis, with the beans example]{.muted}
-:::
-
-::: {.res .code}
-[Code]{.kind} **[pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Python port of PlackettLuce, checked against R]{.muted}
 :::
 
 ::: {.res .code}

@@ -2,11 +2,11 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: e6a63f5
+source-commit: de0ffe6
 translation: draft
 ---
 
-Uma programação de quatro dias que usa todas as sessões. Use-a como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
+Uma programação de quatro dias para as sessões 01 a 19, depois a oficina Analisar, sessões 20 a 25, e um curso completo para estudantes. Use-a como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.
 
 ::: {.day-head}
 ### Dia 1, terça-feira. Compreender
@@ -62,3 +62,64 @@ Uma programação de quatro dias que usa todas as sessões. Use-a como guia de t
 :::
 
 Planejamento do projeto e avaliação da oficina, só para as equipes do projeto.
+
+## A trilha Analisar
+
+As sessões 20 a 25 servem a dois públicos. Profissionais em meio de carreira, como as equipes dos sistemas nacionais de pesquisa agropecuária, fazem a análise numa oficina à parte, quando já têm os dados do seu primeiro ensaio. Estudantes com uma ou duas semanas para aprender fazem o delineamento e a análise num só curso. Os dois estão em [conduzir uma oficina](facilitate.qmd#a-trilha-analisar).
+
+## Oficina Analisar. Agricultura experimental baseada em dados
+
+Faça-a quando a equipe já tiver os dados do seu primeiro ensaio. Um dia cobre as sessões 20 a 25. Um segundo dia, opcional, permite que cada equipe analise o seu próprio ensaio com os facilitadores e apresente os resultados.
+
+::: {.day-head}
+### Dia 1. Analisar
+:::
+
+| Horário | Sessão | Responsável | Slides |
+|---|---|---|---|
+| 09:00 | Preparar um projeto de análise | FacilitadorOficina | [abrir](slides/20-analysis-project-setup.qmd) |
+| 09:45 | O modelo de Plackett-Luce | FacilitadorOficina | [abrir](slides/21-plackett-luce-model.qmd) |
+| 10:45 | Do ClimMob aos ranqueamentos | FacilitadorOficina | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 14:30 | Quem prefere o quê, e onde | FacilitadorOficina | [abrir](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Análise sem código no R-Instat | FacilitadorOficina | [abrir](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Encerramento | | |
+
+::: {.day-head}
+### Dia 2, opcional. O seu próprio ensaio
+:::
+
+| Horário | Sessão | Responsável | Slides |
+|---|---|---|---|
+| 09:00 | As equipes analisam o seu próprio ensaio com os facilitadores | Equipes, FacilitadorOficina | |
+| 13:30 | As equipes terminam a análise e preparam os resultados | Equipes | |
+| 15:00 | Cada equipe apresenta os seus resultados | Equipes | |
+| 16:00 | Encerramento |  | |
+
+## Curso completo para estudantes, uma ou duas semanas
+
+Primeiro o delineamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação, e a [descrição do curso](course.qmd) traz os resultados de aprendizagem.
+
+::: {.day-head}
+### Semana 1. Delineamento e análise
+:::
+
+| Dia | Tema | Sessões |
+|---|---|---|
+| 1 | Compreender | 01 a 06 |
+| 2 | Enquadrar | 07 a 13 |
+| 3 | Escolher e delinear | 14 a 19 |
+| 4 | Analisar I | 20 a 22 |
+| 5 | Analisar II | 23 a 25 |
+
+::: {.day-head}
+### Semana 2, opcional. Um projeto
+:::
+
+| Dia | Trabalho |
+|---|---|
+| 1 | Escolher um ensaio do tricot-data, sozinho ou em dupla, e definir a pergunta de pesquisa |
+| 2 | Construir os ranqueamentos e ajustar o modelo |
+| 3 | Comparar opções e características, e depois testar grupos e clima |
+| 4 | Redigir a análise |
+| 5 | Apresentações e encerramento |

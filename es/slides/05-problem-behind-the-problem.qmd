@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: fd53965
+source-commit: 992dfe3
 translation: draft
 ---
 
@@ -123,6 +123,25 @@ Manejo. Fertilidad del suelo y distanciamiento.
 Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en un mercado de Belém, Brasil.
 :::
 
+## Cuestionar el problema reportado {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Cuestionar el problema reportado"}
+
+::: {.right}
+- ¿De quién es el problema?
+- ¿Cuándo y dónde ocurre?
+- ¿Cuánto se pierde?
+- ¿Qué han probado los agricultores?
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Los agricultores responden primero, el personal técnico después. van Asten y sus colegas muestran tres razones por las que difieren las observaciones de agricultores e investigadores. Ninguno ve todo el sistema, usan marcos de referencia distintos, y la forma de preguntar puede llevar a los agricultores a dar la respuesta que creen que les traerá un beneficio.
+:::
+
 ## Preguntar por qué, cinco veces
 
 | Por qué | Respuesta |
@@ -177,25 +196,6 @@ Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en u
 :::
 
 [Hall (2013) Just Enough Research]{.cite}
-
-## Cuestionar el problema reportado {.split}
-
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Cuestionar el problema reportado"}
-
-::: {.right}
-- ¿De quién es el problema?
-- ¿Cuándo y dónde ocurre?
-- ¿Cuánto se pierde?
-- ¿Qué han probado los agricultores?
-:::
-
-[Foto: Neil Palmer]{.credit .left}
-
-[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
-
-::: notes
-Los agricultores responden primero, el personal técnico después. van Asten y sus colegas muestran tres razones por las que difieren las observaciones de agricultores e investigadores. Ninguno ve todo el sistema, usan marcos de referencia distintos, y la forma de preguntar puede llevar a los agricultores a dar la respuesta que creen que les traerá un beneficio.
-:::
 
 ## El método da forma al problema que se encuentra
 

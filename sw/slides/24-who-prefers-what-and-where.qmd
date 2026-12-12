@@ -1,0 +1,336 @@
+---
+title: "Nani anapendelea nini, na wapi"
+description: "Makundi ya watumiaji na hali ya hewa kama vigezo, kwa majaribio ya uwiano wa uwezekano na miti ya Plackett-Luce"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-33.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/24-who-prefers-what-and-where.qmd
+source-commit: d3e9f8e
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+
+[Upangaji mmoja mara chache hufaa kila mkulima na kila mahali.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+## Njia mbili za kuanza {.split}
+
+![](../../assets/img/photos/tanzania-03.jpg){.half fig-alt="Mwanamke akionyesha vitalu vya mchicha kwa wageni watatu"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Makundi]{.chev}
+
+Wanawake na wanaume, wilaya. Tenganisha na linganisha
+:::
+
+::: {.step}
+[Data]{.chev}
+
+Hali ya hewa, udongo, jinsi watu wanavyolima. Mti unapata mgawanyiko
+:::
+
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[[Kumbukumbu za maamuzi kuhusu tofauti za kijamii na kiuchumi na hali ya hewa (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions)]{.cite}
+
+## Je, wanawake na wanaume hupanga tofauti? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("breadwheat", package = "gosset")
+
+R = rank_tricot(breadwheat,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("overall_best", "overall_worst"),
+                validate.rankings = TRUE)
+
+G = group(R, seq_len(nrow(R)))
+
+likelihood_ratio(G, split = breadwheat$gender)
+```
+
+### Python
+
+```python
+import numpy as np
+import pyplackettluce as pl
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+R = pg.rank_tricot(breadwheat,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["overall_best", "overall_worst"],
+                   validate_rankings=True)
+
+G = pl.group(R, np.arange(1, len(R) + 1))
+
+pg.likelihood_ratio(G, split=breadwheat["gender"])
+```
+
+:::
+
+[Ngano ya mkate huko Vaishali, India, msimu wa Rabi 2014, wakulima 493. Data za mfano katika gosset na pygosset]{.cite}
+
+::: notes
+Data zinakuja na gosset na pygosset, safu moja kwa kila mkulima yenye aina tatu, bora na mbaya zaidi kwa kila sifa, na jinsia, umri, wilaya na kijiji. Jaribio linalinganisha modeli moja kwa kila kundi na modeli moja kwa wote. Kila kundi linahitaji angalau majibu 20 halali kwa sifa hiyo, kanuni ya ripoti ya ClimMob. Ripoti ukubwa wa kila kundi, pamoja na yaliyoachwa. Hapa walishiriki wanawake 55 na wanaume 438, kwa hiyo soma matokeo ukizingatia ukubwa wa kundi dogo. Washiriki huchaguliwa kulingana na wanaolima zao, kwa hiyo wanawake na wanaume si lazima wawe nusu kwa nusu.
+:::
+
+## Kundi, au mahali? {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Kikundi cha wakulima wakijadiliana katika shamba la mahindi makavu"}
+
+[Picha: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Linganisha kundi na eneo au wilaya
+- Weka alama V ya Cramér iliyo juu ya 0.3
+- Linganisha makundi ndani ya kila eneo
+:::
+
+[[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Wanawake wanapochaguliwa zaidi katika wilaya fulani, tofauti kati ya wanawake na wanaume inaweza kuwa tofauti kati ya wilaya. Hakiki hili kabla ya kuripoti tofauti ya kijinsia.
+:::
+
+## Aina za watumiaji kutoka data za shamba {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Wanawake wawili sokoni, mmoja ameshika fungu kubwa la mboga za majani"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kundisha]{.chev}
+
+Data za shamba na kaya, bila upangaji wa daraja
+:::
+
+::: {.step}
+[Chagua]{.chev}
+
+Aina mbili hadi tano, hakuna chini ya 10%
+:::
+
+::: {.step}
+[Pima]{.chev}
+
+Je, aina hizo hupanga tofauti?
+:::
+
+:::
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), njia B · [Kumbukumbu ya maamuzi kuhusu tofauti za kijamii na kiuchumi (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+Jinsia ni kigezo kimoja tu, na ni kipimo kibovu cha watumiaji ambao programu ya uzalishaji wa mbegu inawalenga. Jaribio likiwa na data za shamba na kaya, kama ukubwa wa shamba, sehemu ya mavuno inayouzwa au umbali hadi sokoni, jenga kwanza aina za watumiaji kutoka data hizo, kisha pima kama aina hizo zinapanga machaguo tofauti. Aina hujengwa bila upangaji wa daraja, kwa hiyo jaribio la takwimu halizunguki lenyewe na aina zinaweza kutambulika shambani. Mfano wa matumizi unaunda makundi kwa VarSelLCM, ambayo hutangaza kigezo kuwa hakihusiki kisipounda aina. Kuunda makundi kwa umbali, kwa data mchanganyiko, kunaweza kuruhusu kigezo kimoja cha ndiyo au hapana, kama jinsia ya mkuu wa kaya, kutawala mgawanyo. Aina zisizotofautiana katika mapendeleo hazihitaji pendekezo tofauti.
+:::
+
+## Mahali penye joto, machaguo mengine hushinda {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-tree.svg){fig-alt="Mti wa Plackett-Luce wenye paneli mbili. Kushoto, vitalu ambapo siku yenye joto zaidi ilibaki hadi 35 °C, ambapo kigezo kwa machungwa kinaongoza na kila aina ya kijani-samawati iko chini yake. Kulia, vitalu ambapo siku yenye joto zaidi ilizidi 35 °C, ambapo aina 01 na 02 ziko juu ya kigezo."}
+:::
+
+::: {.right}
+- Mti unagawanya mashamba kwa siku yenye joto zaidi
+- Aina 01 na 02 hushinda tu kwenye joto
+:::
+
+[Data za kuiga · [Hati ya R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/01-analysis.R) · [Tafsiri ya Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Mti unajaribu kila kiashiria cha hali ya hewa na kugawanya mashamba pale upangaji unapobadilika zaidi. Kwa data hizi za kuiga, unagawanya kwa siku yenye joto zaidi kati ya kupanda na kutoa maua. Upangaji mmoja kwa mashamba yote ungeficha aina mbili zinazofanya vizuri mahali penye joto.
+:::
+
+## Hali ya hewa kulingana na kalenda ya zao {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-window.sw.svg){fig-alt="Joto la juu la kila siku la kitalu kimoja kwa kijivu, kuanzia siku kumi kabla ya kupanda hadi siku tisini baada. Kipindi chenye kivuli kinaanzia kupanda hadi kutoa maua kwa siku-nyuzi 900, siku 60. Nukta nyeusi inaonyesha siku yenye joto zaidi katika kipindi, maxDT."}
+:::
+
+::: {.right}
+- Kipindi kinaanzia kupanda hadi kutoa maua
+- Urefu wake unatokana na siku-nyuzi
+- Viashiria vinakokotolewa ndani yake
+:::
+
+[de Sousa et al. (2023) climatrends, JOSS <https://doi.org/10.21105/joss.04405><br>[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
+
+::: notes
+Kipindi kinaanzia kupanda hadi hatua lengwa, kikikadiriwa kwa siku-nyuzi za ukuaji. Joto la msingi na siku-nyuzi hadi kutoa maua lazima zitoke kwenye chanzo kilichoandikwa kwa zao na aina hizo. Mtiririko unasimama zikikosekana, kwa sababu kipindi cha kubahatisha kinaweza kuunda au kuficha athari. Mvua na joto la kila siku vinatoka kwenye chanzo kilichoandikwa, kama CHIRPS na CHIRTS kupitia environment-data ndani ya maniva, au NASA POWER kupitia climatrends. Andika chanzo na tarehe ya kupakua.
+:::
+
+## Tunaweza kupendekeza wapi? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Mtawanyiko wa vitalu vya jaribio kwa siku yenye joto zaidi na mvua ya kipindi, ndani ya kisanduku cha vistari cha wigo ulioonekana kwenye jaribio. Maeneo lengwa mawili, typical na warm, yako ndani, kwa rangi ya kijani-samawati. Mawili, hotter na wetter, yako nje na yamewekewa alama ya machungwa."}
+:::
+
+::: {.right}
+- Kila kiashiria ndani ya wigo ulioonekana kwenye jaribio
+- Mchanganyiko pia ulionekana, kwa umbali wa Mahalanobis
+- Nje ya mojawapo, hakuna pendekezo
+:::
+
+[Data za kuiga · [Hali ya hewa inaathirije utendaji? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Tafsiri ya Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Mti uliofunzwa kwenye mashamba ya jaribio hutabiri vizuri tu pale hali zinapofanana na mashamba hayo. Mfano wa matumizi huweka alama kwenye eneo lengwa kiashiria chochote kikitoka nje ya wigo ulioonekana, au umbali wake wa Mahalanobis ukipita kikomo cha chi-mraba cha 99%. Ukaguzi wa pili hunasa michanganyiko ambayo jaribio halikuwahi kuona, kama joto na unyevu pamoja, hata kila kiashiria peke yake kikiwa ndani ya wigo. Ripoti maeneo yaliyowekewa alama, na panga jaribio lijalo hapo badala ya kupendekeza.
+:::
+
+## Majaribio yasiyosanifiwa pamoja {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Shamba la maharage lenye vitalu A, B na C vilivyowekewa mipaka karibu na kitalu kikuu"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Chuja]{.chev}
+
+Sifa ileile, tarehe, mahali, aina za pamoja
+:::
+
+::: {.step}
+[Panga]{.chev}
+
+Ndani ya kila kitalu, kipimo chochote
+:::
+
+::: {.step}
+[Unganisha]{.chev}
+
+Mtandao mmoja, mti mmoja wa hali ya hewa
+:::
+
+:::
+:::
+
+[Picha: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Je, majaribio yasiyofanana yanaweza kuunganishwa? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Data za majaribio ziko katika ripoti, tasnifu na mafaili ya washirika, zimepimwa kwa vipimo na usanifu tofauti. Kugeuza kila kitalu kuwa upangaji wa daraja huondoa kipimo, kwa hiyo fahirisi ya ugonjwa, siku hadi dalili na mavuno vinaweza kuingia katika modeli moja ya Plackett-Luce. Baki na aina zilizo katika mtandao mkuu uliounganika tu, kisha acha mti wa hali ya hewa ya kila tathmini uonyeshe mahali upangaji unapobadilika. Madaraja hupoteza ukubwa wa tofauti, na aina zilizoonekana katika tathmini chache hubaki na mashaka makubwa. Mfano wa matumizi unafuata Brown et al. (2023) kuhusu ndizi na ugonjwa wa madoa meusi ya majani. Brown et al. (2022) walifanya vivyo hivyo kwa maharage Amerika ya Kati.
+:::
+
+## Machaguo yanayobadilisha jibu
+
+::: {.cards}
+
+::: {.card}
+[Alpha]{.ch}
+
+0.05 au 0.10 kwa vitendo. 0.01 kwa seti kubwa sana za data.
+:::
+
+::: {.card .alt}
+[Ukubwa wa nodi]{.ch}
+
+Angalau upangaji 100 katika kila kundi ambalo mti unaunda.
+:::
+
+::: {.card}
+[Kipindi]{.ch}
+
+Rudia kwa siku 30 na 90. Je, mgawanyiko unabaki?
+:::
+
+:::
+
+[[Kumbukumbu ya uamuzi kuhusu hali ya hewa na mazingira (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
+
+::: notes
+Mfano wa matumizi unatumia alpha 0.01, chaguo la tahadhari kwa seti za data zenye zaidi ya takriban washiriki 5,000 au mapitio makali. Katika kilimo, gharama ya kutofanya chochote inaweza kuzidi thamani ya p iliyo juu kidogo ya 0.05, kwa hiyo soma thamani ya p kama ushahidi, si kama ndiyo au hapana. Ripoti jinsi mgawanyiko unavyobadilika na kipindi.
+:::
+
+## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+
+[Mgawanyiko si sababu. Hali ya hewa huja na udongo, usimamizi na watu.]{.band .bottom}
+
+[Picha: Neil Palmer]{.credit}
+
+::: notes
+Hali ya hewa inagawanya mashamba, lakini hilo halithibitishi kwamba hali ya hewa ndiyo sababu. Hali ya hewa huenda pamoja na udongo, usimamizi na wakulima ni akina nani. Kabla ya kutumia matokeo kwenye eneo jipya, hakikisha eneo hilo liko ndani ya hali ya hewa iliyofunikwa na jaribio. Mfano wa matumizi unaweka alama maeneo lengwa yaliyo nje ya kiwango kilichoonekana cha kiashiria chochote, au mbali na michanganyiko iliyoonekana.
+:::
+
+## Mazoezi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Wakulima na wafanyakazi katika duara la majadiliano, Ekwado"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Makundi]{.chev}
+
+Mgawanyiko wa kijinsia, kisha aina za watumiaji
+:::
+
+::: {.step}
+[Mti]{.chev}
+
+Mfano wa matumizi wa hali ya hewa kwa data zake za kuiga
+:::
+
+::: {.step}
+[Eleza]{.chev}
+
+Nani alime nini, na wapi
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+[[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)<br>[Hali ya hewa inaathirije utendaji? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)]{.cite}
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[Je, makundi ya watumiaji yanapendelea aina tofauti? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)**<br>[Makundi yaliyobainishwa na aina za watumiaji, kwa R na Python]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Hali ya hewa inaathirije utendaji? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)**<br>[Vipindi vya hali ya hewa, miti ya Plackett-Luce na ukadiriaji nje ya data, kwa R na Python]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Kupa kipaumbele sifa na utendaji wa mazao (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Vignette 1 ya gosset, mti wa Plackett-Luce kwa maharage ya kawaida nchini Nicaragua]{.muted}
+:::
+
+::: {.res .paper}
+[Makala (EN)]{.kind} **van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>**<br>[Crop variety management for climate adaptation supported by citizen science]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

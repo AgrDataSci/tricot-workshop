@@ -43,11 +43,13 @@ The assistant picks the sessions that fit, drafts an agenda and points to the sl
 
 | Path | Content |
 |---|---|
-| `slides/` | 24 session decks in Quarto reveal.js, one `.qmd` per session |
+| `slides/` | 25 session decks in Quarto reveal.js, one `.qmd` per session |
+| `PROVENANCE.md` | The ten years of teaching the materials build on, and the work done in this repository |
 | `index.qmd` | The sessions, grouped by phase |
 | `prepare.qmd` | Self-study before the workshop, handbook and video modules |
 | `facilitate.qmd` | How to adapt the programme and run the group sessions |
 | `agenda.qmd` | Example agenda to adapt, with timing and order of the sessions |
+| `course.qmd` | Course description of the full course for students, with learning outcomes, suitable for credits |
 | `assets/img/photos/` | Photos, with credits in [`CREDITS.md`](assets/img/photos/CREDITS.md) |
 | `assets/img/figures/` | Figures by session. Figures with words are SVG drawn by the scripts in `script/` |
 | `assets/img/maps/` | Trial map and growth curve from [tricot-data](https://github.com/AgrDataSci/tricot-data), CC0 |
@@ -86,9 +88,11 @@ quarto preview
 
 ## Acknowledgements
 
-These materials are developed by the Alliance of Bioversity International and CIAT, with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
+These materials are developed by the Alliance of Bioversity International and CIAT and the University of Inland Norway (INN), with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
 
-<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
+The workshop organises about ten years of Kauê de Sousa's tricot teaching into one framework. Six of those years he was employed at INN and seconded to Bioversity International. The Analyse track builds on his course [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis). [`PROVENANCE.md`](PROVENANCE.md) records the teaching these materials build on and the work done in this repository.
+
+<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/inn.png" alt="Universitetet i Innlandet, University of Inland Norway" height="36"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 
 ## Licence
 

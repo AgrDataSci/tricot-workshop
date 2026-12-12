@@ -1,0 +1,336 @@
+---
+title: "Quem prefere o quê, e onde"
+description: "Grupos de usuários e clima como covariáveis, com testes da razão de verossimilhança e árvores de Plackett-Luce"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-33.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/24-who-prefers-what-and-where.qmd
+source-commit: d3e9f8e
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/tanzania-32.jpg" background-size="cover" background-position="center" .photo}
+
+[Um só ranqueamento raramente serve para cada agricultor e cada lugar.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Dois caminhos {.split}
+
+![](../../assets/img/photos/tanzania-03.jpg){.half fig-alt="Mulher mostrando parcelas de amaranto a três visitantes"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Grupos]{.chev}
+
+Mulheres e homens, distritos. Separar e comparar
+:::
+
+::: {.step}
+[Dados]{.chev}
+
+Clima, solo, forma de cultivar. Uma árvore encontra a divisão
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[[Registros de decisão sobre heterogeneidade socioeconômica e clima (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions)]{.cite}
+
+## Mulheres e homens ranqueiam de forma diferente? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("breadwheat", package = "gosset")
+
+R = rank_tricot(breadwheat,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("overall_best", "overall_worst"),
+                validate.rankings = TRUE)
+
+G = group(R, seq_len(nrow(R)))
+
+likelihood_ratio(G, split = breadwheat$gender)
+```
+
+### Python
+
+```python
+import numpy as np
+import pyplackettluce as pl
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+R = pg.rank_tricot(breadwheat,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["overall_best", "overall_worst"],
+                   validate_rankings=True)
+
+G = pl.group(R, np.arange(1, len(R) + 1))
+
+pg.likelihood_ratio(G, split=breadwheat["gender"])
+```
+
+:::
+
+[Trigo-comum em Vaishali, Índia, safra Rabi 2014, 493 agricultores. Dados de exemplo do gosset e pygosset]{.cite}
+
+::: notes
+Os dados vêm com o gosset e o pygosset, uma linha por agricultor com as três variedades, a melhor e a pior para cada característica, e o gênero, a idade, o distrito e a aldeia. O teste compara um modelo por grupo com um modelo para todos. Cada grupo precisa de pelo menos 20 respostas válidas para a característica, a regra do relatório do ClimMob. Reporte o tamanho de cada grupo, inclusive os deixados de fora. Aqui participaram 55 mulheres e 438 homens, então leia o resultado tendo em mente o tamanho do grupo menor. Os participantes são amostrados em proporção a quem cultiva, então mulheres e homens não precisam ser metade e metade.
+:::
+
+## Um grupo, ou um lugar? {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Grupo de agricultores conversando num campo de milho seco"}
+
+[Foto: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Cruzar o grupo com o local ou o distrito
+- Sinalizar um V de Cramér acima de 0,3
+- Comparar os grupos dentro de cada local
+:::
+
+[[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Quando as mulheres foram recrutadas sobretudo em alguns distritos, uma diferença entre mulheres e homens pode ser uma diferença entre distritos. Verifique isso antes de reportar uma diferença de gênero.
+:::
+
+## Tipos de usuários a partir da propriedade {.split}
+
+![](../../assets/img/photos/tanzania-35.jpg){.half fig-alt="Duas mulheres numa feira, uma segurando um grande maço de hortaliças folhosas"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Agrupar]{.chev}
+
+Dados da propriedade e do domicílio, sem os ranqueamentos
+:::
+
+::: {.step}
+[Escolher]{.chev}
+
+De dois a cinco tipos, nenhum abaixo de 10%
+:::
+
+::: {.step}
+[Testar]{.chev}
+
+Os tipos ranqueiam de forma diferente?
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties), rota B · [Registro de decisão sobre heterogeneidade socioeconômica (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+O gênero é uma só variável, e uma aproximação grosseira dos usuários que um programa de melhoramento quer atingir. Quando o ensaio tem dados da propriedade e do domicílio, como o tamanho da propriedade, a parte da colheita vendida ou a distância ao mercado, construa primeiro tipos de usuários com esses dados e depois teste se os tipos ranqueiam as opções de forma diferente. Os tipos são construídos sem os ranqueamentos, então o teste não é circular e os tipos podem ser reconhecidos no campo. O caso de uso agrupa com VarSelLCM, que declara uma variável irrelevante quando ela não dá forma aos tipos. Um agrupamento baseado em distâncias, com dados mistos, pode deixar uma única variável de sim ou não, como o gênero do chefe do domicílio, tomar conta da partição. Tipos que não diferem nas preferências não precisam de uma recomendação separada.
+:::
+
+## Onde faz calor, outras opções vencem {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-tree.svg){fig-alt="Árvore de Plackett-Luce com dois painéis. À esquerda, parcelas onde o dia mais quente ficou até 35 °C, onde a testemunha em laranja lidera e cada variedade em verde-azulado fica abaixo. À direita, parcelas onde o dia mais quente passou de 35 °C, onde as variedades 01 e 02 ficam acima da testemunha."}
+:::
+
+::: {.right}
+- A árvore divide as propriedades pelo dia mais quente
+- As variedades 01 e 02 só vencem no calor
+:::
+
+[Dados sintéticos · [Script em R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/01-analysis.R) · [Tradução para Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+A árvore testa cada índice climático e divide as propriedades onde o ranqueamento muda mais. Com estes dados sintéticos, divide pelo dia mais quente entre o plantio e a floração. Um só ranqueamento para todas as propriedades teria escondido as duas variedades que vão bem em lugares quentes.
+:::
+
+## O clima segundo o calendário da cultura {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-window.pt.svg){fig-alt="Temperatura máxima diária de uma parcela em cinza, de dez dias antes do plantio a noventa dias depois. Uma janela sombreada vai do plantio à floração a 900 graus-dia, 60 dias. Um ponto preto marca o dia mais quente da janela, maxDT."}
+:::
+
+::: {.right}
+- A janela vai do plantio à floração
+- Sua duração vem dos graus-dia
+- Os índices são calculados dentro dela
+:::
+
+[de Sousa et al. (2023) climatrends, JOSS <https://doi.org/10.21105/joss.04405><br>[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
+
+::: notes
+A janela vai do plantio ao estádio-alvo, estimada com graus-dia de crescimento. A temperatura-base e os graus-dia até a floração devem vir de uma fonte documentada para a cultura e as variedades. O fluxo para se faltarem, porque uma janela adivinhada pode criar ou esconder um efeito. A chuva e a temperatura diárias vêm de uma fonte documentada, como CHIRPS e CHIRTS via environment-data no maniva, ou NASA POWER via climatrends. Registre a fonte e a data de download.
+:::
+
+## Onde podemos recomendar? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Dispersão das parcelas do ensaio pelo dia mais quente e pela chuva da janela, dentro de um quadro tracejado da faixa vista no ensaio. Dois locais-alvo, typical e warm, ficam dentro, em verde-azulado. Dois, hotter e wetter, ficam fora e são marcados em laranja."}
+:::
+
+::: {.right}
+- Cada índice dentro da faixa que o ensaio viu
+- A combinação também, pela distância de Mahalanobis
+- Fora de qualquer uma, sem recomendação
+:::
+
+[Dados sintéticos · [Como o clima molda o desempenho? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Tradução para Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Uma árvore aprendida nas propriedades do ensaio só prevê bem onde as condições se parecem com essas propriedades. O caso de uso marca um local-alvo quando algum índice sai da faixa observada, ou quando sua distância de Mahalanobis passa do limite do qui-quadrado a 99%. A segunda verificação pega combinações que o ensaio nunca viu, como quente e úmido, mesmo quando cada índice sozinho está na faixa. Relate os locais marcados e planeje ali o próximo ensaio em vez de recomendar.
+:::
+
+## Ensaios nunca delineados juntos {.split}
+
+![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de feijão com as parcelas A, B e C marcadas ao lado da parcela principal"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Filtrar]{.chev}
+
+Mesma característica, datas, locais, variedades em comum
+:::
+
+::: {.step}
+[Ranquear]{.chev}
+
+Dentro de cada bloco, qualquer métrica
+:::
+
+::: {.step}
+[Juntar]{.chev}
+
+Uma rede, uma árvore sobre o clima
+:::
+
+:::
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Ensaios heterogêneos podem ser combinados? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
+
+::: notes
+Os dados de ensaios estão em relatórios, teses e arquivos de parceiros, medidos com métricas e delineamentos diferentes. Transformar cada bloco num ranqueamento tira a escala, então um índice de doença, os dias até os sintomas e a produtividade podem entrar num só modelo de Plackett-Luce. Mantenha só as variedades da rede conectada principal, e deixe uma árvore sobre o clima de cada avaliação mostrar onde o ranqueamento muda. Os postos perdem o tamanho das diferenças, e as variedades vistas em poucas avaliações mantêm uma incerteza larga. O caso de uso segue Brown et al. (2023) em banana e sigatoka-negra. Brown et al. (2022) fizeram o mesmo com feijão-comum na América Central.
+:::
+
+## Escolhas que mudam a resposta
+
+::: {.cards}
+
+::: {.card}
+[Alfa]{.ch}
+
+0,05 ou 0,10 na prática. 0,01 para conjuntos de dados muito grandes.
+:::
+
+::: {.card .alt}
+[Tamanho do nó]{.ch}
+
+Pelo menos 100 ranqueamentos em cada grupo que a árvore forma.
+:::
+
+::: {.card}
+[Janela]{.ch}
+
+Refazer com 30 e 90 dias. A divisão se mantém?
+:::
+
+:::
+
+[[Registro de decisão sobre clima e ambiente (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
+
+::: notes
+O caso de uso usa alfa 0,01, a escolha conservadora para conjuntos de dados acima de cerca de 5.000 participantes ou uma revisão exigente. Na agricultura, o custo de não fazer nada pode superar um valor p logo acima de 0,05, então leia o valor p como evidência, não como um sim ou não. Reporte como a divisão muda com a janela.
+:::
+
+## {background-image="../../assets/img/photos/benin-02.jpg" background-size="cover" background-position="center" .photo}
+
+[Uma divisão não é uma causa. O clima vem junto com solos, manejo e pessoas.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+::: notes
+O clima divide as propriedades, mas isso não prova que o clima seja a causa. O clima anda junto com os solos, o manejo e quem são os agricultores. Antes de aplicar um resultado a um local novo, verifique se o local está dentro do clima que o ensaio cobriu. O caso de uso sinaliza os locais-alvo fora da faixa observada de algum índice, ou longe das combinações observadas.
+:::
+
+## Prática {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Agricultores e equipe num círculo de conversa, Equador"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Grupos]{.chev}
+
+Divisão por gênero, depois tipos de usuários
+:::
+
+::: {.step}
+[Árvore]{.chev}
+
+Caso de uso sobre clima com seus dados sintéticos
+:::
+
+::: {.step}
+[Explicar]{.chev}
+
+Quem deveria cultivar o quê, e onde
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)<br>[Como o clima molda o desempenho? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)]{.cite}
+
+## Para aprender mais
+
+::: {.res .code}
+[Código]{.kind} **[Grupos de usuários preferem variedades diferentes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)**<br>[Grupos predefinidos e tipos de usuários, em R e Python]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[Como o clima molda o desempenho? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)**<br>[Janelas climáticas, árvores de Plackett-Luce e extrapolação, em R e Python]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[Priorização de características e desempenho das culturas (EN)](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[Vinheta 1 do gosset, uma árvore de Plackett-Luce com feijão comum na Nicarágua]{.muted}
+:::
+
+::: {.res .paper}
+[Artigo (EN)]{.kind} **van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>**<br>[Crop variety management for climate adaptation supported by citizen science]{.muted}
+:::
+
+## Obrigado {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+
+[Slides de Kauê de Sousa]{.byline}
+
+[Todas as sessões e materiais]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

@@ -1,0 +1,166 @@
+---
+title: "Uchambuzi bila msimbo katika R-Instat"
+description: "Menyu ya Tricot ya R-Instat, kiolesura cha bure cha R, kwa timu zisizoandika msimbo"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-34.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/25-analysis-in-r-instat.qmd
+source-commit: 7519fcc
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-05.jpg" background-size="cover" background-position="center" .photo}
+
+[Modeli zile zile, kwa menyu badala ya msimbo.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+## R-Instat ni nini
+
+::: {.cards}
+
+::: {.card}
+[Bure]{.ch}
+
+Programu huria ya takwimu, iliyoundwa kwa watumiaji barani Afrika na kwingineko
+:::
+
+::: {.card .alt}
+[Menyu juu ya R]{.ch}
+
+Kila kidirisha kinaendesha R, ambayo imejumuishwa
+:::
+
+::: {.card}
+[Windows]{.ch}
+
+Mac na Linux kupitia mashine pepe ya Windows
+:::
+
+:::
+
+[[R-Instat (EN)](https://r-instat.org/), IDEMS International na washirika · [Analysis in R-Instat (EN)](https://learn.climmob.net/analysis/r-instat), mwongozo, Clements, Stern na Chase]{.cite}
+
+::: notes
+R-Instat ni kiolesura cha R, kilichoundwa pamoja na IDEMS International. Kinatokana na Instat ya awali ya Chuo Kikuu cha Reading. Uwezo wa Linux na kiolesura cha mtandaoni viko kwenye mpango wake, kwa hiyo angalia ukurasa wa kupakua kwa toleo na majukwaa ya sasa.
+:::
+
+## Menyu ya Tricot {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/25/rinstat-tricot-menu.svg){fig-alt="Menyu ya Tricot ya R-Instat na vipengele vyake, Import from ClimMob, Examine Data, Tidy Data, Transform and Define as Tricot, Define as Tricot, Describe pamoja na Traits na Correlations, na Model (Plackett-Luce) pamoja na No Covariates, Tree, Model (One Covariate) na Model (General). Mistari inaunganisha vipengele na kazi za R vinazoendesha, getDataCM ya ClimMobTools, kendallTau ya gosset, PlackettLuce, pltree na pladmm."}
+:::
+
+::: {.right}
+- Leta data moja kwa moja kutoka ClimMob
+- Tambua data kama tricot mara moja
+- Eleza, kisha unda modeli
+:::
+
+[Lebo za menyu na kazi za R kutoka msimbo chanzo wa R-Instat, IDEMSInternational/R-Instat, Des 2026 · [Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session25-figures-svg.py)]{.cite}
+
+::: notes
+Kila kidirisha huandika msimbo wa R unaoita vifurushi vile vile vya sehemu nyingine ya njia hii. Import from ClimMob huendesha getDataCM ya ClimMobTools kwa ufunguo wako wa API. Correlations huendesha kendallTau ya gosset. Vidirisha vya modeli huendesha PlackettLuce, pltree, na pladmm kwa vigezo juu ya thamani.
+:::
+
+## Kila menyu, kipindi kimoja cha njia hii
+
+| R-Instat | Kazi ya R | Kipindi |
+|---|---|---|
+| Import from ClimMob... | `ClimMobTools::getDataCM()` | 22 |
+| Describe, Correlations... | `gosset::kendallTau()` | 23 |
+| Model, No Covariates... | `PlackettLuce()` | 21 na 23 |
+| Model, Tree... | `PlackettLuce::pltree()` | 24 |
+| Model, One Covariate au General... | `PlackettLuce::pladmm()` | 24 |
+
+::: notes
+Timu zisizoandika msimbo zinaweza kufuata vipindi 21 hadi 24 katika R-Instat na kupata modeli zile zile. Hoja ni zile zile. Hakiki kigezo, swali la jumla, mtandao na ukubwa wa makundi kabla ya kusoma matokeo.
+:::
+
+## Menyu au msimbo?
+
+::: {.cards}
+
+::: {.card}
+[R-Instat]{.ch}
+
+Timu zisizoandika msimbo, kwenye Windows, zinazojifunza uchambuzi hatua kwa hatua
+:::
+
+::: {.card .alt}
+[R au Python]{.ch}
+
+Miradi inayoweza kurudiwa, mifano ya matumizi ya maniva, wasaidizi wa AI
+:::
+
+:::
+
+::: notes
+Njia hizi mbili hukutana. R-Instat huhifadhi kumbukumbu ya amri za R ambazo kila kidirisha huendesha, kwa hiyo timu inaweza kuhifadhi hati na kuhamia R baadaye. Mifano ya matumizi ya tricot-analysis-workflows kisha huongeza ukaguzi na kumbukumbu za maamuzi.
+:::
+
+## Mazoezi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Kikundi cha warsha kimeketi kwa duara, Ekwado"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Leta]{.chev}
+
+Mradi wa kuonja kutoka ClimMob
+:::
+
+::: {.step}
+[Tambua]{.chev}
+
+Data kama tricot
+:::
+
+::: {.step}
+[Linganisha]{.chev}
+
+No Covariates na kipindi 23
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+[[Pakua R-Instat (EN)](https://r-instat.org/) · [eCampus ya R-Instat (EN)](https://ecampus.r-instat.org/)]{.cite}
+
+::: notes
+Sakinisha R-Instat kabla ya kipindi, kwenye Windows. Tumia ufunguo wa API wa mradi wa mafunzo wa ClimMob kutoka kipindi 22. Timu zinalinganisha thamani kutoka kidirisha cha No Covariates na thamani ya logi waliyopata katika kipindi 23. Mpangilio wa machaguo unapaswa kufanana.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .book}
+[Kitabu (EN)]{.kind} **[Analysis in R-Instat](https://learn.climmob.net/analysis/r-instat)**<br>[Sura ya mwongozo, Clements, Stern na Chase]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[eCampus ya R-Instat (EN)](https://ecampus.r-instat.org/)**<br>[Nyaraka na warsha, pamoja na warsha ya tricot]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Semina ya mtandaoni ya 1000FARMS 13, Lily Clements](https://community.1000farms.net/t/1000farms-video-of-webinar-13-lily-clements/370/3)**<br>[R-Instat kwa data za tricot]{.muted}
+:::
+
+::: {.res .video}
+[Sauti (EN)]{.kind} **[Podikasti ya IDEMS 181, majaribio shirikishi ya uzalishaji wa tricot](https://www.idems.international/podcast/181-tricot-participatory-breeding-trials/)**<br>[Lily Clements na David Stern kuhusu kujenga menyu ya Tricot]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

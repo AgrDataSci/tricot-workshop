@@ -103,7 +103,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 /* resources */
 .res { border-radius: 16px; padding: 22px 30px; margin-bottom: 22px; font-size: .82em; background: $ltg; }
 .res.book, .res.paper { background: $ltb; }
-.res .kind { display: inline-block; width: 120px; font-weight: 900; color: $dkg; }
+.res .kind { display: inline-block; min-width: 120px; padding-right: 18px; font-weight: 900; color: $dkg; }
 .res.book .kind, .res.paper .kind { color: $bur; }
 
 .reveal table td, .reveal table th { padding: 16px 18px; }
@@ -136,7 +136,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 /* stacked flow for the stories */
 .flow.vertical { grid-template-columns: 1fr; gap: 22px; }
-.flow.vertical .step { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 24px; font-size: .9em; }
+.flow.vertical .step { display: grid; grid-template-columns: 290px 1fr; align-items: center; gap: 24px; font-size: .9em; }
 .flow.vertical .step p { margin: 0; padding: 0; }
 .flow.vertical .step .chev { clip-path: none; border-radius: 16px; margin: 0; padding: 22px 10px; }
 .flow.vertical .step:last-child .chev { background: $bur; }
@@ -397,7 +397,7 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 
 // Six-step vertical flow (session 17, from breeding requirements to standard data)
 .flow.vertical.sop { gap: 14px; margin-top: .2em; }
-.flow.vertical.sop .step { grid-template-columns: 200px 1fr; font-size: .78em; }
+.flow.vertical.sop .step { grid-template-columns: 290px 1fr; font-size: .78em; }
 .flow.vertical.sop .step .chev { padding: 14px 10px; }
 
 // Cards with icon rows (session 17, protocol and personal information)
@@ -459,3 +459,5 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 .reveal .slides section.codeslide .panel-tabset .nav-link.active { color: $dkg; font-weight: 700; }
 /* maps and figures in a trio keep their whole frame */
 .reveal .trio img.contain { object-fit: contain; background: #ffffff; }
+/* Swahili has long words that do not fit the six compact cards of session 01 */
+.reveal :lang(sw) .cards.compact .card .ch, .reveal .cards.compact .card .ch:lang(sw) { font-size: .78em; }

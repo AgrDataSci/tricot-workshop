@@ -1,0 +1,92 @@
+---
+title: "Description du cours"
+subtitle: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs, en cours complet pour étudiants"
+source: course.qmd
+source-commit: de0ffe6
+translation: draft
+---
+
+Les séances de l'atelier forment un seul cours, la conception d'abord et l'analyse ensuite, sur une ou deux semaines. Le cours se prête à des crédits dans un programme de master ou de doctorat. L'hôte fixe les crédits, l'évaluation et les dates. Le [programme type](agenda.qmd) montre les deux semaines.
+
+## Présentation
+
+L'innovation agricole a besoin de produits testés en conditions réelles, avec la diversité des utilisateurs, des milieux et des pratiques qui décide de leur adoption. Les essais en station manquent une grande partie de cette diversité. Les essais décentralisés testent des variétés, des produits alimentaires et des pratiques directement avec les utilisateurs, et les outils numériques leur permettent aujourd'hui de passer à grande échelle.
+
+Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent d'un cas, définissent le problème et les utilisateurs, cadrent le produit et son segment de marché, et conçoivent un essai avec l'approche tricot dans ClimMob. Ils analysent ensuite des données tricot avec des modèles de rangs et traduisent les résultats en décisions pour la sélection, les systèmes semenciers et les produits alimentaires.
+
+## Contenu
+
+| Partie | Séances | Contenu |
+|---|---|---|
+| Comprendre | 01 à 06 | La participation dans l'amélioration des cultures, l'approche tricot, les leçons apprises, le problème derrière le problème, un exercice de dégustation |
+| Cadrer | 07 à 13 | Résultats et décisions, ce que tricot peut tester, objectifs de l'essai, questions de recherche, budgets |
+| Choisir et concevoir | 14 à 19 | La conception de l'essai dans ClimMob, normes et gouvernance des données, données FAIR, les communs de l'expérimentation en milieu paysan, un exercice d'évaluation |
+| Analyser | 20 à 25 | Un flux de travail par projet, le modèle de Plackett-Luce, les classements depuis ClimMob, options et caractères, groupes d'utilisateurs, climat et essais regroupés, R-Instat |
+| Projet, facultatif | Semaine 2 | Un essai de tricot-data, de la question de recherche à une analyse rédigée et sa présentation |
+
+L'hôte peut aussi proposer le cours en deux cours à crédits, Tests de produits avec les utilisateurs pour les séances 01 à 19, et Agriculture expérimentale fondée sur les données pour les séances 20 à 25 et le projet.
+
+## Acquis d'apprentissage
+
+### Connaissances
+
+L'étudiant
+
+- comprend l'expérimentation participative et décentralisée, et la place des tests avec les utilisateurs dans une sélection guidée par la demande et dans un processus de conception
+- comprend l'approche tricot, son plan en blocs incomplets et son usage avec les agriculteurs et les consommateurs
+- comprend l'hétérogénéité des systèmes agricoles, y compris les milieux cibles, les groupes d'utilisateurs et les interactions génotype, milieu et conduite
+- comprend comment les objectifs de l'essai, les profils de produit et les segments de marché façonnent un essai
+- connaît les principes éthiques et FAIR pour les données des participants
+- connaît les modèles de rangs pour les données tricot et leur rôle dans la décision
+
+### Compétences
+
+L'étudiant sait
+
+- concevoir un essai décentralisé pour un objectif défini, et le mettre en place dans ClimMob
+- choisir les options, les témoins et les participants d'un essai
+- gérer les données d'un essai selon les principes éthiques et FAIR
+- analyser des données tricot en R ou en Python avec un flux de travail par projet, des classements aux modèles et aux arbres de Plackett-Luce
+- relier les données d'un essai au climat et aux données de l'exploitation et du ménage, et dire où les résultats peuvent être recommandés
+- interpréter les résultats pour des décisions sur les variétés et les produits
+
+### Compétences générales
+
+L'étudiant sait
+
+- expliquer les résultats d'un essai aux sélectionneurs, aux partenaires et aux participants
+- réfléchir aux droits et au rôle des participants comme scientifiques citoyens
+
+## Méthodes d'enseignement et de travail
+
+De courts exposés, des salles par culture où les équipes travaillent sur leurs propres cas, des exercices pratiques sur des cas d'usage testés de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) et, en semaine 2, un projet sur un essai public de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+
+## Prérequis et logiciels
+
+Des bases de statistique. Pour l'analyse, R ou Python sur un ordinateur portable, ou R-Instat pour une voie sans code. ClimMob fonctionne dans un navigateur web. La collecte des données utilise ODK Collect sur Android et FormShare sur iPhone.
+
+## Évaluation
+
+L'hôte la fixe. L'analyse rédigée et la présentation du projet de la semaine 2 s'y prêtent.
+
+## Lectures
+
+### Obligatoires
+
+- Chase R et al. (2026) Product testing with users in agriculture and food. Bioversity International. <https://learn.climmob.net>
+- de Sousa K et al. (2024) The tricot approach. An agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. <https://doi.org/10.1007/s13593-023-00937-1>
+- van Etten J et al. (2019) Crop variety management for climate adaptation supported by citizen science. PNAS 116(10), 4194–4199. <https://doi.org/10.1073/pnas.1813720116>
+- Turner HL et al. (2020) Modelling rankings in R. The PlackettLuce package. Computational Statistics 35, 1027–1057. <https://doi.org/10.1007/s00180-020-00959-3>
+
+### Recommandées
+
+- van Etten J et al. (2019) First experiences with a novel farmer citizen science approach. Experimental Agriculture 55(S1), 275–296. <https://doi.org/10.1017/S0014479716000739>
+- Coe R (2002) Analyzing ranking and rating data from participatory on-farm trials. Dans Bellon MR, Reeves J (éd.) Quantitative analysis of data from participatory methods in plant breeding. CIMMYT, 44–65. <https://knowledgecenter.cimmyt.org/bib/5626>
+- de Sousa K et al. (2021) Data-driven decentralized breeding increases prediction accuracy in a challenging crop production environment. Communications Biology 4, 944. <https://doi.org/10.1038/s42003-021-02463-w>
+- Brown D et al. (2022) Rank-based data synthesis of common bean on-farm trials across four Central American countries. Crop Science 62(6), 2246–2266. <https://doi.org/10.1002/csc2.20817>
+- de Sousa K et al. (2023) gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. <https://doi.org/10.1016/j.softx.2023.101402>
+- de Sousa K et al. (2023) Climate variability indices for ecological and crop models in R. The climatrends package. Journal of Open Source Software 8(85), 4405. <https://doi.org/10.21105/joss.04405>
+
+## D'où il vient
+
+Le cours s'appuie sur deux descriptions de cours rédigées d'abord en 2021, l'une sur les tests de produits avec les utilisateurs, l'autre sur l'agriculture expérimentale fondée sur les données. Toutes deux décrivent des cours qui se prêtent à des crédits. Voir [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md) (EN).

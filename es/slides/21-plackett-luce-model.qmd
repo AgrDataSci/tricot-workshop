@@ -1,0 +1,152 @@
+---
+title: "El modelo de Plackett-Luce"
+description: "Cómo las clasificaciones parciales de muchas fincas se unen en una sola escala de valor"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-26.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+source: slides/21-plackett-luce-model.qmd
+source-commit: d3e9f8e
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
+
+[La mejor y la peor de tres. Eso ya es una clasificación completa.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Una respuesta, una clasificación {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/03/observation-card.es.svg){fig-alt="Tarjeta de observación del paquete FR-35. Mejor desarrollo foliar C, peor A. Mejor enredamiento B, peor C."}
+:::
+
+::: {.right}
+- Mejor desarrollo foliar C, peor A
+- Entonces B queda en el medio
+- $C \succ B \succ A$, una clasificación completa de las tres
+:::
+
+[Tarjeta de observación de la sesión 03<br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Con tres opciones, la mejor y la peor fijan la del medio. Así, cada respuesta tricot es una clasificación completa de las tres opciones que recibió quien participa. La finca es un bloque incompleto, porque vio tres opciones entre muchas.
+:::
+
+## De pares a clasificaciones {.gslide}
+
+![](../../assets/img/figures/21/pairs-vs-rankings.es.svg){.gfig fig-alt="Dos paneles. A la izquierda, Bradley-Terry divide una respuesta, C antes que B antes que A, en tres pares separados, y se pierde el vínculo entre ellos. A la derecha, Plackett-Luce mantiene la clasificación entera, como la elección de C entre tres opciones y luego de B entre las dos restantes."}
+
+[Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+::: notes
+Bradley-Terry es el caso particular de Plackett-Luce para pares. Dividir una clasificación de tres en tres pares los trata como respuestas independientes, y no lo son. Plackett-Luce mantiene la clasificación entera.
+:::
+
+## Una clasificación es una secuencia de elecciones {.big-list}
+
+[$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
+
+- Primero, se elige C entre las tres
+- Luego, se elige B entre las dos restantes
+- $p$ es el valor de cada opción
+
+[Plackett (1975) Applied Statistics <https://doi.org/10.2307/2346567><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+## Un ejemplo resuelto {.big-list}
+
+[$$p_C = 0.5 \quad p_B = 0.3 \quad p_A = 0.2$$]{.eq}
+
+[$$P(C \succ B \succ A) = \frac{0.5}{1.0} \times \frac{0.3}{0.5} = 0.30$$]{.eq}
+
+- El modelo encuentra los valores que hacen más probables las clasificaciones observadas
+
+::: notes
+Pregunte a la sala la probabilidad de la clasificación inversa, A antes que B antes que C. Es 0,2 por 0,3 sobre 0,8, unos 0,08. Las opciones de alto valor tienen más probabilidad de quedar primeras, pero cualquier orden puede ocurrir. Por eso una sola finca nunca decide, y muchas fincas juntas sí.
+:::
+
+## Valor y log-valor {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/21/worth.svg){fig-alt="Dos paneles para seis opciones de un ensayo simulado. A la izquierda, el valor en barras que suman uno, con la Opción 1 más alta. A la derecha, el log-valor con intervalos del 95 %, el testigo en naranja en cero, tres opciones en verde azulado por encima y dos por debajo."}
+:::
+
+::: {.right}
+- Los valores suman uno
+- El log-valor pone el testigo en cero
+- Por encima de cero supera al testigo
+:::
+
+[Ensayo simulado, 300 participantes, seis opciones · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Reporte el log-valor relativo al testigo con cuasi errores estándar, para comparar cada opción con cualquier otra, no solo con la referencia. La probabilidad de que la opción i se prefiera al testigo es el valor de i dividido por la suma de ambos valores.
+:::
+
+## Cada finca es un bloque incompleto {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.es.svg){fig-alt="Cuadrícula de ocho fincas por seis opciones, de A a F. Cada finca tiene tres opciones marcadas, cada opción va a cuatro fincas, y cada par de opciones comparte al menos una finca."}
+:::
+
+::: {.right}
+- Una finca prueba tres opciones de muchas
+- Cada par coincide en alguna finca
+- ClimMob equilibra quién coincide con quién
+:::
+
+[Ilustración · [Diseño del ensayo en ClimMob, sesión 15](15-trial-design-on-climmob.qmd) · [Controles del diseño en el registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Un diseño clásico pone cada opción en cada bloque. Con diez opciones o más eso no cabe en una finca, así que tricot da a cada finca un bloque incompleto de tres. Cada opción va al mismo número de fincas, y cada par de opciones coincide en aproximadamente el mismo número de fincas, de modo que cada comparación tiene casi la misma precisión. La siguiente diapositiva muestra la red que forman estos bloques. La sesión 15 muestra cómo ClimMob aleatoriza los paquetes.
+:::
+
+## Todas las clasificaciones se unen en una red {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Red de variedades de amaranto, con una línea por cada par que coincidió en la misma finca"}
+
+[Variedades de amaranto, tres ensayos tricot combinados, por eso la red no está balanceada]{.cite}
+
+::: notes
+Cada línea es un par de opciones que coincidieron en la misma finca. El modelo necesita que la red esté conectada, para que cada opción pueda compararse con todas las demás a través de una cadena de fincas. La aleatorización en ClimMob construye una red conectada y balanceada para un ensayo. Combinar ensayos puede romper el balance, como aquí.
+:::
+
+## Lo que supone el modelo {.gslide}
+
+![](../../assets/img/figures/21/assumptions.es.svg){.gfig fig-alt="Tres paneles. Independencia, tres participantes con sus propias tres opciones. Sin tercera opción, A frente a B tiene las mismas chances sea C o D la tercera opción. Una sola escala, un grupo de personas y una sola línea donde se ubican las opciones A, B y C."}
+
+[[Supuestos, en el registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
+
+::: notes
+El tercer supuesto es el que más a menudo falla. Mujeres y hombres, distritos y climas pueden preferir opciones distintas. La sesión 24 lo flexibiliza con grupos y árboles de Plackett-Luce.
+:::
+
+## Para aprender más
+
+::: {.res .code}
+[Código]{.kind} **[PlackettLuce, paquete de R (EN)](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth y Kosmidis, con el ejemplo del frijol]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[¿Qué variedades prefieren los participantes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[El modelo con datos tricot, con verificaciones, en R y Python, parte de maniva]{.muted}
+:::
+
+::: {.res .paper}
+[Artículo (EN)]{.kind} **[Modelling rankings in R. The PlackettLuce package](https://doi.org/10.1007/s00180-020-00959-3)**<br>[Turner et al. (2020) Computational Statistics]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Clases grabadas del curso de 2021](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Análisis de datos tricot, versiones anteriores de los paquetes]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

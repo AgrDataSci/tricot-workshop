@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 242e2fc
+source-commit: 7ee3e10
 translation: draft
 ---
 
@@ -193,7 +193,7 @@ Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana 
 ::: {.figside}
 ![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Ramani ya dunia yenye mistari kutoka ClimMob hadi vikundi vya wakulima Amerika ya Kati, Afrika Magharibi, Afrika Mashariki na Asia Kusini"}
 
-- Programu ya ODK (Android na iOS)
+- ODK Collect kwenye [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android), [FormShare](https://apps.apple.com/app/id6790811013) kwenye iPhone
 - Data hukusanywa kwenye karatasi na kutumwa kupitia Enketo au kiolezo cha Excel
 - Msimbo wa QR unaotumiwa na mkulima (umejaribiwa Norway)
 :::

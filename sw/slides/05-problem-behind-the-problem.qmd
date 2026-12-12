@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: fd53965
+source-commit: 992dfe3
 translation: draft
 ---
 
@@ -29,13 +29,13 @@ Hatari ya kwanza anayoitaja Erika Hall katika Just Enough Research (2013). Waomb
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Nafaka huanguka. Wakulima huomba vichwa vilivyoshikamana.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Vichwa hukaushwa juu ya udongo mtupu.
 :::
@@ -63,13 +63,13 @@ Ombi la sifa lilikuwa la kweli. Chanzo kilikuwa baada ya mavuno. Picha inatoa mu
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Mimea huanguka. Wakulima huomba aina zinazostahimili.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Upepo mkali.
 :::
@@ -97,13 +97,13 @@ Jibu la uzalishaji wa mbegu si baya, ila si chaguo nafuu zaidi. Picha inatoa muk
 ::: {.flow .vertical}
 
 ::: {.step}
-[Kilichoripotiwa]{.chev}
+[Ripoti]{.chev}
 
 Wadudu na magonjwa.
 :::
 
 ::: {.step}
-[Kilichogunduliwa]{.chev}
+[Ugunduzi]{.chev}
 
 Mimea yenye lishe duni katika udongo hafifu, msongamano mkubwa.
 :::
@@ -121,6 +121,25 @@ Usimamizi. Rutuba ya udongo na nafasi kati ya mimea.
 
 ::: notes
 Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pichi sokoni Belém, Brazil.
+:::
+
+## Hoji tatizo lililoripotiwa {.split}
+
+![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
+
+::: {.right}
+- Ni tatizo la nani?
+- Hutokea lini na wapi?
+- Kiasi gani kinapotea?
+- Wakulima wamejaribu nini?
+:::
+
+[Picha: Neil Palmer]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
 :::
 
 ## Uliza kwa nini, mara tano
@@ -177,25 +196,6 @@ Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pic
 :::
 
 [Hall (2013) Just Enough Research]{.cite}
-
-## Hoji tatizo lililoripotiwa {.split}
-
-![](../../assets/img/photos/tanzania-19.jpg){.half fig-alt="Hoji tatizo lililoripotiwa"}
-
-::: {.right}
-- Ni tatizo la nani?
-- Hutokea lini na wapi?
-- Kiasi gani kinapotea?
-- Wakulima wamejaribu nini?
-:::
-
-[Picha: Neil Palmer]{.credit .left}
-
-[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
-
-::: notes
-Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
-:::
 
 ## Mbinu huamua tatizo unalopata
 

@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: 9b7d7a9
+source-commit: de0ffe6
 translation: draft
 ---
 
@@ -22,8 +22,19 @@ translation: draft
 | Meio dia | 01, 03, 05 e uma sala por cultura |
 | Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
+| Oficina Analisar | Sessões 20 a 25 num dia depois do primeiro ensaio, e um segundo dia opcional com o ensaio da equipe |
+| Curso completo para estudantes | Uma semana de delineamento e análise, e uma segunda semana opcional para um projeto com um ensaio do tricot-data |
 
-A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias.
+A [programação de exemplo](agenda.qmd) mostra a versão de quatro dias, a oficina Analisar e o curso completo para estudantes.
+
+## A trilha Analisar
+
+Os materiais servem a dois públicos.
+
+- **Profissionais em meio de carreira**, como as equipes dos sistemas nacionais de pesquisa agropecuária. Duas oficinas independentes, primeiro o delineamento e mais tarde a análise. Faça a oficina Analisar, intitulada Agricultura experimental baseada em dados, quando a equipe já tiver os dados do seu primeiro ensaio. A análise se aprende melhor num ensaio que a própria pessoa conduziu.
+- **Estudantes com uma ou duas semanas para aprender.** Um curso completo, primeiro o delineamento e depois a análise, com ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Uma segunda semana acrescenta um projeto, da pergunta de pesquisa a uma análise redigida. A instituição anfitriã acrescenta os créditos e a avaliação. A [descrição do curso](course.qmd) traz os resultados de aprendizagem.
+
+A análise é para quem vai analisar os dados, não para a sala toda de uma oficina de delineamento. A sessão 07 dá a todos a versão curta. Peça computadores com R ou Python instalado antes da primeira sessão de análise (veja a sessão 20).
 
 ## Sessões em grupo
 

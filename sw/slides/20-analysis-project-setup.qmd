@@ -1,0 +1,181 @@
+---
+title: "Kuandaa mradi wa uchambuzi"
+description: "Folda moja kwa kila uchambuzi, R au Python, na data zinatoka wapi"
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-05.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/20-analysis-project-setup.qmd
+source-commit: 992dfe3
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}
+
+[Uchambuzi ambao yeyote anaweza kurudia, hata wewe msimu ujao.]{.band .bottom}
+
+[Picha: Jonathan Steinke]{.credit}
+
+## Mradi, si hati moja {.gslide}
+
+![](../../assets/img/figures/20/project-vs-script.sw.svg){.gfig fig-alt="Paneli mbili. Kushoto, hati yenye faili zilizotawanyika kwenye Desktop, Downloads na Documents na amri ya setwd(), inayoshindwa kwenye kompyuta nyingine. Kulia, folda moja ya mradi yenye data, script, output, decisions na README, inayofanya kazi popote."}
+
+[Bryan J. (2017) Project-oriented workflow (EN) <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/><br>Kiolezo cha FAIR, de Sousa na Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Endesha kila hati katika kikao kipya, folda ya mradi ikiwa saraka ya kazi. Katika R, fungua faili ya .Rproj. Katika Python, endesha kutoka mzizi wa mradi. Usitumie kamwe setwd() wala njia kamili.
+:::
+
+## Muundo mmoja kwa kila uchambuzi {.codeslide}
+
+```text
+my-trial-analysis/
+├── data/        raw data, never edited by hand
+├── metadata/    what each column means, licence, provenance
+├── script/      01-..., 02-..., run in order
+├── output/      tables and figures, rebuilt by the scripts
+├── decisions/   why each analysis choice was made
+└── README.md    how to run it and how to cite it
+```
+
+[Kiolezo cha FAIR, de Sousa na Laporte (EN) <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Huu ni muundo wa template-repo-data-analysis ndani ya maniva. Unda hazina mpya kutoka kwake kwenye GitHub, au nakili folda. Kumbukumbu za maamuzi zinahifadhi hoja, ili mkaguzi, mwenzako au msaidizi wa AI aone kwa nini chaguo lilifanywa.
+:::
+
+## R au Python
+
+::: {.cards}
+
+::: {.card}
+[R]{.ch}
+
+Chanzo cha marejeo. gosset, PlackettLuce, ClimMobTools na climatrends.
+:::
+
+::: {.card .alt}
+[Python]{.ch}
+
+pygosset, pyPlackettLuce na pyclimatrends, zimehakikiwa dhidi ya R.
+:::
+
+:::
+
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends)]{.cite}
+
+::: notes
+Timu huchagua lugha ambayo tayari wanaitumia. Matoleo ya Python yanafuata kazi, hoja na thamani msingi za R, na kila mfano wa matumizi katika tricot-analysis-workflows unahakiki tafsiri yake ya Python dhidi ya R. Wasaidizi wa AI kwa kawaida hawawezi kuendesha R, kwa hiyo hutumia tafsiri ya Python kwa msingi.
+:::
+
+## Vyanzo vitatu vya data
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Mikono ikishika vifurushi vitatu vya mbegu vya ClimMob vyenye misimbo ya QR"}
+
+[ClimMob. Mradi wako mwenyewe, kupitia API]{.cap}
+
+[Picha: Neil Palmer]{.credit-small}
+:::
+::: {}
+![](../../assets/img/maps/trial-locations.jpg){.contain fig-alt="Ramani ya maeneo ya majaribio ya tricot ya umma"}
+
+[tricot-data. Majaribio ya umma, CC0]{.cap}
+
+[Ramani: tricot-data <https://doi.org/10.5281/zenodo.17112491>]{.credit-small}
+:::
+::: {}
+![](../../assets/img/figures/23/log-worth.svg){.contain fig-alt="Thamani ya logi ya aina tisa na kigezo, kutoka data za kuiga za mfano wa matumizi"}
+
+[Za kuiga. Zinakuja na kila mfano wa matumizi, kwa kujifunza]{.cap}
+
+[Kielelezo: tricot-analysis-workflows]{.credit-small}
+:::
+:::
+
+## Jiandae {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
+```
+
+### Python
+
+```sh
+pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
+pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+```
+
+:::
+
+[[R na Python, katika skill ya tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
+
+::: notes
+Sakinisha kabla ya kipindi, ukiwa na mtandao mzuri. Matoleo ya Python husakinishwa kutoka GitHub kwa hatua mbili, kwa sababu pygosset inaomba toleo jipya zaidi la pyPlackettLuce. Faili hizo mbili zinabainisha commits ambazo majaribio yote ya ulinganifu yalifaulu nazo.
+:::
+
+## Mazoezi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-02.jpg){.half fig-alt="Mwezeshaji akichora kwenye ubao mweupe, kikundi kikiwa karibu, Ekwado"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Unda]{.chev}
+
+Mradi kutoka kiolezo
+:::
+
+::: {.step}
+[Sakinisha]{.chev}
+
+Vifurushi vya R au Python
+:::
+
+::: {.step}
+[Endesha]{.chev}
+
+Mfano mmoja wa matumizi kwa data zake za kuiga
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+[[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Tumia "Washiriki wanapendelea aina zipi? (EN)" kama mfano wa kwanza wa matumizi. Katika R, fungua .Rproj ya mfano huo na uendeshe script/01-analysis.R. Katika Python, endesha script/python/01-analysis.py kutoka folda ya mfano huo. Kila timu inahakikisha folda yake ya output/ inajaa jedwali na kielelezo.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[Kiolezo cha FAIR kinacholenga mradi, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Mifano ya matumizi yenye kumbukumbu za maamuzi, kwa R na Python, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[Project-oriented workflow (EN)](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/)**<br>[Jenny Bryan, kwa nini miradi ni bora kuliko setwd()]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
