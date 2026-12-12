@@ -10,9 +10,9 @@ The workshop is a design process, and session 07 gives everyone a short view of 
 
 ## Choice and why
 
-An optional Analyse track of six sessions in these materials, 20 to 25, which replaces the older course in AgrDataSci/cb-tricot-analysis. The track runs best apart from the design workshop, after the team's first trial, best of all as an academic course of six weekly sessions.
+An optional Analyse track of six sessions in these materials, 20 to 25, which replaces the older course in AgrDataSci/cb-tricot-analysis. The materials serve two audiences. Mid-career professionals, such as teams of national agricultural research systems, take two independent workshops, design first and the Analyse workshop after their first trial. Students with one or two weeks to learn take one full course, design first and analysis after, on trials from tricot-data.
 
-- People learn the analysis once they have run a trial and hold their own data. That is the experience of teaching since 2021, when the analysis ran as a course of its own and the introduction to tricot as separate slide decks. A full week with both is possible, and tiring.
+- People learn the analysis once they have run a trial and hold their own data. That is the experience of teaching since 2021, when the analysis ran as a course of its own and the introduction to tricot as separate slide decks. A full course with both works for students who can set the time aside.
 
 - One set of materials to keep current, in one design, with the same translations, certificates and site.
 - The hands-on work runs the use cases of tricot-analysis-workflows, which are tested and carry a Python translation checked against R. The slides hold no code that is not tested elsewhere, except short examples that mirror the use cases and the package documentation.
@@ -21,7 +21,7 @@ An optional Analyse track of six sessions in these materials, 20 to 25, which re
 
 ## Alternatives
 
-- **Keep the separate course in its own repository.** Two sets of materials to keep current. Running the track as an academic course gives the same separation from one set, with the course details in a local agenda.
+- **Keep the separate course in its own repository.** Two sets of materials to keep current. Two independent workshops give the same separation from one set.
 - **The analysis inside the four days.** Too much for one week in most rooms, and teams have no data of their own yet.
 - **Analysis only in session 07.** Enough for managers, breeders and farmers. Leave the track out.
 
@@ -31,8 +31,8 @@ To be filled after the first run of the track.
 
 ## When adapting
 
-- Run the track after the team's first trial, so they analyse their own data. The example agenda has a six-week academic course and a fifth day for an intense week, and the facilitation guide adds a short workshop of one or two days.
-- In an intense week, use the data of the tasting exercise of session 06 or a trial from tricot-data.
+- Run the track after the team's first trial, so they analyse their own data. The example agenda has the Analyse workshop, one day and an optional day on the team's own trial, and the full course for students, one week and an optional week for a project.
+- In the full course, use trials from tricot-data. Students have no trial of their own. The host adds the credits and the assessment.
 - Ask participants to install R or Python before the first session.
 - Replace the synthetic data with a trial of the host country in tricot-data, where one exists.
 

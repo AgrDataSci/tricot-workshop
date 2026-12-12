@@ -19,19 +19,19 @@ title: "Run a workshop"
 | Half a day | 01, 03, 05 and a crop room |
 | Two days | Understand and Frame, with one ClimMob session |
 | Four days | All sessions in three days, and a half day for the project teams to plan |
-| Analyse track | Sessions 20 to 25 after the first trial, as an academic course over six weeks or a short workshop of one or two days. In an intense week, a fifth day after the four days |
+| Analyse workshop | Sessions 20 to 25 in one day after the first trial, and an optional second day on the team's own trial |
+| Full course for students | One week with design and analysis, and an optional second week for a project on a trial from tricot-data |
 
-The [example agenda](agenda.qmd) shows the four-day version and two agendas for the Analyse track.
+The [example agenda](agenda.qmd) shows the four-day version, the Analyse workshop and the full course for students.
 
 ## The Analyse track
 
-The track is for people who will analyse the data, not for the whole room. Session 07 gives everyone the short version. People learn the analysis best once they have run a trial, so run the track apart from the design workshop, on the team's own data.
+The materials serve two audiences.
 
-- **Academic course.** The recommended format. One session a week for six weeks, with work between sessions on the participants' own trial or a trial of their crop from [tricot-data](https://github.com/AgrDataSci/tricot-data). It suits a university course, or analysts and students after their first trial season. Add the credits and the assessment in a local agenda.
-- **Short workshop after the trial.** One or two days, when teams come back with their data.
-- **Intense week.** A fifth day right after the design workshop, on the data of the tasting exercise or a trial from tricot-data. It works, and it is tiring.
+- **Mid-career professionals**, such as teams of national agricultural research systems. Two independent workshops, design first and analysis later. Run the Analyse workshop once the team holds data from its first trial. People learn the analysis best on a trial they ran themselves.
+- **Students with one or two weeks to learn.** One full course, design first and analysis after, on trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). A second week adds a project, from the research question to a written analysis. The host adds the credits and the assessment.
 
-Ask for laptops with R or Python installed before the first session, see session 20.
+The analysis is for people who will analyse the data, not for the whole room of a design workshop. Session 07 gives everyone the short version. Ask for laptops with R or Python installed before the first analysis session, see session 20.
 
 ## Group sessions
 

@@ -3,7 +3,7 @@ title: "Example agenda"
 subtitle: "Venue, from DD/MM to DD/MM YYYY, City, Country"
 ---
 
-A four-day agenda for sessions 01 to 19, then two agendas for the Analyse track, sessions 20 to 25. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
+A four-day agenda for sessions 01 to 19, then the Analyse workshop, sessions 20 to 25, and a full course for students. Take it as a guide to timing and order, not a fixed programme. Replace the placeholders with your venue, dates and leads, and see [run a workshop](facilitate.qmd) to adapt it.
 
 ::: {.day-head}
 ### Day 1, Tuesday. Understand
@@ -62,26 +62,15 @@ Project planning and evaluation of the workshop, for project teams only.
 
 ## The Analyse track
 
-Sessions 20 to 25 take analysts, data managers and students through the analysis of tricot data. People learn it best once they have run a trial, so the track runs best apart from the design workshop, on the team's own data. Two agendas follow, an academic course and a fifth day for an intense week. See [run a workshop](facilitate.qmd#the-analyse-track) for the three formats.
+Sessions 20 to 25 serve two audiences. Mid-career professionals, such as teams of national agricultural research systems, take the analysis as a workshop of its own once they hold data from their first trial. Students with one or two weeks to learn take design and analysis as one course. See [run a workshop](facilitate.qmd#the-analyse-track) for both.
+
+## Analyse workshop, after the first trial
+
+One day covers sessions 20 to 25. A second day, optional, lets each team analyse its own trial with the facilitators and present the results.
 
 ::: {.day-head}
-### Academic course, six weeks
+### Day 1. Analyse
 :::
-
-| Week | Session | Work before the next session | Slides |
-|---|---|---|---|
-| 1 | Setting up an analysis project | Set up the project and choose the trial to analyse, your own or a trial of your crop from tricot-data | [open](slides/20-analysis-project-setup.qmd) |
-| 2 | The Plackett-Luce model | Fit the model on the example data of the session and read the worth | [open](slides/21-plackett-luce-model.qmd) |
-| 3 | From ClimMob to rankings | Build the rankings of your trial and check them | [open](slides/22-from-climmob-to-rankings.qmd) |
-| 4 | Which options, and which traits | Rank the options of your trial against the check, and find the traits that drive the choice | [open](slides/23-which-varieties-which-traits.qmd) |
-| 5 | Who prefers what, and where | Test whether one group of users or one climate covariate changes the ranking | [open](slides/24-who-prefers-what-and-where.qmd) |
-| 6 | Analysis without code in R-Instat | Present the analysis of your trial | [open](slides/25-analysis-in-r-instat.qmd) |
-
-::: {.day-head}
-### Day 5. Analyse, for an intense week
-:::
-
-Start the week on Monday so the fifth day fits in it.
 
 | Time | Session | Lead | Slides |
 |---|---|---|---|
@@ -92,3 +81,42 @@ Start the week on Monday so the fifth day fits in it.
 | 14:30 | Who prefers what, and where | WorkshopFacilitator | [open](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Analysis without code in R-Instat | WorkshopFacilitator | [open](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Close | | |
+
+::: {.day-head}
+### Day 2, optional. Your own trial
+:::
+
+| Time | Session | Lead | Slides |
+|---|---|---|---|
+| 09:00 | Teams analyse their own trial with the facilitators | Teams, WorkshopFacilitator | |
+| 13:30 | Teams finish the analysis and prepare their results | Teams | |
+| 15:00 | Each team presents its results | Teams | |
+| 16:00 | Close |  | |
+
+## Full course for students, one or two weeks
+
+Design first and analysis after, in one course. Students have no trial of their own, so the analysis uses trials from [tricot-data](https://github.com/AgrDataSci/tricot-data). The host adds the credits and the assessment.
+
+::: {.day-head}
+### Week 1. Design and analysis
+:::
+
+| Day | Theme | Sessions |
+|---|---|---|
+| 1 | Understand | 01 to 06 |
+| 2 | Frame | 07 to 13 |
+| 3 | Choose and design | 14 to 19 |
+| 4 | Analyse I | 20 to 22 |
+| 5 | Analyse II | 23 to 25 |
+
+::: {.day-head}
+### Week 2, optional. A project
+:::
+
+| Day | Work |
+|---|---|
+| 1 | Choose a trial from tricot-data, alone or in pairs, and set the research question |
+| 2 | Build the rankings and fit the model |
+| 3 | Compare options and traits, then test groups and climate |
+| 4 | Write the analysis |
+| 5 | Presentations and close |

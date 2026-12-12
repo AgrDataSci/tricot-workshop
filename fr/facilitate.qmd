@@ -22,19 +22,19 @@ translation: draft
 | Une demi-journée | 01, 03, 05 et une salle par culture |
 | Deux jours | Comprendre et Cadrer, avec une séance ClimMob |
 | Quatre jours | Toutes les séances en trois jours, et une demi-journée de planification pour les équipes de projet |
-| Parcours Analyser | Séances 20 à 25 après le premier essai, en cours académique sur six semaines ou en atelier court d'un ou deux jours. Pour une semaine intensive, un cinquième jour après les quatre jours |
+| Atelier Analyser | Séances 20 à 25 en une journée après le premier essai, et une deuxième journée facultative sur l'essai de l'équipe |
+| Cours complet pour étudiants | Une semaine de conception et d'analyse, et une deuxième semaine facultative pour un projet sur un essai de tricot-data |
 
-Le [programme type](agenda.qmd) montre la version sur quatre jours et deux programmes pour le parcours Analyser.
+Le [programme type](agenda.qmd) montre la version sur quatre jours, l'atelier Analyser et le cours complet pour étudiants.
 
 ## Le parcours Analyser
 
-Ce parcours s'adresse aux personnes qui analyseront les données, pas à toute la salle. La séance 07 donne à tous la version courte. On apprend le mieux l'analyse après avoir conduit un essai. Organisez donc le parcours à part de l'atelier de conception, sur les données de l'équipe.
+Les supports servent deux publics.
 
-- **Cours académique.** Le format recommandé. Une séance par semaine pendant six semaines, avec un travail entre les séances sur l'essai des participants ou un essai de leur culture dans [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Il convient à un cours universitaire, ou à des analystes et étudiants après leur première saison d'essai. Ajoutez les crédits et l'évaluation dans un programme local.
-- **Atelier court après l'essai.** Un ou deux jours, quand les équipes reviennent avec leurs données.
-- **Semaine intensive.** Un cinquième jour juste après l'atelier de conception, sur les données de l'exercice de dégustation ou un essai de tricot-data. Cela fonctionne, et c'est fatigant.
+- **Professionnels en milieu de carrière**, comme les équipes des systèmes nationaux de recherche agricole. Deux ateliers indépendants, la conception d'abord et l'analyse plus tard. Organisez l'atelier Analyser une fois que l'équipe dispose des données de son premier essai. On apprend le mieux l'analyse sur un essai qu'on a conduit soi-même.
+- **Étudiants qui ont une ou deux semaines pour apprendre.** Un cours complet, la conception d'abord et l'analyse ensuite, sur des essais de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Une deuxième semaine ajoute un projet, de la question de recherche à une analyse rédigée. L'hôte ajoute les crédits et l'évaluation.
 
-Demandez des ordinateurs avec R ou Python installé avant la première séance (voir la séance 20).
+L'analyse s'adresse aux personnes qui analyseront les données, pas à toute la salle d'un atelier de conception. La séance 07 donne à tous la version courte. Demandez des ordinateurs avec R ou Python installé avant la première séance d'analyse (voir la séance 20).
 
 ## Séances de groupe
 

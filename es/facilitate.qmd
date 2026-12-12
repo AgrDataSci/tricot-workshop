@@ -22,19 +22,19 @@ translation: draft
 | Medio día | 01, 03, 05 y una sala por cultivo |
 | Dos días | Comprender y Enmarcar, con una sesión de ClimMob |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
-| Recorrido Analizar | Sesiones 20 a 25 después del primer ensayo, como curso académico de seis semanas o taller corto de uno o dos días. En una semana intensiva, un quinto día después de los cuatro días |
+| Taller Analizar | Sesiones 20 a 25 en un día después del primer ensayo, y un segundo día opcional con el ensayo del equipo |
+| Curso completo para estudiantes | Una semana de diseño y análisis, y una segunda semana opcional para un proyecto con un ensayo de tricot-data |
 
-La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días y dos agendas para el recorrido Analizar.
+La [agenda de ejemplo](agenda.qmd) muestra la versión de cuatro días, el taller Analizar y el curso completo para estudiantes.
 
 ## El recorrido Analizar
 
-Este recorrido es para quienes van a analizar los datos, no para toda la sala. La sesión 07 da a todos la versión corta. El análisis se aprende mejor después de haber hecho un ensayo. Por eso, haga el recorrido separado del taller de diseño, con los datos del propio equipo.
+Los materiales sirven a dos públicos.
 
-- **Curso académico.** El formato recomendado. Una sesión por semana durante seis semanas, con trabajo entre sesiones sobre el ensayo de los participantes o un ensayo de su cultivo en [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Sirve para un curso universitario, o para analistas y estudiantes después de su primera temporada de ensayos. Agregue los créditos y la evaluación en una agenda local.
-- **Taller corto después del ensayo.** Uno o dos días, cuando los equipos vuelven con sus datos.
-- **Semana intensiva.** Un quinto día justo después del taller de diseño, con los datos del ejercicio de degustación o un ensayo de tricot-data. Funciona, y cansa.
+- **Profesionales a mitad de carrera**, como los equipos de los sistemas nacionales de investigación agrícola. Dos talleres independientes, primero el diseño y más tarde el análisis. Haga el taller Analizar cuando el equipo ya tenga los datos de su primer ensayo. El análisis se aprende mejor con un ensayo que uno mismo condujo.
+- **Estudiantes con una o dos semanas para aprender.** Un curso completo, primero el diseño y después el análisis, con ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Una segunda semana agrega un proyecto, desde la pregunta de investigación hasta un análisis redactado. La institución anfitriona agrega los créditos y la evaluación.
 
-Pida computadoras con R o Python instalado antes de la primera sesión (vea la sesión 20).
+El análisis es para quienes van a analizar los datos, no para toda la sala de un taller de diseño. La sesión 07 da a todos la versión corta. Pida computadoras con R o Python instalado antes de la primera sesión de análisis (vea la sesión 20).
 
 ## Sesiones de grupo
 

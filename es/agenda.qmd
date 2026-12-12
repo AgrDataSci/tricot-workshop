@@ -6,7 +6,7 @@ source-commit: a02f7ef
 translation: draft
 ---
 
-Una agenda de cuatro días para las sesiones 01 a 19, y luego dos agendas para el recorrido Analizar, sesiones 20 a 25. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
+Una agenda de cuatro días para las sesiones 01 a 19, luego el taller Analizar, sesiones 20 a 25, y un curso completo para estudiantes. Tómela como guía de tiempos y orden, no como un programa fijo. Reemplace los marcadores con su lugar, fechas y responsables, y vea [organizar un taller](facilitate.qmd) para adaptarla.
 
 ::: {.day-head}
 ### Día 1, martes. Comprender
@@ -65,26 +65,15 @@ Planificación del proyecto y evaluación del taller, solo para los equipos del 
 
 ## El recorrido Analizar
 
-Las sesiones 20 a 25 llevan a analistas, gestores de datos y estudiantes por el análisis de los datos tricot. Se aprende mejor después de haber hecho un ensayo. Por eso el recorrido funciona mejor separado del taller de diseño, con los datos del propio equipo. Siguen dos agendas, un curso académico y un quinto día para una semana intensiva. Los tres formatos están en [conducir un taller](facilitate.qmd#el-recorrido-analizar).
+Las sesiones 20 a 25 sirven a dos públicos. Los profesionales a mitad de carrera, como los equipos de los sistemas nacionales de investigación agrícola, toman el análisis como un taller aparte, cuando ya tienen los datos de su primer ensayo. Los estudiantes con una o dos semanas para aprender toman el diseño y el análisis en un solo curso. Ambos están en [conducir un taller](facilitate.qmd#el-recorrido-analizar).
+
+## Taller Analizar, después del primer ensayo
+
+Un día cubre las sesiones 20 a 25. Un segundo día, opcional, permite que cada equipo analice su propio ensayo con los facilitadores y presente los resultados.
 
 ::: {.day-head}
-### Curso académico, seis semanas
+### Día 1. Analizar
 :::
-
-| Semana | Sesión | Trabajo antes de la sesión siguiente | Diapositivas |
-|---|---|---|---|
-| 1 | Preparar un proyecto de análisis | Preparar el proyecto y elegir el ensayo a analizar, el suyo o un ensayo de su cultivo en tricot-data | [abrir](slides/20-analysis-project-setup.qmd) |
-| 2 | El modelo de Plackett-Luce | Ajustar el modelo con los datos de ejemplo de la sesión y leer el valor | [abrir](slides/21-plackett-luce-model.qmd) |
-| 3 | De ClimMob a las clasificaciones | Construir las clasificaciones de su ensayo y revisarlas | [abrir](slides/22-from-climmob-to-rankings.qmd) |
-| 4 | Qué opciones, y qué características | Ordenar las opciones de su ensayo frente al testigo, y encontrar las características que guían la elección | [abrir](slides/23-which-varieties-which-traits.qmd) |
-| 5 | Quién prefiere qué, y dónde | Probar si un grupo de usuarios o una covariable climática cambia la clasificación | [abrir](slides/24-who-prefers-what-and-where.qmd) |
-| 6 | Análisis sin código en R-Instat | Presentar el análisis de su ensayo | [abrir](slides/25-analysis-in-r-instat.qmd) |
-
-::: {.day-head}
-### Día 5. Analizar, para una semana intensiva
-:::
-
-Empiece la semana el lunes para que el quinto día quepa en ella.
 
 | Hora | Sesión | Responsable | Diapositivas |
 |---|---|---|---|
@@ -95,3 +84,42 @@ Empiece la semana el lunes para que el quinto día quepa en ella.
 | 14:30 | Quién prefiere qué, y dónde | FacilitadorTaller | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Análisis sin código en R-Instat | FacilitadorTaller | [abrir](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Cierre | | |
+
+::: {.day-head}
+### Día 2, opcional. Su propio ensayo
+:::
+
+| Hora | Sesión | Responsable | Diapositivas |
+|---|---|---|---|
+| 09:00 | Los equipos analizan su propio ensayo con los facilitadores | Equipos, FacilitadorTaller | |
+| 13:30 | Los equipos terminan el análisis y preparan sus resultados | Equipos | |
+| 15:00 | Cada equipo presenta sus resultados | Equipos | |
+| 16:00 | Cierre |  | |
+
+## Curso completo para estudiantes, una o dos semanas
+
+Primero el diseño y después el análisis, en un solo curso. Los estudiantes no tienen un ensayo propio, así que el análisis usa ensayos de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). La institución anfitriona agrega los créditos y la evaluación.
+
+::: {.day-head}
+### Semana 1. Diseño y análisis
+:::
+
+| Día | Tema | Sesiones |
+|---|---|---|
+| 1 | Comprender | 01 a 06 |
+| 2 | Enmarcar | 07 a 13 |
+| 3 | Elegir y diseñar | 14 a 19 |
+| 4 | Analizar I | 20 a 22 |
+| 5 | Analizar II | 23 a 25 |
+
+::: {.day-head}
+### Semana 2, opcional. Un proyecto
+:::
+
+| Día | Trabajo |
+|---|---|
+| 1 | Elegir un ensayo de tricot-data, solo o en pareja, y plantear la pregunta de investigación |
+| 2 | Construir las clasificaciones y ajustar el modelo |
+| 3 | Comparar opciones y características, y luego probar grupos y clima |
+| 4 | Redactar el análisis |
+| 5 | Presentaciones y cierre |
