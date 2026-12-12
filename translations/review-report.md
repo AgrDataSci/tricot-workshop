@@ -68,7 +68,7 @@ Landing page fixes from the brief.
 | ClimMob avanzado, diseño y operación | ClimMob avanzado, diseño y gestión de ensayos (session 16 title and agenda too) |
 | Salas por cultivo | Grupos de trabajo por cultivo, with articles adjusted (los grupos, el mismo grupo) |
 
-The Frame phase is Definir, in place of Enmarcar, on the landing page, in session 01, the agenda, the guide and the course page.
+The Frame phase is Definir, in place of Enmarcar, on the landing page, in session 01, the agenda, the guide and the course page, where the students now define the problem, the users, the product and its market segment.
 
 ### French
 

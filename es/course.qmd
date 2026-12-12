@@ -12,7 +12,7 @@ Las sesiones del taller forman un solo curso, primero el diseño y después el a
 
 La innovación agrícola necesita productos probados en condiciones reales, con la diversidad de usuarios, ambientes y prácticas que decide su adopción. Los ensayos en estación pierden gran parte de esa diversidad. Los ensayos descentralizados prueban variedades, productos alimentarios y prácticas directamente con los usuarios, y las herramientas digitales hoy les permiten llegar a gran escala.
 
-El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema y los usuarios, precisan el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot en ClimMob. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
+El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema, los usuarios, el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot en ClimMob. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
 
 ## Contenido
 
