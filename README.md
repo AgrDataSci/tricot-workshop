@@ -91,7 +91,7 @@ These materials are developed by the Alliance of Bioversity International and CI
 
 The workshop organises about ten years of Kauê de Sousa's tricot teaching into one framework. Six of those years he was employed at INN and seconded to Bioversity International. The Analyse track builds on his course [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis). [`PROVENANCE.md`](PROVENANCE.md) records the teaching these materials build on and the work done in this repository.
 
-<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/inn.svg" alt="Universitetet i Innlandet, University of Inland Norway" height="36"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
+<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/inn.png" alt="Universitetet i Innlandet, University of Inland Norway" height="36"> <img src="assets/img/logos/1000farms.png" alt="1000FARMS" height="48"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 
 ## Licence
 
