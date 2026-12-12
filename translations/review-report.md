@@ -124,6 +124,19 @@ Provisional, for WorldVeg to confirm.
 - Overflow scan of every translated slide (Playwright, 1600 by 900), no text wider than its box. Title and group slides checked by eye in Portuguese and Swahili.
 - Group guides rebuilt, pages checked by eye in English, Portuguese and Swahili.
 
+## Second round, 12 December 2026
+
+Changes from Kauê's read of the Portuguese site.
+
+- pt. The noun is now "ranking", as used in Brazil, in place of "ranqueamento" (88 places, one figure label). The verbs "ranquear" and "ranqueiam" stay.
+- pt. maniva is feminine ("a maniva", "da maniva", "à maniva"), 35 places. The es and fr texts already use maniva without an article.
+- pt. "Oficina Analisar" is now "Oficina de análise de dados" in the agenda and the facilitator guide. "Faça-a" is rewritten.
+- pt. Finger millet is "milheto" in session 05, session 10 and the group guide I.
+- All languages. Citizen science now follows the Wikipedia definition, research with the participation of the general public as amateur or non-professional researchers, with the Wikipedia link in the session 03 references. The earlier caption read as a lack of training.
+- All languages. The session 13 cost table names its case, potato in Rwanda.
+- All languages. The session 04 slide "Market traits drive choice" is removed.
+- sw. The new citizen science caption needs a WorldVeg check.
+
 ## Not reviewed in this round
 
 - A line-by-line read of the 25 decks, their notes and figure labels in each language.
