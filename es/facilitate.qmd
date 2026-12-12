@@ -1,7 +1,7 @@
 ---
 title: "Organizar un taller"
 source: facilitate.qmd
-source-commit: d3e9f8e
+source-commit: de0ffe6
 translation: draft
 ---
 
