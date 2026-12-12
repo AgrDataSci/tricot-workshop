@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 34e158d
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -236,42 +236,6 @@ La ventana va de la siembra a la etapa objetivo, estimada con grados-día de cre
 
 ::: notes
 Un árbol aprendido en las fincas del ensayo predice bien solo donde las condiciones se parecen a esas fincas. El caso de uso marca un sitio meta cuando algún índice sale del rango observado, o cuando su distancia de Mahalanobis supera el límite de chi cuadrado al 99 %. El segundo control detecta combinaciones que el ensayo nunca vio, como caluroso y húmedo, aunque cada índice por separado esté en el rango. Informe los sitios marcados y planifique allí el próximo ensayo en lugar de recomendar.
-:::
-
-## Ensayos nunca diseñados juntos {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Campo de frijol con las parcelas A, B y C marcadas junto a la parcela principal"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Filtrar]{.chev}
-
-Misma característica, fechas, lugares, variedades comunes
-:::
-
-::: {.step}
-[Clasificar]{.chev}
-
-Dentro de cada bloque, cualquier métrica
-:::
-
-::: {.step}
-[Unir]{.chev}
-
-Una red, un árbol sobre el clima
-:::
-
-:::
-:::
-
-[Foto: Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [¿Se pueden combinar ensayos heterogéneos? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Los datos de ensayos están en informes, tesis y archivos de socios, medidos con métricas y diseños distintos. Convertir cada bloque en una clasificación quita la escala, así que un índice de enfermedad, los días hasta los síntomas y el rendimiento pueden entrar en un solo modelo de Plackett-Luce. Conserve solo las variedades de la red conectada principal, y deje que un árbol sobre el clima de cada evaluación muestre dónde cambia la clasificación. Los rangos pierden el tamaño de las diferencias, y las variedades vistas en pocas evaluaciones mantienen una incertidumbre amplia. El caso de uso sigue a Brown et al. (2023) en banano y sigatoka negra. Brown et al. (2022) hicieron lo mismo con frijol común en Centroamérica.
 :::
 
 ## Decisiones que cambian la respuesta

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 34e158d
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -236,42 +236,6 @@ La fenêtre va du semis au stade visé, estimée avec les degrés-jours de crois
 
 ::: notes
 Un arbre appris sur les exploitations de l'essai ne prédit bien que là où les conditions ressemblent à ces exploitations. Le cas d'usage signale un site cible quand un indice sort de la plage observée, ou quand sa distance de Mahalanobis dépasse la limite du chi carré à 99 %. Le second contrôle repère les combinaisons que l'essai n'a jamais vues, comme chaud et humide, même quand chaque indice seul est dans la plage. Signalez les sites concernés, et prévoyez-y le prochain essai au lieu de recommander.
-:::
-
-## Des essais jamais conçus ensemble {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Champ de haricots avec les parcelles A, B et C délimitées à côté de la parcelle principale"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Trier]{.chev}
-
-Même caractère, dates, lieux, variétés communes
-:::
-
-::: {.step}
-[Classer]{.chev}
-
-Dans chaque bloc, quelle que soit la mesure
-:::
-
-::: {.step}
-[Réunir]{.chev}
-
-Un réseau, un arbre sur le climat
-:::
-
-:::
-:::
-
-[Photo : Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Peut-on combiner des essais hétérogènes ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Les données d'essais dorment dans des rapports, des thèses et des fichiers de partenaires, notées avec des mesures et des plans différents. Transformer chaque bloc en classement enlève l'échelle, si bien qu'un indice de maladie, des jours jusqu'aux symptômes et un rendement peuvent entrer dans un seul modèle de Plackett-Luce. Gardez seulement les variétés du principal réseau connecté, puis laissez un arbre sur le climat de chaque évaluation montrer où le classement change. Les rangs perdent la taille des différences, et les variétés vues dans peu d'évaluations gardent une grande incertitude. Le cas d'usage suit Brown et al. (2023) sur la banane et la cercosporiose noire. Brown et al. (2022) ont fait de même pour le haricot commun en Amérique centrale.
 :::
 
 ## Des choix qui changent la réponse

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 34e158d
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -236,42 +236,6 @@ Kipindi kinaanzia kupanda hadi hatua lengwa, kikikadiriwa kwa siku-nyuzi za ukua
 
 ::: notes
 Mti uliofunzwa kwenye mashamba ya jaribio hutabiri vizuri tu pale hali zinapofanana na mashamba hayo. Mfano wa matumizi huweka alama kwenye eneo lengwa kiashiria chochote kikitoka nje ya wigo ulioonekana, au umbali wake wa Mahalanobis ukipita kikomo cha chi-mraba cha 99%. Ukaguzi wa pili hunasa michanganyiko ambayo jaribio halikuwahi kuona, kama joto na unyevu pamoja, hata kila kiashiria peke yake kikiwa ndani ya wigo. Ripoti maeneo yaliyowekewa alama, na panga jaribio lijalo hapo badala ya kupendekeza.
-:::
-
-## Majaribio yasiyosanifiwa pamoja {.split}
-
-![](../../assets/img/photos/honduras-bean-abc.jpg){.half fig-alt="Shamba la maharage lenye vitalu A, B na C vilivyowekewa mipaka karibu na kitalu kikuu"}
-
-::: {.right}
-::: {.flow .vertical}
-
-::: {.step}
-[Chuja]{.chev}
-
-Sifa ileile, tarehe, mahali, aina za pamoja
-:::
-
-::: {.step}
-[Panga]{.chev}
-
-Ndani ya kila kitalu, kipimo chochote
-:::
-
-::: {.step}
-[Unganisha]{.chev}
-
-Mtandao mmoja, mti mmoja wa hali ya hewa
-:::
-
-:::
-:::
-
-[Picha: Jonathan Steinke]{.credit .left}
-
-[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817><br>Brown et al. (2023) Agronomy Journal <https://doi.org/10.1002/agj2.21436> · [Je, majaribio yasiyofanana yanaweza kuunganishwa? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/can-heterogeneous-trials-be-combined)]{.cite}
-
-::: notes
-Data za majaribio ziko katika ripoti, tasnifu na mafaili ya washirika, zimepimwa kwa vipimo na usanifu tofauti. Kugeuza kila kitalu kuwa upangaji wa daraja huondoa kipimo, kwa hiyo fahirisi ya ugonjwa, siku hadi dalili na mavuno vinaweza kuingia katika modeli moja ya Plackett-Luce. Baki na aina zilizo katika mtandao mkuu uliounganika tu, kisha acha mti wa hali ya hewa ya kila tathmini uonyeshe mahali upangaji unapobadilika. Madaraja hupoteza ukubwa wa tofauti, na aina zilizoonekana katika tathmini chache hubaki na mashaka makubwa. Mfano wa matumizi unafuata Brown et al. (2023) kuhusu ndizi na ugonjwa wa madoa meusi ya majani. Brown et al. (2022) walifanya vivyo hivyo kwa maharage Amerika ya Kati.
 :::
 
 ## Machaguo yanayobadilisha jibu

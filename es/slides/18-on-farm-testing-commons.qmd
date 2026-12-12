@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
-source-commit: a30ad01
+source-commit: d03adbf
 translation: draft
 ---
 
@@ -117,17 +117,25 @@ países
 
 [de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 
-## El manual {.split}
+## El manual
 
-![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="El manual"}
+::: {.stats}
 
-::: {.right}
-- Trece capítulos, diez pasos
-- Calculadoras y SOP
-- [learn.climmob.net](https://learn.climmob.net)
+::: {.stat}
+[13]{.num}
+
+capítulos
 :::
 
-[Foto: Mabel Nabateregga]{.credit .left}
+::: {.stat}
+[10]{.num}
+
+pasos
+:::
+
+:::
+
+Calculadoras y SOP en [learn.climmob.net](https://learn.climmob.net)
 
 ## Pruébelo con su caso
 
