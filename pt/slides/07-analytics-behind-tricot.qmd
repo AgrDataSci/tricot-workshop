@@ -1,5 +1,5 @@
 ---
-title: "A análise por trás dos dados tricot"
+title: "Como analisar os dados do tricot"
 description: "Como o modelo de Plackett-Luce transforma ranqueamentos parciais em respostas, com o pacote R gosset"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-27.jpg

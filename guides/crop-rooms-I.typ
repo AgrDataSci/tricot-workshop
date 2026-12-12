@@ -1,4 +1,4 @@
-// Crop rooms I guide. Experimental Design Workshop, part of maniva.
+// Working groups by crop I guide. Experimental Design Workshop, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.typ guides/crop-rooms-I.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Crop rooms I. Is the reported problem the real problem?", author: "Kauê de Sousa")
+#set document(title: "Working groups by crop I. Is the reported problem the real problem?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[EXPERIMENTAL DESIGN WORKSHOP · GROUP SESSION · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Crop rooms I]
+#text(size: 20pt, weight: "bold")[Working groups by crop I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Is the reported problem the real problem?]
 
@@ -65,7 +65,7 @@
     - The evidence to collect before you design a trial
   ],
   card(fill: ltg2)[
-    #text(weight: "bold", fill: dkg)[Who is in the room]
+    #text(weight: "bold", fill: dkg)[Who is in the group]
     - Farmers and technical staff of one crop and country
     - A facilitator who keeps time. Farmers speak first
     - A note taker who fills page 2. Page 3 shows a filled example
@@ -116,7 +116,7 @@
     [*Avoid* understand, explore, improve],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[The validated problem goes to the block "Explored and validated problem" of the case canvas. Crop rooms II starts from it.]
+  #text(size: 8.5pt)[The validated problem goes to the block "Explored and validated problem" of the case canvas. Working groups by crop II starts from it.]
 ]
 
 #v(1fr)
@@ -142,7 +142,7 @@
     columns: (1fr, 1fr),
     column-gutter: 0.4cm,
     field("Crop and country", 0.9cm, body: ex.at("crop", default: none)),
-    field("People in the room (farmers, staff)", 0.9cm, body: ex.at("people", default: none)),
+    field("People in the group (farmers, staff)", 0.9cm, body: ex.at("people", default: none)),
   )
 
   #field("1. The reported problem, in the farmers' words", 1.5cm, body: ex.at("reported", default: none))
@@ -176,14 +176,14 @@
   #field("4. The problem in one sentence, checked with farmers, and the evidence to collect. Copy it to the case canvas", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("CROP ROOMS I · WORKSHEET", "Our problem, checked with farmers")
+#sheet("WORKING GROUPS BY CROP I · WORKSHEET", "Our problem, checked with farmers")
 
 #pagebreak()
 
 #sheet(
-  "CROP ROOMS I · WORKSHEET · EXAMPLE",
+  "WORKING GROUPS BY CROP I · WORKSHEET · EXAMPLE",
   "Example: fonio in Nigeria and Benin",
-  note: [Built on the fonio story in session 05. The answers show how a room might fill the sheet. They are illustrative, not data.],
+  note: [Built on the fonio story in session 05. The answers show how a group might fill the sheet. They are illustrative, not data.],
   ex: (
     crop: [Fonio, Nigeria and Benin],
     people: [Fonio farmers, a breeder, two extension officers],

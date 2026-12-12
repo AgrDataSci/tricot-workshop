@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 992dfe3
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -220,7 +220,7 @@ Los agricultores responden primero, el personal técnico después. van Asten y s
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productividad de cultivos y ordenaron los métodos según quién controla el proceso y qué opinión se representa. Luego compararon grupos focales, encuestas individuales y datos de campo en cuatro localidades de Tigray, Etiopía. Los métodos no coincidieron en las limitaciones. Las encuestas y los datos de campo también dieron clasificaciones similares en las cuatro localidades, así que ocultaron las diferencias entre lugares. Su consejo es justificar la elección del método antes de empezar. En las salas por cultivo, pregunte cómo se encontró cada explicación.
+Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productividad de cultivos y ordenaron los métodos según quién controla el proceso y qué opinión se representa. Luego compararon grupos focales, encuestas individuales y datos de campo en cuatro localidades de Tigray, Etiopía. Los métodos no coincidieron en las limitaciones. Las encuestas y los datos de campo también dieron clasificaciones similares en las cuatro localidades, así que ocultaron las diferencias entre lugares. Su consejo es justificar la elección del método antes de empezar. En los grupos de trabajo por cultivo, pregunte cómo se encontró cada explicación.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -230,10 +230,10 @@ Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productiv
 [Foto: Kauê de Sousa]{.credit}
 
 ::: notes
-Sala por cultivo en Ecuador. Grupos por cultivo y país, agricultores y personal técnico juntos.
+Grupo de trabajo por cultivo en Ecuador. Grupos por cultivo y país, agricultores y personal técnico juntos.
 :::
 
-## Salas por cultivo I (60 min)
+## Grupos de trabajo por cultivo I (60 min)
 
 ::: {.flow}
 
@@ -263,7 +263,7 @@ Qué evidencia las distingue
 
 :::
 
-[[Guía de la sala y hoja de trabajo (PDF)](../../guides/crop-rooms-I.es.pdf)]{.lead}
+[[Guía del grupo y hoja de trabajo (PDF)](../../guides/crop-rooms-I.es.pdf)]{.lead}
 
 ## Gracias {.thanks background-color="#ffffff"}
 

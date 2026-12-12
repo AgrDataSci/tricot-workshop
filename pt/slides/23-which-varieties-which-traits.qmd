@@ -1,6 +1,6 @@
 ---
 title: "Quais opções, e quais características"
-description: "O valor frente à testemunha, quão seguro é o ordenamento, e quais características orientam a preferência geral"
+description: "O valor relativo à testemunha, a incerteza na ordem de preferência e quais características orientam a preferência geral"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover

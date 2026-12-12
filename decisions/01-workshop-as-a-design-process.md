@@ -20,7 +20,7 @@ Teams work on their own crop cases, from the problem farmers report to a trial d
 ## Alternatives
 
 - **A method course.** Better for staff who will run trials designed by others. Use the handbook and videos as the course.
-- **A half-day introduction.** Better for managers and partners. Use sessions 01, 03 and 05 with one crop room.
+- **A half-day introduction.** Better for managers and partners. Use sessions 01, 03 and 05 with one working group by crop.
 
 ## What we saw
 
@@ -29,7 +29,7 @@ To be filled after the first workshop.
 ## When adapting
 
 - Keep the self-study before the workshop, and check it was done on the first morning.
-- Keep farmers in the crop rooms, and let them speak first.
+- Keep farmers in the working groups by crop, and let them speak first.
 - Replace the three stories with cases from the region where they exist.
 - Keep the technical sessions on SOPs, data and governance for the project teams.
 

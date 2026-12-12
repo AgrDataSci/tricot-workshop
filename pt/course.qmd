@@ -1,18 +1,18 @@
 ---
 title: "Descrição do curso"
-subtitle: "Delineamento de experimentos agroalimentares com agricultores e consumidores, como curso completo para estudantes"
+subtitle: "Planejamento de experimentos agroalimentares com agricultores e consumidores, como curso completo para estudantes"
 source: course.qmd
-source-commit: de0ffe6
+source-commit: c32fc1a
 translation: draft
 ---
 
-As sessões da oficina formam um só curso, primeiro o delineamento e depois a análise, em uma ou duas semanas. O curso é adequado para créditos num programa de mestrado ou doutorado. A instituição anfitriã define os créditos, a avaliação e as datas. A [programação de exemplo](agenda.qmd) mostra as duas semanas.
+As sessões da oficina formam um só curso, primeiro o planejamento e depois a análise, em uma ou duas semanas. O curso é adequado para créditos num programa de mestrado ou doutorado. A instituição anfitriã define os créditos, a avaliação e as datas. A [programação de exemplo](agenda.qmd) mostra as duas semanas.
 
 ## Apresentação
 
 A inovação agrícola precisa de produtos testados em condições reais, com a diversidade de usuários, ambientes e práticas que decide a sua adoção. Os ensaios em estação perdem grande parte dessa diversidade. Os ensaios descentralizados testam variedades, produtos alimentares e práticas diretamente com os usuários, e as ferramentas digitais hoje permitem que cheguem a grande escala.
 
-O curso segue o caminho de um ensaio com usuários. Os estudantes partem de um caso, definem o problema e os usuários, enquadram o produto e o seu segmento de mercado, e delineiam um ensaio com a abordagem tricot no ClimMob. Depois analisam dados tricot com modelos de postos e transformam os resultados em decisões para o melhoramento, os sistemas de sementes e os produtos alimentares.
+O curso segue o caminho de um ensaio com usuários. Os estudantes partem de um caso, definem o problema e os usuários, enquadram o produto e o seu segmento de mercado, e planejam um ensaio com a abordagem tricot no ClimMob. Depois analisam dados tricot com modelos de postos e transformam os resultados em decisões para o melhoramento, os sistemas de sementes e os produtos alimentares.
 
 ## Conteúdo
 
@@ -20,7 +20,7 @@ O curso segue o caminho de um ensaio com usuários. Os estudantes partem de um c
 |---|---|---|
 | Compreender | 01 a 06 | A participação no melhoramento de cultivos, a abordagem tricot, lições aprendidas, o problema por trás do problema, um exercício de degustação |
 | Enquadrar | 07 a 13 | Resultados e decisões, o que o tricot pode testar, objetivos do ensaio, perguntas de pesquisa, orçamentos |
-| Escolher e delinear | 14 a 19 | O delineamento do ensaio no ClimMob, padrões e governança de dados, dados FAIR, os bens comuns dos ensaios em propriedade, um exercício de avaliação |
+| Escolher e estruturar | 14 a 19 | O planejamento do ensaio no ClimMob, padrões e governança de dados, dados FAIR, os bens comuns dos ensaios em propriedade, um exercício de avaliação |
 | Analisar | 20 a 25 | Um fluxo de trabalho por projeto, o modelo de Plackett-Luce, ranqueamentos a partir do ClimMob, opções e características, grupos de usuários, clima e ensaios combinados, R-Instat |
 | Projeto, opcional | Semana 2 | Um ensaio do tricot-data, da pergunta de pesquisa a uma análise redigida e sua apresentação |
 
@@ -43,7 +43,7 @@ O estudante
 
 O estudante sabe
 
-- delinear um ensaio descentralizado para um objetivo definido, e configurá-lo no ClimMob
+- planejar um ensaio descentralizado para um objetivo definido, e configurá-lo no ClimMob
 - escolher as opções, as testemunhas e os participantes de um ensaio
 - gerir os dados de um ensaio segundo os princípios éticos e FAIR
 - analisar dados tricot em R ou Python com um fluxo de trabalho por projeto, dos ranqueamentos aos modelos e árvores de Plackett-Luce
@@ -59,7 +59,7 @@ O estudante sabe
 
 ## Métodos de ensino e de trabalho
 
-Exposições curtas, salas por cultura onde as equipes trabalham nos seus próprios casos, exercícios práticos com casos de uso testados do [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) e, na semana 2, um projeto com um ensaio público do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Exposições curtas, grupos de trabalho por cultura onde as equipes trabalham nos seus próprios casos, exercícios práticos com casos de uso testados do [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) e, na semana 2, um projeto com um ensaio público do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Pré-requisitos e programas
 

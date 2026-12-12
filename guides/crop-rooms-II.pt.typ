@@ -1,4 +1,4 @@
-// Salas por cultura II guide. Oficina de Delineamento Experimental, part of maniva.
+// Grupos de trabalho por cultura II guide. Oficina de Delineamento Experimental, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-II.pt.typ guides/crop-rooms-II.pt.pdf
 
 #let dkg = rgb("#34512f")
@@ -9,7 +9,7 @@
 #let gry = rgb("#4b5a4e")
 #let bur = rgb("#6b4044")
 
-#set document(title: "Salas por cultura II. Que opções poderiam resolvê-lo, e o que perguntamos?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabalho por cultura II. Que opções poderiam resolvê-lo, e o que perguntamos?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[OFICINA DE DELINEAMENTO EXPERIMENTAL · TRABALHO EM GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Salas por cultura II]
+#text(size: 20pt, weight: "bold")[Grupos de trabalho por cultura II]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Que opções poderiam resolvê-lo, e o que perguntamos?]
 
@@ -66,19 +66,19 @@
   ],
   card(fill: ltg2)[
     #text(weight: "bold", fill: dkg)[Quem participa]
-    - A mesma sala de Salas por cultura I
+    - O mesmo grupo da primeira sessão
     - Uma pessoa facilita e controla o tempo. Os agricultores falam primeiro
     - Uma pessoa faz as anotações na página 2. A página 3 traz um exemplo
   ],
 )
 
 #v(0.2em)
-#text(size: 8.5pt, fill: gry)[*Tragam* a folha de Salas por cultura I, a ficha do caso, um cavalete com papel, canetas e notas adesivas.]
+#text(size: 8.5pt, fill: gry)[*Tragam* a folha de Grupos de trabalho por cultura I, a ficha do caso, um cavalete com papel, canetas e notas adesivas.]
 
 #v(1em)
 
 #step("10 min", "Reformular o problema")[
-  Leiam em voz alta o problema validado em Salas por cultura I. Confirmem que a sala ainda concorda, em uma frase.
+  Leiam em voz alta o problema validado em Grupos de trabalho por cultura I. Confirmem que o grupo ainda concorda, em uma frase.
 ]
 
 #step("20 min", "Mapear e classificar opções")[
@@ -130,7 +130,7 @@
     field("Participantes (agricultores, equipe técnica)", 0.85cm * sc, body: ex.at("people", default: none)),
   )
 
-  #field("1. O problema validado, de Salas por cultura I", 1.0cm * sc, body: ex.at("problem", default: none))
+  #field("1. O problema validado, de Grupos de trabalho por cultura I", 1.0cm * sc, body: ex.at("problem", default: none))
 
   #text(weight: "bold", size: 9pt, fill: dkg)[2\. Opções por categoria. Classifiquem as três melhores]
   #v(-0.2em)
@@ -178,14 +178,14 @@
   )
 ]
 
-#sheet("SALAS POR CULTURA II · FOLHA DE TRABALHO", "Nossas opções e pergunta de pesquisa")
+#sheet("GRUPOS DE TRABALHO POR CULTURA II · FOLHA DE TRABALHO", "Nossas opções e pergunta de pesquisa")
 
 #pagebreak()
 
 #sheet(
-  "SALAS POR CULTURA II · FOLHA DE TRABALHO · EXEMPLO",
+  "GRUPOS DE TRABALHO POR CULTURA II · FOLHA DE TRABALHO · EXEMPLO",
   "Exemplo: fônio na Nigéria e no Benim",
-  note: [Continua o exemplo do fônio de Salas por cultura I. As respostas mostram como preencher a folha. Não são dados.],
+  note: [Continua o exemplo do fônio de Grupos de trabalho por cultura I. As respostas mostram como preencher a folha. Não são dados.],
   ex: (
     crop: [Fônio, Nigéria e Benim],
     people: [Produtores de fônio, um melhorista e dois extensionistas],

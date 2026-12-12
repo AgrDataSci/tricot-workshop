@@ -1,6 +1,6 @@
 ---
 title: "Préparer un projet d'analyse"
-description: "Un dossier par analyse, R ou Python, et d'où viennent les données"
+description: "Organisation des dossiers d'analyse, choix de R ou Python et sources de données"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-05.jpg
   data-background-size: cover

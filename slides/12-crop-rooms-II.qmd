@@ -1,5 +1,5 @@
 ---
-title: "Crop rooms II. Solution space and research questions"
+title: "Working groups by crop II. Solution space and research questions"
 description: "Map options across four categories, choose traits, and write the research question"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-06.jpg
@@ -80,7 +80,7 @@ Research question
 
 :::
 
-[[Room guide and worksheet (PDF)](../guides/crop-rooms-II.pdf)]{.lead}
+[[Group guide and worksheet (PDF)](../guides/crop-rooms-II.pdf)]{.lead}
 
 ## Traits and G×E
 

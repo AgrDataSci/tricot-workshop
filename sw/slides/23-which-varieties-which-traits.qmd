@@ -1,6 +1,6 @@
 ---
 title: "Machaguo yapi, na sifa zipi"
-description: "Thamani dhidi ya kigezo, uhakika wa mpangilio, na sifa zipi zinaongoza upendeleo wa jumla"
+description: "Thamani ikilinganishwa na chaguo la marejeo, uhakika wa mpangilio, na sifa zipi zinaongoza upendeleo wa jumla"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover
@@ -140,7 +140,7 @@ Data zako za kuonja au jaribio la umma
 ::: {.step}
 [Andika]{.chev}
 
-Sentensi moja kwa mzalishaji wa mbegu bora
+Sentensi moja kwa mtaalamu wa uboreshaji wa mazao
 :::
 
 :::
@@ -151,7 +151,7 @@ Sentensi moja kwa mzalishaji wa mbegu bora
 [[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[Sifa zipi zinaongoza upendeleo? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)]{.cite}
 
 ::: notes
-Sentensi inataja machaguo yanayoshinda kigezo, timu ina uhakika kiasi gani, na sifa zilizo nyuma ya uchaguzi. Kwa mfano, machaguo yapi mzalishaji wa mbegu bora anapaswa kujaribu tena msimu ujao, na kwa sifa zipi.
+Sentensi inataja machaguo yanayoshinda kigezo, timu ina uhakika kiasi gani, na sifa zilizo nyuma ya uchaguzi. Kwa mfano, machaguo yapi mtaalamu wa uboreshaji wa mazao anapaswa kujaribu tena msimu ujao, na kwa sifa zipi.
 :::
 
 ## Kujifunza zaidi

@@ -421,7 +421,7 @@ Tanzania, maharage ya kawaida. Kielelezo 3A cha Nabateregga et al. (2025). Hesab
 Utendaji wa jumla, sehemu ya Jedwali 3 la Kang et al. (2025), kwa mpangilio wa makadirio. Log-worth ikilinganishwa na Kirundo. Aina zinazoshiriki herufi hazitofautiani kwa kiasi kikubwa. Upangaji wa mavuno ulibadilika na joto, na uuzikaji na mapato ya zao. Picha inaonyesha jaribio la kituoni, si jaribio la Rwanda.
 :::
 
-## Upangaji wa wakulima ni data ya uzalishaji wa mbegu bora
+## Upangaji wa wakulima ni data ya uboreshaji wa kijenetiki wa mazao
 
 ::: {.figside .dw .br}
 ![](../../assets/img/figures/04/dorado-means.png){fig-alt="Wastani halisi dhidi ya uliokadiriwa wa aina"}
@@ -449,7 +449,7 @@ urithi wa tathmini ya wakulima, ngano ngumu
 :::
 :::
 
-[Wazalishaji wa mbegu wanaweza kuchagua kwa upangaji, kama kwa mavuno.]{.lead}
+[Wataalamu wa uboreshaji wa mazao wanaweza kuchagua kwa upangaji, kama kwa mavuno.]{.lead}
 
 [Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
 

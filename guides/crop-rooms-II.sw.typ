@@ -1,4 +1,4 @@
-// Vyumba vya mazao II guide. Warsha ya Usanifu wa Majaribio, part of maniva.
+// Vikundi vya kazi kwa zao II guide. Warsha ya Usanifu wa Majaribio, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-II.sw.typ guides/crop-rooms-II.sw.pdf
 
 #let dkg = rgb("#34512f")
@@ -9,7 +9,7 @@
 #let gry = rgb("#4b5a4e")
 #let bur = rgb("#6b4044")
 
-#set document(title: "Vyumba vya mazao II. Chaguo zipi zinaweza kulitatua, na tuulize nini?", author: "Kauê de Sousa")
+#set document(title: "Vikundi vya kazi kwa zao II. Chaguo zipi zinaweza kulitatua, na tuulize nini?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[WARSHA YA USANIFU WA MAJARIBIO · KAZI YA VIKUNDI · DAKIKA 60]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Vyumba vya mazao II]
+#text(size: 20pt, weight: "bold")[Vikundi vya kazi kwa zao II]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Chaguo zipi zinaweza kulitatua, na tuulize nini?]
 
@@ -66,19 +66,19 @@
   ],
   card(fill: ltg2)[
     #text(weight: "bold", fill: dkg)[Washiriki]
-    - Chumba kilekile cha Vyumba vya mazao I
+    - Kikundi kilekile cha kipindi cha kwanza
     - Mwezeshaji anasimamia muda. Wakulima wanazungumza kwanza
     - Mwandishi wa kumbukumbu anajaza ukurasa wa 2. Mfano upo ukurasa wa 3
   ],
 )
 
 #v(0.2em)
-#text(size: 8.5pt, fill: gry)[*Leteni* karatasi ya Vyumba vya mazao I, muhtasari wa kesi, karatasi kubwa za kuandikia, kalamu na vikaratasi vya kubandika.]
+#text(size: 8.5pt, fill: gry)[*Leteni* karatasi ya Vikundi vya kazi kwa zao I, muhtasari wa kesi, karatasi kubwa za kuandikia, kalamu na vikaratasi vya kubandika.]
 
 #v(1em)
 
 #step("10 min", "Rudieni tatizo")[
-  Someni kwa sauti tatizo lililothibitishwa katika Vyumba vya mazao I. Hakikisheni chumba bado kinakubaliana nalo, katika sentensi moja.
+  Someni kwa sauti tatizo lililothibitishwa katika Vikundi vya kazi kwa zao I. Hakikisheni kikundi bado kinakubaliana nalo, katika sentensi moja.
 ]
 
 #step("20 min", "Orodhesheni na pangeni chaguo")[
@@ -130,7 +130,7 @@
     field("Washiriki (wakulima, wataalamu)", 0.85cm * sc, body: ex.at("people", default: none)),
   )
 
-  #field("1. Tatizo lililothibitishwa, kutoka Vyumba vya mazao I", 1.0cm * sc, body: ex.at("problem", default: none))
+  #field("1. Tatizo lililothibitishwa, kutoka Vikundi vya kazi kwa zao I", 1.0cm * sc, body: ex.at("problem", default: none))
 
   #text(weight: "bold", size: 9pt, fill: dkg)[2\. Chaguo kwa kila kategoria. Pangeni tatu bora]
   #v(-0.2em)
@@ -178,17 +178,17 @@
   )
 ]
 
-#sheet("VYUMBA VYA MAZAO II · KARATASI YA KAZI", "Chaguo zetu na swali la utafiti")
+#sheet("VIKUNDI VYA KAZI KWA ZAO II · KARATASI YA KAZI", "Chaguo zetu na swali la utafiti")
 
 #pagebreak()
 
 #sheet(
-  "VYUMBA VYA MAZAO II · KARATASI YA KAZI · MFANO",
+  "VIKUNDI VYA KAZI KWA ZAO II · KARATASI YA KAZI · MFANO",
   "Mfano: fonio nchini Nigeria na Benin",
-  note: [Unaendeleza mfano wa fonio wa Vyumba vya mazao I. Majibu yanaonyesha jinsi ya kujaza karatasi. Si data.],
+  note: [Unaendeleza mfano wa fonio wa Vikundi vya kazi kwa zao I. Majibu yanaonyesha jinsi ya kujaza karatasi. Si data.],
   ex: (
     crop: [Fonio, Nigeria na Benin],
-    people: [Wakulima wa fonio, mtaalamu wa uzalishaji wa mbegu bora na maafisa ugani wawili],
+    people: [Wakulima wa fonio, mtaalamu wa uboreshaji wa kijenetiki wa mazao na maafisa ugani wawili],
     problem: [Fonio huanguka hasa kwa sababu mashamba ya wazi hupigwa na upepo mkali, si kwa sababu ya aina pekee.],
     options: (
       ([Aina fupi zenye mashina magumu kutoka benki ya jeni], [2], [Ndiyo]),

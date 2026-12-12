@@ -2,7 +2,7 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: 7b6ad3b
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -10,13 +10,13 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 
 | Programa | Para | Duração | Sessões | Quando |
 |---|---|---|---|---|
-| Oficina de delineamento | Equipes de projeto e profissionais | 4 dias | 01 a 19 | Antes do ensaio |
+| Oficina de planejamento | Equipes de projeto e profissionais | 4 dias | 01 a 19 | Antes do ensaio |
 | Oficina Analisar | Analistas e gestores de dados | 1 ou 2 dias | 20 a 25 | Depois do primeiro ensaio |
 | Curso completo | Estudantes | 1 ou 2 semanas | 01 a 25, e um projeto | A qualquer momento |
 
 ::: {.panel-tabset}
 
-## Oficina de delineamento
+## Oficina de planejamento
 
 ::: {.day-head}
 ### Dia 1. Compreender
@@ -30,7 +30,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | 10:30 | A participação no melhoramento de culturas | FacilitadorOficina | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introdução à abordagem tricot | FacilitadorOficina | [abrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lições aprendidas com o tricot no país anfitrião e em outros países | FacilitadorOficina | [abrir](slides/04-lessons-learned.qmd) |
-| 13:30 | O problema por trás do problema, e Salas por cultura I | FacilitadorOficina, facilitadores das salas | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | O problema por trás do problema, e Grupos de trabalho por cultura I | FacilitadorOficina, facilitadores dos grupos | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | 15:10 | tricot na prática I. Degustação de chocolate | FacilitadorOficina | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Encerramento | | |
 
@@ -40,26 +40,26 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 
 | Horário | Sessão | Responsável | Slides |
 |---|---|---|---|
-| 09:00 | A análise por trás dos dados tricot | FacilitadorOficina | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| 09:00 | Como analisar os dados do tricot | FacilitadorOficina | [abrir](slides/07-analytics-behind-tricot.qmd) |
 | 09:15 | Recapitulação e resultados do chocolate | FacilitadorOficina | [abrir](slides/08-reading-the-results.qmd) |
 | 09:45 | Dos resultados às decisões | FacilitadorOficina | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | O que o tricot pode e não pode testar | FacilitadorOficina | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Definir os objetivos do ensaio. Seleção de participantes e variedades | FacilitadorOficina | [abrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Salas por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-crop-rooms-II.qmd) |
 | 13:30 | Orçamento de ensaios tricot | FacilitadorOficina | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lições aprendidas com o tricot no país anfitrião | OrganizaçãoAnfitriã | |
 | 15:00 | Visita ao banco de germoplasma ou ao campo | OrganizaçãoAnfitriã | |
 | 16:00 | Encerramento | | |
 
 ::: {.day-head}
-### Dia 3. Escolher e delinear
+### Dia 3. Escolher e estruturar
 :::
 
 | Horário | Sessão | Responsável | Slides |
 |---|---|---|---|
 | 09:00 | Introdução ao ClimMob | FacilitadorOficina | [abrir](slides/14-introduction-to-climmob.qmd) |
-| 09:30 | Delineamento do ensaio no ClimMob | FacilitadorOficina | [abrir](slides/15-trial-design-on-climmob.qmd) |
-| 10:35 | ClimMob avançado, delineamento e operação | FacilitadorOficina | [abrir](slides/16-climmob-advanced.qmd) |
+| 09:30 | Planejamento do ensaio no ClimMob | FacilitadorOficina | [abrir](slides/15-trial-design-on-climmob.qmd) |
+| 10:35 | ClimMob avançado, planejamento e operação | FacilitadorOficina | [abrir](slides/16-climmob-advanced.qmd) |
 | 11:10 | Padrões de dados, só os dados necessários e governança | FacilitadorOficina, líderes de projeto | [abrir](slides/17-sops-data-governance.qmd) |
 | 11:45 | Os bens comuns dos ensaios na propriedade | FacilitadorOficina | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot na prática II. Avaliação de plantas ou produtos alimentares | FacilitadorOficina | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
@@ -104,17 +104,17 @@ Planejamento do projeto e avaliação da oficina, só para as equipes do projeto
 
 ## Curso completo
 
-Primeiro o delineamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação, e a [descrição do curso](course.qmd) traz os resultados de aprendizagem.
+Primeiro o planejamento e depois a análise, num só curso. Os estudantes não têm um ensaio próprio, então a análise usa ensaios do [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). A instituição anfitriã acrescenta os créditos e a avaliação, e a [descrição do curso](course.qmd) traz os resultados de aprendizagem.
 
 ::: {.day-head}
-### Semana 1. Delineamento e análise
+### Semana 1. Planejamento e análise
 :::
 
 | Dia | Tema | Sessões |
 |---|----------|----------|
 | 1 | Compreender | 01 a 06 |
 | 2 | Enquadrar | 07 a 13 |
-| 3 | Escolher e delinear | 14 a 19 |
+| 3 | Escolher e estruturar | 14 a 19 |
 | 4 | Analisar I | 20 a 22 |
 | 5 | Analisar II | 23 a 25 |
 

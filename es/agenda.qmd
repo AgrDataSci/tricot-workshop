@@ -2,7 +2,7 @@
 title: "Agenda de ejemplo"
 subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
 source: agenda.qmd
-source-commit: 7b6ad3b
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -30,22 +30,22 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 | 10:30 | La participación en el mejoramiento de cultivos | FacilitadorTaller | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introducción al enfoque tricot | FacilitadorTaller | [abrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lecciones aprendidas de tricot en el país anfitrión y otros países | FacilitadorTaller | [abrir](slides/04-lessons-learned.qmd) |
-| 13:30 | El problema detrás del problema, y Salas por cultivo I | FacilitadorTaller, facilitadores de sala | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | El problema detrás del problema, y Grupos de trabajo por cultivo I | FacilitadorTaller, facilitadores de grupo | [abrir](slides/05-problem-behind-the-problem.qmd) |
 | 15:10 | tricot en la práctica I. Degustación de chocolate | FacilitadorTaller | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Cierre | | |
 
 ::: {.day-head}
-### Día 2. Enmarcar
+### Día 2. Definir
 :::
 
 | Hora | Sesión | Responsable | Diapositivas |
 |---|---|---|---|
-| 09:00 | El análisis detrás de los datos tricot | FacilitadorTaller | [abrir](slides/07-analytics-behind-tricot.qmd) |
+| 09:00 | Cómo analizar los datos de tricot | FacilitadorTaller | [abrir](slides/07-analytics-behind-tricot.qmd) |
 | 09:15 | Repaso y resultados del chocolate | FacilitadorTaller | [abrir](slides/08-reading-the-results.qmd) |
 | 09:45 | De los resultados a las decisiones | FacilitadorTaller | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Lo que tricot puede y no puede evaluar | FacilitadorTaller | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Definir los objetivos del ensayo. Selección de participantes y variedades | FacilitadorTaller | [abrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Salas por cultivo II. Espacio de soluciones y preguntas de investigación | FacilitadorTaller | [abrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación | FacilitadorTaller | [abrir](slides/12-crop-rooms-II.qmd) |
 | 13:30 | Presupuesto de ensayos tricot | FacilitadorTaller | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lecciones aprendidas de tricot en el país anfitrión | OrganizaciónAnfitriona | |
 | 15:00 | Visita al banco de germoplasma o al campo | OrganizaciónAnfitriona | |
@@ -59,7 +59,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 |---|---|---|---|
 | 09:00 | Introducción a ClimMob | FacilitadorTaller | [abrir](slides/14-introduction-to-climmob.qmd) |
 | 09:30 | Diseño del ensayo en ClimMob | FacilitadorTaller | [abrir](slides/15-trial-design-on-climmob.qmd) |
-| 10:35 | ClimMob avanzado, diseño y operación | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
+| 10:35 | ClimMob avanzado, diseño y gestión de ensayos | FacilitadorTaller | [abrir](slides/16-climmob-advanced.qmd) |
 | 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-sops-data-governance.qmd) |
 | 11:45 | Los comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot en la práctica II. Evaluación de plantas o productos alimentarios | FacilitadorTaller | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
@@ -113,7 +113,7 @@ Primero el diseño y después el análisis, en un solo curso. Los estudiantes no
 | Día | Tema | Sesiones |
 |---|----------|----------|
 | 1 | Comprender | 01 a 06 |
-| 2 | Enmarcar | 07 a 13 |
+| 2 | Definir | 07 a 13 |
 | 3 | Elegir y diseñar | 14 a 19 |
 | 4 | Analizar I | 20 a 22 |
 | 5 | Analizar II | 23 a 25 |

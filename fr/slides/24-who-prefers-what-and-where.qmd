@@ -1,6 +1,6 @@
 ---
 title: "Qui préfère quoi, et où"
-description: "Groupes d'utilisateurs et climat comme covariables, avec des tests du rapport de vraisemblance et des arbres de Plackett-Luce"
+description: "Préférences selon les groupes d'utilisateurs et le climat comme covariables, avec des tests du rapport de vraisemblance et des arbres de Plackett-Luce"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-33.jpg
   data-background-size: cover

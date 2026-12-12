@@ -33,7 +33,7 @@ LABELS = {
         'randomization': 'ALEATORIZACIÓN\nBALANCEADA',
     },
     'pt': {
-        'phases': ['DELINEAMENTO', 'IMPLEMENTAÇÃO', 'RELATÓRIO', 'COMPARTILHAR'],
+        'phases': ['PLANEJAMENTO', 'IMPLEMENTAÇÃO', 'RELATÓRIO', 'COMPARTILHAR'],
         'columns': ['DELINEAMENTO\nEXPERIMENTAL', 'OPÇÕES\nTECNOLÓGICAS', 'PACOTES DE\nENSAIO ÀS CEGAS', 'CADASTRO DOS\nAGRICULTORES',
                     'ENSAIOS NA\nPROPRIEDADE', 'AGREGAÇÃO\nDOS DADOS', 'ANÁLISE', 'RETORNO AOS\nAGRICULTORES'],
         'randomization': 'ALEATORIZAÇÃO\nBALANCEADA',

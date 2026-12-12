@@ -1,5 +1,5 @@
 ---
-title: "Salles par culture II. Espace des solutions et questions de recherche"
+title: "Groupes de travail par culture II. Espace des solutions et questions de recherche"
 description: "Situer les options sur quatre catégories, choisir les caractères et écrire la question de recherche"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: fd53965
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -83,7 +83,7 @@ Question de recherche
 
 :::
 
-[[Guide de salle et fiche de travail (PDF)](../../guides/crop-rooms-II.fr.pdf)]{.lead}
+[[Guide de groupe et fiche de travail (PDF)](../../guides/crop-rooms-II.fr.pdf)]{.lead}
 
 ## Caractères et G×E
 

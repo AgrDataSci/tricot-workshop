@@ -1,4 +1,4 @@
-// Salles par culture II guide. Atelier de conception expérimentale, part of maniva.
+// Groupes de travail par culture II guide. Atelier de conception expérimentale, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-II.fr.typ guides/crop-rooms-II.fr.pdf
 
 #let dkg = rgb("#34512f")
@@ -9,7 +9,7 @@
 #let gry = rgb("#4b5a4e")
 #let bur = rgb("#6b4044")
 
-#set document(title: "Salles par culture II. Quelles options pourraient le résoudre, et que demander ?", author: "Kauê de Sousa")
+#set document(title: "Groupes de travail par culture II. Quelles options pourraient le résoudre, et que demander ?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[ATELIER DE CONCEPTION EXPÉRIMENTALE · TRAVAIL EN GROUPE · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Salles par culture II]
+#text(size: 20pt, weight: "bold")[Groupes de travail par culture II]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Quelles options pourraient le résoudre, et que demander ?]
 
@@ -66,19 +66,19 @@
   ],
   card(fill: ltg2)[
     #text(weight: "bold", fill: dkg)[Composition du groupe]
-    - Le même groupe que pour Salles par culture I
+    - Le même groupe qu'à la première séance
     - Une personne anime et veille au temps. Les agriculteurs parlent en premier
     - Une personne remplit la page 2 en prenant des notes. La page 3 donne un exemple
   ],
 )
 
 #v(0.2em)
-#text(size: 8.5pt, fill: gry)[*Apportez* la fiche de Salles par culture I, la fiche de présentation du cas, un tableau à feuilles, des feutres et des notes autocollantes.]
+#text(size: 8.5pt, fill: gry)[*Apportez* la fiche de Groupes de travail par culture I, la fiche de présentation du cas, un tableau à feuilles, des feutres et des notes autocollantes.]
 
 #v(1em)
 
 #step("10 min", "Reformuler le problème")[
-  Lisez à voix haute le problème validé dans Salles par culture I. Vérifiez que le groupe est toujours d'accord, en une phrase.
+  Lisez à voix haute le problème validé dans Groupes de travail par culture I. Vérifiez que le groupe est toujours d'accord, en une phrase.
 ]
 
 #step("20 min", "Lister et classer les options")[
@@ -130,7 +130,7 @@
     field("Personnes présentes (agriculteurs, techniciens)", 0.85cm * sc, body: ex.at("people", default: none)),
   )
 
-  #field("1. Le problème validé, issu de Salles par culture I", 1.0cm * sc, body: ex.at("problem", default: none))
+  #field("1. Le problème validé, issu de Groupes de travail par culture I", 1.0cm * sc, body: ex.at("problem", default: none))
 
   #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options par catégorie. Classez les trois meilleures]
   #v(-0.2em)
@@ -178,14 +178,14 @@
   )
 ]
 
-#sheet("SALLES PAR CULTURE II · FICHE DE TRAVAIL", "Nos options et notre question de recherche")
+#sheet("GROUPES DE TRAVAIL PAR CULTURE II · FICHE DE TRAVAIL", "Nos options et notre question de recherche")
 
 #pagebreak()
 
 #sheet(
-  "SALLES PAR CULTURE II · FICHE DE TRAVAIL · EXEMPLE",
+  "GROUPES DE TRAVAIL PAR CULTURE II · FICHE DE TRAVAIL · EXEMPLE",
   "Exemple : le fonio au Nigéria et au Bénin",
-  note: [Suite de l'exemple du fonio de Salles par culture I. Ces réponses illustrent la façon de remplir la fiche. Ce ne sont pas des données.],
+  note: [Suite de l'exemple du fonio de Groupes de travail par culture I. Ces réponses illustrent la façon de remplir la fiche. Ce ne sont pas des données.],
   ex: (
     crop: [Fonio, Nigéria et Bénin],
     people: [Producteurs de fonio, un sélectionneur, deux conseillers agricoles],

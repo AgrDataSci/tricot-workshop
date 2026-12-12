@@ -1,4 +1,4 @@
-// Vyumba vya mazao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
+// Vikundi vya kazi kwa zao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-I.sw.typ guides/crop-rooms-I.sw.pdf
 
 #let dkg = rgb("#34512f")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Vyumba vya mazao I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
+#set document(title: "Vikundi vya kazi kwa zao I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[WARSHA YA USANIFU WA MAJARIBIO · KAZI YA VIKUNDI · DAKIKA 60]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Vyumba vya mazao I]
+#text(size: 20pt, weight: "bold")[Vikundi vya kazi kwa zao I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Je, tatizo lililoripotiwa ndilo tatizo halisi?]
 
@@ -95,7 +95,7 @@
 ]
 
 #step("20 min", "Tafuteni maelezo matatu mbadala")[
-  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila kategoria: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uzalishaji wa mbegu bora ni kategoria moja kati ya nne.
+  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila kategoria: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uboreshaji wa kijenetiki wa mazao ni kategoria moja kati ya nne.
   #v(0.1em)
   #card[
     #text(size: 8.5pt)[*Mfano, ulezi nchini Uganda.* Nafaka huanguka, na wakulima wanaomba masuke yenye vidole vilivyokaribiana. Masuke hukaushwa kwenye udongo wazi. Turubai ya kukaushia inaweza kusaidia.]
@@ -116,7 +116,7 @@
     [*Epukeni* elewa, chunguza, boresha],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vyumba vya mazao II vitaanzia.]
+  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vikundi vya kazi kwa zao II vitaanzia.]
 ]
 
 #v(1fr)
@@ -176,17 +176,17 @@
   #field("4. Tatizo lililothibitishwa katika sentensi moja na ushahidi wa kukusanya. Nakilini kwenye kiolezo cha kesi", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("VYUMBA VYA MAZAO I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
+#sheet("VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
 
 #pagebreak()
 
 #sheet(
-  "VYUMBA VYA MAZAO I · KARATASI YA KAZI · MFANO",
+  "VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI · MFANO",
   "Mfano: fonio nchini Nigeria na Benin",
   note: [Mfano unatokana na kesi ya fonio katika kipindi cha 05. Majibu yanaonyesha jinsi ya kujaza karatasi.],
   ex: (
     crop: [Fonio, Nigeria na Benin],
-    people: [Wakulima wa fonio, mtaalamu wa uzalishaji wa mbegu bora na maafisa ugani wawili],
+    people: [Wakulima wa fonio, mtaalamu wa uboreshaji wa kijenetiki wa mazao na maafisa ugani wawili],
     reported: [«Mimea yetu ya fonio huanguka kabla ya kuvuna. Tunahitaji aina zinazostahimili kuanguka.»],
     whose: [Wakulima wenye mashamba ya wazi yasiyozungukwa na miti au ua wa vichaka],
     when: [Mwishoni mwa msimu, panapokuwa na upepo mkali na masuke yakiwa mazito],

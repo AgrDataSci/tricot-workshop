@@ -1,4 +1,4 @@
-// Crop rooms II guide. Experimental Design Workshop, part of maniva.
+// Working groups by crop II guide. Experimental Design Workshop, part of maniva.
 // Build: quarto typst compile guides/crop-rooms-II.typ guides/crop-rooms-II.pdf
 
 #let dkg = rgb("#34512f")
@@ -9,7 +9,7 @@
 #let gry = rgb("#4b5a4e")
 #let bur = rgb("#6b4044")
 
-#set document(title: "Crop rooms II. Which options could solve it, and what do we ask?", author: "Kauê de Sousa")
+#set document(title: "Working groups by crop II. Which options could solve it, and what do we ask?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[EXPERIMENTAL DESIGN WORKSHOP · GROUP SESSION · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Crop rooms II]
+#text(size: 20pt, weight: "bold")[Working groups by crop II]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Which options could solve it, and what do we ask?]
 
@@ -65,20 +65,20 @@
     - A draft product profile and one research question
   ],
   card(fill: ltg2)[
-    #text(weight: "bold", fill: dkg)[Who is in the room]
-    - The same room as in Crop rooms I
+    #text(weight: "bold", fill: dkg)[Who is in the group]
+    - The same group as in the first session
     - A facilitator who keeps time. Farmers speak first
     - A note taker who fills page 2. Page 3 shows a filled example
   ],
 )
 
 #v(0.2em)
-#text(size: 8.5pt, fill: gry)[*Bring* the Crop rooms I worksheet, the case brief, a flip chart, markers and sticky notes.]
+#text(size: 8.5pt, fill: gry)[*Bring* the Working groups by crop I worksheet, the case brief, a flip chart, markers and sticky notes.]
 
 #v(1em)
 
 #step("10 min", "Restate the problem")[
-  Read the validated problem from Crop rooms I aloud. Check that the room still agrees with it, in one sentence.
+  Read the validated problem from Working groups by crop I aloud. Check that the group still agrees with it, in one sentence.
 ]
 
 #step("20 min", "Map and rank options")[
@@ -127,10 +127,10 @@
     columns: (1fr, 1fr),
     column-gutter: 0.4cm,
     field("Crop and country", 0.85cm * sc, body: ex.at("crop", default: none)),
-    field("People in the room (farmers, staff)", 0.85cm * sc, body: ex.at("people", default: none)),
+    field("People in the group (farmers, staff)", 0.85cm * sc, body: ex.at("people", default: none)),
   )
 
-  #field("1. The validated problem, from Crop rooms I", 1.0cm * sc, body: ex.at("problem", default: none))
+  #field("1. The validated problem, from Working groups by crop I", 1.0cm * sc, body: ex.at("problem", default: none))
 
   #text(weight: "bold", size: 9pt, fill: dkg)[2\. Options by category. Rank the best three]
   #v(-0.2em)
@@ -178,14 +178,14 @@
   )
 ]
 
-#sheet("CROP ROOMS II · WORKSHEET", "Our options and research question")
+#sheet("WORKING GROUPS BY CROP II · WORKSHEET", "Our options and research question")
 
 #pagebreak()
 
 #sheet(
-  "CROP ROOMS II · WORKSHEET · EXAMPLE",
+  "WORKING GROUPS BY CROP II · WORKSHEET · EXAMPLE",
   "Example: fonio in Nigeria and Benin",
-  note: [Follows the fonio example of Crop rooms I. The answers show how a room might fill the sheet. They are illustrative, not data.],
+  note: [Follows the fonio example of Working groups by crop I. The answers show how a group might fill the sheet. They are illustrative, not data.],
   ex: (
     crop: [Fonio, Nigeria and Benin],
     people: [Fonio farmers, a breeder, two extension officers],

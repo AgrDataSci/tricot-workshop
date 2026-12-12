@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: de0ffe6
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -12,7 +12,7 @@ Vipindi vya warsha vinaunda kozi moja, usanifu kwanza na uchambuzi baadaye, kwa 
 
 Ubunifu wa kilimo unahitaji bidhaa zilizojaribiwa katika hali halisi, pamoja na utofauti wa watumiaji, mazingira na mbinu ambao huamua kama zitapokelewa. Majaribio ya vituo vya utafiti hukosa sehemu kubwa ya utofauti huo. Majaribio yaliyotawanywa hujaribu aina za mazao, bidhaa za chakula na mbinu moja kwa moja na watumiaji, na zana za kidijitali sasa zinayawezesha kufanyika kwa kiwango kikubwa.
 
-Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua tatizo na watumiaji, hueleza bidhaa na sehemu yake ya soko, na husanifu jaribio kwa mbinu ya tricot ndani ya ClimMob. Kisha huchambua data za tricot kwa modeli za madaraja na hugeuza matokeo kuwa maamuzi kwa uzalishaji wa mbegu, mifumo ya mbegu na bidhaa za chakula.
+Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua tatizo na watumiaji, hueleza bidhaa na sehemu yake ya soko, na husanifu jaribio kwa mbinu ya tricot ndani ya ClimMob. Kisha huchambua data za tricot kwa modeli za madaraja na hugeuza matokeo kuwa maamuzi kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na bidhaa za chakula.
 
 ## Maudhui
 
@@ -54,12 +54,12 @@ Mwanafunzi anaweza
 
 Mwanafunzi anaweza
 
-- kueleza matokeo ya jaribio kwa wazalishaji wa mbegu, washirika na washiriki
+- kueleza matokeo ya jaribio kwa wataalamu wa uboreshaji wa mazao, washirika na washiriki
 - kutafakari haki na nafasi ya washiriki kama wanasayansi raia
 
 ## Mbinu za kufundisha na kufanya kazi
 
-Mihadhara mifupi, vyumba vya mazao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Mihadhara mifupi, vikundi vya kazi kwa zao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Mahitaji ya awali na programu
 

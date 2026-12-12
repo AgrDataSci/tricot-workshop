@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: de0ffe6
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -19,7 +19,7 @@ translation: draft
 
 | Muda | Kubaki na |
 |---|---|
-| Nusu siku | 01, 03, 05 na chumba kimoja cha mazao |
+| Nusu siku | 01, 03, 05 na kikundi kimoja cha kazi kwa zao |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
 | Warsha ya Kuchambua | Vipindi 20 hadi 25 kwa siku moja baada ya jaribio la kwanza, na siku ya pili ya hiari kwa jaribio la timu |
@@ -38,15 +38,15 @@ Uchambuzi ni kwa watakaochambua data, si kwa washiriki wote wa warsha ya usanifu
 
 ## Vipindi vya vikundi
 
-Timu hufanya kazi katika vyumba vya mazao, zikipangwa kwa zao na nchi. Kila chumba hujaza sehemu moja ya turubai ya kesi kutoka kipindi 01.
+Timu hufanya kazi katika vikundi vya kazi kwa zao, zikipangwa kwa zao na nchi. Kila kikundi hujaza sehemu moja ya turubai ya kesi kutoka kipindi 01.
 
-| Chumba | Swali | Matokeo |
+| Kikundi | Swali | Matokeo |
 |---|---|---|
 | I | Je, tatizo lililoripotiwa ndilo tatizo halisi? | Tatizo lililothibitishwa, ushahidi wa kukusanya |
 | II | Chaguo gani zinaweza kulitatua, na tunauliza nini? | Wigo wa suluhisho, swali la utafiti |
 | Kupanga | Tunafanya nini baadaye? | Usanifu wa jaribio, mpango wa data, hatua |
 
-Chapisha [mwongozo na karatasi ya kazi ya Vyumba vya mazao I](../guides/crop-rooms-I.sw.pdf) na ya [Vyumba vya mazao II](../guides/crop-rooms-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila chumba.
+Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi kwa zao I](../guides/crop-rooms-I.sw.pdf) na ya [Vikundi vya kazi kwa zao II](../guides/crop-rooms-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila kikundi.
 
 ## Kujiandaa kama mwezeshaji
 

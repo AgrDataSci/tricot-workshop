@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 992dfe3
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -43,7 +43,7 @@ Vichwa hukaushwa juu ya udongo mtupu.
 ::: {.step}
 [Kategoria]{.chev}
 
-Baada ya mavuno. Turubai la kukaushia, si mpango wa uzalishaji wa mbegu bora.
+Baada ya mavuno. Turubai la kukaushia, si mpango wa uboreshaji wa kijenetiki wa mazao.
 :::
 
 :::
@@ -86,7 +86,7 @@ Usimamizi. Miti ya kuzuia upepo, yenye faida nyingine.
 [Picha: Neil Palmer]{.credit .left}
 
 ::: notes
-Jibu la uzalishaji wa mbegu si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
+Jibu la uboreshaji wa kijenetiki wa mazao si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
 :::
 
 ## Hadithi 3. Mchikichi wa pichi, Kolombia {.split}
@@ -220,7 +220,7 @@ Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha saba
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vyumba vya mazao, uliza kila maelezo yalipatikanaje.
+Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vikundi vya kazi kwa zao, uliza kila maelezo yalipatikanaje.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -230,10 +230,10 @@ Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya ma
 [Picha: Kauê de Sousa]{.credit}
 
 ::: notes
-Chumba cha zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
+Kikundi cha kazi kwa zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
 :::
 
-## Vyumba vya mazao I (dak 60)
+## Vikundi vya kazi kwa zao I (dak 60)
 
 ::: {.flow}
 

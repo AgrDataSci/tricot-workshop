@@ -1,5 +1,5 @@
 ---
-title: "Vyumba vya mazao II. Wigo wa suluhisho na maswali ya utafiti"
+title: "Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti"
 description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-06.jpg
@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/12-crop-rooms-II.qmd
-source-commit: fd53965
+source-commit: c32fc1a
 translation: draft
 ---
 
@@ -24,7 +24,7 @@ translation: draft
 ::: {.card}
 [Aina za mazao]{.ch}
 
-Uzalishaji wa mbegu bora, mbegu
+Uboreshaji wa kijenetiki wa mazao, mbegu
 :::
 
 ::: {.card}
@@ -156,7 +156,7 @@ GenderUp, ya McGuire, Leeuwis, Rietveld na Teeken, husaidia timu kubaini jinsia 
 [Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
 
 ::: notes
-Ragot, Bonierbale na Weltzien wanaeleza njia kutoka mahitaji ya soko hadi wasifu wa bidhaa, vipaumbele na maamuzi ya uzalishaji wa mbegu bora. Zana za G+ za CGIAR Gender and Breeding Initiative husaidia timu kueleza kwanza kundi la wateja, kisha kukagua athari ya kila sifa ya wasifu kwa wanawake na wanaume.
+Ragot, Bonierbale na Weltzien wanaeleza njia kutoka mahitaji ya soko hadi wasifu wa bidhaa, vipaumbele na maamuzi ya uboreshaji wa kijenetiki wa mazao. Zana za G+ za CGIAR Gender and Breeding Initiative husaidia timu kueleza kwanza kundi la wateja, kisha kukagua athari ya kila sifa ya wasifu kwa wanawake na wanaume.
 :::
 
 ## Uliza maniva {.askslide}

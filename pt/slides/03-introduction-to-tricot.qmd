@@ -45,7 +45,7 @@ Tecnologias testadas em condições reais
 
 [Agricultura digital]{.cap}
 
-Ferramentas digitais para delineamento, coleta e análise de dados
+Ferramentas digitais para planejamento, coleta e análise de dados
 :::
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agricultores avaliando trigo em um campo na Etiópia"}
@@ -66,7 +66,7 @@ A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de 
 
 ## O fluxo de trabalho tricot {.figonly background-color="white"}
 
-![](../../assets/img/figures/03/tricot-workflow.pt.svg){.full-fig fig-alt="Fluxo de trabalho tricot do delineamento ao retorno"}
+![](../../assets/img/figures/03/tricot-workflow.pt.svg){.full-fig fig-alt="Fluxo de trabalho tricot do planejamento ao retorno"}
 
 ::: notes
 Delineie no ClimMob, adicione as opções e deixe o ClimMob atribuir três opções a cada propriedade de forma balanceada. Os pacotes às cegas vão para os agricultores cadastrados, que conduzem o ensaio e ranqueiam as opções. O ClimMob junta os ranqueamentos a outros dados, e os resultados voltam a cada agricultor, que descobre qual opção era A, B e C.
@@ -200,7 +200,7 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 
 ## {background-image="../../assets/img/photos/benin-31.jpg" background-size="cover" background-position="center 30%" .photo}
 
-[Participativo, do delineamento do ensaio à avaliação]{.band .bottom}
+[Participativo, do planejamento do ensaio à avaliação]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
 
@@ -226,7 +226,7 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 :::
 :::
 
-## Delineamento {.stage}
+## Planejamento {.stage}
 
 [Agricultores e pesquisadores em Cotacachi, Equador, indicando suas prioridades de culturas e características a avaliar na propriedade]{.lead}
 

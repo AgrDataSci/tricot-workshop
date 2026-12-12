@@ -31,7 +31,7 @@ The workshop also draws on work by others, credited where it is used.
 
 This repository rebuilt, reorganised and extended that body of teaching into a coherent framework. The work was done in December 2026 by the authors in [`CITATION.cff`](CITATION.cff), with the support listed under Acknowledgements in the [README](README.md).
 
-- **The workshop as a design process.** Sessions 01 to 19 follow the path from a reported problem to a trial design, organised around the teams' own crop cases, with crop rooms, their guides and worksheets, decision records 01 to 03 and an example agenda.
+- **The workshop as a design process.** Sessions 01 to 19 follow the path from a reported problem to a trial design, organised around the teams' own crop cases, with working groups by crop, their guides and worksheets, decision records 01 to 03 and an example agenda.
 - **The Analyse track, sessions 20 to 25.** Rewritten from the 2021 outline in the maniva design, with
   - figures drawn by scripts in [`script/`](script/) from the tested use cases of tricot-analysis-workflows,
   - a Python route alongside R, using the maniva ports,
