@@ -43,7 +43,7 @@ Vichwa hukaushwa juu ya udongo mtupu.
 ::: {.step}
 [Kategoria]{.chev}
 
-Baada ya mavuno. Turubai la kukaushia, si mpango wa uzalishaji wa mbegu bora.
+Baada ya mavuno. Turubai la kukaushia, si mpango wa uboreshaji wa kijenetiki wa mazao.
 :::
 
 :::
@@ -86,7 +86,7 @@ Usimamizi. Miti ya kuzuia upepo, yenye faida nyingine.
 [Picha: Neil Palmer]{.credit .left}
 
 ::: notes
-Jibu la uzalishaji wa mbegu si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
+Jibu la uboreshaji wa kijenetiki wa mazao si baya, ila si chaguo nafuu zaidi. Picha inatoa muktadha na haionyeshi zao la hadithi.
 :::
 
 ## Hadithi 3. Mchikichi wa pichi, Kolombia {.split}

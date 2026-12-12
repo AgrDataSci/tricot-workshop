@@ -95,7 +95,7 @@
 ]
 
 #step("20 min", "Tafuteni maelezo matatu mbadala")[
-  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila kategoria: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uzalishaji wa mbegu bora ni kategoria moja kati ya nne.
+  Choreni mti wa tatizo. Andikeni tatizo kwenye shina, athari zake juu na sababu zinazowezekana chini. Tumia mzizi mmoja kwa kila kategoria: *vinasaba*, *usimamizi wa zao*, *baada ya mavuno* na *masoko*. Ulizeni «kwa nini?» mara tano, mkianzia sababu inayoonekana kuwa na uzito zaidi. Uboreshaji wa kijenetiki wa mazao ni kategoria moja kati ya nne.
   #v(0.1em)
   #card[
     #text(size: 8.5pt)[*Mfano, ulezi nchini Uganda.* Nafaka huanguka, na wakulima wanaomba masuke yenye vidole vilivyokaribiana. Masuke hukaushwa kwenye udongo wazi. Turubai ya kukaushia inaweza kusaidia.]
@@ -186,7 +186,7 @@
   note: [Mfano unatokana na kesi ya fonio katika kipindi cha 05. Majibu yanaonyesha jinsi ya kujaza karatasi.],
   ex: (
     crop: [Fonio, Nigeria na Benin],
-    people: [Wakulima wa fonio, mtaalamu wa uzalishaji wa mbegu bora na maafisa ugani wawili],
+    people: [Wakulima wa fonio, mtaalamu wa uboreshaji wa kijenetiki wa mazao na maafisa ugani wawili],
     reported: [«Mimea yetu ya fonio huanguka kabla ya kuvuna. Tunahitaji aina zinazostahimili kuanguka.»],
     whose: [Wakulima wenye mashamba ya wazi yasiyozungukwa na miti au ua wa vichaka],
     when: [Mwishoni mwa msimu, panapokuwa na upepo mkali na masuke yakiwa mazito],

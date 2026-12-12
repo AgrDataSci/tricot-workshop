@@ -188,7 +188,7 @@
   note: [Unaendeleza mfano wa fonio wa Vyumba vya mazao I. Majibu yanaonyesha jinsi ya kujaza karatasi. Si data.],
   ex: (
     crop: [Fonio, Nigeria na Benin],
-    people: [Wakulima wa fonio, mtaalamu wa uzalishaji wa mbegu bora na maafisa ugani wawili],
+    people: [Wakulima wa fonio, mtaalamu wa uboreshaji wa kijenetiki wa mazao na maafisa ugani wawili],
     problem: [Fonio huanguka hasa kwa sababu mashamba ya wazi hupigwa na upepo mkali, si kwa sababu ya aina pekee.],
     options: (
       ([Aina fupi zenye mashina magumu kutoka benki ya jeni], [2], [Ndiyo]),

@@ -1,6 +1,6 @@
 ---
 title: "Kutoka matokeo hadi maamuzi"
-description: "Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uzalishaji wa mbegu bora, mfumo wa mbegu na upanuzi"
+description: "Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uboreshaji wa kijenetiki wa mazao, mfumo wa mbegu na upanuzi"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
@@ -13,7 +13,7 @@ translation: draft
 
 ## {background-image="../../assets/img/photos/tanzania-10.jpg" background-size="cover" background-position="center" .photo}
 
-[Kutoka upangaji hadi mapendekezo, kwa uzalishaji wa mbegu bora, mifumo ya mbegu na upanuzi.]{.band .bottom}
+[Kutoka upangaji hadi mapendekezo, kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na upanuzi.]{.band .bottom}
 
 [Picha: Neil Palmer]{.credit}
 
@@ -275,7 +275,7 @@ Wakulima chini ya 50 kwa sifa humaanisha hakuna uamuzi. Aina nyingi zina punje n
 ::: {.cards}
 
 ::: {.card}
-[Uzalishaji wa mbegu bora]{.ch}
+[Uboreshaji wa kijenetiki wa mazao]{.ch}
 
 - Dumisha ukubwa na rangi ya punje katika uteuzi
 - Uliza kama uuzikaji unapaswa kuwa katika wasifu
@@ -328,7 +328,7 @@ Wakulima chini ya 50 kwa sifa humaanisha hakuna uamuzi. Aina nyingi zina punje n
 [Takwimu za upatikanaji wa mbegu kutoka Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
 
 ::: notes
-Benki za jeni. Wakulima huchuja mbegu nyingi za benki, kila moja ikipangwa angalau mara 10, na robo bora huenda kwa wazalishaji wa mbegu, kama ilivyokuwa kwa ngano ngumu Ethiopia (mbegu 400 kituoni, kisha 100 shambani), njugu mawe Tanzania na fonio Benin. Mifumo ya mbegu. Wakulima tisa kati ya kumi wa karanga wangenunua mbegu kama zingepatikana, lakini asilimia 61 huzipata kwa majirani na 31 kutoka masoko ya karibu. Katika nchi sita na mazao 40, McGuire na Sperling waligundua kwamba wakulima hupata asilimia 90.2 ya mbegu kutoka mifumo isiyo rasmi, nusu yake kutoka masoko ya karibu. Ugani. Upangaji wa sifa hutoa ujumbe kwa kila kanda, kama ukinzani wa magonjwa kwa TARIKA 1 au uuzikaji kwa TARIKA 2. Rudisheni matokeo kwa wakulima walioendesha majaribio.
+Benki za jeni. Wakulima huchuja mbegu nyingi za benki, kila moja ikipangwa angalau mara 10, na robo bora huenda kwa wataalamu wa uboreshaji wa mazao, kama ilivyokuwa kwa ngano ngumu Ethiopia (mbegu 400 kituoni, kisha 100 shambani), njugu mawe Tanzania na fonio Benin. Mifumo ya mbegu. Wakulima tisa kati ya kumi wa karanga wangenunua mbegu kama zingepatikana, lakini asilimia 61 huzipata kwa majirani na 31 kutoka masoko ya karibu. Katika nchi sita na mazao 40, McGuire na Sperling waligundua kwamba wakulima hupata asilimia 90.2 ya mbegu kutoka mifumo isiyo rasmi, nusu yake kutoka masoko ya karibu. Ugani. Upangaji wa sifa hutoa ujumbe kwa kila kanda, kama ukinzani wa magonjwa kwa TARIKA 1 au uuzikaji kwa TARIKA 2. Rudisheni matokeo kwa wakulima walioendesha majaribio.
 :::
 
 ## Kutoka maamuzi hadi matumizi, kwa takwimu
@@ -340,7 +340,7 @@ Benki za jeni. Wakulima huchuja mbegu nyingi za benki, kila moja ikipangwa angal
 ::: {.stat}
 [64%]{.num}
 
-ya mipango ya uzalishaji wa mbegu bora ilitumia data za tricot kufanya maamuzi
+ya mipango ya uboreshaji wa kijenetiki wa mazao ilitumia data za tricot kufanya maamuzi
 :::
 ::: {.stat}
 [42%]{.num}
