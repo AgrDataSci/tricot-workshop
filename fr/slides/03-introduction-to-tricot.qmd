@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 4619288
+source-commit: 6990793
 translation: draft
 ---
 
@@ -251,14 +251,15 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 - Même conduite que la parcelle principale (de préférence)
 :::
 
-## Les agriculteurs choisissent la parcelle
+## Les agriculteurs choisissent la parcelle {.split}
 
-::: {.cards .two}
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Agriculteurs installant des parcelles tricot A, B et C sur une pente boisée au Laos"}
+
+::: {.right}
 
 ::: {.card}
 [Pas toujours le meilleur sol]{.ch}
 
-- Les nouvelles variétés vont souvent dans les coins difficiles
 - Sol peu profond, ombre, entrée d'eau froide
 :::
 
@@ -268,8 +269,9 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 - L'essai affronte le vrai risque de l'agriculteur
 - Notez la parcelle, ne la déplacez pas
 :::
-
 :::
+
+[Photo : Ammaly Phengvilaysouk]{.credit .left}
 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
 

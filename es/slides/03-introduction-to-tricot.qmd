@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 4619288
+source-commit: 6990793
 translation: draft
 ---
 
@@ -251,14 +251,15 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 - Mismo manejo que la parcela principal (de preferencia)
 :::
 
-## Los agricultores eligen la parcela
+## Los agricultores eligen la parcela {.split}
 
-::: {.cards .two}
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Agricultores instalando parcelas tricot A, B y C en una ladera boscosa en Laos"}
+
+::: {.right}
 
 ::: {.card}
 [No siempre el mejor suelo]{.ch}
 
-- Las variedades nuevas suelen ir a los rincones difíciles
 - Suelo poco profundo, sombra, entrada de agua fría
 :::
 
@@ -268,8 +269,9 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 - El ensayo enfrenta el riesgo real del agricultor
 - Registre la parcela, no la cambie
 :::
-
 :::
+
+[Foto: Ammaly Phengvilaysouk]{.credit .left}
 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
 

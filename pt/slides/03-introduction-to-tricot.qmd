@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 4619288
+source-commit: 6990793
 translation: draft
 ---
 
@@ -251,14 +251,15 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 - Mesmo manejo da parcela principal (de preferência)
 :::
 
-## Os agricultores escolhem a parcela
+## Os agricultores escolhem a parcela {.split}
 
-::: {.cards .two}
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Agricultores instalando parcelas tricot A, B e C numa encosta florestada no Laos"}
+
+::: {.right}
 
 ::: {.card}
 [Nem sempre o melhor solo]{.ch}
 
-- Variedades novas costumam ir para os cantos difíceis
 - Solo raso, sombra, entrada de água fria
 :::
 
@@ -268,8 +269,9 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 - O ensaio enfrenta o risco real do agricultor
 - Registre a parcela, não a mude de lugar
 :::
-
 :::
+
+[Foto: Ammaly Phengvilaysouk]{.credit .left}
 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 4619288
+source-commit: 6990793
 translation: draft
 ---
 
@@ -251,25 +251,27 @@ Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana 
 - Usimamizi sawa na shamba kuu (ikiwezekana)
 :::
 
-## Wakulima huchagua kishamba
+## Wakulima huchagua kishamba {.split}
 
-::: {.cards .two}
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Wakulima wakiandaa vishamba vya tricot A, B na C kwenye mteremko wenye miti nchini Laos"}
+
+::: {.right}
 
 ::: {.card}
 [Si mara zote udongo bora]{.ch}
 
-- Aina mpya mara nyingi huenda pembe ngumu
-- Udongo mwembamba, kivuli, mlango wa maji baridi
+- Udongo mwembamba, kivuli, maji baridi
 :::
 
 ::: {.card .alt}
 [Hilo ndilo lengo]{.ch}
 
-- Jaribio hukutana na hatari halisi ya mkulima
-- Andika hali ya kishamba, usikihamishe
+- Jaribio hukutana na hatari halisi
+- Andika hali, usihamishe kishamba
+:::
 :::
 
-:::
+[Picha: Ammaly Phengvilaysouk]{.credit .left}
 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
 
