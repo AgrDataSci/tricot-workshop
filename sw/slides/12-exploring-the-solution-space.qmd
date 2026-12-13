@@ -10,7 +10,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/12-exploring-the-solution-space.qmd
-source-commit: 13b85b8
+source-commit: 9eca99c
 translation: draft
 ---
 

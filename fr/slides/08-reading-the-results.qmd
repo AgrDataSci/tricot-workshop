@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 13b85b8
+source-commit: 9eca99c
 translation: draft
 ---
 
