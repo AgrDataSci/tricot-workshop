@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: f9cdf32
+source-commit: c149f55
 translation: draft
 ---
 
@@ -70,6 +70,32 @@ Discutir
 :::
 
 [Foto: Kauê de Sousa]{.credit .left}
+
+## Por que pedimos uma escolha
+
+::: {.cards}
+
+::: {.card}
+[Opções parecidas]{.ch}
+
+- O agricultor escolhe mesmo assim
+- Escolhas ao acaso se compensam entre propriedades
+:::
+
+::: {.card .alt}
+[Um empate]{.ch}
+
+- Difícil de modelar e de ler
+- Há preferência até entre amostras idênticas
+:::
+
+:::
+
+[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+
+::: notes
+A escolha forçada é comum na análise sensorial, onde a escolha forçada entre duas alternativas é um formato usual. Quando as opções rendem de fato igual, a escolha do agricultor fica perto de um cara ou coroa. Em muitas propriedades essas escolhas se compensam e o modelo dá valores próximos com intervalos largos, que é a resposta honesta. Detecte esse caso nos dados, não no campo. Os sinais são a ausência de diferença entre opções numa ANOVA de um caráter medido como a produtividade, uma parcela vizinha que superou as três, ou rankings que se comportam como ruído, com pouca concordância entre agricultores e intervalos largos. Uma opção de empate torna os dados mais difíceis de modelar e de interpretar, e estudos com consumidores mostram que muitas pessoas declaram preferência até entre amostras idênticas (Christensen et al. 2014). Por isso peça ao agricultor que escolha.
+:::
 
 ## A escolha das características molda o que aprendemos
 

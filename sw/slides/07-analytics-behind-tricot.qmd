@@ -7,9 +7,43 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 5b7fc39
+source-commit: c149f55
 translation: draft
 ---
+
+## Tathmini ya watumiaji, kama utafiti wa soko
+
+::: {.cards}
+
+::: {.card}
+[Data chache zinatosha]{.ch}
+
+- Netflix haikuombi kutathmini filamu zake zote
+- Tathmini chache kwa kila mtumiaji hulisha mapendekezo yake
+:::
+
+::: {.card}
+[Umuhimu wa kitakwimu si uamuzi]{.ch}
+
+- p < 0.05 ni makubaliano tu
+- Ripoti athari na kutokuwa na uhakika kwake
+:::
+
+::: {.card .alt}
+[Upokeaji ndio kipimo]{.ch}
+
+- Aina za zamani hubaki shambani
+- Lenga aina ambazo wakulima watazitumia
+:::
+
+:::
+
+[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+
+::: notes
+tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio la kituoni. Mifumo ya mapendekezo, kama ule wa Netflix Prize, hujifunza kutoka tathmini chache kwa kila mtu, si kwa kila mtu kutathmini kila kitu (Koren et al. 2009). tricot hufanya kazi vivyo hivyo, kwa chaguo tatu kwa kila shamba. Kwa pamoja, vishamba 12,409 vilivyosimamiwa na wakulima vilitoa mapendekezo ya aina tofauti na yale ya awali (van Etten et al. 2019). Umakini bado ni muhimu, lakini katika usanifu, sampuli na uaminifu kuhusu kutokuwa na uhakika, si katika kizingiti kimoja. Wanasayansi zaidi ya 800 walitia saini wito wa kuacha umuhimu wa kitakwimu kama mstari wa kugawa (Amrhein et al. 2019). Kipimo kinachohesabika ni upokeaji. Katika nchi zinazoendelea wakulima mara nyingi hulima aina za zamani, na uzalishaji wa mbegu na mifumo ya mbegu inapaswa kulenga aina zilizotengenezwa katika miaka kumi iliyopita (Atlin et al. 2017).
+:::
+
 
 ## Kutoka upangaji usio kamili hadi kipimo kimoja {.split}
 

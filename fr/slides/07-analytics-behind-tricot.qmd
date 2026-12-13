@@ -7,9 +7,43 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 5b7fc39
+source-commit: c149f55
 translation: draft
 ---
+
+## Une évaluation par les usagers, comme une étude de marché
+
+::: {.cards}
+
+::: {.card}
+[Peu de données suffisent]{.ch}
+
+- Netflix ne fait jamais noter tout son catalogue
+- Quelques notes par usager nourrissent ses recommandations
+:::
+
+::: {.card}
+[La significativité n'est pas une décision]{.ch}
+
+- p < 0,05 est une convention
+- Rapportez les effets et leur incertitude
+:::
+
+::: {.card .alt}
+[L'adoption est le vrai test]{.ch}
+
+- Les vieilles variétés restent aux champs
+- Visez des variétés que les agriculteurs adoptent
+:::
+
+:::
+
+[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+
+::: notes
+tricot est une évaluation par les usagers, plus proche d'une étude de marché que d'un essai en station. Les systèmes de recommandation, comme celui du Netflix Prize, apprennent de quelques notes par personne, jamais de tout le monde notant tout (Koren et al. 2009). tricot fonctionne de la même façon, avec trois options par ferme. Mises en commun, 12 409 parcelles gérées par des agriculteurs ont donné des recommandations de variétés différentes des précédentes (van Etten et al. 2019). La rigueur compte toujours, mais dans le dispositif, l'échantillon et l'honnêteté sur l'incertitude, pas dans un seul seuil. Plus de 800 scientifiques ont signé un appel à abandonner la significativité statistique comme ligne de partage (Amrhein et al. 2019). Le test qui compte est l'adoption. Dans les pays en développement, les agriculteurs cultivent souvent de vieilles variétés, et la sélection et les systèmes semenciers devraient viser des variétés de moins de dix ans (Atlin et al. 2017).
+:::
+
 
 ## Des classements partiels à une seule échelle {.split}
 
