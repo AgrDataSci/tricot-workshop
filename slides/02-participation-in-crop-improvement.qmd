@@ -112,7 +112,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+Atlin and colleagues argue that breeding and seed systems for smallholders should aim for farmers to grow varieties developed in the last ten years. Old varieties in farmers' fields put them at risk as the climate changes (Atlin et al. 2017).
+:::
 
 ## Challenge 2: farmers' active participation
 
@@ -144,7 +148,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 - Precise, but far from farmers' conditions
 :::
 
-[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ## Participatory research - farmers back to farmers
 
@@ -157,7 +161,11 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 :::
 
-[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8>]{.cite}
+
+::: notes
+Participatory varietal selection and participatory plant breeding were formalised in the 1990s. Witcombe and colleagues set out the two approaches. Participatory varietal selection is the quicker and cheaper way to find varieties farmers prefer when suitable ones exist, and participatory plant breeding is needed when they do not (Witcombe et al. 1996). Sthapit and colleagues applied them to rice in Nepal (Sthapit et al. 1996). Ceccarelli and Grando moved breeding itself onto farms, with testing and selection on-farm and key decisions taken jointly by farmers and the breeder (Ceccarelli and Grando 2007).
+:::
 
 ## Decentralized on-farm testing
 
@@ -172,7 +180,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
 
 ::: notes
-Sumberg, Okali and Reece argue that formal research should hand partially specified technologies to farmers as early as possible, and let farmers finish the specification on their own farms. The kind of technology decides when and how farmers take part.
+Sumberg, Okali and Reece argue that formal research should hand partially specified technologies to farmers as early as possible, and let farmers finish the specification on their own farms. The kind of technology decides when and how farmers take part. Atlin, Cooper and Bjørnstad used selection theory to compare formal and participatory breeding, answering the critique that formal programmes selected for broad rather than local adaptation.
 :::
 
 ## Internal and external validity
@@ -240,7 +248,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 [Low reliability per farm, high reliability in aggregate.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Further learning
 
