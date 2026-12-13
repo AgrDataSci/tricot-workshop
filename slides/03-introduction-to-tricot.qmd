@@ -2,10 +2,10 @@
 title: "Introduction to the tricot approach"
 description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of digital tools"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/honduras-farmers-observation-sheets.jpg
+  data-background-image: ../assets/img/photos/abc-collage.jpg
   data-background-size: cover
-  data-background-position: "center 40%"
-  data-credit: "Photo: Jonathan Steinke"
+  data-background-position: "center"
+  data-credit: "Photos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 ---
 
 ## {background-image="../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}

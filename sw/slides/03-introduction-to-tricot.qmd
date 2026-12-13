@@ -2,12 +2,12 @@
 title: "Utangulizi wa mbinu ya tricot"
 description: "Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya zana za kidijitali"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/honduras-farmers-observation-sheets.jpg
+  data-background-image: ../../assets/img/photos/abc-collage.jpg
   data-background-size: cover
-  data-background-position: "center 40%"
-  data-credit: "Picha: Jonathan Steinke"
+  data-background-position: "center"
+  data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 40cd38d
+source-commit: a3d131a
 translation: draft
 ---
 
