@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/22-from-trial-data-to-rankings.qmd
-source-commit: 24bdb62
+source-commit: 13b85b8
 translation: draft
 ---
 

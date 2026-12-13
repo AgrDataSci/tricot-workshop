@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 70%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 24bdb62
+source-commit: 13b85b8
 translation: draft
 ---
 
