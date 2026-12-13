@@ -4,12 +4,12 @@ description: "Conduzir um ensaio em andamento, resolver problemas, documentar, c
 aliases:
   - 16-climmob-advanced.html
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/laos-workshop-circle.jpg
+  data-background-image: ../../assets/img/photos/workshop-pair-laptop.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/16-advanced-design-and-operations.qmd
-source-commit: c31678b
+source-commit: 82fa50a
 translation: draft
 ---
 

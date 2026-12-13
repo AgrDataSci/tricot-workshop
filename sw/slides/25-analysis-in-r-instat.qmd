@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 60%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: c31678b
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -103,7 +103,7 @@ Njia hizi mbili hukutana. R-Instat huhifadhi kumbukumbu ya amri za R ambazo kila
 
 ## Mazoezi {.split}
 
-![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Kikundi cha warsha kimeketi kwa duara, Ekwado"}
+![](../../assets/img/photos/workshop-pair-laptop.jpg){.half fig-alt="Washiriki wawili wakifanya kazi pamoja kwenye kompyuta"}
 
 ::: {.right}
 ::: {.flow .vertical}
