@@ -17,8 +17,8 @@ Open materials for a workshop that treats product testing with users as a design
 
 **Site and slides** [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)
 
-![](assets/img/photos/tanzania-19.jpg)
-<sub>Photo: Neil Palmer</sub>
+![A farmer holds an observation card among bean plots labelled A, B and C in Honduras](assets/img/photos/honduras-farmer-plots.jpg)
+<sub>Photo: Jonathan Steinke</sub>
 
 ## Use it
 
