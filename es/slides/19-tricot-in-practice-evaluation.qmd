@@ -7,11 +7,11 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 0bdddfe
+source-commit: f9cdf32
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+## {background-image="../../assets/img/photos/laos-trait-scoring.jpg" background-size="cover" background-position="center 40%" .photo}
 
 [Esta vez, ustedes eligen las características.]{.band .bottom}
 
@@ -61,7 +61,7 @@ Discutir
 
 ## Reglas para una buena evaluación {.split}
 
-![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Reglas para una buena evaluación"}
+![](../../assets/img/photos/malawi-groundnut-evaluation.jpg){.half fig-alt="Participantes de una capacitación evalúan plantas de maní en macetas y registran en sus teléfonos, Malaui"}
 
 ::: {.right}
 - Una característica a la vez

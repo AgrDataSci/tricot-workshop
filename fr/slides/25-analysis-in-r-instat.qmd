@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 60%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: c31678b
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -103,7 +103,7 @@ Les deux voies se rejoignent. R-Instat garde un journal des commandes R exécut�
 
 ## Pratique {.split}
 
-![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Groupe d'atelier assis en cercle, Équateur"}
+![](../../assets/img/photos/workshop-pair-laptop.jpg){.half fig-alt="Deux participants travaillent ensemble sur un ordinateur"}
 
 ::: {.right}
 ::: {.flow .vertical}

@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Abolore Bello"
 source: slides/23-which-options-which-traits.qmd
-source-commit: 6767862
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -122,7 +122,7 @@ Après une ou deux saisons, la corrélation avec le global montre quels caractè
 
 ## Pratique {.split}
 
-![](../../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Facilitateur parlant à un groupe assis, Équateur"}
+![](../../assets/img/photos/workshop-team-laptops.jpg){.half fig-alt="Une équipe autour d'ordinateurs travaille sur un projet d'essai"}
 
 ::: {.right}
 ::: {.flow .vertical}

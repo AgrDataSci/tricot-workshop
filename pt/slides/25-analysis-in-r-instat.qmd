@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 60%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: c31678b
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -103,7 +103,7 @@ Os dois caminhos se encontram. O R-Instat guarda um registro dos comandos do R q
 
 ## Prática {.split}
 
-![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Grupo da oficina sentado em círculo, Equador"}
+![](../../assets/img/photos/workshop-pair-laptop.jpg){.half fig-alt="Dois participantes trabalham juntos num computador"}
 
 ::: {.right}
 ::: {.flow .vertical}

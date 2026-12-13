@@ -2,12 +2,12 @@
 title: "Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina"
 description: "Nini, kwa ajili ya nani, wapi. Aina za majaribio, vigezo, sifa, ukubwa wa sampuli na nani anashiriki"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-08.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 45%"
+  data-credit: "Picha: Kauê de Sousa"
 source: slides/11-define-trial-objectives.qmd
-source-commit: c31678b
+source-commit: cb63ce7
 translation: draft
 ---
 

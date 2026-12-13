@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 6767862
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -376,7 +376,7 @@ A pseudonimização substitui os identificadores reais por pseudocódigos. O mas
 
 ## Os agricultores contribuem com dados {.split}
 
-![](../../assets/img/photos/tanzania-22.jpg){.half fig-alt="Os agricultores contribuem com dados"}
+![](../../assets/img/photos/bean-plants-evaluation.jpg){.half fig-alt="Duas agricultoras avaliam plantas de feijão enquanto uma jovem registra as respostas num celular"}
 
 ::: {.right}
 - Consentimento livre e esclarecido, direito de desistir
@@ -384,7 +384,7 @@ A pseudonimização substitui os identificadores reais por pseudocódigos. O mas
 - Resultados de volta a cada agricultor
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## FAIR e CARE {.split}
 

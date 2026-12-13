@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: c31678b
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -122,7 +122,7 @@ Instale antes de la sesión, con una buena conexión. Los ports de Python se ins
 
 ## Práctica {.split}
 
-![](../../assets/img/photos/ecuador-workshop-02.jpg){.half fig-alt="Facilitador dibujando en una pizarra, el grupo alrededor, Ecuador"}
+![](../../assets/img/photos/workshop-room-laptops.jpg){.half fig-alt="Participantes con sus computadoras en una sala de capacitación"}
 
 ::: {.right}
 ::: {.flow .vertical}

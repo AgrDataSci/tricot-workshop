@@ -7,6 +7,9 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | File | Description | Credit | Use | Reports |
 |---|---|---|---|---|
 | bean-diversity.jpg | Woman smiling, holding a basket of many bean varieties | Georgina Smith (CIAT) | small | yes |
+| bean-plants-evaluation.jpg | Two women farmers evaluate bean plants in three bags while a young woman records their answers on a phone, Ecuador, portrait | Kauê de Sousa | any | no |
+| bean-seed-bags-pickup.jpg | Bags of bean seed from trial plots, labelled by plot and variety, on the tailgate of a pickup | Kauê de Sousa | any | no |
+| bean-seed-lot-selection.jpg | Bean seed lot in a paper bag with a handwritten selection label, from above, portrait | Kauê de Sousa | any | no |
 | beans-bowls.jpg | Bowls of red bean varieties with labels, on a desk | Stephanie Malyon (CIAT) | small | yes |
 | beans-field.jpg | Man smiling in a bean field | Neil Palmer (CIAT) | small | yes |
 | benin-01.jpg | Man in a hat tending a leafy vegetable plot | Neil Palmer | any | yes |
@@ -76,6 +79,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | groundnut-kernels-small-tan.jpg | Small tan groundnut kernels, close | Rutsaert et al. (2023), CIMMYT | small, table thumbnail only | yes |
 | groundnut-processor.jpg | Woman beside a groundnut processing machine | Rutsaert et al. (2023), CIMMYT | small | yes |
 | groundnut-tricot-plots.jpg | Numbered groundnut plots in a field | Rutsaert et al. (2023), CIMMYT | small | yes |
+| groundnut-varieties-pots.jpg | Potted groundnut plants of several varieties, each labelled, on the back of a pickup, Malawi, vehicle logo blurred, portrait | Kauê de Sousa | any | no |
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
@@ -90,6 +94,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
 | laos-market.jpg | Roadside fruit market under umbrellas below forested hills, Laos, portrait | Kauê de Sousa | any | no |
+| laos-trait-scoring.jpg | Farmers stand at a wall of trait cards and add sticky notes to score each trait, Laos | Kauê de Sousa | any | no |
 | laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
 | laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
 | laos-workshop-web.jpg | tricot workshop in Laos, participants holding a web of string | Kauê de Sousa | any | no |
@@ -99,9 +104,11 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
 | maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
+| malawi-groundnut-evaluation.jpg | Training participants evaluate potted groundnut plants and record on phones, Malawi, name badges blurred, portrait | Kauê de Sousa | any | no |
 | mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
 | mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
 | nepal-rice-field.jpg | Rice field before harvest below a forested slope and a suspension bridge, Nepal | Kauê de Sousa | any | no |
+| nepal-rice-panicle.jpg | Hand holding rice panicles in a field near harvest, Pokhara, Nepal, 2019, portrait | Kauê de Sousa | any | no |
 | nepal-rice-seedbank.jpg | Rice landrace panicles labelled in Nepali at a community seed bank, Nepal | Kauê de Sousa | any | no |
 | nepal-rice-terraces.jpg | Rice terraces above a lake and valley, Nepal, portrait | Kauê de Sousa | any | no |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
@@ -170,6 +177,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-petunias-climmob.jpg | Three potted petunias labelled A, B and C beside a laptop and a tablet showing a ClimMob project, training course, participant name on screen blurred, portrait | Kauê de Sousa | any | no |
 | training-petunias-team.jpg | Training participants at laptops and tablets recording a petunia evaluation, a package QR label on the table, portrait | Kauê de Sousa | any | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
+| training-pots-row-phones.jpg | Training participants score a row of potted plants on their phones, Uganda, portrait | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
@@ -179,5 +187,8 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small | yes |
 | workshop-laptops-icraf.jpg | Workshop participants at laptops around a long table at ICRAF, a speaker standing, portrait | Kauê de Sousa | any | no |
+| workshop-pair-laptop.jpg | Two participants working together on a trial project at a laptop, training workshop | Kauê de Sousa | any | no |
+| workshop-room-laptops.jpg | Participants at laptops in a training room at ICRAF, cropped to leave out the projected slide, portrait | Kauê de Sousa | any | no |
+| workshop-team-laptops.jpg | A team around laptops working on a trial project, training workshop, participant name on screen blurred | Kauê de Sousa | any | no |
 
 `maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

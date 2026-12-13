@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c31678b
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -355,7 +355,7 @@ Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unida
 
 ## ¿Primera vez? Empiece con un piloto {.split}
 
-![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="¿Primera vez? Empiece con un piloto"}
+![](../../assets/img/photos/training-pots-row-phones.jpg){.half fig-alt="Participantes de una capacitación califican una fila de plantas en macetas en sus teléfonos"}
 
 ::: {.right}
 - Unos 50 agricultores, aunque se prueben 10 a 15 variedades
@@ -372,7 +372,7 @@ Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unida
 :::
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Pase al diseño completo en la segunda temporada, cuando el equipo y los agricultores conozcan la rutina. Pegue el enlace en cualquier asistente de IA con acceso a la web y describa su ensayo. Responde a partir de los protocolos, los datos y los flujos de análisis de maniva.

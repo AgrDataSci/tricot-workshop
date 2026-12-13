@@ -119,7 +119,7 @@ Install before the session, over a good connection. The Python ports install fro
 
 ## Hands-on {.split}
 
-![](../assets/img/photos/ecuador-workshop-02.jpg){.half fig-alt="Facilitator drawing on a whiteboard, group around, Ecuador"}
+![](../assets/img/photos/workshop-room-laptops.jpg){.half fig-alt="Participants at laptops in a training room"}
 
 ::: {.right}
 ::: {.flow .vertical}

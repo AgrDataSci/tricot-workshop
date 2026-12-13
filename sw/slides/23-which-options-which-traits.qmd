@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Abolore Bello"
 source: slides/23-which-options-which-traits.qmd
-source-commit: 6767862
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -122,7 +122,7 @@ Baada ya msimu mmoja au miwili, uwiano na upendeleo wa jumla unaonyesha sifa zip
 
 ## Mazoezi {.split}
 
-![](../../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Mwezeshaji akizungumza na kikundi kilichoketi, Ekwado"}
+![](../../assets/img/photos/workshop-team-laptops.jpg){.half fig-alt="Timu ikizunguka kompyuta ikifanya kazi kwenye mradi wa jaribio"}
 
 ::: {.right}
 ::: {.flow .vertical}

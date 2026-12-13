@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Abolore Bello"
 source: slides/23-which-options-which-traits.qmd
-source-commit: 6767862
+source-commit: 82fa50a
 translation: draft
 ---
 
@@ -122,7 +122,7 @@ Después de una o dos temporadas, la correlación con la general muestra qué ca
 
 ## Práctica {.split}
 
-![](../../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Facilitador hablando a un grupo sentado, Ecuador"}
+![](../../assets/img/photos/workshop-team-laptops.jpg){.half fig-alt="Un equipo alrededor de computadoras trabaja en un proyecto de ensayo"}
 
 ::: {.right}
 ::: {.flow .vertical}

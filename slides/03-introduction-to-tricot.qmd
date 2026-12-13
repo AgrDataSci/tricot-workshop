@@ -352,7 +352,7 @@ Plots at the time of de Sousa et al. (2024). The 27% compares cost per equivalen
 
 ## First time? Start with a pilot {.split}
 
-![](../assets/img/photos/tanzania-01.jpg){.half fig-alt="First time? Start with a pilot"}
+![](../assets/img/photos/training-pots-row-phones.jpg){.half fig-alt="Training participants score a row of potted plants on their phones"}
 
 ::: {.right}
 - About 50 farmers, even with 10 to 15 varieties
@@ -369,7 +369,7 @@ Plots at the time of de Sousa et al. (2024). The 27% compares cost per equivalen
 :::
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Scale up to the full design in the second season, once the team and the farmers know the routine. Paste the link into any AI assistant with web access and describe your trial. It answers from the maniva protocols, data and analysis workflows.
