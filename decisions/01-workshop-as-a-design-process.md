@@ -15,12 +15,12 @@ Teams work on their own crop cases, from the problem farmers report to a trial d
 - Earlier workshops were organized around the method. This one is organized around the cases, so the time together goes to the decisions only the team can make.
 - The reported problem is often not the real one. In finger millet in Uganda, farmers asked for compact fingers, but grain was lost because heads dried on bare soil. In fonio in Nigeria and Benin, lodging came from strong winds, which trees as windbreaks can reduce. In peach palm in Colombia, pests followed poor soils and high density.
 - A team that has checked the problem can judge whether tricot fits, or whether a station trial, a long-term experiment, a survey or a concept test is the better tool.
-- Grouping by crop and country keeps farmers and technical staff of the same case together.
+- Grouping by case and country keeps farmers and technical staff of the same case together.
 
 ## Alternatives
 
 - **A method course.** Better for staff who will run trials designed by others. Use the handbook and videos as the course.
-- **A half-day introduction.** Better for managers and partners. Use sessions 01, 03 and 05 with one working group by crop.
+- **A half-day introduction.** Better for managers and partners. Use sessions 01, 03 and 05 with one working group.
 
 ## What we saw
 
@@ -29,7 +29,7 @@ To be filled after the first workshop.
 ## When adapting
 
 - Keep the self-study before the workshop, and check it was done on the first morning.
-- Keep farmers in the working groups by crop, and let them speak first.
+- Keep farmers in the working groups, and let them speak first.
 - Replace the three stories with cases from the region where they exist.
 - Keep the technical sessions on SOPs, data and governance for the project teams.
 

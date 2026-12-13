@@ -1,5 +1,5 @@
-// Groupes de travail par culture I guide. Atelier de conception expérimentale, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-I.fr.typ guides/working-groups-by-crop-I.fr.pdf
+// Groupes de travail I guide. Atelier de conception expérimentale, part of maniva.
+// Build: quarto typst compile guides/working-groups-I.fr.typ guides/working-groups-I.fr.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Groupes de travail par culture I. Le problème signalé est-il le vrai problème ?", author: "Kauê de Sousa")
+#set document(title: "Groupes de travail I. Le problème signalé est-il le vrai problème ?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[ATELIER DE CONCEPTION EXPÉRIMENTALE · TRAVAIL EN GROUPE · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Groupes de travail par culture I]
+#text(size: 20pt, weight: "bold")[Groupes de travail I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Le problème signalé est-il le vrai problème ?]
 
@@ -116,7 +116,7 @@
     [*À éviter* comprendre, explorer, améliorer],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Reportez le problème dans la rubrique « Problème exploré et validé » du canevas du cas. Il servira de point de départ aux Groupes de travail par culture II.]
+  #text(size: 8.5pt)[Reportez le problème dans la rubrique « Problème exploré et validé » du canevas du cas. Il servira de point de départ aux Groupes de travail II.]
 ]
 
 #v(1fr)
@@ -176,12 +176,12 @@
   #field("4. Le problème validé en une phrase et les éléments à recueillir. Reportez-les dans le canevas du cas", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("GROUPES DE TRAVAIL PAR CULTURE I · FICHE DE TRAVAIL", "Notre problème, validé avec les agriculteurs")
+#sheet("GROUPES DE TRAVAIL I · FICHE DE TRAVAIL", "Notre problème, validé avec les agriculteurs")
 
 #pagebreak()
 
 #sheet(
-  "GROUPES DE TRAVAIL PAR CULTURE I · FICHE DE TRAVAIL · EXEMPLE",
+  "GROUPES DE TRAVAIL I · FICHE DE TRAVAIL · EXEMPLE",
   "Exemple : le fonio au Nigéria et au Bénin",
   note: [D’après le cas du fonio de la séance 05. Ces réponses illustrent la façon de remplir la fiche.],
   ex: (

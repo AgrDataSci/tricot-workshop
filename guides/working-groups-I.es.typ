@@ -1,5 +1,5 @@
-// Grupos de trabajo por cultivo I guide. Taller de Diseño Experimental, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-I.es.typ guides/working-groups-by-crop-I.es.pdf
+// Grupos de trabajo I guide. Taller de Diseño Experimental, part of maniva.
+// Build: quarto typst compile guides/working-groups-I.es.typ guides/working-groups-I.es.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Grupos de trabajo por cultivo I. ¿El problema señalado es el problema real?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabajo I. ¿El problema señalado es el problema real?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[TALLER DE DISEÑO EXPERIMENTAL · TRABAJO EN GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Grupos de trabajo por cultivo I]
+#text(size: 20pt, weight: "bold")[Grupos de trabajo I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[¿El problema señalado es el problema real?]
 
@@ -116,7 +116,7 @@
     [*Eviten* comprender, explorar, mejorar],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Anoten el problema en el recuadro «Problema explorado y validado» del lienzo del caso. Los Grupos de trabajo por cultivo II parten de ese problema.]
+  #text(size: 8.5pt)[Anoten el problema en el recuadro «Problema explorado y validado» del lienzo del caso. Los Grupos de trabajo II parten de ese problema.]
 ]
 
 #v(1fr)
@@ -176,12 +176,12 @@
   #field("4. El problema validado en una frase y la evidencia por reunir. Pásenlos al lienzo del caso", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("GRUPOS DE TRABAJO POR CULTIVO I · HOJA DE TRABAJO", "Nuestro problema, validado con los agricultores")
+#sheet("GRUPOS DE TRABAJO I · HOJA DE TRABAJO", "Nuestro problema, validado con los agricultores")
 
 #pagebreak()
 
 #sheet(
-  "GRUPOS DE TRABAJO POR CULTIVO I · HOJA DE TRABAJO · EJEMPLO",
+  "GRUPOS DE TRABAJO I · HOJA DE TRABAJO · EJEMPLO",
   "Ejemplo: fonio en Nigeria y Benín",
   note: [Basado en el caso del fonio de la sesión 05. Las respuestas ilustran cómo llenar la hoja.],
   ex: (

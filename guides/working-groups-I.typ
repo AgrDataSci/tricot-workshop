@@ -1,5 +1,5 @@
-// Working groups by crop I guide. Experimental Design Workshop, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-I.typ guides/working-groups-by-crop-I.pdf
+// Working groups I guide. Experimental Design Workshop, part of maniva.
+// Build: quarto typst compile guides/working-groups-I.typ guides/working-groups-I.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Working groups by crop I. Is the reported problem the real problem?", author: "Kauê de Sousa")
+#set document(title: "Working groups I. Is the reported problem the real problem?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[EXPERIMENTAL DESIGN WORKSHOP · GROUP SESSION · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Working groups by crop I]
+#text(size: 20pt, weight: "bold")[Working groups I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Is the reported problem the real problem?]
 
@@ -116,7 +116,7 @@
     [*Avoid* understand, explore, improve],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[The validated problem goes to the block "Explored and validated problem" of the case canvas. Working groups by crop II starts from it.]
+  #text(size: 8.5pt)[The validated problem goes to the block "Explored and validated problem" of the case canvas. Working groups II starts from it.]
 ]
 
 #v(1fr)
@@ -176,12 +176,12 @@
   #field("4. The problem in one sentence, checked with farmers, and the evidence to collect. Copy it to the case canvas", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("WORKING GROUPS BY CROP I · WORKSHEET", "Our problem, checked with farmers")
+#sheet("WORKING GROUPS I · WORKSHEET", "Our problem, checked with farmers")
 
 #pagebreak()
 
 #sheet(
-  "WORKING GROUPS BY CROP I · WORKSHEET · EXAMPLE",
+  "WORKING GROUPS I · WORKSHEET · EXAMPLE",
   "Example: fonio in Nigeria and Benin",
   note: [Built on the fonio story in session 05. The answers show how a group might fill the sheet. They are illustrative, not data.],
   ex: (

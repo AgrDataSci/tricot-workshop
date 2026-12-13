@@ -1,5 +1,5 @@
-// Vikundi vya kazi kwa zao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-I.sw.typ guides/working-groups-by-crop-I.sw.pdf
+// Vikundi vya kazi I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
+// Build: quarto typst compile guides/working-groups-I.sw.typ guides/working-groups-I.sw.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Vikundi vya kazi kwa zao I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
+#set document(title: "Vikundi vya kazi I. Je, tatizo lililoripotiwa ndilo tatizo halisi?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[WARSHA YA USANIFU WA MAJARIBIO · KAZI YA VIKUNDI · DAKIKA 60]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Vikundi vya kazi kwa zao I]
+#text(size: 20pt, weight: "bold")[Vikundi vya kazi I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[Je, tatizo lililoripotiwa ndilo tatizo halisi?]
 
@@ -116,7 +116,7 @@
     [*Epukeni* elewa, chunguza, boresha],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vikundi vya kazi kwa zao II vitaanzia.]
+  #text(size: 8.5pt)[Andikeni tatizo lililothibitishwa katika sehemu ya «Tatizo lililochunguzwa na kuthibitishwa» kwenye kiolezo cha kesi. Hapo ndipo Vikundi vya kazi II vitaanzia.]
 ]
 
 #v(1fr)
@@ -176,12 +176,12 @@
   #field("4. Tatizo lililothibitishwa katika sentensi moja na ushahidi wa kukusanya. Nakilini kwenye kiolezo cha kesi", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
+#sheet("VIKUNDI VYA KAZI I · KARATASI YA KAZI", "Tatizo letu, lililothibitishwa pamoja na wakulima")
 
 #pagebreak()
 
 #sheet(
-  "VIKUNDI VYA KAZI KWA ZAO I · KARATASI YA KAZI · MFANO",
+  "VIKUNDI VYA KAZI I · KARATASI YA KAZI · MFANO",
   "Mfano: fonio nchini Nigeria na Benin",
   note: [Mfano unatokana na kesi ya fonio katika kipindi cha 05. Majibu yanaonyesha jinsi ya kujaza karatasi.],
   ex: (

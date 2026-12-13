@@ -101,7 +101,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [AGENTS.md](AGENTS.md) | You need the short version of these rules |
 | [index.qmd](index.qmd) | Listing the sessions, their length and their slides |
 | [prepare.qmd](prepare.qmd) | Preparing participants, handbook and video modules |
-| [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the working groups by crop |
+| [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the working groups |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
 | [course.qmd](course.qmd) | Learning outcomes and literature of the full course for students, for a host that awards credits |
 | [glossary.qmd](glossary.qmd) | Key terms with short meanings and Wikipedia links, in five languages |

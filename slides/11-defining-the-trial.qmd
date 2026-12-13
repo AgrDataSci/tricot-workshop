@@ -1,6 +1,8 @@
 ---
-title: "Define trial objectives. Selection of participants and varieties"
+title: "Defining the trial"
 description: "What, for whom, where. Trial types, checks, traits, sample size and who takes part"
+aliases:
+  - 11-define-trial-objectives.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/nepal-rice-panicle.jpg
   data-background-size: cover

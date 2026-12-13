@@ -1,5 +1,5 @@
-// Grupos de trabajo por cultivo II guide. Taller de Diseño Experimental, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-II.es.typ guides/working-groups-by-crop-II.es.pdf
+// Grupos de trabajo II guide. Taller de Diseño Experimental, part of maniva.
+// Build: quarto typst compile guides/working-groups-II.es.typ guides/working-groups-II.es.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -9,7 +9,7 @@
 #let gry = rgb("#4b5a4e")
 #let bur = rgb("#6b4044")
 
-#set document(title: "Grupos de trabajo por cultivo II. ¿Qué opciones podrían resolverlo y qué preguntamos?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabajo II. ¿Qué opciones podrían resolverlo y qué preguntamos?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.4cm, bottom: 1.6cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[TALLER DE DISEÑO EXPERIMENTAL · TRABAJO EN GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Grupos de trabajo por cultivo II]
+#text(size: 20pt, weight: "bold")[Grupos de trabajo II]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[¿Qué opciones podrían resolverlo y qué preguntamos?]
 
@@ -73,12 +73,12 @@
 )
 
 #v(0.2em)
-#text(size: 8.5pt, fill: gry)[*Traigan* la hoja de Grupos de trabajo por cultivo I, la ficha del caso, un rotafolio, marcadores y notas adhesivas.]
+#text(size: 8.5pt, fill: gry)[*Traigan* la hoja de Grupos de trabajo I, la ficha del caso, un rotafolio, marcadores y notas adhesivas.]
 
 #v(1em)
 
 #step("10 min", "Reformular el problema")[
-  Lean en voz alta el problema validado en Grupos de trabajo por cultivo I. Comprueben que el grupo sigue de acuerdo, en una frase.
+  Lean en voz alta el problema validado en Grupos de trabajo I. Comprueben que el grupo sigue de acuerdo, en una frase.
 ]
 
 #step("20 min", "Mapear y clasificar opciones")[
@@ -130,7 +130,7 @@
     field("Participantes (agricultores, personal técnico)", 0.85cm * sc, body: ex.at("people", default: none)),
   )
 
-  #field("1. El problema validado, de Grupos de trabajo por cultivo I", 1.0cm * sc, body: ex.at("problem", default: none))
+  #field("1. El problema validado, de Grupos de trabajo I", 1.0cm * sc, body: ex.at("problem", default: none))
 
   #text(weight: "bold", size: 9pt, fill: dkg)[2\. Opciones por categoría. Clasifiquen las tres mejores]
   #v(-0.2em)
@@ -178,14 +178,14 @@
   )
 ]
 
-#sheet("GRUPOS DE TRABAJO POR CULTIVO II · HOJA DE TRABAJO", "Nuestras opciones y pregunta de investigación")
+#sheet("GRUPOS DE TRABAJO II · HOJA DE TRABAJO", "Nuestras opciones y pregunta de investigación")
 
 #pagebreak()
 
 #sheet(
-  "GRUPOS DE TRABAJO POR CULTIVO II · HOJA DE TRABAJO · EJEMPLO",
+  "GRUPOS DE TRABAJO II · HOJA DE TRABAJO · EJEMPLO",
   "Ejemplo: fonio en Nigeria y Benín",
-  note: [Continúa el ejemplo del fonio de Grupos de trabajo por cultivo I. Las respuestas ilustran cómo llenar la hoja. No son datos.],
+  note: [Continúa el ejemplo del fonio de Grupos de trabajo I. Las respuestas ilustran cómo llenar la hoja. No son datos.],
   ex: (
     crop: [Fonio, Nigeria y Benín],
     people: [Productores de fonio, un fitomejorador y dos extensionistas],

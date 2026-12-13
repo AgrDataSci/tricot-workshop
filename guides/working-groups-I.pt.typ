@@ -1,5 +1,5 @@
-// Grupos de trabalho por cultura I guide. Oficina de Delineamento Experimental, part of maniva.
-// Build: quarto typst compile guides/working-groups-by-crop-I.pt.typ guides/working-groups-by-crop-I.pt.pdf
+// Grupos de trabalho I guide. Oficina de Delineamento Experimental, part of maniva.
+// Build: quarto typst compile guides/working-groups-I.pt.typ guides/working-groups-I.pt.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
@@ -8,7 +8,7 @@
 #let ink = rgb("#18231a")
 #let gry = rgb("#4b5a4e")
 
-#set document(title: "Grupos de trabalho por cultura I. O problema relatado é o problema real?", author: "Kauê de Sousa")
+#set document(title: "Grupos de trabalho I. O problema relatado é o problema real?", author: "Kauê de Sousa")
 #set page(
   paper: "a4",
   margin: (x: 1.8cm, top: 1.6cm, bottom: 1.8cm),
@@ -51,7 +51,7 @@
 
 #text(size: 8.5pt, fill: mdg, weight: "bold")[OFICINA DE DELINEAMENTO EXPERIMENTAL · TRABALHO EM GRUPO · 60 MIN]
 #v(-0.2em)
-#text(size: 20pt, weight: "bold")[Grupos de trabalho por cultura I]
+#text(size: 20pt, weight: "bold")[Grupos de trabalho I]
 #v(-0.5em)
 #text(size: 13pt, fill: dkg, weight: "bold")[O problema relatado é o problema real?]
 
@@ -116,7 +116,7 @@
     [*Evitem* compreender, explorar, melhorar],
   )
   #v(-0.2em)
-  #text(size: 8.5pt)[Registrem o problema no quadro «Problema explorado e validado» do painel do caso. Ele será o ponto de partida dos Grupos de trabalho por cultura II.]
+  #text(size: 8.5pt)[Registrem o problema no quadro «Problema explorado e validado» do painel do caso. Ele será o ponto de partida dos Grupos de trabalho II.]
 ]
 
 #v(1fr)
@@ -176,12 +176,12 @@
   #field("4. O problema validado em uma frase e as evidências a reunir. Registrem no painel do caso", 2.2cm, body: ex.at("validated", default: none))
 ]
 
-#sheet("GRUPOS DE TRABALHO POR CULTURA I · FOLHA DE TRABALHO", "Nosso problema, validado com os agricultores")
+#sheet("GRUPOS DE TRABALHO I · FOLHA DE TRABALHO", "Nosso problema, validado com os agricultores")
 
 #pagebreak()
 
 #sheet(
-  "GRUPOS DE TRABALHO POR CULTURA I · FOLHA DE TRABALHO · EXEMPLO",
+  "GRUPOS DE TRABALHO I · FOLHA DE TRABALHO · EXEMPLO",
   "Exemplo: fônio na Nigéria e no Benim",
   note: [Com base no caso do fônio da sessão 05. As respostas mostram como preencher a folha.],
   ex: (

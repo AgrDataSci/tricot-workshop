@@ -1,7 +1,8 @@
 ---
-title: "Working groups by crop II. Solution space and research questions"
-description: "Map options across four categories, choose traits, and write the research question"
+title: "Exploring the solution space"
+description: "Map options across four categories, choose traits, and write the research question, in Working groups II"
 aliases:
+  - 12-working-groups-by-crop-ii.html
   - 12-crop-rooms-II.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/laos-workshop-web.jpg
@@ -82,7 +83,7 @@ Research question
 
 :::
 
-[[Group guide and worksheet (PDF)](../guides/working-groups-by-crop-II.pdf)]{.lead}
+[[Group guide and worksheet (PDF)](../guides/working-groups-II.pdf)]{.lead}
 
 ## Traits and G×E
 
