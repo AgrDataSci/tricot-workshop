@@ -2,12 +2,12 @@
 title: "Utangulizi wa mbinu ya tricot"
 description: "Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya zana za kidijitali"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-image: ../../assets/img/photos/honduras-farmers-observation-sheets.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Picha: Neil Palmer"
+  data-background-position: "center 40%"
+  data-credit: "Picha: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 7db2073
+source-commit: 235f8c4
 translation: draft
 ---
 

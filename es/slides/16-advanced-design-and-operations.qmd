@@ -4,12 +4,12 @@ description: "Conducir un ensayo en curso, resolver problemas, documentar, compa
 aliases:
   - 16-climmob-advanced.html
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/workshop-pair-laptop.jpg
+  data-background-image: ../../assets/img/photos/laos-plot-setup-slope.jpg
   data-background-size: cover
-  data-background-position: "center 40%"
-  data-credit: "Foto: Kauê de Sousa"
+  data-background-position: "center 55%"
+  data-credit: "Foto: Ammaly Phengvilaysouk"
 source: slides/16-advanced-design-and-operations.qmd
-source-commit: 82fa50a
+source-commit: 235f8c4
 translation: draft
 ---
 
