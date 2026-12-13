@@ -2,12 +2,12 @@
 title: "Introduction à l'approche tricot"
 description: "Comparaisons triadiques, blocs incomplets, agriculteurs scientifiques citoyens et rôle des outils numériques"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/tanzania-28.jpg
+  data-background-image: ../../assets/img/photos/honduras-farmers-observation-sheets.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Photo : Neil Palmer"
+  data-background-position: "center 40%"
+  data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 7db2073
+source-commit: 235f8c4
 translation: draft
 ---
 

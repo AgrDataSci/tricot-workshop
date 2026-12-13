@@ -3,12 +3,12 @@ title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
 subtitle: "Warsha kwa kutumia mbinu ya tricot"
 toc: false
 source: index.qmd
-source-commit: 6767862
+source-commit: 9da5b85
 translation: draft
 ---
 
-![](../assets/img/photos/tanzania-19.jpg){.hero fig-alt="Wakulima na watafiti shambani nchini Tanzania"}
-[Picha: Neil Palmer]{.hero-credit}
+![](../assets/img/photos/honduras-farmer-plots.jpg){.hero style="object-position: center 25%" fig-alt="Mkulima ameshika kadi ya uchunguzi katikati ya vishamba vya maharagwe vilivyowekwa alama A, B na C nchini Honduras"}
+[Picha: Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza.

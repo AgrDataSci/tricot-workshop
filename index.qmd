@@ -4,8 +4,8 @@ subtitle: "A workshop using the tricot approach"
 toc: false
 ---
 
-![](assets/img/photos/tanzania-19.jpg){.hero fig-alt="Farmers and researchers in a field in Tanzania"}
-[Photo: Neil Palmer]{.hero-credit}
+![](assets/img/photos/honduras-farmer-plots.jpg){.hero style="object-position: center 25%" fig-alt="A farmer holds an observation card among bean plots labelled A, B and C in Honduras"}
+[Photo: Jonathan Steinke]{.hero-credit}
 
 Teams bring their own crop cases. They test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. The tricot basics are learned [before the workshop](prepare.qmd), so time together goes to the cases.
 

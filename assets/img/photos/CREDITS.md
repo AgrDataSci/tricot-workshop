@@ -1,6 +1,6 @@
 # Photo credits
 
-Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0 or CC BY 3.0 Brazil, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
+Credit the photographer every time a photo is shown, on the slide itself. Photos `benin-*` and `tanzania-*` were taken by Neil Palmer for the Crop Trust BOLDER project and shared by the Crop Trust. The slides credit them as "Neil Palmer". His other photos, from Colombia, Uganda and Zimbabwe, are under CC BY. Photos `honduras-*` were taken by Jonathan Steinke in Honduras and may be used freely, like those of Neil Palmer. Photos credited to Kauê de Sousa were taken by him in tricot trials, workshops and field visits. The other photos come from CGIAR centres and partners, or from Wikimedia Commons under CC BY 2.0 or CC BY 3.0 Brazil, credited as below with a link to the file page. The Reports column says where a photo may go beyond these materials. Yes means it is cleared for other open materials of the maniva suite, such as reports made with maniva-reports, always with the credit shown beside the photo. No means it stays in this repository, as for all the photos of Kauê de Sousa. Ask means the credit is not confirmed or the image was cropped from a course or podcast image, so ask its source first.
 
 Photos marked small are about 800 pixels wide or less. Use them only in the inset or trio patterns, never as a full or half-slide background, where they look blurry.
 
@@ -83,6 +83,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
+| honduras-farmers-observation-sheets.jpg | Farmers in a bean trial reading observation sheets together, Honduras, warm tint | Jonathan Steinke | any | yes |
 | honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
@@ -94,6 +95,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
 | laos-market.jpg | Roadside fruit market under umbrellas below forested hills, Laos, portrait | Kauê de Sousa | any | no |
+| laos-plot-setup-slope.jpg | Farmers setting up tricot plots, marked A, B and C, on a forested slope, Laos, cropped to remove a watermark | Ammaly Phengvilaysouk | any | yes |
 | laos-trait-scoring.jpg | Farmers stand at a wall of trait cards and add sticky notes to score each trait, Laos | Kauê de Sousa | any | no |
 | laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
 | laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
@@ -181,6 +183,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
+| vegetable-market-above.jpg | Vegetable market seen from above, a seller and a buyer over many kinds of produce | Krishnasis Ghosh (CC BY) | any | yes |
 | vietnam-paddy-field.jpg | Paddy fields after transplanting, farmers at work, Vietnam | Mohri, UN-CECAR, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paddy_field,_Vietnam.jpg) (CC BY 2.0) | any | yes |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
