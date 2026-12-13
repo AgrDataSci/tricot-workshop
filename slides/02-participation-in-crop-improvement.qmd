@@ -2,10 +2,10 @@
 title: "Participation in crop improvement"
 description: "From Fisher and Gosset to farmer participation and decentralized testing"
 title-slide-attributes:
-  data-background-image: ../assets/img/photos/honduras-feedback-meeting.jpg
+  data-background-image: ../assets/img/photos/participation-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photo: Jonathan Steinke"
+  data-credit: "Photos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 ---
 
 ## {background-image="../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}

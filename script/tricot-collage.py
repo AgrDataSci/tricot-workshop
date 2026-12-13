@@ -9,6 +9,10 @@ abc-collage.jpg, for session 03: three options A, B and C in India (Rashmi Yadav
 Nigeria (Abolore Bello), Ecuador (Kauê de Sousa), Honduras (Jonathan Steinke) and
 Benin (Neil Palmer).
 
+participation-collage.jpg, for session 02: farmers taking part in research in Laos
+and Ecuador (Kauê de Sousa), Honduras (Jonathan Steinke), Benin and Tanzania
+(Neil Palmer).
+
 Photos are only scaled and cropped, never retouched. Credit them wherever a
 collage is shown, as in assets/img/photos/CREDITS.md.
 Run from the repository root: python3 script/tricot-collage.py
@@ -55,6 +59,13 @@ COLLAGES = {
         (CENTRE, 'bean-plants-evaluation.jpg', 0.6199, 365.1, -407.8),
         (TR, 'honduras-farmer-plots.jpg', 0.7158, 917.8, 0),
         (BR, 'benin-35.jpg', 1.0, 620, 470),
+    ],
+    'participation-collage.jpg': [
+        (TL, 'laos-trait-scoring.jpg', 0.4901, -228, -221),
+        (BL, 'honduras-farmers-observation-sheets.jpg', 0.8328, -237.9, 480.4),
+        (CENTRE, 'ecuador-workshop-05.jpg', 0.8565, 453.2, 0),
+        (TR, 'benin-31.jpg', 0.5297, 1243.9, 0),
+        (BR, 'tanzania-05.jpg', 0.6375, 900, 521.2),
     ],
 }
 
