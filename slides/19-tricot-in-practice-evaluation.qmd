@@ -68,6 +68,32 @@ Discuss
 
 [Photo: Kauê de Sousa]{.credit .left}
 
+## Why we force a choice
+
+::: {.cards}
+
+::: {.card}
+[Options alike]{.ch}
+
+- The farmer still picks one
+- Random picks cancel out across farms
+:::
+
+::: {.card .alt}
+[A tie]{.ch}
+
+- Hard to model and to read
+- People prefer even between identical samples
+:::
+
+:::
+
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
+
+::: notes
+Forced choice is standard in sensory testing, where a two-alternative forced choice is a common format. When options truly perform alike, the farmer's pick is close to a coin toss. Across many farms these picks cancel, and the model returns similar worth with wide intervals, which is the honest answer. Detect this case in the data, not in the field. Signs are no difference between the options in an ANOVA of a measured trait such as yield, a neighbouring plot that outperformed all three, or rankings that behave like noise, with low agreement among farmers and wide intervals. A tie option makes the data harder to model and to interpret, and consumer studies show that many people state a preference even between identical samples (Christensen et al. 2014). So ask the farmer to choose.
+:::
+
 ## Trait choice shapes what we learn
 
 ::: {.cards}

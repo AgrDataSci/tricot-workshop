@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: f9cdf32
+source-commit: c24503f
 translation: draft
 ---
 
@@ -70,6 +70,32 @@ Jadili
 :::
 
 [Picha: Kauê de Sousa]{.credit .left}
+
+## Kwa nini tunalazimisha chaguo
+
+::: {.cards}
+
+::: {.card}
+[Chaguo zinazofanana]{.ch}
+
+- Mkulima bado huchagua moja
+- Machaguo ya kubahatisha hufutana kati ya mashamba
+:::
+
+::: {.card .alt}
+[Sare]{.ch}
+
+- Ngumu kuunda modeli na kusoma
+- Watu huchagua hata kati ya sampuli zinazofanana kabisa
+:::
+
+:::
+
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
+
+::: notes
+Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima kati ya mbadala mbili ni muundo wa kawaida. Chaguo zinapofanya kazi sawa kweli, uchaguzi wa mkulima ni kama kurusha sarafu. Katika mashamba mengi uchaguzi huo hufutana, na modeli hutoa thamani zinazokaribiana zenye vipindi vipana, ambalo ndilo jibu la kweli. Tambua hali hii kwenye data, si shambani. Dalili ni kukosekana kwa tofauti kati ya chaguo katika ANOVA ya sifa iliyopimwa kama mavuno, kishamba jirani kilichozidi vyote vitatu, au upangaji unaofanana na kelele, wenye makubaliano madogo kati ya wakulima na vipindi vipana. Chaguo la sare hufanya data kuwa ngumu kuunda modeli na kutafsiri, na tafiti za walaji zinaonyesha kuwa watu wengi hutaja upendeleo hata kati ya sampuli zinazofanana kabisa (Christensen et al. 2014). Kwa hiyo mwombe mkulima achague.
+:::
 
 ## Uchaguzi wa sifa huamua tunachojifunza
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 235f8c4
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -64,6 +64,41 @@ Les agriculteurs comme acteurs de la recherche
 L'idée remonte à van Etten (2011), qui proposait de faire participer la foule à l'amélioration des cultures par téléphone mobile, en s'inspirant de la science citoyenne en ligne, pour que de nombreux agriculteurs évaluent et partagent des semences.
 :::
 
+## Évaluation par les usagers, comme en marketing
+
+::: {.cards}
+
+::: {.card}
+[Peu de données, beaucoup de contexte]{.ch}
+
+- Netflix ne fait jamais noter tout son catalogue
+- Quelques notes, jointes aux données et au contexte des usagers
+- La valeur est dans les données intégrées
+:::
+
+::: {.card}
+[La significativité n'est pas une décision]{.ch}
+
+- p < 0,05 est une convention
+- Rapportez les effets et leur incertitude
+:::
+
+::: {.card .alt}
+[L'adoption est le vrai test]{.ch}
+
+- Les vieilles variétés restent aux champs
+- Visez des variétés que les agriculteurs adoptent
+:::
+
+:::
+
+[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+tricot est une évaluation par les usagers, plus proche d'une étude de marché que d'un essai en station. Les systèmes de recommandation, comme celui du Netflix Prize, apprennent de quelques notes par personne, jamais de tout le monde notant tout. Leur valeur vient de l'intégration, qui joint les notes à ce que les gens regardent, à qui ils sont et au moment (Koren et al. 2009). tricot fonctionne de la même façon, avec trois options par ferme. La valeur est dans les données intégrées. Dans tricot, les classements se joignent aux données climatiques, socio-économiques et de sélection. Les arbres de Plackett-Luce séparent les agriculteurs selon le climat ou les caractéristiques du ménage, et pladmm() modélise la valeur des options à partir de leurs caractères ou de données génomiques. Mises en commun, 12 409 parcelles gérées par des agriculteurs ont donné des recommandations de variétés différentes des précédentes (van Etten et al. 2019). La rigueur compte toujours, mais dans le dispositif, l'échantillon et l'honnêteté sur l'incertitude, pas dans un seul seuil. Plus de 800 scientifiques ont signé un appel à abandonner la significativité statistique comme ligne de partage (Amrhein et al. 2019). Le test qui compte est l'adoption. Dans les pays en développement, les agriculteurs cultivent souvent de vieilles variétés, et la sélection et les systèmes semenciers devraient viser des variétés de moins de dix ans (Atlin et al. 2017).
+:::
+
+
 ## Le déroulement tricot {.figonly background-color="white"}
 
 ![](../../assets/img/figures/03/tricot-workflow.fr.svg){.full-fig fig-alt="Déroulement tricot de la conception au retour"}
@@ -73,6 +108,8 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 :::
 
 ## Dispositif en blocs incomplets
+
+[Aucune ferme ne teste toutes les variétés, comme dans un alpha-lattice en station]{.lead style="margin-top: 0; margin-bottom: .4em"}
 
 ::: {.figpair .ibd}
 ```
@@ -96,7 +133,11 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+Aucune ferme ne teste toutes les variétés, et c'est le dispositif, pas une lacune. Les essais en station avec beaucoup d'entrées suivent la même idée. Dans un alpha-lattice, chaque bloc incomplet ne contient qu'une partie des entrées, et le dispositif les relie pour que toutes soient comparées sur une même échelle (Patterson et Williams 1976). Dans tricot, la ferme est le bloc. Tester toutes les variétés dans chaque ferme n'est pas pratique quand elles sont nombreuses, et ce n'est pas le but. La précision vient du nombre de fermes et de la bonne connexion entre options, ce que la session 04 montre avec le nombre d'observateurs nécessaires pour distinguer les variétés.
+:::
 
 ## Trois options, la meilleure et la pire {.inset}
 
@@ -112,20 +153,46 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 - Un avis global, et pourquoi
 :::
 
+## Pourquoi on impose un choix
+
+::: {.cards}
+
+::: {.card}
+[Options semblables]{.ch}
+
+- L'agriculteur choisit quand même
+- Les choix au hasard s'annulent entre fermes
+:::
+
+::: {.card .alt}
+[Une égalité]{.ch}
+
+- Difficile à modéliser et à lire
+- On préfère même entre échantillons identiques
+:::
+
+:::
+
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
+
+::: notes
+Le choix forcé est courant en analyse sensorielle, où le choix forcé entre deux options est un format habituel. Quand les options se valent vraiment, le choix de l'agriculteur est proche d'un pile ou face. Sur de nombreuses fermes, ces choix s'annulent et le modèle donne des valeurs proches avec de larges intervalles, ce qui est la réponse honnête. Repérez ce cas dans les données, pas au champ. Les signes sont l'absence de différence entre options dans une ANOVA d'un caractère mesuré comme le rendement, une parcelle voisine qui a dépassé les trois, ou des classements qui ressemblent à du bruit, avec un faible accord entre agriculteurs et de larges intervalles. Une option d'égalité rend les données plus difficiles à modéliser et à interpréter, et les études auprès des consommateurs montrent que beaucoup de personnes expriment une préférence même entre échantillons identiques (Christensen et al. 2014). Demandez donc à l'agriculteur de choisir.
+:::
+
 ## Équilibrer les options, pas le témoin
 
 ::: {.figside}
-![](../../assets/img/figures/03/balanced-network.fr.svg){fig-alt="Deux réseaux d'options comparées dans la même ferme. À gauche, neuf options chacune dans trois fermes. À droite, un témoin dans les neuf fermes et les autres options dans deux ou trois"}
+![](../../assets/img/figures/03/balanced-network.fr.svg){fig-alt="Deux réseaux d'options comparées dans la même ferme. À gauche, neuf options chacune dans trois fermes, dont le témoin. À droite, un témoin dans les neuf fermes et les autres options dans deux ou trois"}
 
 - Chaque option testée autant que les autres
 - Toutes les fermes (blocs incomplets) forment un seul réseau (essai)
 - Le témoin intégré au dispositif
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Comment les lots sont attribués, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html)<br>Dumville et al. (2006) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2005.08.003><br>Peckham et al. (2015) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2015.05.017>]{.cite}
 
 ::: notes
-Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous les résultats forment un seul classement. Chaque trait relie deux options dans la même ferme. À gauche, chaque option est classée dans trois fermes, donc le modèle les compare à égalité. À droite, un témoin présent dans chaque ferme est classé neuf fois et les autres options deux ou trois, donc le témoin domine le réseau et son estimation n'est pas comparable aux autres. Mettez le témoin comme une option parmi les autres, ou comme quatrième parcelle hors du trio.
+Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous les résultats forment un seul classement. Chaque trait relie deux options dans la même ferme. À gauche, chaque option est classée dans trois fermes, donc le modèle les compare à égalité. À droite, un témoin présent dans chaque ferme est classé neuf fois et les autres options deux ou trois, donc le témoin domine le réseau et son estimation n'est pas comparable aux autres. Mettez le témoin comme une option parmi les autres, ou comme quatrième parcelle hors du trio. L'idée vient des essais cliniques à allocation inégale. Plus de patients reçoivent le nouveau traitement que le placebo ou le traitement standard, car l'essai sert à connaître le nouveau traitement. Les revues de ces essais citent l'expérience acquise avec le nouveau traitement parmi les raisons de ce choix (Dumville et al. 2006 ; Peckham et al. 2015). Les lots sont attribués par la fonction randomize() du package R ClimMobTools, qui construit un dispositif en blocs incomplets équilibré.
 :::
 
 ## La variété locale comme référence {.localcheck}
