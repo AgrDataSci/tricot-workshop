@@ -240,9 +240,11 @@ poids réel du bœuf
 La théorie du consensus culturel donne le versant formel de cette idée. Elle met en commun les réponses de nombreuses personnes, estime la compétence de chacune et retrouve la réponse partagée sans la connaître à l'avance. tricot fait de même avec de nombreux classements partiels.
 :::
 
-## Combien de chocolats dans le bocal ?
+## Combien de chocolats dans le bocal ? {.split}
 
-::: {.cards}
+![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Un bocal en verre à fermeture mécanique, à moitié rempli d'œufs en chocolat emballés"}
+
+::: {.right}
 
 ::: {.card}
 [Devinez seul]{.ch}
@@ -254,13 +256,13 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 ::: {.card .alt}
 [La foule joue aussi]{.ch}
 
-- Nous faisons la moyenne des estimations
+- Nous faisons la moyenne
 - Si la moyenne bat la plupart d'entre vous, la salle partage le bocal
 :::
 
 :::
 
-![](../../assets/img/figures/02/jar.svg){fig-alt="Un bocal transparent rempli de chocolats" style="height: 380px; display: block; margin: 0.5em auto 0"}
+[Photo : Kauê de Sousa]{.credit .left}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

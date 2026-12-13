@@ -240,9 +240,11 @@ peso real del buey
 La teoría del consenso cultural da el lado formal de esta idea. Reúne las respuestas de muchas personas, estima qué tan competente es cada una y recupera la respuesta compartida sin conocerla de antemano. tricot hace lo mismo con muchas clasificaciones parciales.
 :::
 
-## ¿Cuántos chocolates hay en el frasco?
+## ¿Cuántos chocolates hay en el frasco? {.split}
 
-::: {.cards}
+![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Un frasco de vidrio con cierre hermético, lleno hasta la mitad de huevos de chocolate envueltos"}
+
+::: {.right}
 
 ::: {.card}
 [Adivine a solas]{.ch}
@@ -260,7 +262,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 
 :::
 
-![](../../assets/img/figures/02/jar.svg){fig-alt="Un frasco transparente lleno de chocolates" style="height: 380px; display: block; margin: 0.5em auto 0"}
+[Foto: Kauê de Sousa]{.credit .left}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

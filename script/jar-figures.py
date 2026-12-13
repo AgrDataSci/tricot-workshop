@@ -1,9 +1,8 @@
-"""Draw the jars of chocolates for the jar exercises of sessions 02 and 03.
+"""Draw six numbered jars of chocolates for the jar tricot exercise of session 03.
 
-assets/img/figures/02/jar.svg          one jar, for the wisdom of crowds guess
-assets/img/figures/03/six-jars.svg     six numbered jars, for the jar tricot
+assets/img/figures/03/six-jars.svg
 
-The drawings hold no words, only the jar numbers, so they serve all languages.
+The drawing holds no words, only the jar numbers, so it serves all languages.
 Chocolates settle from the bottom of each jar, with a little jitter. The six jars
 hold 30 to 120 chocolates, out of order, as in the example of script/jar-tricot.R.
 
@@ -58,11 +57,6 @@ def svg(width, height, body, title):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img">\n'
             f'<title>{title}</title>\n{body}\n</svg>\n')
 
-
-rng = random.Random(7)
-one = jar(20, 10, 260, 380, 87, 13, rng)
-with open("assets/img/figures/02/jar.svg", "w") as f:
-    f.write(svg(300, 400, one, "A jar of chocolates"))
 
 rng = random.Random(11)
 counts = [60, 120, 30, 90, 45, 75]

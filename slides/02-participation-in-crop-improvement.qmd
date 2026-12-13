@@ -237,9 +237,11 @@ actual weight of the ox
 Cultural consensus theory gives the formal side of this idea. It pools the answers of many people, estimates how competent each one is, and recovers the shared answer without knowing it in advance. tricot does the same with many partial rankings.
 :::
 
-## How many chocolates are in the jar?
+## How many chocolates are in the jar? {.split}
 
-::: {.cards}
+![](../assets/img/photos/chocolate-jar.jpg){.half fig-alt="A clip-top glass jar half full of chocolate eggs in foil"}
+
+::: {.right}
 
 ::: {.card}
 [Guess alone]{.ch}
@@ -257,7 +259,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 :::
 
-![](../assets/img/figures/02/jar.svg){fig-alt="A clear jar full of chocolates" style="height: 380px; display: block; margin: 0.5em auto 0"}
+[Photo: Kauê de Sousa]{.credit .left}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

@@ -240,9 +240,11 @@ uzito halisi wa ng'ombe
 Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusanya majibu ya watu wengi, inakadiria uwezo wa kila mmoja, na inapata jibu la pamoja bila kulijua mapema. tricot hufanya vivyo hivyo kwa upangaji mwingi wa daraja usio kamili.
 :::
 
-## Kuna chokoleti ngapi kwenye chupa?
+## Kuna chokoleti ngapi kwenye chupa? {.split}
 
-::: {.cards}
+![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Chupa ya kioo yenye kifuniko cha klipu, nusu imejaa mayai ya chokoleti yaliyofungwa"}
+
+::: {.right}
 
 ::: {.card}
 [Kisia peke yako]{.ch}
@@ -260,7 +262,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 
 :::
 
-![](../../assets/img/figures/02/jar.svg){fig-alt="Chupa ya kuona ndani iliyojaa chokoleti" style="height: 380px; display: block; margin: 0.5em auto 0"}
+[Picha: Kauê de Sousa]{.credit .left}
 
 [[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

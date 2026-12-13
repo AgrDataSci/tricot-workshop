@@ -240,9 +240,11 @@ peso real do boi
 A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos rankings parciais.
 :::
 
-## Quantos chocolates há no pote?
+## Quantos chocolates há no pote? {.split}
 
-::: {.cards}
+![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Um pote de vidro com fecho hermético, cheio até a metade de ovos de chocolate embrulhados"}
+
+::: {.right}
 
 ::: {.card}
 [Estime sozinho]{.ch}
@@ -260,7 +262,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 
 :::
 
-![](../../assets/img/figures/02/jar.svg){fig-alt="Um pote transparente cheio de chocolates" style="height: 380px; display: block; margin: 0.5em auto 0"}
+[Foto: Kauê de Sousa]{.credit .left}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
