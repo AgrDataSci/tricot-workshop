@@ -7,11 +7,11 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 7db2073
+source-commit: f9cdf32
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/malawi-groundnut-evaluation.jpg" background-size="cover" background-position="center 60%" .photo}
+## {background-image="../../assets/img/photos/laos-trait-scoring.jpg" background-size="cover" background-position="center 40%" .photo}
 
 [Desta vez, vocês escolhem as características.]{.band .bottom}
 
@@ -61,7 +61,7 @@ Discutir
 
 ## Regras para uma boa avaliação {.split}
 
-![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Regras para uma boa avaliação"}
+![](../../assets/img/photos/malawi-groundnut-evaluation.jpg){.half fig-alt="Participantes de um treinamento avaliam plantas de amendoim em vasos e registram nos celulares, Malawi"}
 
 ::: {.right}
 - Uma característica por vez

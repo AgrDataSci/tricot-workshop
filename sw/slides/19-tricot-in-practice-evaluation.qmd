@@ -7,11 +7,11 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 7db2073
+source-commit: f9cdf32
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/malawi-groundnut-evaluation.jpg" background-size="cover" background-position="center 60%" .photo}
+## {background-image="../../assets/img/photos/laos-trait-scoring.jpg" background-size="cover" background-position="center 40%" .photo}
 
 [Safari hii, ninyi mnachagua sifa.]{.band .bottom}
 
@@ -61,7 +61,7 @@ Jadili
 
 ## Kanuni za tathmini nzuri {.split}
 
-![](../../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Kanuni za tathmini nzuri"}
+![](../../assets/img/photos/malawi-groundnut-evaluation.jpg){.half fig-alt="Washiriki wa mafunzo wanatathmini mimea ya karanga kwenye vyungu na kurekodi kwenye simu zao, Malawi"}
 
 ::: {.right}
 - Sifa moja kwa wakati
