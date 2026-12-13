@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: d0a6b43
+source-commit: 49b1f84
 translation: draft
 ---
 
@@ -36,7 +36,7 @@ Utafiti unaofanywa kwa ushiriki wa umma, kama watafiti wa kujitolea wasio wataal
 
 [Majaribio shambani]{.cap}
 
-Teknolojia zinazojaribiwa katika hali halisi za shamba
+Kumbukumbu za ukamuaji wanazoweka wafugaji kwa matumizi yao hulisha uzalishaji wa ng'ombe wa maziwa
 :::
 ::: {}
 ![](../../assets/img/photos/smart-phone.jpg){fig-alt="Mwanamke akitumia kishikwambi shambani"}
@@ -58,10 +58,10 @@ Wakulima kama washiriki hai katika utafiti
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>[Citizen science, Wikipedia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>[Citizen science, Wikipedia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
 
 ::: notes
-Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katika uboreshaji wa mazao kupitia simu za mkononi, akihamasishwa na sayansi ya raia mtandaoni, ili wakulima wengi watathmini na kubadilishana mbegu.
+Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katika uboreshaji wa mazao kupitia simu za mkononi, akihamasishwa na sayansi ya raia mtandaoni, ili wakulima wengi watathmini na kubadilishana mbegu. Ng'ombe wa maziwa walikuwa miongoni mwa mafanikio ya mwanzo na makubwa zaidi ya utabiri wa kijenomu. Sehemu ya mafanikio hayo ilitokana na kumbukumbu za ukamuaji, ambazo wafugaji huweka kwa usimamizi wao wenyewe na ambazo huwapa wazalishaji data kutoka mazingira mengi. Katika uzalishaji wa mazao, programu hulipia upimaji wote wa sifa, jambo linalopunguza idadi ya mazingira lengwa ambayo uteuzi unaweza kuwakilisha. tricot hufanya kazi kama kumbukumbu za ukamuaji. Wakulima hutathmini kwa manufaa yao wenyewe, na data hulisha uzalishaji (de Sousa et al. 2021).
 :::
 
 ## Tathmini ya watumiaji, kama utafiti wa soko

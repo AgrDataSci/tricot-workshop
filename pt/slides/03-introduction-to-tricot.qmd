@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: d0a6b43
+source-commit: 49b1f84
 translation: draft
 ---
 
@@ -36,7 +36,7 @@ Pesquisa com a participação do público em geral, como pesquisadores amadores 
 
 [Ensaios na propriedade]{.cap}
 
-Tecnologias testadas em condições reais
+Os registros de ordenha que os produtores fazem para si alimentam o melhoramento leiteiro
 :::
 ::: {}
 ![](../../assets/img/photos/smart-phone.jpg){fig-alt="Mulher usando um tablet no campo"}
@@ -58,10 +58,10 @@ Os agricultores como participantes ativos da pesquisa
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>[Citizen science, Wikipédia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>[Citizen science, Wikipédia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
 
 ::: notes
-A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de culturas pelo celular, inspirado na ciência cidadã on-line, para que muitos agricultores avaliem e compartilhem sementes.
+A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de culturas pelo celular, inspirado na ciência cidadã on-line, para que muitos agricultores avaliem e compartilhem sementes. O gado leiteiro foi um dos primeiros e maiores sucessos da predição genômica. Parte desse sucesso veio dos registros de ordenha, que os produtores fazem para o próprio manejo e que dão aos melhoristas dados de uma ampla gama de ambientes. No melhoramento de plantas o programa paga toda a fenotipagem, o que limita quantos ambientes-alvo a seleção consegue representar. O tricot funciona como os registros de ordenha. Os agricultores avaliam para o próprio benefício, e os dados alimentam o melhoramento (de Sousa et al. 2021).
 :::
 
 ## Uma avaliação de usuários, como em marketing
