@@ -183,7 +183,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
-| vegetable-market-above.jpg | Vegetable market seen from above, a seller and a buyer over many kinds of produce | Krishnasis Ghosh | any | ask |
+| vegetable-market-above.jpg | Vegetable market seen from above, a seller and a buyer over many kinds of produce | Krishnasis Ghosh (CC BY) | any | yes |
 | vietnam-paddy-field.jpg | Paddy fields after transplanting, farmers at work, Vietnam | Mohri, UN-CECAR, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paddy_field,_Vietnam.jpg) (CC BY 2.0) | any | yes |
 | woman-potato-field.jpg | Woman smiling in front of a potato field | Bioversity International | small | yes |
 | woman-records-bean-field.jpg | Woman with record sheets in a bean field | Bioversity International | any | yes |
