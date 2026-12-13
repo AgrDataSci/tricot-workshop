@@ -83,6 +83,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | honduras-bean-abc.jpg | Bean field with plots A, B and C outlined next to the main plot | Jonathan Steinke | any | yes |
 | honduras-bean-hillside.jpg | Farmer standing beside bean plots on a hillside | Jonathan Steinke | small | yes |
 | honduras-farmer-plots.jpg | Farmer holding an observation card among bean plots A, B and C | Jonathan Steinke | any | yes |
+| honduras-farmers-observation-sheets.jpg | Farmers in a bean trial reading observation sheets together, Honduras, warm tint | Jonathan Steinke | any | yes |
 | honduras-feedback-meeting.jpg | Farmers around a table with bean samples, reading their trial results at a training meeting | Jonathan Steinke | any | yes |
 | honduras-observation-card.jpg | Hand marking a Spanish observation card, close | Jonathan Steinke | any | yes |
 | honduras-plot-labels.jpg | Bottle labels A and B on stakes at the edge of bean plots | Jonathan Steinke | small | yes |
@@ -94,6 +95,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | india-women-farmers.jpg | Group of women farmers holding baskets of red chillies, Karnataka, India | Asian Development Bank, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_group_of_Indian_women_farmers_Karnataka_Spice_Value_Chain_Development_2015.jpg) (CC BY 2.0) | any | yes |
 | lablab-pods.jpg | Lablab (hyacinth bean) pods and pink flowers on the vine | Kauê de Sousa | small | no |
 | laos-market.jpg | Roadside fruit market under umbrellas below forested hills, Laos, portrait | Kauê de Sousa | any | no |
+| laos-plot-setup-slope.jpg | Farmers setting up tricot plots, marked A, B and C, on a forested slope, Laos, cropped to remove a watermark | Ammaly Phengvilaysouk | any | ask |
 | laos-trait-scoring.jpg | Farmers stand at a wall of trait cards and add sticky notes to score each trait, Laos | Kauê de Sousa | any | no |
 | laos-workshop-circle.jpg | tricot workshop in Laos, facilitator explaining to a standing circle | Kauê de Sousa | any | no |
 | laos-workshop-presenter.jpg | tricot workshop in Laos, partner presenting the trial setting in Lao | Kauê de Sousa | any | no |
