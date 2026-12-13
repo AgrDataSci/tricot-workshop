@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 6767862
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -376,7 +376,7 @@ La seudonimización reemplaza los identificadores reales con seudocódigos. El e
 
 ## Los agricultores aportan datos {.split}
 
-![](../../assets/img/photos/tanzania-22.jpg){.half fig-alt="Los agricultores aportan datos"}
+![](../../assets/img/photos/bean-plants-evaluation.jpg){.half fig-alt="Dos agricultoras evalúan plantas de frijol mientras una joven registra sus respuestas en un teléfono"}
 
 ::: {.right}
 - Consentimiento informado, derecho a retirarse
@@ -384,7 +384,7 @@ La seudonimización reemplaza los identificadores reales con seudocódigos. El e
 - Resultados de vuelta a cada agricultor
 :::
 
-[Foto: Neil Palmer]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left}
 
 ## FAIR y CARE {.split}
 

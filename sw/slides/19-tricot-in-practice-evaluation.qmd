@@ -7,11 +7,11 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 0bdddfe
+source-commit: 7db2073
 translation: draft
 ---
 
-## {background-image="../../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+## {background-image="../../assets/img/photos/malawi-groundnut-evaluation.jpg" background-size="cover" background-position="center 60%" .photo}
 
 [Safari hii, ninyi mnachagua sifa.]{.band .bottom}
 

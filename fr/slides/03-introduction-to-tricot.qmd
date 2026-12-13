@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c31678b
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -355,7 +355,7 @@ Parcelles au moment de de Sousa et al. (2024). Les 27 % comparent le coût par u
 
 ## Première fois ? Commencez par un pilote {.split}
 
-![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Première fois ? Commencez par un pilote"}
+![](../../assets/img/photos/training-pots-row-phones.jpg){.half fig-alt="Des participants à une formation notent une rangée de plantes en pot sur leur téléphone"}
 
 ::: {.right}
 - Environ 50 agriculteurs, même avec 10 à 15 variétés
@@ -372,7 +372,7 @@ Parcelles au moment de de Sousa et al. (2024). Les 27 % comparent le coût par u
 :::
 :::
 
-[Photo : Neil Palmer]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left}
 
 ::: notes
 Passez au dispositif complet à la deuxième saison, une fois que l'équipe et les agriculteurs connaissent la routine. Collez le lien dans n'importe quel assistant d'IA avec accès au web et décrivez votre essai. Il répond à partir des protocoles, des données et des flux d'analyse de maniva.

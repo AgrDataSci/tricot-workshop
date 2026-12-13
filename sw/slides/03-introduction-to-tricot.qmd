@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c31678b
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -355,7 +355,7 @@ Vipande wakati wa de Sousa et al. (2024). Asilimia 27 inalinganisha gharama kwa 
 
 ## Mara ya kwanza? Anza na majaribio ya awali {.split}
 
-![](../../assets/img/photos/tanzania-01.jpg){.half fig-alt="Mara ya kwanza? Anza na majaribio ya awali"}
+![](../../assets/img/photos/training-pots-row-phones.jpg){.half fig-alt="Washiriki wa mafunzo wanatathmini safu ya mimea kwenye vyungu kwa simu zao"}
 
 ::: {.right}
 - Takriban wakulima 50, hata kwa aina 10 hadi 15
@@ -372,7 +372,7 @@ Vipande wakati wa de Sousa et al. (2024). Asilimia 27 inalinganisha gharama kwa 
 :::
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ::: notes
 Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu. Bandika kiungo kwenye msaidizi wowote wa AI wenye mtandao na eleza jaribio lako. Hujibu kutoka itifaki, data na mtiririko wa uchambuzi wa maniva.

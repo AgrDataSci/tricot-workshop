@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 6767862
+source-commit: 7db2073
 translation: draft
 ---
 
@@ -376,7 +376,7 @@ Kutumia majina bandia hubadilisha vitambulisho halisi kwa namba bandia. Kuficha 
 
 ## Wakulima ni wachangiaji wa data {.split}
 
-![](../../assets/img/photos/tanzania-22.jpg){.half fig-alt="Wakulima ni wachangiaji wa data"}
+![](../../assets/img/photos/bean-plants-evaluation.jpg){.half fig-alt="Wakulima wawili wanawake wanatathmini mimea ya maharagwe huku msichana akirekodi majibu yao kwenye simu"}
 
 ::: {.right}
 - Ridhaa baada ya kuelezwa, haki ya kujitoa
@@ -384,7 +384,7 @@ Kutumia majina bandia hubadilisha vitambulisho halisi kwa namba bandia. Kuficha 
 - Matokeo hurudi kwa kila mkulima
 :::
 
-[Picha: Neil Palmer]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left}
 
 ## FAIR na CARE {.split}
 
