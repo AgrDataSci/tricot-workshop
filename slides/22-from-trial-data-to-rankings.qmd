@@ -1,6 +1,8 @@
 ---
-title: "From ClimMob to rankings"
-description: "Get the data from ClimMob or tricot-data, turn best and worst into rankings, and check them before fitting"
+title: "From trial data to rankings"
+description: "Get the data from a trial project or tricot-data, turn best and worst into rankings, and check them before fitting"
+aliases:
+  - 22-from-climmob-to-rankings.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-36.jpg
   data-background-size: cover
@@ -232,7 +234,7 @@ A ClimMob project can hold only one question coded overall. Later overall questi
 
 ## Hands-on {.split}
 
-![](../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Chocolate tasting packages with ClimMob QR labels, pieces coded A, B and C, Arusha"}
+![](../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Chocolate tasting packages with QR labels, pieces coded A, B and C, Arusha"}
 
 ::: {.right}
 ::: {.flow .vertical}

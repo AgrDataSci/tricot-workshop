@@ -1,6 +1,6 @@
 ---
 title: "tricot in practice I. Tasting exercise"
-description: "A blind tasting with three options per participant, from packages to data in ClimMob"
+description: "A blind tasting with three options per participant, from packages to data"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/colombia-chontaduro-tasting.jpg
   data-background-size: cover
@@ -15,7 +15,7 @@ title-slide-attributes:
 [Photo: Kauê de Sousa]{.credit}
 
 ::: notes
-Chocolate tasting packages, Arusha, Tanzania, 2026. One ClimMob package per taster, pieces coded A, B and C.
+Chocolate tasting packages, Arusha, Tanzania, 2026. One package per taster, pieces coded A, B and C.
 :::
 
 ## Everybody gets a different option {.figonly}
@@ -55,7 +55,7 @@ Best and worst, trait by trait
 ::: {.step}
 [Submit]{.chev}
 
-In ClimMob
+In the app
 :::
 
 :::

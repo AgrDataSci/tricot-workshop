@@ -9,7 +9,7 @@ The workshop sessions run as one course, design first and analysis after, over o
 
 Agricultural innovation needs products tested in real conditions, with the diverse users, environments and practices that decide whether they are adopted. On-station trials miss much of that diversity. Decentralised trials test crop varieties, food products and practices directly with users, and digital tools now let them run at scale.
 
-The course follows the path of a trial with users. Students start from a case, define the problem and the users, frame the product and its market segment, and design a trial with the tricot approach in ClimMob. They then analyse tricot data with rank-based models and turn the results into decisions for breeding, seed systems and food products.
+The course follows the path of a trial with users. Students start from a case, define the problem and the users, frame the product and its market segment, and design a trial with the tricot approach. They then analyse tricot data with rank-based models and turn the results into decisions for breeding, seed systems and food products.
 
 ## Content
 
@@ -17,8 +17,8 @@ The course follows the path of a trial with users. Students start from a case, d
 |---|---|---|
 | Understand | 01 to 06 | Participation in crop improvement, the tricot approach, lessons learned, the problem behind the problem, a tasting exercise |
 | Frame | 07 to 13 | Results and decisions, what tricot can test, trial objectives, research questions, budgets |
-| Choose and design | 14 to 19 | Trial design in ClimMob, data standards and governance, FAIR data, the on-farm testing commons, an evaluation exercise |
-| Analyse | 20 to 25 | A project-oriented workflow, the Plackett-Luce model, rankings from ClimMob, options and traits, user groups, climate and pooled trials, R-Instat |
+| Choose and design | 14 to 19 | Trial design on a digital platform, data standards and governance, FAIR data, the on-farm testing commons, an evaluation exercise |
+| Analyse | 20 to 25 | A project-oriented workflow, the Plackett-Luce model, rankings from trial data, options and traits, user groups, climate and pooled trials, R-Instat |
 | Project, optional | Week 2 | A trial from tricot-data, from the research question to a written analysis and its presentation |
 
 A host can also offer the course as two credit courses, Product testing with users for sessions 01 to 19, and Data-driven experimental agriculture for sessions 20 to 25 and the project.
@@ -40,7 +40,7 @@ The student
 
 The student can
 
-- design a decentralised trial for a defined objective, and set it up in ClimMob
+- design a decentralised trial for a defined objective, and set it up on a trial platform
 - choose the options, the checks and the participants of a trial
 - manage trial data following ethical and FAIR principles
 - analyse tricot data in R or Python with a project-oriented workflow, from rankings to Plackett-Luce models and trees
@@ -60,7 +60,7 @@ Short lectures, working groups by crop where teams work on their own cases, hand
 
 ## Prerequisites and software
 
-Basic statistics. For the analysis, R or Python on a laptop, or R-Instat for a route without code. ClimMob runs in a web browser. Data collection uses ODK Collect on Android and FormShare on iPhone.
+Basic statistics. For the analysis, R or Python on a laptop, or R-Instat for a route without code. The trial platform, ClimMob today, runs in a web browser. Data collection uses ODK Collect on Android and FormShare on iPhone.
 
 ## Assessment
 

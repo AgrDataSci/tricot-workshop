@@ -17,7 +17,7 @@ title: "Run a workshop"
 | Length | Keep |
 |---|---|
 | Half a day | 01, 03, 05 and a working group by crop |
-| Two days | Understand and Frame, with one ClimMob session |
+| Two days | Understand and Frame, with one session on digital tools |
 | Four days | All sessions in three days, and a half day for the project teams to plan |
 | Analyse workshop | Sessions 20 to 25 in one day after the first trial, and an optional second day on the team's own trial |
 | Full course for students | One week with design and analysis, and an optional second week for a project on a trial from tricot-data |

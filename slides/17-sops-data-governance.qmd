@@ -230,7 +230,7 @@ Breeding networks agree what farmers can assess on-farm
 ::: {.step}
 [Template]{.chev}
 
-Built in ClimMob in English, with Crop Ontology terms
+Built as a trial template in English, with Crop Ontology terms
 :::
 
 ::: {.step}
@@ -256,7 +256,7 @@ Zenodo keeps versions and gives the citation
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Start with GloMIP, the traits in the target product profiles. Agree with the breeding networks, such as CGIAR Breeding for Tomorrow, on what farmers can assess on-farm. Build and curate the template in ClimMob, with English as the base language. The Crop Ontology bridges ClimMob terms and the breeding terms of the Enterprise Breeding System, so the data can be integrated. Translate and curate. The ClimMob API generates the PDF, published on ClimMob.net/blog. Zenodo archives each version and gives a formal citation.
+Start with GloMIP, the traits in the target product profiles. Agree with the breeding networks, such as CGIAR Breeding for Tomorrow, on what farmers can assess on-farm. Build and curate the template on the trial platform, with English as the base language. The Crop Ontology bridges ClimMob terms and the breeding terms of the Enterprise Breeding System, so the data can be integrated. Translate and curate. The ClimMob API generates the PDF, published on ClimMob.net/blog. Zenodo archives each version and gives a formal citation.
 :::
 
 ## Protocols published on Zenodo
@@ -266,13 +266,13 @@ Start with GloMIP, the traits in the target product profiles. Agree with the bre
 
 - A DOI for each crop protocol
 - Every author credited by role
-- Generated from the ClimMob template
+- Generated from the trial template
 :::
 
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-The protocol is not just a document. Breeding networks first agree on what to measure on-farm, that is encoded as a ClimMob template, variables are linked through the Crop Ontology, and the PDF is generated from the template. The PDF is one view of a standardized data model. Researchers, data curator, data manager and editor each appear with their role.
+The protocol is not just a document. Breeding networks first agree on what to measure on-farm, that is encoded as a trial template, variables are linked through the Crop Ontology, and the PDF is generated from the template. The PDF is one view of a standardized data model. Researchers, data curator, data manager and editor each appear with their role.
 :::
 
 ## One variety, three names
@@ -311,7 +311,7 @@ The protocol is not just a document. Breeding networks first agree on what to me
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
 ::: notes
-Cassava example. The Crop Ontology gives each breeders variable a unique identifier. ClimMob and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
+Cassava example. The Crop Ontology gives each breeders variable a unique identifier. The trial platform and the breeding systems describe observations with the same trait definitions while keeping their own methods and scales.
 :::
 
 ## Personal identifiable information {.iconcards}
@@ -334,7 +334,7 @@ Names, phone numbers, e-mail, GPS coordinates
 :::
 
 ::: {.card .alt}
-[How ClimMob protects it]{.ch}
+[How the platform protects it]{.ch}
 
 ::: {.ico}
 ![](../assets/img/icons/pseudonymization.svg){fig-alt=""}

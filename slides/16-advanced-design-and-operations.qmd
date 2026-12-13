@@ -1,6 +1,8 @@
 ---
-title: "ClimMob advanced design and operations"
+title: "Advanced design and operations"
 description: "Running a live trial, troubleshooting, documentation, sharing and the API"
+aliases:
+  - 16-climmob-advanced.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover

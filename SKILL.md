@@ -1,6 +1,6 @@
 ---
 name: tricot-workshop
-description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, ClimMob, trial design or data governance, or wants to treat product testing with users as a design process that starts from the farmers' problem.
+description: Use when a user plans, adapts or runs a tricot workshop or training, prepares session slides on tricot, trial design, digital tools or data governance, or wants to treat product testing with users as a design process that starts from the farmers' problem.
 ---
 
 # Experimental Design Workshop
@@ -12,6 +12,8 @@ Open materials from the AgrDataSci team for a workshop where teams work on their
 ## Names
 
 Write maniva and tricot in lowercase, always. That holds in headings, table cells, lists and at the start of a sentence, so never write "Maniva" or "Tricot". tricot stands for triadic comparison of technology options. Quote published titles exactly as printed.
+
+Name ClimMob only where the tool itself is needed: code, API steps, account setup, links and citations, and facts about how existing data and SOPs were made. Elsewhere write trial platform, trial data or digital tools, because the platform may change.
 
 ## The design process
 

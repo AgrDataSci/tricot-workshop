@@ -1,6 +1,6 @@
 ---
 title: "Reading the results"
-description: "A recap and a guided reading of the ClimMob report from the tasting exercise"
+description: "A recap and a guided reading of the results report from the tasting exercise"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## Reading the ClimMob report
+## Reading the results report
 
 | Section | Tells you |
 |---|---|

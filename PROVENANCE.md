@@ -12,7 +12,7 @@ One part of it is published as a course in its own repository, [Analysis of expe
 |---|---|
 | 02 Project-oriented workflow | 20 Setting up an analysis project |
 | 04 Introduction to the Plackett-Luce model | 21 The Plackett-Luce model |
-| 05 tricot rankings into Plackett-Luce rankings, 06 ClimMob in R | 22 From ClimMob to rankings |
+| 05 tricot rankings into Plackett-Luce rankings, 06 ClimMob in R | 22 From trial data to rankings |
 | 07 Visualization and summary | 23 Which options, and which traits |
 | 08 Plackett-Luce trees | 24 Who prefers what, and where |
 | 03 Short introduction to R | Left out, the track is for people who already use R or Python |

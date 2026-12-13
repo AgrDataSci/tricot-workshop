@@ -1,6 +1,6 @@
 ---
 title: "Introduction to the tricot approach"
-description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of ClimMob"
+description: "Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of digital tools"
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
@@ -66,7 +66,7 @@ The idea goes back to van Etten (2011), who proposed crowdsourcing crop improvem
 ![](../assets/img/figures/03/tricot-workflow.svg){.full-fig fig-alt="tricot workflow from design to feedback"}
 
 ::: notes
-Design in ClimMob, add the options, and let ClimMob assign three options to each farm in a balanced way. Blind packages go to registered farmers, who grow the trial and rank the options. ClimMob joins the rankings with other data, and the results go back to every farmer, who learns which option was A, B and C.
+Design the trial on a digital platform, add the options, and let the platform assign three options to each farm in a balanced way. Blind packages go to registered farmers, who grow the trial and rank the options. The platform joins the rankings with other data, and the results go back to every farmer, who learns which option was A, B and C.
 :::
 
 ## Incomplete block design
@@ -161,7 +161,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 
 [Photo: Neil Palmer]{.credit}
 
-## {background-image="../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Three ClimMob seed packages with QR codes"}
+## {background-image="../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Three seed packages with QR codes"}
 
 [Photo: Neil Palmer]{.credit}
 
