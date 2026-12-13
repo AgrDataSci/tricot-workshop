@@ -1,9 +1,15 @@
-"""Draw assets/img/photos/tricot-collage.jpg, five photos in curved panels.
+"""Draw the photo collages, five photos in curved panels with one shared layout.
 
-Market from above in Asia (Krishnasis Ghosh, CC BY), farmers with amaranth in Benin,
-a walk in a rice field in Colombia and a farmer with an enumerator in Tanzania
-(Neil Palmer), and farmers reading their results in Honduras (Jonathan Steinke).
-Photos are only scaled and cropped, never retouched. Credit them wherever the
+tricot-collage.jpg, for the home page, the README and session 01: a market from
+above in Asia (Krishnasis Ghosh), farmers with amaranth in Benin, a walk in a rice
+field in Colombia and a farmer with an enumerator in Tanzania (Neil Palmer), and
+farmers reading their results in Honduras (Jonathan Steinke).
+
+abc-collage.jpg, for session 03: three options A, B and C in India (Rashmi Yadav),
+Nigeria (Abolore Bello), Ecuador (Kauê de Sousa), Honduras (Jonathan Steinke) and
+Benin (Neil Palmer).
+
+Photos are only scaled and cropped, never retouched. Credit them wherever a
 collage is shown, as in assets/img/photos/CREDITS.md.
 Run from the repository root: python3 script/tricot-collage.py
 """
@@ -28,29 +34,44 @@ V = bez((0, 520), (200, 480), (430, 465), B)
 HC = bez(A, (1620, 575), (1780, 545), (1920, 530))
 rev = lambda c: c[::-1]
 
-# panel outline, photo, scale and position of the photo's top left corner
-panels = [
-    ([(0, 0)] + L1 + rev(V), 'vegetable-market-above.jpg', 0.72, -622.4, -171.2),
-    (V + L2 + [(0, 1080)], 'benin-32.jpg', 0.6, -160, 441),
-    (L1 + L2 + rev(R2) + rev(R1), 'colombia-rice-walk.jpg', 0.9035, 40.6, 0),
-    ([(1920, 0), (1920, 530)] + rev(HC) + rev(R1), 'tanzania-19.jpg', 0.5302, 1128.8, 0),
-    (HC + [(1920, 1080)] + rev(R2), 'honduras-feedback-meeting.jpg', 0.7722, 900, 528.1),
-]
+TL = [(0, 0)] + L1 + rev(V)
+BL = V + L2 + [(0, 1080)]
+CENTRE = L1 + L2 + rev(R2) + rev(R1)
+TR = [(1920, 0), (1920, 530)] + rev(HC) + rev(R1)
+BR = HC + [(1920, 1080)] + rev(R2)
 
-out = Image.new('RGB', (W, H), 'white')
-for poly, name, s, ox, oy in panels:
-    im = ImageOps.exif_transpose(Image.open(P + name)).convert('RGB')
-    im = im.resize((math.ceil(im.width * s) + 1, math.ceil(im.height * s) + 1), Image.LANCZOS)
-    layer = Image.new('RGB', (W, H))
-    layer.paste(im, (int(round(ox)), int(round(oy))))
+# for each collage: panel, photo, scale and position of the photo's top left corner
+COLLAGES = {
+    'tricot-collage.jpg': [
+        (TL, 'vegetable-market-above.jpg', 0.72, -622.4, -171.2),
+        (BL, 'benin-32.jpg', 0.6, -160, 441),
+        (CENTRE, 'colombia-rice-walk.jpg', 0.9035, 40.6, 0),
+        (TR, 'tanzania-19.jpg', 0.5302, 1128.8, 0),
+        (BR, 'honduras-feedback-meeting.jpg', 0.7722, 900, 528.1),
+    ],
+    'abc-collage.jpg': [
+        (TL, 'india-abc.jpg', 1.024, -160, 0),
+        (BL, 'nigeria-cassava-abc.jpg', 0.7, -126, 446),
+        (CENTRE, 'bean-plants-evaluation.jpg', 0.6199, 365.1, -407.8),
+        (TR, 'honduras-farmer-plots.jpg', 0.7158, 917.8, 0),
+        (BR, 'benin-35.jpg', 1.0, 620, 470),
+    ],
+}
+
+for outname, panels in COLLAGES.items():
+    out = Image.new('RGB', (W, H), 'white')
+    for poly, name, s, ox, oy in panels:
+        im = ImageOps.exif_transpose(Image.open(P + name)).convert('RGB')
+        im = im.resize((math.ceil(im.width * s) + 1, math.ceil(im.height * s) + 1), Image.LANCZOS)
+        layer = Image.new('RGB', (W, H))
+        layer.paste(im, (int(round(ox)), int(round(oy))))
+        mask = Image.new('L', (W * S, H * S), 0)
+        ImageDraw.Draw(mask).polygon([(x * S, y * S) for x, y in poly], fill=255)
+        out.paste(layer, (0, 0), mask.resize((W, H), Image.LANCZOS))
+    # white curved dividers
     mask = Image.new('L', (W * S, H * S), 0)
-    ImageDraw.Draw(mask).polygon([(x * S, y * S) for x, y in poly], fill=255)
-    out.paste(layer, (0, 0), mask.resize((W, H), Image.LANCZOS))
-
-# white curved dividers
-mask = Image.new('L', (W * S, H * S), 0)
-d = ImageDraw.Draw(mask)
-for c in [L1, L2, R1, R2, V, HC]:
-    d.line([(x * S, y * S) for x, y in c], fill=255, width=11 * S, joint='curve')
-out.paste(Image.new('RGB', (W, H), 'white'), (0, 0), mask.resize((W, H), Image.LANCZOS))
-out.save(P + 'tricot-collage.jpg', quality=85)
+    d = ImageDraw.Draw(mask)
+    for c in [L1, L2, R1, R2, V, HC]:
+        d.line([(x * S, y * S) for x, y in c], fill=255, width=11 * S, joint='curve')
+    out.paste(Image.new('RGB', (W, H), 'white'), (0, 0), mask.resize((W, H), Image.LANCZOS))
+    out.save(P + outname, quality=85)

@@ -6,6 +6,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 
 | File | Description | Credit | Use | Reports |
 |---|---|---|---|---|
+| abc-collage.jpg | Five photos in curved panels of tricot trials with three options A, B and C, in India, Nigeria, Ecuador, Honduras and Benin. Drawn by script/tricot-collage.py | Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer | any | no |
 | bean-diversity.jpg | Woman smiling, holding a basket of many bean varieties | Georgina Smith (CIAT) | small | yes |
 | bean-plants-evaluation.jpg | Two women farmers evaluate bean plants in three bags while a young woman records their answers on a phone, Ecuador, portrait | Kauê de Sousa | any | no |
 | bean-seed-bags-pickup.jpg | Bags of bean seed from trial plots, labelled by plot and variety, on the tailgate of a pickup | Kauê de Sousa | any | no |
