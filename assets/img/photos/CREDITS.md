@@ -179,5 +179,8 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | woman-seedling-soil.jpg | Woman holding a seedling in a handful of soil | Bioversity International | small | yes |
 | women-maize.jpg | Woman harvesting maize cobs | KALRO | small | yes |
 | workshop-laptops-icraf.jpg | Workshop participants at laptops around a long table at ICRAF, a speaker standing, portrait | Kauê de Sousa | any | no |
+| workshop-pair-laptop.jpg | Two participants working together on a trial project at a laptop, training workshop | Kauê de Sousa | any | no |
+| workshop-room-laptops.jpg | Participants at laptops in a training room at ICRAF, cropped to leave out the projected slide, portrait | Kauê de Sousa | any | no |
+| workshop-team-laptops.jpg | A team around laptops working on a trial project, training workshop, participant name on screen blurred | Kauê de Sousa | any | no |
 
 `maize-seed-shop.jpg` comes from Rutsaert et al. (2023) Future market segments for hybrid maize in East Africa, CIMMYT, <https://hdl.handle.net/10883/22467>. The `groundnut-*` photos come from Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania, CIMMYT, <https://hdl.handle.net/10883/22773>. The report does not name the photographers, so the slides credit the report.

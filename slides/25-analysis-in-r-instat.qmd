@@ -100,7 +100,7 @@ The two routes meet. R-Instat keeps a log of the R commands each dialog runs, so
 
 ## Hands-on {.split}
 
-![](../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Workshop group seated in a circle, Ecuador"}
+![](../assets/img/photos/workshop-pair-laptop.jpg){.half fig-alt="Two participants working together at a laptop"}
 
 ::: {.right}
 ::: {.flow .vertical}
