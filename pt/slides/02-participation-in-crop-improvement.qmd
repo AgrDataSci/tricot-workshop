@@ -2,12 +2,12 @@
 title: "A participação no melhoramento de culturas"
 description: "De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
+  data-background-image: ../../assets/img/photos/participation-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Foto: Jonathan Steinke"
+  data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 0cdf6f5
+source-commit: 9f5416c
 translation: draft
 ---
 

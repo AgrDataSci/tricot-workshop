@@ -2,12 +2,12 @@
 title: "Ushiriki katika uboreshaji wa mazao"
 description: "Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/honduras-feedback-meeting.jpg
+  data-background-image: ../../assets/img/photos/participation-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Jonathan Steinke"
+  data-credit: "Picha: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 0cdf6f5
+source-commit: 9f5416c
 translation: draft
 ---
 
