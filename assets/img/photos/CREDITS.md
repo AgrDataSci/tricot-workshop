@@ -102,6 +102,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
 | mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
 | nepal-rice-field.jpg | Rice field before harvest below a forested slope and a suspension bridge, Nepal | Kauê de Sousa | any | no |
+| nepal-rice-panicle.jpg | Hand holding rice panicles in a field near harvest, Pokhara, Nepal, 2019, portrait | Kauê de Sousa | any | no |
 | nepal-rice-seedbank.jpg | Rice landrace panicles labelled in Nepali at a community seed bank, Nepal | Kauê de Sousa | any | no |
 | nepal-rice-terraces.jpg | Rice terraces above a lake and valley, Nepal, portrait | Kauê de Sousa | any | no |
 | nigeria-cassava-abc.jpg | Couple standing behind cassava roots from plots A, B and C | Abolore Bello | any | yes |
