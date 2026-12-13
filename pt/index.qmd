@@ -3,7 +3,7 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: fc1be10
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -52,7 +52,7 @@ Por que usar o tricot, como funciona e como identificar o problema real.
 | **A participação no melhoramento de plantas**<br>[De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel das ferramentas digitais.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
 | **Lições aprendidas com o tricot**<br>[O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
-| **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa. Termina com Grupos de trabalho por cultura I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| **Reformular o problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa. Termina com Grupos de trabalho por cultura I.]{.muted} | 20 | [abrir](slides/05-reframing-the-problem.qmd) |
 | **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Enquadrar

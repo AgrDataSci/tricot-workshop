@@ -3,7 +3,7 @@ title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
 subtitle: "Warsha kwa kutumia mbinu ya tricot"
 toc: false
 source: index.qmd
-source-commit: fc1be10
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -52,7 +52,7 @@ Kwa nini tricot, inavyofanya kazi, na chanzo halisi cha tatizo.
 | **Ushiriki katika uboreshaji wa mazao**<br>[Kutoka Fisher na Gosset hadi ushiriki wa wakulima na majaribio yaliyotawanyika.]{.muted} | 30 | [fungua](slides/02-participation-in-crop-improvement.qmd) |
 | **Utangulizi wa mbinu ya tricot**<br>[Ulinganisho wa chaguo tatu, vitalu pungufu, wakulima kama washiriki katika sayansi ya wananchi na nafasi ya zana za kidijitali.]{.muted} | 30 | [fungua](slides/03-introduction-to-tricot.qmd) |
 | **Mafunzo kutoka tricot**<br>[Kile ambacho miaka kumi ya majaribio ya tricot imeonyesha, kwa mifano kutoka Tanzania na nchi nyingine.]{.muted} | 40 | [fungua](slides/04-lessons-learned.qmd) |
-| **Tatizo lililo nyuma ya tatizo**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo. Kinamalizika na Vikundi vya kazi kwa zao I.]{.muted} | 20 | [fungua](slides/05-problem-behind-the-problem.qmd) |
+| **Kuliangalia tatizo upya**<br>[Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo. Kinamalizika na Vikundi vya kazi kwa zao I.]{.muted} | 20 | [fungua](slides/05-reframing-the-problem.qmd) |
 | **tricot kwa vitendo I. Zoezi la kuonja**<br>[Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data.]{.muted} | 50 | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Kufafanua

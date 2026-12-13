@@ -1,13 +1,15 @@
 ---
-title: "Tatizo lililo nyuma ya tatizo"
+title: "Kuliangalia tatizo upya"
 description: "Hadithi tatu ambapo tatizo lililoripotiwa halikuwa tatizo halisi, na zana za kubaini chanzo"
+aliases:
+  - 05-problem-behind-the-problem.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
-source: slides/05-problem-behind-the-problem.qmd
-source-commit: 6767862
+source: slides/05-reframing-the-problem.qmd
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -139,7 +141,7 @@ Viuatilifu vya asili hutibu dalili. Picha inaonyesha matunda ya mchikichi wa pic
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 
 ::: notes
-Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
+Katika utafiti wa usanifu, hatua hii huitwa kuliangalia tatizo upya (Wedell-Wedellsborg 2017, Harvard Business Review). Wakulima hujibu kwanza, wataalamu baadaye. van Asten na wenzake wanaonyesha sababu tatu kwa nini uchunguzi wa wakulima na watafiti hutofautiana. Hakuna upande unaoona mfumo wote, wanatumia vipimo tofauti vya rejea, na jinsi tunavyouliza kunaweza kuwafanya wakulima watoe jibu wanalodhani litawaletea faida.
 :::
 
 ## Uliza kwa nini, mara tano

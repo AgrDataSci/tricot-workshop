@@ -2,7 +2,7 @@
 title: "Objetivos da oficina e o processo de design"
 description: "Por que a oficina é um processo de design com o tricot integrado, e com o que cada equipe sai"
 source: slides/01-workshop-objectives.qmd
-source-commit: fc1be10
+source-commit: 68b4674
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -45,7 +45,7 @@ title-slide-attributes:
 ::: {.step}
 [Compreender]{.chev}
 
-Por que tricot, e o problema por trás do problema
+Por que tricot, e a reformulação do problema
 :::
 
 ::: {.step}

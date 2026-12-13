@@ -2,7 +2,7 @@
 title: "Ratiba ya mfano"
 subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
 source: agenda.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -30,7 +30,7 @@ Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fung
 | 10:30 | Ushiriki katika uboreshaji wa mazao | MwezeshajiWarsha | [fungua](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Utangulizi wa mbinu ya tricot | MwezeshajiWarsha | [fungua](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Mafunzo kutoka tricot katika nchi mwenyeji na nchi nyingine | MwezeshajiWarsha | [fungua](slides/04-lessons-learned.qmd) |
-| 13:30 | Tatizo lililo nyuma ya tatizo, na Vikundi vya kazi kwa zao I | MwezeshajiWarsha, wawezeshaji wa vikundi | [fungua](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | Kuliangalia tatizo upya, na Vikundi vya kazi kwa zao I | MwezeshajiWarsha, wawezeshaji wa vikundi | [fungua](slides/05-reframing-the-problem.qmd) |
 | 15:10 | tricot kwa vitendo I. Kuonja chokoleti | MwezeshajiWarsha | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Kufunga | | |
 

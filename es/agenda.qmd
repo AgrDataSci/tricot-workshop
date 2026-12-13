@@ -2,7 +2,7 @@
 title: "Agenda de ejemplo"
 subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
 source: agenda.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -30,7 +30,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 | 10:30 | La participación en el mejoramiento de cultivos | FacilitadorTaller | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introducción al enfoque tricot | FacilitadorTaller | [abrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lecciones aprendidas de tricot en el país anfitrión y otros países | FacilitadorTaller | [abrir](slides/04-lessons-learned.qmd) |
-| 13:30 | El problema detrás del problema, y Grupos de trabajo por cultivo I | FacilitadorTaller, facilitadores de grupo | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | Reformular el problema, y Grupos de trabajo por cultivo I | FacilitadorTaller, facilitadores de grupo | [abrir](slides/05-reframing-the-problem.qmd) |
 | 15:10 | tricot en la práctica I. Degustación de chocolate | FacilitadorTaller | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Cierre | | |
 

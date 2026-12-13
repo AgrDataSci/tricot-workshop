@@ -2,7 +2,7 @@
 title: "Description du cours"
 subtitle: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs, en cours complet pour étudiants"
 source: course.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent
 
 | Partie | Séances | Contenu |
 |---|---|---|
-| Comprendre | 01 à 06 | La participation dans l'amélioration des cultures, l'approche tricot, les leçons apprises, le problème derrière le problème, un exercice de dégustation |
+| Comprendre | 01 à 06 | La participation dans l'amélioration des cultures, l'approche tricot, les leçons apprises, le recadrage du problème, un exercice de dégustation |
 | Cadrer | 07 à 13 | Résultats et décisions, ce que tricot peut tester, objectifs de l'essai, questions de recherche, budgets |
 | Choisir et concevoir | 14 à 19 | La conception de l'essai sur une plateforme numérique, normes et gouvernance des données, données FAIR, les communs de l'expérimentation en milieu paysan, un exercice d'évaluation |
 | Analyser | 20 à 25 | Un flux de travail par projet, le modèle de Plackett-Luce, les classements à partir des données d'essai, options et caractères, groupes d'utilisateurs, climat et essais regroupés, R-Instat |

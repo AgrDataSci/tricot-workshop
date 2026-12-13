@@ -2,7 +2,7 @@
 title: "Programme type"
 subtitle: "Lieu, du JJ/MM au JJ/MM AAAA, Ville, Pays"
 source: agenda.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -30,7 +30,7 @@ Trois programmes utilisent les mêmes séances. Choisissez-en un dans le tableau
 | 10:30 | La participation dans l'amélioration des cultures | FacilitateurAtelier | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introduction à l'approche tricot | FacilitateurAtelier | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Leçons tirées de tricot dans le pays hôte et ailleurs | FacilitateurAtelier | [ouvrir](slides/04-lessons-learned.qmd) |
-| 13:30 | Le problème derrière le problème, et Groupes de travail par culture I | FacilitateurAtelier, facilitateurs des groupes | [ouvrir](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | Recadrer le problème, et Groupes de travail par culture I | FacilitateurAtelier, facilitateurs des groupes | [ouvrir](slides/05-reframing-the-problem.qmd) |
 | 15:10 | tricot en pratique I. Dégustation de chocolat | FacilitateurAtelier | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Clôture | | |
 

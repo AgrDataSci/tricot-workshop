@@ -2,7 +2,7 @@
 title: "Descrição do curso"
 subtitle: "Planejamento de experimentos agroalimentares com agricultores e consumidores, como curso completo para estudantes"
 source: course.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ O curso segue o caminho de um ensaio com usuários. Os estudantes partem de um c
 
 | Parte | Sessões | Conteúdo |
 |---|---|---|
-| Compreender | 01 a 06 | A participação no melhoramento de cultivos, a abordagem tricot, lições aprendidas, o problema por trás do problema, um exercício de degustação |
+| Compreender | 01 a 06 | A participação no melhoramento de cultivos, a abordagem tricot, lições aprendidas, a reformulação do problema, um exercício de degustação |
 | Enquadrar | 07 a 13 | Resultados e decisões, o que o tricot pode testar, objetivos do ensaio, perguntas de pesquisa, orçamentos |
 | Escolher e estruturar | 14 a 19 | O planejamento do ensaio numa plataforma digital, padrões e governança de dados, dados FAIR, os bens comuns dos ensaios em propriedade, um exercício de avaliação |
 | Analisar | 20 a 25 | Um fluxo de trabalho por projeto, o modelo de Plackett-Luce, rankings a partir dos dados do ensaio, opções e características, grupos de usuários, clima e ensaios combinados, R-Instat |

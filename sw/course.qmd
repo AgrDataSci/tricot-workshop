@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: 6767862
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua 
 
 | Sehemu | Vipindi | Maudhui |
 |---|---|---|
-| Kuelewa | 01 hadi 06 | Ushiriki katika uboreshaji wa mazao, mbinu ya tricot, mafunzo tuliyopata, tatizo nyuma ya tatizo, zoezi la kuonja |
+| Kuelewa | 01 hadi 06 | Ushiriki katika uboreshaji wa mazao, mbinu ya tricot, mafunzo tuliyopata, kuliangalia tatizo upya, zoezi la kuonja |
 | Kufafanua | 07 hadi 13 | Matokeo na maamuzi, kile tricot inaweza kupima, malengo ya jaribio, maswali ya utafiti, bajeti |
 | Kuchagua na kusanifu | 14 hadi 19 | Usanifu wa jaribio kwenye jukwaa la kidijitali, viwango na usimamizi wa data, data za FAIR, rasilimali za pamoja za majaribio shambani, zoezi la tathmini |
 | Kuchambua | 20 hadi 25 | Mtiririko wa kazi kwa mradi, modeli ya Plackett-Luce, upangaji wa daraja kutoka data za jaribio, machaguo na sifa, makundi ya watumiaji, hali ya hewa na majaribio yaliyounganishwa, R-Instat |

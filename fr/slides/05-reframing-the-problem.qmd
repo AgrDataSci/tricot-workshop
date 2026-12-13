@@ -1,13 +1,15 @@
 ---
-title: "Le problème derrière le problème"
+title: "Recadrer le problème"
 description: "Trois histoires où le problème signalé n'était pas le vrai, et des outils pour trouver la cause"
+aliases:
+  - 05-problem-behind-the-problem.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
-source: slides/05-problem-behind-the-problem.qmd
-source-commit: 6767862
+source: slides/05-reframing-the-problem.qmd
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -139,7 +141,7 @@ Les biopesticides traitent le symptôme. La photo montre des fruits de palmier p
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 
 ::: notes
-Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten et ses collègues montrent trois raisons pour lesquelles les observations des agriculteurs et des chercheurs diffèrent. Aucun des deux ne voit tout le système, ils utilisent des cadres de référence différents, et la façon de poser la question peut pousser les agriculteurs à donner la réponse qui, pensent-ils, leur apportera un avantage.
+En recherche en design, cette étape s'appelle le recadrage (Wedell-Wedellsborg 2017, Harvard Business Review). Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten et ses collègues montrent trois raisons pour lesquelles les observations des agriculteurs et des chercheurs diffèrent. Aucun des deux ne voit tout le système, ils utilisent des cadres de référence différents, et la façon de poser la question peut pousser les agriculteurs à donner la réponse qui, pensent-ils, leur apportera un avantage.
 :::
 
 ## Demander pourquoi, cinq fois

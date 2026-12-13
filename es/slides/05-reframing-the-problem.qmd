@@ -1,13 +1,15 @@
 ---
-title: "El problema detrás del problema"
+title: "Reformular el problema"
 description: "Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa"
+aliases:
+  - 05-problem-behind-the-problem.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
-source: slides/05-problem-behind-the-problem.qmd
-source-commit: 6767862
+source: slides/05-reframing-the-problem.qmd
+source-commit: 68b4674
 translation: draft
 ---
 
@@ -139,7 +141,7 @@ Los bioplaguicidas tratan el síntoma. La foto muestra frutos de chontaduro en u
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 
 ::: notes
-Los agricultores responden primero, el personal técnico después. van Asten y sus colegas muestran tres razones por las que difieren las observaciones de agricultores e investigadores. Ninguno ve todo el sistema, usan marcos de referencia distintos, y la forma de preguntar puede llevar a los agricultores a dar la respuesta que creen que les traerá un beneficio.
+En la investigación en diseño, este paso se llama reformulación (Wedell-Wedellsborg 2017, Harvard Business Review). Los agricultores responden primero, el personal técnico después. van Asten y sus colegas muestran tres razones por las que difieren las observaciones de agricultores e investigadores. Ninguno ve todo el sistema, usan marcos de referencia distintos, y la forma de preguntar puede llevar a los agricultores a dar la respuesta que creen que les traerá un beneficio.
 :::
 
 ## Preguntar por qué, cinco veces

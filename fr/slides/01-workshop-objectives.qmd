@@ -2,7 +2,7 @@
 title: "Objectifs de l'atelier et démarche de conception"
 description: "Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire"
 source: slides/01-workshop-objectives.qmd
-source-commit: fc1be10
+source-commit: 68b4674
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -45,7 +45,7 @@ title-slide-attributes:
 ::: {.step}
 [Comprendre]{.chev}
 
-Pourquoi tricot, et le problème derrière le problème
+Pourquoi tricot, et le recadrage du problème
 :::
 
 ::: {.step}
