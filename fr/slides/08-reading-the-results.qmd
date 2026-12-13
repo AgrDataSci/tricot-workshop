@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: c31678b
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -53,7 +53,7 @@ Quelle option a gagné ? Le choix global suit-il le goût ou la texture ? Où le
 
 :::
 
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
 La dégustation donne un petit échantillon, donc les intervalles se chevauchent. La séance 04 montre les preuves pour la colonne de droite.

@@ -9,8 +9,8 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/11-defining-the-trial.qmd
-source-commit: fa748f3
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
@@ -261,7 +261,7 @@ Uma mulher e um homem classificam cada momento do mesmo ensaio
 
 [Pergunte a quem faz o trabalho.]{.lead}
 
-[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+[Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
 A abordagem de grupo de tarefa, dos ensaios de mandioca do IITA e do NRCRI na Nigéria. As plantas foram classificadas pelo agricultor que conduzia o ensaio, o gari e o eba pela processadora ou pelo processador da família, incluindo pessoas pagas para processar. Depois, a família escolheu junta qual variedade plantar de novo. As díades, uma mulher e um homem por ensaio, comparam os rankings de mulheres e homens nas mesmas parcelas, com a propriedade constante.
@@ -322,7 +322,7 @@ Redes de confiança criam apropriação
 
 [Convide os agricultores de volta a cada safra.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Frontiers in Sociology <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser e colegas mostram que os agricultores que entram na pesquisa participativa assumem novos papéis na família e na comunidade, e que os extensionistas que entendem essas transições mantêm os agricultores engajados. Grupos de pesquisa de mulheres, cada um responsável por várias parcelas, aumentam a participação das mulheres. Agricultores experientes ajudam os novatos no ciclo seguinte. Cairns et al. (2025) compararam 191 anfitriões de ensaios escolhidos pela extensão com uma tipologia de 2.040 propriedades de milho levantadas. Os anfitriões correspondiam aos tipos de propriedade, mas produziam mais milho que os demais, cerca de 20 a 30%. Voss et al. (2023), um projeto de milho do CIMMYT no Quênia que passou os ensaios na propriedade para o tricot e para cientistas sociais, chegou a mais da metade de mulheres como anfitriãs.

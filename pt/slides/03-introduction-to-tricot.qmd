@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 29399b4
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
@@ -50,7 +50,7 @@ Ferramentas digitais para planejamento, coleta e análise de dados
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agricultores avaliando trigo em um campo na Etiópia"}
 
-[&nbsp;]{.credit-small}
+[Foto: Yosef G Kidane]{.credit-small}
 
 [Pesquisa participativa]{.cap}
 
@@ -151,6 +151,34 @@ Nenhuma propriedade testa todas as variedades, e isso é o delineamento, não um
 - Cada agricultor recebe 3 opções, codificadas A, B e C
 - Ranqueia a melhor e a pior para cada característica
 - Opinião geral, e por quê
+:::
+
+## Seis potes, três para cada um
+
+::: {.cards}
+
+::: {.card}
+[Seu cartão]{.ch}
+
+- Três potes, codificados A, B e C
+- Circule o pote com mais e o pote com menos chocolates
+:::
+
+::: {.card .alt}
+[O grupo]{.ch}
+
+- Ninguém vê os seis potes
+- Juntos, os cartões ordenam os seis
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis potes numerados de 1 a 6, cada um com um número diferente de chocolates" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Prepare seis potes ou copos transparentes, numerados de 1 a 6, cada um com um número diferente do mesmo chocolate, por exemplo 30, 45, 60, 75, 90 e 120. Números próximos tornam o exercício mais difícil e o resultado mais convincente. Imprima um cartão por participante com o script, no idioma da sessão. Cada cartão lista três potes codificados A, B e C, como um agricultor recebe três variedades. Os participantes olham só os seus três potes, circulam o de mais e o de menos, e entregam o cartão. Um cofacilitador adiciona as letras circuladas ao arquivo CSV durante a sessão. A revelação vem antes do slide do piloto.
 :::
 
 ## Por que pedimos uma escolha
@@ -306,7 +334,7 @@ O vigor é a força com que as plantas crescem. O hábito de crescimento indica 
 ## {.treaty aria-label="tricot e o artigo 9 do Tratado Internacional sobre Recursos Fitogenéticos"}
 
 ::: {.quote}
-"A abordagem tricot ajuda a implementar o artigo 9 do Tratado Internacional sobre Recursos Fitogenéticos ao ligar conhecimento, tecnologia e capacidade entre agricultores e pesquisadores."
+"A abordagem tricot ajuda a implementar o artigo 9 do Tratado Internacional ao ligar conhecimento, tecnologia e capacidade entre agricultores e pesquisadores."
 
 [Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
@@ -372,7 +400,7 @@ O vigor é a força com que as plantas crescem. O hábito de crescimento indica 
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## O retorno aos agricultores, em números {.split .wide}
+## O retorno, em números {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Técnico de campo sorrindo enquanto conversa com um grupo de agricultoras sentadas ao ar livre"}
 
@@ -443,13 +471,41 @@ ensaios abertos no tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Foto: Jonathan Steinke]{.credit .left}
 
 ::: notes
 Parcelas na época de de Sousa et al. (2024). Os 27% comparam o custo por unidade experimental equivalente em um único estudo de caso em Ruanda, então tome como exemplo, não como regra. Repetições a partir de simulações e quatro conjuntos de dados. Número de ensaios na época da redação.
+:::
+
+## De volta aos potes
+
+::: {.cards}
+
+::: {.card}
+[O ranking do grupo]{.ch}
+
+- A partir de três potes por cartão
+- Rode o script e mostre o gráfico
+:::
+
+::: {.card .alt}
+[Abra os potes]{.ch}
+
+- Conte na frente da sala
+- Potes parecidos podem trocar de lugar, como variedades parecidas
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis potes numerados de 1 a 6, cada um com um número diferente de chocolates" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Um delineamento em blocos incompletos. Nenhum agricultor precisa testar todas as variedades.]{.lead}
+
+::: notes
+Rode primeiro o script sem os números e mostre o ranking do grupo. Depois abra os potes, conte na frente da sala e rode de novo com os números. Em geral a ordem está certa, ou só dois potes parecidos trocam de lugar. Ninguém viu os seis potes e mesmo assim os cartões os ordenaram. É o delineamento em blocos incompletos do slide anterior. Isso responde à preocupação de que os agricultores não testam todas as variedades. O modelo por trás do gráfico é o modelo de Plackett-Luce das sessões 07 e 21.
 :::
 
 ## Primeira vez? Comece com um piloto {.split}
@@ -488,7 +544,7 @@ Passe ao delineamento completo na segunda safra, quando a equipe e os agricultor
 :::
 
 ::: {.res .paper}
-[Artigo (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[A abordagem tricot, um marco ágil]{.muted}
+[Artigo (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[A abordagem tricot, um marco ágil]{.muted}
 :::
 
 ## Obrigado {.thanks background-color="#ffffff"}

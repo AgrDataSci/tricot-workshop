@@ -2,8 +2,8 @@
 title: "Descrição do curso"
 subtitle: "Planejamento de experimentos agroalimentares com agricultores e consumidores, como curso completo para estudantes"
 source: course.qmd
-source-commit: fa748f3
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 As sessões da oficina formam um só curso, primeiro o planejamento e depois a análise, em uma ou duas semanas. O curso é adequado para créditos num programa de mestrado ou doutorado. A instituição anfitriã define os créditos, a avaliação e as datas. A [programação de exemplo](agenda.qmd) mostra as duas semanas.

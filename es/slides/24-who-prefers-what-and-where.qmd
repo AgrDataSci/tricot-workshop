@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: 5513c29
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}

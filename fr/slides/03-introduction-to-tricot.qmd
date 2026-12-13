@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 29399b4
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -50,7 +50,7 @@ Des outils numériques pour la conception, la collecte et l'analyse des données
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agriculteurs évaluant du blé dans un champ en Éthiopie"}
 
-[&nbsp;]{.credit-small}
+[Photo : Yosef G Kidane]{.credit-small}
 
 [Recherche participative]{.cap}
 
@@ -151,6 +151,34 @@ Aucune ferme ne teste toutes les variétés, et c'est le dispositif, pas une lac
 - Chaque agriculteur reçoit 3 options, codées A, B et C
 - Il classe la meilleure et la pire pour chaque caractère
 - Un avis global, et pourquoi
+:::
+
+## Six bocaux, trois pour chacun
+
+::: {.cards}
+
+::: {.card}
+[Votre carte]{.ch}
+
+- Trois bocaux, codés A, B et C
+- Entourez le bocal avec le plus et celui avec le moins de chocolats
+:::
+
+::: {.card .alt}
+[La foule]{.ch}
+
+- Personne ne voit les six bocaux
+- Ensemble, les cartes classent les six
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Six bocaux numérotés de 1 à 6, chacun avec un nombre différent de chocolats" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Préparez six bocaux ou gobelets transparents, numérotés de 1 à 6, chacun avec un nombre différent du même chocolat, par exemple 30, 45, 60, 75, 90 et 120. Des nombres proches rendent l'exercice plus difficile et le résultat plus convaincant. Imprimez une carte par participant avec le script, dans la langue de la séance. Chaque carte donne trois bocaux codés A, B et C, comme un agriculteur reçoit trois variétés. Les participants regardent seulement leurs trois bocaux, entourent le plus et le moins, et rendent la carte. Un co-facilitateur ajoute les lettres entourées au fichier CSV pendant la séance. La révélation vient avant la diapositive sur le pilote.
 :::
 
 ## Pourquoi on impose un choix
@@ -306,7 +334,7 @@ La vigueur, c'est la force de croissance des plantes. Le port indique si le hari
 ## {.treaty aria-label="tricot et l'article 9 du Traité international sur les ressources phytogénétiques"}
 
 ::: {.quote}
-« L'approche tricot aide à mettre en œuvre l'article 9 du Traité international sur les ressources phytogénétiques en reliant les connaissances, les technologies et les capacités des agriculteurs et des chercheurs. »
+« L'approche tricot aide à mettre en œuvre l'article 9 du Traité international en reliant les connaissances, les technologies et les capacités des agriculteurs et des chercheurs. »
 
 [Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
@@ -372,7 +400,7 @@ La vigueur, c'est la force de croissance des plantes. Le port indique si le hari
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## Le retour aux agriculteurs, en chiffres {.split .wide}
+## Le retour, en chiffres {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Agent de terrain souriant qui parle avec un groupe d'agricultrices assises dehors"}
 
@@ -443,13 +471,41 @@ essais ouverts dans tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Photo : Jonathan Steinke]{.credit .left}
 
 ::: notes
 Parcelles au moment de de Sousa et al. (2024). Les 27 % comparent le coût par unité expérimentale équivalente dans une seule étude de cas au Rwanda, à prendre comme un exemple, pas une règle. Répétitions d'après des simulations et quatre jeux de données. Nombre d'essais au moment de la rédaction.
+:::
+
+## Retour aux bocaux
+
+::: {.cards}
+
+::: {.card}
+[Le classement de la foule]{.ch}
+
+- À partir de trois bocaux par carte
+- Lancez le script, montrez le graphique
+:::
+
+::: {.card .alt}
+[Ouvrez les bocaux]{.ch}
+
+- Comptez-les devant la salle
+- Des bocaux proches peuvent s'inverser, comme des variétés proches
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Six bocaux numérotés de 1 à 6, chacun avec un nombre différent de chocolats" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Un dispositif en blocs incomplets. Aucun agriculteur n'a besoin de tester toutes les variétés.]{.lead}
+
+::: notes
+Lancez d'abord le script sans les nombres et montrez le classement de la foule. Puis ouvrez les bocaux, comptez-les devant la salle et relancez le script avec les nombres. En général l'ordre est juste, ou seuls deux bocaux proches s'inversent. Personne n'a vu les six bocaux, et pourtant les cartes les ont classés. C'est le dispositif en blocs incomplets de la diapositive précédente. Cela répond à l'inquiétude que les agriculteurs ne testent pas toutes les variétés. Le modèle derrière le graphique est le modèle de Plackett-Luce des séances 07 et 21.
 :::
 
 ## Première fois ? Commencez par un pilote {.split}
@@ -488,7 +544,7 @@ Passez au dispositif complet à la deuxième saison, une fois que l'équipe et l
 :::
 
 ::: {.res .paper}
-[Article (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[L'approche tricot, un cadre agile]{.muted}
+[Article (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[L'approche tricot, un cadre agile]{.muted}
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

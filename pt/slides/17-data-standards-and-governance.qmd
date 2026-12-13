@@ -9,8 +9,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 7db2073
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}
@@ -47,14 +47,14 @@ translation: draft
 O 5Q faz séries de cinco perguntas a todos em um projeto em intervalos regulares. Na primeira fase em Lushoto, Tanzânia, 870 agricultores deram retorno em 15 minutos a 25 centavos de dólar por agricultor. O lean data, da Acumen, tira a medição do relatório aos financiadores e a leva ao valor para a empresa e seus clientes, com mensagens de texto, chamadas de voz e pesquisas curtas.
 :::
 
-## Características que vale a pena perguntar na propriedade {.split}
+## Características a perguntar na propriedade {.split}
 
 ![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Agricultora segurando folhas de amaranto danificadas por insetos"}
 
 ::: {.right}
 - Ligadas ao perfil de produto-alvo
 - Que tendem a mudar com o ambiente e o manejo
-- Fáceis de julgar pelos agricultores, como pragas e doenças, não uma doença específica
+- Fáceis de julgar, como pragas e doenças, não uma doença específica
 
 [Desempenho geral, produtividade e comercialização sempre entram.]{.lead}
 :::
@@ -154,7 +154,7 @@ Ensaios tricot de sorgo da Bioversity International no Quênia e na Tanzânia e 
 
 [Todo o resto pode ser ligado depois, com dados de estação, laboratório e clima.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Com GPS e datas de plantio, o ensaio se liga a dados de clima e solo. O uso anterior da parcela explica parte da variação do desempenho. Gênero, idade e tomada de decisão mostram de quem são as preferências nos rankings. As medições de laboratório e estação são ligadas pelos nomes das variedades e pelos identificadores das características, como no trabalho com mandioca de Alamu e colegas e na integração entre estação e propriedade de Kang e colegas.
@@ -439,7 +439,7 @@ para publicar os dados após a conclusão
 
 :::
 
-[Fundos de cooperação, diretos ou via CGIAR? Siga a política do CGIAR.]{.lead}
+[Fundos de ajuda? Política do CGIAR.]{.lead}
 
 [[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
 :::
@@ -455,13 +455,13 @@ Regra prática. Se uma agência de cooperação de um país financia o projeto, 
 ![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="O acordo da equipe tricot"}
 
 ::: {.right}
-1. Todos que contribuem recebem crédito
+1. Quem contribui recebe crédito
 2. Quem gera os dados lidera seus artigos, a equipe tricot ajuda na análise
 3. Os agricultores também podem ser coautores
-4. Os dados vão para o Zenodo sob CC0
+4. Dados no Zenodo sob CC0
 5. Os dados são um bem público, pago pelos contribuintes
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
 :::
 
 [Foto: Kauê de Sousa]{.credit .left}
@@ -537,7 +537,7 @@ Contagem da base de conhecimento tricot, artigos de pesquisa revisados por pares
 ![](../../assets/img/figures/17/partner-logos.png){fig-alt="Logos das instituições parceiras e financiadores"}
 :::
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 A retrospectiva da abordagem tricot tem 81 autores de programas nacionais, centros do CGIAR, universidades e ONGs. Os logos mostram os parceiros e financiadores por trás dos ensaios. A rede é o valor, cada equipe ganha com as outras.

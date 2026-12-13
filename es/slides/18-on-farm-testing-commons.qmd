@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
-source-commit: c31678b
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## Los datos no están en un solo lugar

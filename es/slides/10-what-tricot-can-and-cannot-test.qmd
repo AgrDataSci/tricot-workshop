@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 0bdddfe
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## Cuatro tipos de opciones
@@ -49,7 +49,7 @@ translation: draft
 
 [Las degustaciones en casa y centrales dieron el mismo mejor genotipo en cada país.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ## Pruebas de conceptos
 
@@ -73,7 +73,7 @@ translation: draft
 
 [Foto: Rutsaert et al. (2023), CIMMYT]{.credit}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
 
 ::: notes
 Ocho conceptos de producto para semilla de maíz híbrido. Cada concepto representa un cambio de segmento de mercado, de la referencia resiliente al sistema de producción (cultivo asociado), al uso final (alimento y forraje, uso en casa, maíz tierno), al uso final y color (alimento animal), al color (provitamina A) y a la madurez (escape a la sequía).

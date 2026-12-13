@@ -9,8 +9,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: fa748f3
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}

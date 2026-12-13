@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/11-defining-the-trial.qmd
-source-commit: fa748f3
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -261,7 +261,7 @@ Mwanamke na mwanamume hupanga kila wakati wa jaribio moja
 
 [Muulize anayefanya kazi hiyo.]{.lead}
 
-[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+[Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
 Mbinu ya kikundi cha kazi, kutoka majaribio ya muhogo ya IITA na NRCRI nchini Nigeria. Mimea ilipangwa na mkulima aliyesimamia jaribio, gari na eba na msindikaji wa kaya, wakiwemo waliolipwa kusindika. Kisha kaya iliamua pamoja aina ya kupanda tena. Jozi, mwanamke mmoja na mwanamume mmoja kwa kila jaribio, hulinganisha upangaji wa wanawake na wanaume kwenye vipande vilevile, shamba likiwa lilelile.
@@ -322,7 +322,7 @@ Mitandao inayoaminika hujenga umiliki
 
 [Waalike wakulima tena kila msimu.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Frontiers in Sociology <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser na wenzake wanaonyesha kwamba wakulima wanaojiunga na utafiti shirikishi huchukua majukumu mapya katika kaya na jamii, na kwamba maafisa ugani wanaoelewa mabadiliko hayo ya majukumu huwaweka wakulima wakishiriki. Vikundi vya utafiti vya wanawake, kila kimoja kikisimamia vipande kadhaa, huongeza idadi ya wanawake. Wakulima wenye uzoefu huwasaidia wapya katika mzunguko unaofuata. Cairns et al. (2025) walilinganisha wenyeji 191 wa majaribio waliochaguliwa na ugani na mgawanyo wa mashamba 2,040 ya mahindi yaliyohojiwa. Wenyeji walilingana na aina za mashamba, lakini walizalisha mahindi zaidi kuliko wengine, takriban asilimia 20 hadi 30. Voss et al. (2023), mradi wa mahindi wa CIMMYT nchini Kenya uliohamisha majaribio shambani kwenda tricot na wanasayansi wa jamii, ulifikia zaidi ya nusu ya wenyeji kuwa wanawake.

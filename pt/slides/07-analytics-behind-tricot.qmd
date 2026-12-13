@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 40cd38d
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## Uma avaliação de usuários, como em marketing
@@ -98,7 +98,7 @@ Cada um dos próximos slides responde a uma pergunta com uma função. As figura
 
 [`PlackettLuce()`]{.func}
 
-[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth com intervalos. As opções à direita são preferidas. Intervalos sobrepostos significam que não há diferença clara.
@@ -110,7 +110,7 @@ Log-worth com intervalos. As opções à direita são preferidas. Intervalos sob
 
 [`reliability()`]{.func}
 
-[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Probabilidade de ser preferida à testemunha, Obasanjo-2. Acima de 0,5 supera a testemunha, por mercado.
@@ -122,7 +122,7 @@ Probabilidade de ser preferida à testemunha, Obasanjo-2. Acima de 0,5 supera a 
 
 [`kendallTau()`]{.func}
 
-[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 genótipos de mandioca, 1.000 consumidores na Nigéria e em Camarões, vinheta 2 do gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Correlação de Kendall de cada característica com a aceitação geral. O sabor lidera nos dois mercados.

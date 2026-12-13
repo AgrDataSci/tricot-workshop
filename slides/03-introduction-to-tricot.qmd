@@ -47,7 +47,7 @@ Digital tools for design, data collection and analysis
 ::: {}
 ![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers evaluating wheat in a field in Ethiopia"}
 
-[&nbsp;]{.credit-small}
+[Photo: Yosef G Kidane]{.credit-small}
 
 [Participatory research]{.cap}
 
@@ -148,6 +148,34 @@ No farm tests every variety, and that is the design, not a gap. Station trials w
 - Each farmer gets 3 options, coded A, B and C
 - Ranks best and worst for each trait
 - Overall opinion, and why
+:::
+
+## Six jars, three for each of you
+
+::: {.cards}
+
+::: {.card}
+[Your card]{.ch}
+
+- Three jars, coded A, B and C
+- Circle the jar with most and the jar with fewest chocolates
+:::
+
+::: {.card .alt}
+[The crowd]{.ch}
+
+- Nobody sees all six jars
+- Together the cards rank all six
+:::
+
+:::
+
+![](../assets/img/figures/03/six-jars.svg){fig-alt="Six numbered jars, 1 to 6, each with a different number of chocolates" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Prepare six clear jars or cups, numbered 1 to 6, each with a different number of the same chocolate, for example 30, 45, 60, 75, 90 and 120. Close counts make it harder and the result more convincing. Print one card per participant with the script, in the language of the session. Each card lists three jars coded A, B and C, as a farmer gets three varieties. Participants look only at their three jars, circle most and fewest, and hand in the card. A co-facilitator adds the circled letters to the CSV file while the session goes on. The reveal comes before the pilot slide.
 :::
 
 ## Why we force a choice
@@ -440,13 +468,41 @@ trials open in tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Photo: Jonathan Steinke]{.credit .left}
 
 ::: notes
 Plots at the time of de Sousa et al. (2024). The 27% compares cost per equivalent experimental unit in a single case study in Rwanda, so treat it as an example, not a rule. Replicates from simulations and four datasets. Trial count at the time of writing.
+:::
+
+## Back to the jars
+
+::: {.cards}
+
+::: {.card}
+[The crowd's ranking]{.ch}
+
+- From three jars per card
+- Run the script, show the plot
+:::
+
+::: {.card .alt}
+[Open the jars]{.ch}
+
+- Count them in front of the room
+- Close jars may swap, like close varieties
+:::
+
+:::
+
+![](../assets/img/figures/03/six-jars.svg){fig-alt="Six numbered jars, 1 to 6, each with a different number of chocolates" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[An incomplete block design. No farmer needs to test every variety.]{.lead}
+
+::: notes
+Run the script without the counts first and show the crowd's ranking. Then open the jars, count them in front of the room and run it again with the counts. Usually the order is right or only two close jars swap. No one saw all six jars, yet the cards ranked them, which is the incomplete block design of the earlier slide. This answers the concern that farmers do not test all the varieties. The model behind the plot is the Plackett-Luce model of sessions 07 and 21.
 :::
 
 ## First time? Start with a pilot {.split}
@@ -485,7 +541,7 @@ Scale up to the full design in the second season, once the team and the farmers 
 :::
 
 ::: {.res .paper}
-[Paper]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[The tricot approach, an agile framework]{.muted}
+[Paper]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[The tricot approach, an agile framework]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

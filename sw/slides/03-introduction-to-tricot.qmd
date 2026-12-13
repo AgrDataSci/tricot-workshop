@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 29399b4
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -50,7 +50,7 @@ Zana za kidijitali za usanifu, ukusanyaji na uchambuzi wa data
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Wakulima wakitathmini ngano shambani nchini Ethiopia"}
 
-[&nbsp;]{.credit-small}
+[Picha: Yosef G Kidane]{.credit-small}
 
 [Utafiti shirikishi]{.cap}
 
@@ -151,6 +151,34 @@ Hakuna shamba linalojaribu aina zote, na huo ndio usanifu, si pengo. Majaribio y
 - Kila mkulima anapata chaguo 3, zenye alama A, B na C
 - Hupanga bora na duni kwa kila sifa
 - Maoni ya jumla, na kwa nini
+:::
+
+## Chupa sita, tatu kwa kila mmoja
+
+::: {.cards}
+
+::: {.card}
+[Kadi yako]{.ch}
+
+- Chupa tatu, zenye alama A, B na C
+- Zungushia chupa yenye chokoleti nyingi zaidi na yenye chache zaidi
+:::
+
+::: {.card .alt}
+[Kundi]{.ch}
+
+- Hakuna anayeona chupa zote sita
+- Kwa pamoja, kadi zinapanga chupa zote sita
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Chupa sita zenye namba 1 hadi 6, kila moja na idadi tofauti ya chokoleti" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Andaa chupa au vikombe sita vya kuona ndani, vyenye namba 1 hadi 6, kila kimoja na idadi tofauti ya chokoleti ileile, kwa mfano 30, 45, 60, 75, 90 na 120. Idadi zinazokaribiana hufanya zoezi kuwa gumu zaidi na matokeo kushawishi zaidi. Chapisha kadi moja kwa kila mshiriki kwa skripti, kwa lugha ya kipindi. Kila kadi ina chupa tatu zenye alama A, B na C, kama mkulima anavyopata aina tatu. Washiriki wanatazama chupa zao tatu tu, wanazungushia nyingi zaidi na chache zaidi, na kukabidhi kadi. Mwezeshaji msaidizi anaongeza herufi zilizozungushiwa kwenye faili ya CSV kipindi kikiendelea. Ufunuo unakuja kabla ya slaidi ya majaribio ya awali.
 :::
 
 ## Kwa nini tunalazimisha chaguo
@@ -372,7 +400,7 @@ Nguvu ya mmea ni jinsi mimea inavyokua kwa nguvu. Tabia ya ukuaji ni kama mahara
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## Mrejesho kwa wakulima, kwa takwimu {.split .wide}
+## Mrejesho, kwa takwimu {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Afisa ugani akitabasamu akizungumza na kikundi cha wakulima wanawake walioketi nje"}
 
@@ -443,13 +471,41 @@ majaribio huria katika tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Picha: Jonathan Steinke]{.credit .left}
 
 ::: notes
 Vipande wakati wa de Sousa et al. (2024). Asilimia 27 inalinganisha gharama kwa kila kipimo sawa cha jaribio katika kesi moja nchini Rwanda, hivyo ichukue kama mfano, si kanuni. Marudio kutoka kwa uigaji na seti nne za data. Idadi ya majaribio wakati wa kuandika.
+:::
+
+## Turudi kwenye chupa
+
+::: {.cards}
+
+::: {.card}
+[Mpangilio wa kundi]{.ch}
+
+- Kutoka chupa tatu kwa kila kadi
+- Endesha skripti, onyesha mchoro
+:::
+
+::: {.card .alt}
+[Fungua chupa]{.ch}
+
+- Zihesabu mbele ya chumba
+- Chupa zinazokaribiana zinaweza kubadilishana, kama aina zinazokaribiana
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Chupa sita zenye namba 1 hadi 6, kila moja na idadi tofauti ya chokoleti" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Usanifu wa vitalu pungufu. Hakuna mkulima anayehitaji kujaribu kila aina.]{.lead}
+
+::: notes
+Endesha skripti kwanza bila idadi na uonyeshe mpangilio wa kundi. Kisha fungua chupa, zihesabu mbele ya chumba na uendeshe tena kwa idadi. Kwa kawaida mpangilio ni sahihi, au chupa mbili zinazokaribiana tu zinabadilishana. Hakuna aliyeona chupa zote sita, lakini kadi zilizipanga. Huu ndio usanifu wa vitalu pungufu wa slaidi ya awali. Hii inajibu wasiwasi kwamba wakulima hawajaribu aina zote. Mfano nyuma ya mchoro ni mfano wa Plackett-Luce wa vipindi 07 na 21.
 :::
 
 ## Mara ya kwanza? Anza na majaribio ya awali {.split}
@@ -488,7 +544,7 @@ Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
 :::
 
 ::: {.res .paper}
-[Makala (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
+[Makala (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

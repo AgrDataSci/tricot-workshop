@@ -14,6 +14,34 @@ title-slide-attributes:
 
 [Photo: Neil Palmer]{.credit}
 
+## How many chocolates are in the jar?
+
+::: {.cards}
+
+::: {.card}
+[Guess alone]{.ch}
+
+- Look at the jar, no talking
+- Write one number on a slip
+:::
+
+::: {.card .alt}
+[The crowd plays too]{.ch}
+
+- We average all the guesses
+- If the average beats most of you, the room shares the jar
+:::
+
+:::
+
+![](../assets/img/figures/02/jar.svg){fig-alt="A clear jar full of chocolates" style="height: 380px; display: block; margin: 0.5em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R) · Adapted from [tricot-training](https://github.com/AgrDataSci/tricot-training)]{.cite}
+
+::: notes
+Fill a clear jar with chocolates before the session and count them. Between 40 and 150 works well. Pass the jar around while people arrive. Each person writes one guess on a slip, alone and without talking, and hands it in before the first slide on experimental design. A co-facilitator types the guesses into a CSV file with one column named guess. At the wisdom of crowds slide, run the script with the number in the jar, show the plot and open the jar. The room shares the jar when the average beats most guesses, so the game is about the crowd, not about one winner.
+:::
+
 ## What farmers do in research
 
 ::: {.trio}
@@ -112,7 +140,7 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin and colleagues argue that breeding and seed systems for smallholders should aim for farmers to grow varieties developed in the last ten years. Old varieties in farmers' fields put them at risk as the climate changes (Atlin et al. 2017).
@@ -134,7 +162,7 @@ Atlin and colleagues argue that breeding and seed systems for smallholders shoul
 
 ![](../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="World map surrounded by three photos: a healthy maize cob in the field with a pest search icon, a crop wilting in dry soil, and a maize cob damaged by pests and mould"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Experimentation on station
 
@@ -193,7 +221,7 @@ Sumberg, Okali and Reece argue that formal research should hand partially specif
 - Recommendations that hold in farmers' fields
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, a philosopher of science who also farmed, explained in 1987 why even the best station research often fails to apply on real farms. Station trials in a randomized complete block design control the variation, so the comparison is sound inside the station. That is internal validity. But a handful of stations cannot represent the range of farms, so the recommendation travels poorly and has a coarse spatial resolution, as in the two-variety map in panel a. Decentralized on-farm trials spread small blinded sets across many farms. Differences in climate, soil and management are no longer noise. They become explanatory variables, which raises external validity and gives the finer four-variety map in panel b.
@@ -203,12 +231,11 @@ Suppe, a philosopher of science who also farmed, explained in 1987 why even the 
 
 ![](../assets/img/figures/02/reliability-validity-dartboards.svg){.full-fig style="max-height: 540px" fig-alt="Four targets. High reliability and low validity, low reliability and high validity (circled), low reliability and low validity, high reliability and high validity"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## The wisdom of crowds {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../assets/img/figures/02/ox.png){fig-alt="Engraving of an ox standing in side view, facing right"}
 :::
 
@@ -235,7 +262,7 @@ actual weight of the ox
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-Cultural consensus theory gives the formal side of this idea. It pools the answers of many people, estimates how competent each one is, and recovers the shared answer without knowing it in advance. tricot does the same with many partial rankings.
+Show the jar first. Run the script, show the plot and open the jar. Galton saw the same in 1907, with 800 guesses of the weight of an ox. Cultural consensus theory gives the formal side of this idea. It pools the answers of many people, estimates how competent each one is, and recovers the shared answer without knowing it in advance. tricot does the same with many partial rankings.
 :::
 
 ## Each approach answers a different question
@@ -248,7 +275,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 [Low reliability per farm, high reliability in aggregate.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Further learning
 

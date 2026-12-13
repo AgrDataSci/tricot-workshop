@@ -1,8 +1,8 @@
 ---
 title: "Antes da oficina"
 source: prepare.qmd
-source-commit: c31678b
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Agricultores no Benin"}

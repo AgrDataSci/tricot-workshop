@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Abolore Bello"
 source: slides/23-which-options-which-traits.qmd
-source-commit: 82fa50a
+source-commit: 7ca58c1
 translation: draft
 ---
 

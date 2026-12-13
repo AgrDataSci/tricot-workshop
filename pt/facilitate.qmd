@@ -1,8 +1,8 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: fa748f3
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Um grupo da oficina em círculo, Equador"}
@@ -53,6 +53,8 @@ Imprima o [guia e a folha de trabalho dos Grupos de trabalho I](../guides/workin
 - Recolher os resumos de caso uma semana antes
 - Preparar 6 a 8 opções codificadas para o exercício de degustação
 - Criar um projeto de treinamento no ClimMob para os exercícios
+- Encher um pote transparente com chocolates e contá-los, para a sabedoria das multidões da sessão 02
+- Preparar seis potes numerados com números diferentes de chocolates e imprimir os cartões com `script/jar-tricot.R`, para o tricot dos potes da sessão 03
 - Verificar se cada equipe tem um celular com ODK Collect
 - Substituir os dados de exemplo por dados do país anfitrião, onde existirem
 

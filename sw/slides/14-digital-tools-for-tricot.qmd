@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 20%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/14-digital-tools-for-tricot.qmd
-source-commit: c31678b
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ Programu ya bure mtandaoni ya kusanifu, kuendesha na kuchambua jaribio la tricot
 
 :::
 
-[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ## Awamu tatu, hatua kumi na sita
 

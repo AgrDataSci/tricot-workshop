@@ -3,8 +3,8 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: fa748f3
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Colagem de cinco fotos, um mercado visto de cima, agricultores com amaranto no Benin, uma caminhada num arrozal na Colômbia, uma agricultora e uma recenseadora na Tanzânia, e agricultores lendo seus resultados em Honduras"}

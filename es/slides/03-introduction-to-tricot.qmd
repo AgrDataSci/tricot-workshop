@@ -7,8 +7,8 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 29399b4
-translation: draft
+source-commit: 7ca58c1
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
@@ -50,7 +50,7 @@ Herramientas digitales para el diseño, la recolección y el análisis de datos
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agricultores evaluando trigo en un campo en Etiopía"}
 
-[&nbsp;]{.credit-small}
+[Foto: Yosef G Kidane]{.credit-small}
 
 [Investigación participativa]{.cap}
 
@@ -151,6 +151,34 @@ Ninguna finca prueba todas las variedades, y eso es el diseño, no un vacío. Lo
 - Cada agricultor recibe 3 opciones, codificadas A, B y C
 - Clasifica la mejor y la peor para cada característica
 - Opinión general, y por qué
+:::
+
+## Seis frascos, tres para cada uno
+
+::: {.cards}
+
+::: {.card}
+[Su tarjeta]{.ch}
+
+- Tres frascos, codificados A, B y C
+- Encierre el frasco con más y el frasco con menos chocolates
+:::
+
+::: {.card .alt}
+[La multitud]{.ch}
+
+- Nadie ve los seis frascos
+- Juntas, las tarjetas ordenan los seis
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis frascos numerados del 1 al 6, cada uno con un número distinto de chocolates" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Prepare seis frascos o vasos transparentes, numerados del 1 al 6, cada uno con un número distinto del mismo chocolate, por ejemplo 30, 45, 60, 75, 90 y 120. Números cercanos hacen el ejercicio más difícil y el resultado más convincente. Imprima una tarjeta por participante con el script, en el idioma de la sesión. Cada tarjeta lista tres frascos codificados A, B y C, como un agricultor recibe tres variedades. Los participantes miran solo sus tres frascos, encierran el de más y el de menos, y entregan la tarjeta. Un cofacilitador agrega las letras encerradas al archivo CSV durante la sesión. La revelación va antes de la diapositiva del piloto.
 :::
 
 ## Por qué pedimos elegir
@@ -306,7 +334,7 @@ El vigor es la fuerza con que crecen las plantas. El hábito de crecimiento indi
 ## {.treaty aria-label="tricot y el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos"}
 
 ::: {.quote}
-"El enfoque tricot ayuda a implementar el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos al vincular conocimientos, tecnologías y capacidades entre agricultores e investigadores."
+"El enfoque tricot ayuda a implementar el artículo 9 del Tratado Internacional al vincular conocimientos, tecnologías y capacidades entre agricultores e investigadores."
 
 [Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
@@ -372,7 +400,7 @@ El vigor es la fuerza con que crecen las plantas. El hábito de crecimiento indi
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## La retroalimentación a los agricultores, en cifras {.split .wide}
+## Retroalimentación, en cifras {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Técnico de campo sonriendo mientras habla con un grupo de agricultoras sentadas al aire libre"}
 
@@ -443,13 +471,41 @@ ensayos abiertos en tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Foto: Jonathan Steinke]{.credit .left}
 
 ::: notes
 Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unidad experimental equivalente en un solo estudio de caso en Ruanda, así que tómelo como ejemplo, no como regla. Repeticiones a partir de simulaciones y cuatro conjuntos de datos. Número de ensayos al momento de escribir.
+:::
+
+## De vuelta a los frascos
+
+::: {.cards}
+
+::: {.card}
+[El orden de la multitud]{.ch}
+
+- A partir de tres frascos por tarjeta
+- Ejecute el script y muestre el gráfico
+:::
+
+::: {.card .alt}
+[Abra los frascos]{.ch}
+
+- Cuéntelos frente a la sala
+- Frascos parecidos pueden invertirse, como variedades parecidas
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis frascos numerados del 1 al 6, cada uno con un número distinto de chocolates" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Un diseño de bloques incompletos. Ningún agricultor necesita probar todas las variedades.]{.lead}
+
+::: notes
+Ejecute primero el script sin los números y muestre el orden de la multitud. Luego abra los frascos, cuéntelos frente a la sala y ejecútelo de nuevo con los números. Por lo general el orden es correcto, o solo se invierten dos frascos parecidos. Nadie vio los seis frascos y aun así las tarjetas los ordenaron. Es el diseño de bloques incompletos de la diapositiva anterior. Esto responde a la preocupación de que los agricultores no prueban todas las variedades. El modelo detrás del gráfico es el modelo de Plackett-Luce de las sesiones 07 y 21.
 :::
 
 ## ¿Primera vez? Empiece con un piloto {.split}
@@ -488,7 +544,7 @@ Pase al diseño completo en la segunda temporada, cuando el equipo y los agricul
 :::
 
 ::: {.res .paper}
-[Artículo (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[El enfoque tricot, un marco ágil]{.muted}
+[Artículo (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[El enfoque tricot, un marco ágil]{.muted}
 :::
 
 ## Gracias {.thanks background-color="#ffffff"}

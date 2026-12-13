@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 06b6c99
+source-commit: 7ca58c1
 translation: draft
 ---
 
@@ -16,6 +16,34 @@ translation: draft
 [Les agriculteurs ont toujours expérimenté]{.band .bottom}
 
 [Photo : Neil Palmer]{.credit}
+
+## Combien de chocolats dans le bocal ?
+
+::: {.cards}
+
+::: {.card}
+[Devinez seul]{.ch}
+
+- Regardez le bocal, sans parler
+- Écrivez un nombre sur un papier
+:::
+
+::: {.card .alt}
+[La foule joue aussi]{.ch}
+
+- Nous faisons la moyenne des estimations
+- Si la moyenne bat la plupart d'entre vous, la salle partage le bocal
+:::
+
+:::
+
+![](../../assets/img/figures/02/jar.svg){fig-alt="Un bocal transparent rempli de chocolats" style="height: 380px; display: block; margin: 0.5em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R) · Adapté de [tricot-training](https://github.com/AgrDataSci/tricot-training)]{.cite}
+
+::: notes
+Avant la séance, remplissez un bocal transparent de chocolats et comptez-les. Entre 40 et 150, cela fonctionne bien. Faites circuler le bocal pendant que les participants arrivent. Chacun écrit une estimation sur un papier, seul et sans parler, et la rend avant la première diapositive sur la conception expérimentale. Un co-facilitateur saisit les estimations dans un fichier CSV avec une colonne nommée guess. À la diapositive sur la sagesse des foules, lancez le script avec le nombre dans le bocal, montrez le graphique et ouvrez le bocal. La salle partage le bocal quand la moyenne bat la plupart des estimations, donc le jeu porte sur la foule, pas sur un gagnant.
+:::
 
 ## Ce que font les agriculteurs dans la recherche
 
@@ -115,7 +143,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin et ses collègues soutiennent que la sélection et les systèmes semenciers pour les petits producteurs devraient viser à ce que les agriculteurs cultivent des variétés créées au cours des dix dernières années. De vieilles variétés dans les champs exposent les agriculteurs au changement climatique (Atlin et al. 2017).
@@ -137,7 +165,7 @@ Atlin et ses collègues soutiennent que la sélection et les systèmes semencier
 
 ![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Carte du monde entourée de trois photos, un épi de maïs sain au champ avec une icône de recherche de ravageurs, une culture qui flétrit dans un sol sec, et un épi de maïs abîmé par les ravageurs et les moisissures"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Expérimentation en station
 
@@ -196,7 +224,7 @@ Sumberg, Okali et Reece soutiennent que la recherche formelle devrait confier au
 - Des recommandations qui tiennent dans les champs des agriculteurs
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pourquoi même la meilleure recherche en station s'applique souvent mal dans les vraies fermes. Les essais en station en blocs complets randomisés maîtrisent la variation, donc la comparaison est solide dans la station. C'est la validité interne. Mais quelques stations ne peuvent pas représenter la diversité des fermes, donc la recommandation voyage mal et a une résolution spatiale grossière, comme la carte à deux variétés du panneau a. Les essais décentralisés en milieu paysan répartissent de petits lots à l'aveugle dans de nombreuses fermes. Les différences de climat, de sol et de conduite ne sont plus du bruit. Elles deviennent des variables explicatives, ce qui renforce la validité externe et donne la carte plus fine à quatre variétés du panneau b.
@@ -206,12 +234,11 @@ Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pour
 
 ![](../../assets/img/figures/02/reliability-validity-dartboards.fr.svg){.full-fig style="max-height: 540px" fig-alt="Quatre cibles. Fiabilité élevée et validité faible, fiabilité faible et validité élevée (entourée), fiabilité faible et validité faible, fiabilité élevée et validité élevée"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## La sagesse des foules {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../../assets/img/figures/02/ox.png){fig-alt="Gravure d'un bœuf debout, vu de profil, tourné vers la droite"}
 :::
 
@@ -238,7 +265,7 @@ poids réel du bœuf
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-La théorie du consensus culturel donne le versant formel de cette idée. Elle met en commun les réponses de nombreuses personnes, estime la compétence de chacune et retrouve la réponse partagée sans la connaître à l'avance. tricot fait de même avec de nombreux classements partiels.
+Montrez d'abord le bocal. Lancez le script, montrez le graphique et ouvrez le bocal. Galton a vu la même chose en 1907, avec 800 estimations du poids d'un bœuf. La théorie du consensus culturel donne le versant formel de cette idée. Elle met en commun les réponses de nombreuses personnes, estime la compétence de chacune et retrouve la réponse partagée sans la connaître à l'avance. tricot fait de même avec de nombreux classements partiels.
 :::
 
 ## Chaque approche répond à une question différente
@@ -251,7 +278,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 
 [Faible fiabilité par ferme, forte fiabilité dans l'ensemble.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Pour aller plus loin
 
