@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 7ca58c1
+source-commit: 14847cf
 translation: draft
 ---
 

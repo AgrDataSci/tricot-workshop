@@ -50,7 +50,7 @@ Print the [Working groups I guide and worksheet](guides/working-groups-I.pdf) an
 - Collect the case briefs one week before
 - Prepare 6 to 8 coded options for the tasting exercise
 - Create a ClimMob training project for the exercises
-- Fill a clear jar with chocolates and count them, for the wisdom of crowds in session 02
+- Fill a clear jar with chocolates and count them, and make a one-question Google Form for the guesses, for the wisdom of crowds in session 02
 - Prepare six numbered jars with different numbers of chocolates and print the cards with `script/jar-tricot.R`, for the jar tricot in session 03
 - Check that each team has a phone with ODK Collect
 - Replace the example data with data from the host country, where they exist

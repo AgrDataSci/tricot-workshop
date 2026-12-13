@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 7ca58c1
+source-commit: 14847cf
 translation: draft
 ---
 
@@ -16,34 +16,6 @@ translation: draft
 [Wakulima wamekuwa wakifanya majaribio siku zote]{.band .bottom}
 
 [Picha: Neil Palmer]{.credit}
-
-## Kuna chokoleti ngapi kwenye chupa?
-
-::: {.cards}
-
-::: {.card}
-[Kisia peke yako]{.ch}
-
-- Tazama chupa, bila kuongea
-- Andika namba moja kwenye karatasi
-:::
-
-::: {.card .alt}
-[Kundi nalo linacheza]{.ch}
-
-- Tunachukua wastani wa makisio yote
-- Wastani ukiwashinda wengi wenu, chumba kinagawana chupa
-:::
-
-:::
-
-![](../../assets/img/figures/02/jar.svg){fig-alt="Chupa ya kuona ndani iliyojaa chokoleti" style="height: 380px; display: block; margin: 0.5em auto 0"}
-
-[[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R) · Imetoholewa kutoka [tricot-training](https://github.com/AgrDataSci/tricot-training)]{.cite}
-
-::: notes
-Kabla ya kipindi, jaza chupa ya kuona ndani kwa chokoleti na uzihesabu. Kati ya 40 na 150 inafaa. Pitisha chupa washiriki wanapofika. Kila mtu anaandika makisio moja kwenye karatasi, peke yake na bila kuongea, na kuikabidhi kabla ya slaidi ya kwanza ya usanifu wa majaribio. Mwezeshaji msaidizi anaandika makisio kwenye faili ya CSV yenye safu moja iitwayo guess. Kwenye slaidi ya hekima ya umati, endesha skripti kwa idadi iliyo kwenye chupa, onyesha mchoro na ufungue chupa. Chumba kinagawana chupa wastani unaposhinda makisio mengi, hivyo mchezo ni wa kundi, si wa mshindi mmoja.
-:::
 
 ## Wakulima wanachofanya katika utafiti
 
@@ -265,7 +237,37 @@ uzito halisi wa ng'ombe
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-Onyesha chupa kwanza. Endesha skripti, onyesha mchoro na ufungue chupa. Galton aliona vivyo hivyo mwaka 1907, kwa makisio 800 ya uzito wa ng'ombe. Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusanya majibu ya watu wengi, inakadiria uwezo wa kila mmoja, na inapata jibu la pamoja bila kulijua mapema. tricot hufanya vivyo hivyo kwa upangaji mwingi wa daraja usio kamili.
+Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusanya majibu ya watu wengi, inakadiria uwezo wa kila mmoja, na inapata jibu la pamoja bila kulijua mapema. tricot hufanya vivyo hivyo kwa upangaji mwingi wa daraja usio kamili.
+:::
+
+## Kuna chokoleti ngapi kwenye chupa? {.split}
+
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Chupa ya kioo yenye kifuniko cha klipu, nusu imejaa mayai ya chokoleti yaliyofungwa" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
+
+::: {.right}
+
+::: {.card}
+[Kisia peke yako]{.ch}
+
+- Tazama chupa, bila kuongea
+- Tuma namba moja kwenye fomu
+:::
+
+::: {.card .alt}
+[Kundi nalo linacheza]{.ch}
+
+- Tunachukua wastani wa makisio yote
+- Wastani ukiwashinda wengi wenu, chumba kinagawana chupa
+:::
+
+:::
+
+[Picha: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
+
+[[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
+
+::: notes
+Kabla ya kipindi, jaza chupa ya kuona ndani kwa chokoleti na uzihesabu. Kati ya 40 na 150 inafaa. Tengeneza Google Form yenye swali moja la jibu fupi, kuna chokoleti ngapi kwenye chupa, na uthibitishaji wa jibu kuwa namba. Acha muhtasari wa matokeo umezimwa, ili mtu asione makisio ya wengine. Chapisha msimbo wa QR wa fomu na uuweke karibu na chupa. Mara baada ya ng'ombe wa Galton, pitisha chupa chumbani. Kila mtu anatuma makisio moja, peke yake na bila kuongea. Bila mtandao, tumia karatasi na uandike makisio kwenye faili ya CSV yenye safu moja iitwayo guess. Kabla ya slaidi ya Kujifunza zaidi, pakua majibu kama CSV, endesha skripti kwa idadi iliyo kwenye chupa, onyesha mchoro na ufungue chupa. Chumba kinagawana chupa wastani unaposhinda makisio mengi, hivyo mchezo ni wa kundi, si wa mshindi mmoja.
 :::
 
 ## Kila mbinu hujibu swali tofauti

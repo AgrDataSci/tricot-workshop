@@ -1,7 +1,7 @@
 ---
 title: "Organiser un atelier"
 source: facilitate.qmd
-source-commit: 7ca58c1
+source-commit: 14847cf
 translation: draft
 ---
 
@@ -53,7 +53,7 @@ Imprimez le [guide et la fiche de travail Groupes de travail I](../guides/workin
 - Recueillir les notes de cas une semaine avant
 - Préparer 6 à 8 options codées pour l'exercice de dégustation
 - Créer un projet de formation ClimMob pour les exercices
-- Remplir un bocal transparent de chocolats et les compter, pour la sagesse des foules de la séance 02
+- Remplir un bocal transparent de chocolats et les compter, et créer un Google Form d'une question pour les estimations, pour la sagesse des foules de la séance 02
 - Préparer six bocaux numérotés avec des nombres différents de chocolats et imprimer les cartes avec `script/jar-tricot.R`, pour le tricot des bocaux de la séance 03
 - Vérifier que chaque équipe a un téléphone avec ODK Collect
 - Remplacer les données d'exemple par des données du pays hôte, quand elles existent

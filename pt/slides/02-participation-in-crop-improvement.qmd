@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 7ca58c1
+source-commit: 14847cf
 translation: reviewed
 ---
 
@@ -16,34 +16,6 @@ translation: reviewed
 [Os agricultores sempre experimentaram]{.band .bottom}
 
 [Foto: Neil Palmer]{.credit}
-
-## Quantos chocolates há no pote?
-
-::: {.cards}
-
-::: {.card}
-[Estime sozinho]{.ch}
-
-- Olhe o pote, sem conversar
-- Escreva um número num papel
-:::
-
-::: {.card .alt}
-[O grupo também joga]{.ch}
-
-- Tiramos a média de todos os palpites
-- Se a média vencer a maioria, a sala divide o pote
-:::
-
-:::
-
-![](../../assets/img/figures/02/jar.svg){fig-alt="Um pote transparente cheio de chocolates" style="height: 380px; display: block; margin: 0.5em auto 0"}
-
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R) · Adaptado de [tricot-training](https://github.com/AgrDataSci/tricot-training)]{.cite}
-
-::: notes
-Antes da sessão, encha um pote transparente com chocolates e conte-os. Entre 40 e 150 funciona bem. Passe o pote enquanto os participantes chegam. Cada pessoa escreve um palpite num papel, sozinha e sem conversar, e entrega antes do primeiro slide sobre delineamento experimental. Um cofacilitador digita os palpites num arquivo CSV com uma coluna chamada guess. No slide da sabedoria das multidões, rode o script com o número do pote, mostre o gráfico e abra o pote. A sala divide o pote quando a média vence a maioria dos palpites, então o jogo é do grupo e não de um vencedor.
-:::
 
 ## O que os agricultores fazem na pesquisa
 
@@ -265,7 +237,37 @@ peso real do boi
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-Mostre o pote primeiro. Rode o script, mostre o gráfico e abra o pote. Galton viu o mesmo em 1907, com 800 palpites do peso de um boi. A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos rankings parciais.
+A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respostas de muitas pessoas, estima a competência de cada uma e recupera a resposta compartilhada sem conhecê-la de antemão. O tricot faz o mesmo com muitos rankings parciais.
+:::
+
+## Quantos chocolates há no pote? {.split}
+
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Um pote de vidro com fecho hermético, cheio até a metade de ovos de chocolate embrulhados" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
+
+::: {.right}
+
+::: {.card}
+[Estime sozinho]{.ch}
+
+- Olhe o pote, sem conversar
+- Envie um número no formulário
+:::
+
+::: {.card .alt}
+[O grupo também joga]{.ch}
+
+- Tiramos a média de todos os palpites
+- Se a média vencer a maioria, a sala divide o pote
+:::
+
+:::
+
+[Foto: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
+
+::: notes
+Antes da sessão, encha um pote transparente com chocolates e conte-os. Entre 40 e 150 funciona bem. Crie um Google Form com uma só pergunta de resposta curta, quantos chocolates há no pote, com validação de resposta do tipo número. Deixe o resumo dos resultados desativado, para que ninguém veja os outros palpites. Imprima o código QR do formulário e coloque-o ao lado do pote. Logo depois do boi de Galton, passe o pote pela sala. Cada pessoa envia um palpite, sozinha e sem conversar. Sem conexão, use papéis e digite os palpites num arquivo CSV com uma coluna chamada guess. Antes do slide Para aprender mais, baixe as respostas em CSV, rode o script com o número do pote, mostre o gráfico e abra o pote. A sala divide o pote quando a média vence a maioria dos palpites, então o jogo é do grupo e não de um vencedor.
 :::
 
 ## Cada abordagem responde a uma pergunta diferente
