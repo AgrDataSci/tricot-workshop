@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: dc9f026
+source-commit: 6b8eb20
 translation: draft
 ---
 
@@ -176,7 +176,7 @@ Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima 
 ## Sawazisha chaguo, si kigezo
 
 ::: {.figside}
-![](../../assets/img/figures/03/balanced-network.sw.svg){fig-alt="Mitandao miwili ya chaguo zinazolinganishwa katika shamba moja. Kushoto, chaguo tisa kila moja katika mashamba matatu. Kulia, kigezo katika mashamba yote tisa na chaguo nyingine katika mawili au matatu"}
+![](../../assets/img/figures/03/balanced-network.sw.svg){fig-alt="Mitandao miwili ya chaguo zinazolinganishwa katika shamba moja. Kushoto, chaguo tisa kila moja katika mashamba matatu, kigezo kikiwa mojawapo. Kulia, kigezo katika mashamba yote tisa na chaguo nyingine katika mawili au matatu"}
 
 - Kila chaguo hujaribiwa kwa usawa
 - Mashamba yote (vitalu pungufu) huunda mtandao mmoja (jaribio)

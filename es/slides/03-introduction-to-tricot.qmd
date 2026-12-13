@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: dc9f026
+source-commit: 6b8eb20
 translation: draft
 ---
 
@@ -176,7 +176,7 @@ La elección forzada es habitual en el análisis sensorial, donde la elección f
 ## Balancear las opciones, no el testigo
 
 ::: {.figside}
-![](../../assets/img/figures/03/balanced-network.es.svg){fig-alt="Dos redes de opciones comparadas en la misma finca. A la izquierda, nueve opciones cada una en tres fincas. A la derecha, un testigo en las nueve fincas y las demás opciones en dos o tres"}
+![](../../assets/img/figures/03/balanced-network.es.svg){fig-alt="Dos redes de opciones comparadas en la misma finca. A la izquierda, nueve opciones cada una en tres fincas, entre ellas el testigo. A la derecha, un testigo en las nueve fincas y las demás opciones en dos o tres"}
 
 - Cada opción probada por igual
 - Todas las fincas (bloques incompletos) forman una red (ensayo)

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: dc9f026
+source-commit: 6b8eb20
 translation: draft
 ---
 
@@ -176,7 +176,7 @@ A escolha forçada é comum na análise sensorial, onde a escolha forçada entre
 ## Balancear as opções, não a testemunha
 
 ::: {.figside}
-![](../../assets/img/figures/03/balanced-network.pt.svg){fig-alt="Duas redes de opções comparadas na mesma propriedade. À esquerda, nove opções cada uma em três propriedades. À direita, uma testemunha nas nove propriedades e as outras opções em duas ou três"}
+![](../../assets/img/figures/03/balanced-network.pt.svg){fig-alt="Duas redes de opções comparadas na mesma propriedade. À esquerda, nove opções cada uma em três propriedades, entre elas a testemunha. À direita, uma testemunha nas nove propriedades e as outras opções em duas ou três"}
 
 - Cada opção testada por igual
 - Todas as propriedades (blocos incompletos) formam uma rede (ensaio)

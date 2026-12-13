@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: dc9f026
+source-commit: 6b8eb20
 translation: draft
 ---
 
@@ -176,7 +176,7 @@ Le choix forcé est courant en analyse sensorielle, où le choix forcé entre de
 ## Équilibrer les options, pas le témoin
 
 ::: {.figside}
-![](../../assets/img/figures/03/balanced-network.fr.svg){fig-alt="Deux réseaux d'options comparées dans la même ferme. À gauche, neuf options chacune dans trois fermes. À droite, un témoin dans les neuf fermes et les autres options dans deux ou trois"}
+![](../../assets/img/figures/03/balanced-network.fr.svg){fig-alt="Deux réseaux d'options comparées dans la même ferme. À gauche, neuf options chacune dans trois fermes, dont le témoin. À droite, un témoin dans les neuf fermes et les autres options dans deux ou trois"}
 
 - Chaque option testée autant que les autres
 - Toutes les fermes (blocs incomplets) forment un seul réseau (essai)
