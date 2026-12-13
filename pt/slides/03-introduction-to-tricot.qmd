@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 235f8c4
+source-commit: 2367ea7
 translation: draft
 ---
 
@@ -122,10 +122,10 @@ Delineie o ensaio numa plataforma digital, adicione as opções e deixe a plataf
 - A testemunha integrada ao delineamento
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Como os pacotes são atribuídos, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
 
 ::: notes
-Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os resultados formam uma só tabela. Cada linha liga duas opções na mesma propriedade. À esquerda, cada opção é ranqueada em três propriedades, então o modelo as compara em pé de igualdade. À direita, uma testemunha em cada propriedade é ranqueada nove vezes e as outras opções duas ou três, então a testemunha domina a rede e sua estimativa não é comparável às demais. Coloque a testemunha como mais uma opção, ou como uma quarta parcela fora do trio.
+Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os resultados formam uma só tabela. Cada linha liga duas opções na mesma propriedade. À esquerda, cada opção é ranqueada em três propriedades, então o modelo as compara em pé de igualdade. À direita, uma testemunha em cada propriedade é ranqueada nove vezes e as outras opções duas ou três, então a testemunha domina a rede e sua estimativa não é comparável às demais. Coloque a testemunha como mais uma opção, ou como uma quarta parcela fora do trio. A ideia vem dos ensaios clínicos com alocação desigual. Mais pacientes recebem o novo tratamento do que o placebo ou o tratamento padrão, porque o ensaio existe para conhecer o novo tratamento. As revisões desses ensaios citam a experiência com o novo tratamento entre as razões dessa escolha (Dumville et al. 2006; Peckham et al. 2015). Os pacotes são atribuídos pela função randomize() do pacote R ClimMobTools, que constrói um delineamento em blocos incompletos balanceado.
 :::
 
 ## A variedade local como referência {.localcheck}

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 235f8c4
+source-commit: 2367ea7
 translation: draft
 ---
 
@@ -122,10 +122,10 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 - Le témoin intégré au dispositif
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Comment les lots sont attribués, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
 
 ::: notes
-Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous les résultats forment un seul classement. Chaque trait relie deux options dans la même ferme. À gauche, chaque option est classée dans trois fermes, donc le modèle les compare à égalité. À droite, un témoin présent dans chaque ferme est classé neuf fois et les autres options deux ou trois, donc le témoin domine le réseau et son estimation n'est pas comparable aux autres. Mettez le témoin comme une option parmi les autres, ou comme quatrième parcelle hors du trio.
+Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous les résultats forment un seul classement. Chaque trait relie deux options dans la même ferme. À gauche, chaque option est classée dans trois fermes, donc le modèle les compare à égalité. À droite, un témoin présent dans chaque ferme est classé neuf fois et les autres options deux ou trois, donc le témoin domine le réseau et son estimation n'est pas comparable aux autres. Mettez le témoin comme une option parmi les autres, ou comme quatrième parcelle hors du trio. L'idée vient des essais cliniques à allocation inégale. Plus de patients reçoivent le nouveau traitement que le placebo ou le traitement standard, car l'essai sert à connaître le nouveau traitement. Les revues de ces essais citent l'expérience acquise avec le nouveau traitement parmi les raisons de ce choix (Dumville et al. 2006 ; Peckham et al. 2015). Les lots sont attribués par la fonction randomize() du package R ClimMobTools, qui construit un dispositif en blocs incomplets équilibré.
 :::
 
 ## La variété locale comme référence {.localcheck}

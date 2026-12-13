@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 235f8c4
+source-commit: 2367ea7
 translation: draft
 ---
 
@@ -122,10 +122,10 @@ Diseñe el ensayo en una plataforma digital, agregue las opciones y deje que la 
 - El testigo integrado en el diseño
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Cómo se asignan los paquetes, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
 
 ::: notes
-Como en una liga, ninguna finca prueba todas las opciones, pero todos los resultados forman una sola tabla. Cada línea une dos opciones en la misma finca. A la izquierda, cada opción se clasifica en tres fincas, así que el modelo las compara en igualdad. A la derecha, un testigo en cada finca se clasifica nueve veces y las demás opciones dos o tres, así que el testigo domina la red y su estimación no es comparable con las otras. Ponga el testigo como una opción más, o como una cuarta parcela fuera del trío.
+Como en una liga, ninguna finca prueba todas las opciones, pero todos los resultados forman una sola tabla. Cada línea une dos opciones en la misma finca. A la izquierda, cada opción se clasifica en tres fincas, así que el modelo las compara en igualdad. A la derecha, un testigo en cada finca se clasifica nueve veces y las demás opciones dos o tres, así que el testigo domina la red y su estimación no es comparable con las otras. Ponga el testigo como una opción más, o como una cuarta parcela fuera del trío. La idea viene de los ensayos clínicos con asignación desigual. Más pacientes reciben el nuevo tratamiento que el placebo o el tratamiento estándar, porque el ensayo existe para conocer el nuevo tratamiento. Las revisiones de estos ensayos mencionan la experiencia con el nuevo tratamiento entre las razones de esta elección (Dumville et al. 2006; Peckham et al. 2015). Los paquetes se asignan con la función randomize() del paquete de R ClimMobTools, que construye un diseño de bloques incompletos balanceado.
 :::
 
 ## La variedad local como referencia {.localcheck}

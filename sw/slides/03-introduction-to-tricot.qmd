@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 235f8c4
+source-commit: 2367ea7
 translation: draft
 ---
 
@@ -122,10 +122,10 @@ Sanifu jaribio kwenye jukwaa la kidijitali, ongeza chaguo, na acha jukwaa ligawe
 - Kigezo ni sehemu ya usanifu
 :::
 
-[[Msimbo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py)]{.cite}
+[[Msimbo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Jinsi vifurushi vinavyogawiwa, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
 
 ::: notes
-Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana katika jedwali moja. Kila mstari ni jozi ya chaguo katika shamba moja. Kushoto, kila chaguo hupangwa katika mashamba matatu, hivyo modeli huvilinganisha kwa usawa. Kulia, kigezo kilicho katika kila shamba hupangwa mara tisa na chaguo nyingine mara mbili au tatu, hivyo kigezo hutawala mtandao na makadirio yake hayalinganishwi na mengine. Weka kigezo kama chaguo mojawapo, au kama kipande cha nne nje ya watatu.
+Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana katika jedwali moja. Kila mstari ni jozi ya chaguo katika shamba moja. Kushoto, kila chaguo hupangwa katika mashamba matatu, hivyo modeli huvilinganisha kwa usawa. Kulia, kigezo kilicho katika kila shamba hupangwa mara tisa na chaguo nyingine mara mbili au tatu, hivyo kigezo hutawala mtandao na makadirio yake hayalinganishwi na mengine. Weka kigezo kama chaguo mojawapo, au kama kipande cha nne nje ya watatu. Wazo hili linatoka kwenye majaribio ya kitabibu yenye mgawanyo usio sawa. Wagonjwa wengi zaidi hupewa tiba mpya kuliko placebo au tiba ya kawaida, kwa sababu jaribio lipo ili kujifunza kuhusu tiba mpya. Mapitio ya majaribio haya yanataja kupata uzoefu wa tiba mpya kama mojawapo ya sababu za uamuzi huu (Dumville et al. 2006; Peckham et al. 2015). Vifurushi hugawiwa na kazi randomize() ya kifurushi cha R ClimMobTools, ambayo hujenga usanifu wa vitalu visivyokamilika wenye uwiano.
 :::
 
 ## Aina ya kienyeji kama kipimo {.localcheck}
