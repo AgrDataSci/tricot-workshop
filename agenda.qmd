@@ -27,7 +27,7 @@ Three programmes use the same sessions. Choose one in the table, then open its t
 | 10:30 | Participation in crop improvement | WorkshopFacilitator | [open](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Introduction to the tricot approach | WorkshopFacilitator | [open](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Lessons learned from tricot in the host country and other countries | WorkshopFacilitator | [open](slides/04-lessons-learned.qmd) |
-| 13:30 | The problem behind the problem, and Working groups by crop I | WorkshopFacilitator, group facilitators | [open](slides/05-problem-behind-the-problem.qmd) |
+| 13:30 | Reframing the problem, and Working groups by crop I | WorkshopFacilitator, group facilitators | [open](slides/05-reframing-the-problem.qmd) |
 | 15:10 | tricot in practice I. Chocolate tasting | WorkshopFacilitator | [open](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Close | | |
 

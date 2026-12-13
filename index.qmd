@@ -12,7 +12,7 @@ Teams bring their own crop cases. They test whether the reported problem is the 
 ::: {.phases}
 ::: {}
 **Understand**
-Why tricot, and the problem behind the problem
+Why tricot, and reframing the problem
 :::
 ::: {}
 **Frame**
@@ -37,7 +37,7 @@ Slides open in the browser. Press `S` for speaker notes, `F` for full screen, an
 
 ## Understand
 
-Why tricot, how it works, and the problem behind the problem.
+Why tricot, how it works, and how to reframe the problem.
 
 | Session | Min | Slides |
 |---|---|---|
@@ -45,7 +45,7 @@ Why tricot, how it works, and the problem behind the problem.
 | **Participation in crop improvement**<br>[From Fisher and Gosset to farmer participation and decentralized testing.]{.muted} | 30 | [open](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction to the tricot approach**<br>[Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of digital tools.]{.muted} | 30 | [open](slides/03-introduction-to-tricot.qmd) |
 | **Lessons learned from tricot**<br>[What a decade of tricot trials has shown, with examples from Tanzania and other countries.]{.muted} | 40 | [open](slides/04-lessons-learned.qmd) |
-| **The problem behind the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Ends with Working groups by crop I.]{.muted} | 20 | [open](slides/05-problem-behind-the-problem.qmd) |
+| **Reframing the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Ends with Working groups by crop I.]{.muted} | 20 | [open](slides/05-reframing-the-problem.qmd) |
 | **tricot in practice I. Tasting exercise**<br>[A blind tasting with three options per participant, from packages to data.]{.muted} | 50 | [open](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Frame

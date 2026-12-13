@@ -1,6 +1,8 @@
 ---
-title: "The problem behind the problem"
+title: "Reframing the problem"
 description: "Three stories where the reported problem was not the real one, and tools to find the cause"
+aliases:
+  - 05-problem-behind-the-problem.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/tanzania-07.jpg
   data-background-size: cover
@@ -136,7 +138,7 @@ Biopesticides treat the symptom. The photo shows peach palm fruit at a market in
 [van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
 
 ::: notes
-Farmers answer first, technical staff second. van Asten and colleagues show three reasons why farmer and researcher observations differ. Neither side sees the whole system, they use different reference frames, and the way we ask can lead farmers to give the answer they think brings a benefit.
+In design research this step is called reframing (Wedell-Wedellsborg 2017, Harvard Business Review). Farmers answer first, technical staff second. van Asten and colleagues show three reasons why farmer and researcher observations differ. Neither side sees the whole system, they use different reference frames, and the way we ask can lead farmers to give the answer they think brings a benefit.
 :::
 
 ## Ask why, five times

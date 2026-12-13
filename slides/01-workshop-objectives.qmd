@@ -42,7 +42,7 @@ title-slide-attributes:
 ::: {.step}
 [Understand]{.chev}
 
-Why tricot, and the problem behind the problem
+Why tricot, and reframing the problem
 :::
 
 ::: {.step}
