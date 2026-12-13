@@ -106,6 +106,8 @@ Design the trial on a digital platform, add the options, and let the platform as
 
 ## Incomplete block design
 
+[No farm tests every variety, as in an alpha-lattice on station]{.lead style="margin-top: 0; margin-bottom: .4em"}
+
 ::: {.figpair .ibd}
 ```
     var_a   var_b   var_c
@@ -128,7 +130,11 @@ Design the trial on a digital platform, add the options, and let the platform as
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+No farm tests every variety, and that is the design, not a gap. Station trials with many entries use the same idea. In an alpha-lattice each incomplete block holds only some entries, and the design connects them so all entries are compared on one scale (Patterson and Williams 1976). In tricot the farm is the block. Testing every variety on every farm is not practical with many varieties, and it is not the goal. Precision comes from the number of farms and from how well the options are connected, which session 04 shows with the number of observers needed to tell varieties apart.
+:::
 
 ## Three options, best and worst {.inset}
 

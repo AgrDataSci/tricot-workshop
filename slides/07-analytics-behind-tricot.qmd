@@ -66,10 +66,10 @@ tricot is a user evaluation, closer to market research than to a station trial. 
 
 ![](../assets/img/figures/07/trial-network.png){.gfig fig-alt="All rankings join in one network"}
 
-[Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
+[Amaranth varieties, three tricot trials pooled, so the network is not balanced<br>[PlackettLuce::connectivity()](https://hturner.github.io/PlackettLuce/reference/connectivity.html)]{.cite}
 
 ::: notes
-Each line is a pair of varieties that met on the same farm. Plackett-Luce needs this network to be connected. Because three trials are pooled here, some varieties meet often and others rarely.
+Each line is a pair of varieties that met on the same farm. Plackett-Luce needs this network to be connected. Because three trials are pooled here, some varieties meet often and others rarely. Check this before the analysis with PlackettLuce::connectivity(), which says whether all options sit in one network or in separate clusters.
 :::
 
 ## One question, one function
