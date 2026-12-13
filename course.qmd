@@ -60,7 +60,7 @@ Short lectures, working groups by crop where teams work on their own cases, hand
 
 ## Prerequisites and software
 
-Basic statistics. For the analysis, R or Python on a laptop, or R-Instat for a route without code. The trial platform, ClimMob today, runs in a web browser. Data collection uses ODK Collect on Android and FormShare on iPhone.
+Basic statistics. For the analysis, R or Python on a laptop, or R-Instat for a route without code. The trial platform, ClimMob, runs in a web browser. Data collection uses ODK Collect on Android and FormShare on iPhone.
 
 ## Assessment
 

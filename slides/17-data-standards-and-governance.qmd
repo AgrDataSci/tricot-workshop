@@ -1,6 +1,8 @@
 ---
 title: "Data standards, just enough data and governance"
 description: "Standard variables, collecting only what is needed, consent, feedback and open data"
+aliases:
+  - 17-sops-data-governance.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/benin-14.jpg
   data-background-size: cover

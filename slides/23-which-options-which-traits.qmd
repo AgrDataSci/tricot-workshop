@@ -1,6 +1,8 @@
 ---
 title: "Which options, and which traits"
 description: "Worth against the check, how sure the order is, and which traits drive overall preference"
+aliases:
+  - 23-which-varieties-which-traits.html
 title-slide-attributes:
   data-background-image: ../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover

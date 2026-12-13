@@ -1,5 +1,5 @@
 // Grupos de trabalho por cultura II guide. Oficina de Delineamento Experimental, part of maniva.
-// Build: quarto typst compile guides/crop-rooms-II.pt.typ guides/crop-rooms-II.pt.pdf
+// Build: quarto typst compile guides/working-groups-by-crop-II.pt.typ guides/working-groups-by-crop-II.pt.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")

@@ -1,5 +1,5 @@
 // Grupos de trabajo por cultivo II guide. Taller de Diseño Experimental, part of maniva.
-// Build: quarto typst compile guides/crop-rooms-II.es.typ guides/crop-rooms-II.es.pdf
+// Build: quarto typst compile guides/working-groups-by-crop-II.es.typ guides/working-groups-by-crop-II.es.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")

@@ -1,5 +1,5 @@
 // Vikundi vya kazi kwa zao I guide. Warsha ya Usanifu wa Majaribio, part of maniva.
-// Build: quarto typst compile guides/crop-rooms-I.sw.typ guides/crop-rooms-I.sw.pdf
+// Build: quarto typst compile guides/working-groups-by-crop-I.sw.typ guides/working-groups-by-crop-I.sw.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")

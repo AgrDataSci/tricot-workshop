@@ -42,7 +42,7 @@ Three programmes use the same sessions. Choose one in the table, then open its t
 | 09:45 | From results to decisions | WorkshopFacilitator | [open](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | What tricot can and cannot test | WorkshopFacilitator | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Define trial objectives. Selection of participants and varieties | WorkshopFacilitator | [open](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Working groups by crop II. Solution space and research questions | WorkshopFacilitator | [open](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Working groups by crop II. Solution space and research questions | WorkshopFacilitator | [open](slides/12-working-groups-by-crop-ii.qmd) |
 | 13:30 | Budgeting for tricot trials | WorkshopFacilitator | [open](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lessons learned from tricot at the hosting country | HostingOrganization | |
 | 15:00 | Genebank/Field visit | HostingOrganization | |
@@ -57,7 +57,7 @@ Three programmes use the same sessions. Choose one in the table, then open its t
 | 09:00 | Digital tools for tricot trials | WorkshopFacilitator | [open](slides/14-digital-tools-for-tricot.qmd) |
 | 09:30 | Trial design, hands-on | WorkshopFacilitator | [open](slides/15-trial-design-hands-on.qmd) |
 | 10:35 | Advanced design and operations | WorkshopFacilitator | [open](slides/16-advanced-design-and-operations.qmd) |
-| 11:10 | Data standards, just enough data and governance | WorkshopFacilitator, project leads | [open](slides/17-sops-data-governance.qmd) |
+| 11:10 | Data standards, just enough data and governance | WorkshopFacilitator, project leads | [open](slides/17-data-standards-and-governance.qmd) |
 | 11:45 | The on-farm testing commons | WorkshopFacilitator | [open](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot in practice II. Plant or food product evaluation | WorkshopFacilitator | [open](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Other cases (integration tools) by hosting country | HostingOrganization | |
@@ -83,7 +83,7 @@ Project planning and evaluation of the workshop, for project teams only.
 | 09:00 | Setting up an analysis project | WorkshopFacilitator | [open](slides/20-analysis-project-setup.qmd) |
 | 09:45 | The Plackett-Luce model | WorkshopFacilitator | [open](slides/21-plackett-luce-model.qmd) |
 | 10:45 | From trial data to rankings | WorkshopFacilitator | [open](slides/22-from-trial-data-to-rankings.qmd) |
-| 13:30 | Which options, and which traits | WorkshopFacilitator | [open](slides/23-which-varieties-which-traits.qmd) |
+| 13:30 | Which options, and which traits | WorkshopFacilitator | [open](slides/23-which-options-which-traits.qmd) |
 | 14:30 | Who prefers what, and where | WorkshopFacilitator | [open](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Analysis without code in R-Instat | WorkshopFacilitator | [open](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Close | | |

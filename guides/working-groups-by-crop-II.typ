@@ -1,5 +1,5 @@
 // Working groups by crop II guide. Experimental Design Workshop, part of maniva.
-// Build: quarto typst compile guides/crop-rooms-II.typ guides/crop-rooms-II.pdf
+// Build: quarto typst compile guides/working-groups-by-crop-II.typ guides/working-groups-by-crop-II.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")

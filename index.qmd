@@ -59,7 +59,7 @@ From results to decisions, trial objectives and research questions.
 | **From results to decisions**<br>[Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions.]{.muted} | 30 | [open](slides/09-from-results-to-decisions.qmd) |
 | **What tricot can and cannot test**<br>[Varieties, practices, food products and concepts, the fit check, and the alternatives.]{.muted} | 30 | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Define trial objectives. Selection of participants and varieties**<br>[What, for whom, where. Trial types, checks, traits, sample size and who takes part.]{.muted} | 25 | [open](slides/11-define-trial-objectives.qmd) |
-| **Working groups by crop II. Solution space and research questions**<br>[Map options across four categories, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-crop-rooms-II.qmd) |
+| **Working groups by crop II. Solution space and research questions**<br>[Map options across four categories, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-working-groups-by-crop-ii.qmd) |
 | **Budgeting for tricot trials**<br>[Cost drivers of a tricot trial and the costing templates.]{.muted} | 30 | [open](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Design
@@ -71,7 +71,7 @@ Trial design, digital tools, data governance and the commons.
 | **Digital tools for tricot trials**<br>[What a trial platform does across the trial, who does what, and the three phases of a project.]{.muted} | 30 | [open](slides/14-digital-tools-for-tricot.qmd) |
 | **Trial design, hands-on**<br>[Each team drafts its own trial project.]{.muted} | 45 | [open](slides/15-trial-design-hands-on.qmd) |
 | **Advanced design and operations**<br>[Running a live trial, troubleshooting, documentation, sharing and the API.]{.muted} | 35 | [open](slides/16-advanced-design-and-operations.qmd) |
-| **Data standards, just enough data and governance**<br>[Standard variables, collecting only what is needed, consent, feedback and open data.]{.muted} | 35 | [open](slides/17-sops-data-governance.qmd) |
+| **Data standards, just enough data and governance**<br>[Standard variables, collecting only what is needed, consent, feedback and open data.]{.muted} | 35 | [open](slides/17-data-standards-and-governance.qmd) |
 | **The on-farm testing commons**<br>[maniva, open tricot data, analysis workflows, the knowledge base and the handbook.]{.muted} | 45 | [open](slides/18-on-farm-testing-commons.qmd) |
 | **tricot in practice II. Plant or food product evaluation**<br>[A multi-trait evaluation where teams choose the traits and record context.]{.muted} | 60 | [open](slides/19-tricot-in-practice-evaluation.qmd) |
 
@@ -84,7 +84,7 @@ An optional track for analysts, data managers and students, as an extra day or a
 | **Setting up an analysis project**<br>[One folder per analysis, R or Python, and where the data come from.]{.muted} | 30 | [open](slides/20-analysis-project-setup.qmd) |
 | **The Plackett-Luce model**<br>[How partial rankings from many farms join into one scale of worth.]{.muted} | 30 | [open](slides/21-plackett-luce-model.qmd) |
 | **From trial data to rankings**<br>[Get the data from a trial project or tricot-data, build rankings and check them before fitting.]{.muted} | 45 | [open](slides/22-from-trial-data-to-rankings.qmd) |
-| **Which options, and which traits**<br>[Worth against the check, how sure the order is, and the traits that drive the choice.]{.muted} | 45 | [open](slides/23-which-varieties-which-traits.qmd) |
+| **Which options, and which traits**<br>[Worth against the check, how sure the order is, and the traits that drive the choice.]{.muted} | 45 | [open](slides/23-which-options-which-traits.qmd) |
 | **Who prefers what, and where**<br>[Groups of users and climate, with likelihood ratio tests and Plackett-Luce trees.]{.muted} | 60 | [open](slides/24-who-prefers-what-and-where.qmd) |
 | **Analysis without code in R-Instat**<br>[The Tricot menu of R-Instat, from data import to Plackett-Luce models, for teams who do not write code.]{.muted} | 30 | [open](slides/25-analysis-in-r-instat.qmd) |
 

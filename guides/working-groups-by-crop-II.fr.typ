@@ -1,5 +1,5 @@
 // Groupes de travail par culture II guide. Atelier de conception expérimentale, part of maniva.
-// Build: quarto typst compile guides/crop-rooms-II.fr.typ guides/crop-rooms-II.fr.pdf
+// Build: quarto typst compile guides/working-groups-by-crop-II.fr.typ guides/working-groups-by-crop-II.fr.pdf
 
 #let dkg = rgb("#34512f")
 #let mdg = rgb("#5f7f58")
