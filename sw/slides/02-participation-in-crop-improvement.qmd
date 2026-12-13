@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 9f5416c
+source-commit: 06b6c99
 translation: draft
 ---
 
@@ -115,7 +115,11 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+Atlin na wenzake wanasema kuwa uzalishaji wa mbegu na mifumo ya mbegu kwa wakulima wadogo inapaswa kulenga wakulima kupanda aina zilizotengenezwa katika miaka kumi iliyopita. Aina za zamani mashambani huwaweka wakulima hatarini kadri hali ya hewa inavyobadilika (Atlin et al. 2017).
+:::
 
 ## Changamoto 2: ushiriki hai wa wakulima
 
@@ -147,7 +151,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 - Sahihi, lakini mbali na hali za wakulima
 :::
 
-[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ## Utafiti shirikishi, kutoka kwa wakulima na kurudi kwao
 
@@ -160,7 +164,11 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 
 :::
 
-[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8>]{.cite}
+
+::: notes
+Uteuzi shirikishi wa aina na uzalishaji shirikishi wa mbegu viliratibiwa rasmi miaka ya 1990. Witcombe na wenzake walieleza mbinu hizo mbili. Uteuzi shirikishi wa aina ndiyo njia ya haraka na nafuu zaidi ya kupata aina wanazopendelea wakulima zinapokuwepo, na uzalishaji shirikishi unahitajika zisipokuwepo (Witcombe et al. 1996). Sthapit na wenzake walizitumia kwa mpunga nchini Nepal (Sthapit et al. 1996). Ceccarelli na Grando walihamisha uzalishaji wenyewe mashambani, majaribio na uteuzi vikifanyika shambani na maamuzi makuu yakifanywa pamoja na wakulima na mzalishaji (Ceccarelli na Grando 2007).
+:::
 
 ## Majaribio yaliyotawanyika shambani
 
@@ -175,7 +183,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
 
 ::: notes
-Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknolojia zilizokamilika kwa sehemu mapema iwezekanavyo, na kuwaacha wakulima wazikamilishe katika mashamba yao. Aina ya teknolojia huamua lini na jinsi wakulima wanavyoshiriki.
+Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknolojia zilizokamilika kwa sehemu mapema iwezekanavyo, na kuwaacha wakulima wazikamilishe katika mashamba yao. Aina ya teknolojia huamua lini na jinsi wakulima wanavyoshiriki. Atlin, Cooper na Bjørnstad walilinganisha uzalishaji rasmi na shirikishi kwa nadharia ya uteuzi, wakijibu ukosoaji kwamba programu rasmi zilichagua kwa ajili ya ustahimilivu mpana badala ya wa mahali husika.
 :::
 
 ## Uhalali wa ndani na wa nje
@@ -243,7 +251,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 
 [Uthabiti mdogo kwa kila shamba, uthabiti wa juu kwa jumla.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Kujifunza zaidi
 

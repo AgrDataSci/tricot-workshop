@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 9f5416c
+source-commit: 06b6c99
 translation: draft
 ---
 
@@ -115,7 +115,11 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+Atlin y sus colegas sostienen que el mejoramiento y los sistemas de semillas para pequeños productores deberían buscar que los agricultores siembren variedades desarrolladas en los últimos diez años. Las variedades viejas en el campo dejan a los agricultores expuestos al cambio climático (Atlin et al. 2017).
+:::
 
 ## Desafío 2: la participación activa de los agricultores
 
@@ -147,7 +151,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 - Preciso, pero lejos de las condiciones de los agricultores
 :::
 
-[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ## Del agricultor de vuelta al agricultor
 
@@ -160,7 +164,11 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 
 :::
 
-[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8>]{.cite}
+
+::: notes
+La selección varietal participativa y el fitomejoramiento participativo se formalizaron en los años noventa. Witcombe y sus colegas plantearon los dos enfoques. La selección varietal participativa es la vía más rápida y barata para encontrar las variedades que prefieren los agricultores cuando existen, y el fitomejoramiento participativo es necesario cuando no existen (Witcombe et al. 1996). Sthapit y sus colegas los aplicaron al arroz en Nepal (Sthapit et al. 1996). Ceccarelli y Grando llevaron el propio mejoramiento a la finca, con pruebas y selección en finca y decisiones clave tomadas en conjunto por agricultores y fitomejorador (Ceccarelli y Grando 2007).
+:::
 
 ## Ensayos descentralizados en finca
 
@@ -175,7 +183,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
 
 ::: notes
-Sumberg, Okali y Reece sostienen que la investigación formal debería entregar a los agricultores tecnologías parcialmente especificadas lo antes posible, y dejar que terminen la especificación en sus propias fincas. El tipo de tecnología decide cuándo y cómo participan los agricultores.
+Sumberg, Okali y Reece sostienen que la investigación formal debería entregar a los agricultores tecnologías parcialmente especificadas lo antes posible, y dejar que terminen la especificación en sus propias fincas. El tipo de tecnología decide cuándo y cómo participan los agricultores. Atlin, Cooper y Bjørnstad compararon el mejoramiento formal y el participativo con la teoría de la selección, en respuesta a la crítica de que los programas formales seleccionaban para adaptación amplia y no local.
 :::
 
 ## Validez interna y externa
@@ -243,7 +251,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 
 [Baja confiabilidad por finca, alta confiabilidad en conjunto.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Para aprender más
 

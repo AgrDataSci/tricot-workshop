@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 9f5416c
+source-commit: 06b6c99
 translation: draft
 ---
 
@@ -115,7 +115,11 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684>]{.cite}
+[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+Atlin et ses collègues soutiennent que la sélection et les systèmes semenciers pour les petits producteurs devraient viser à ce que les agriculteurs cultivent des variétés créées au cours des dix dernières années. De vieilles variétés dans les champs exposent les agriculteurs au changement climatique (Atlin et al. 2017).
+:::
 
 ## Défi 2 : la participation active des agriculteurs
 
@@ -147,7 +151,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 - Précis, mais loin des conditions des agriculteurs
 :::
 
-[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of History and Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
 
 ## Des agriculteurs aux agriculteurs
 
@@ -160,7 +164,11 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 
 :::
 
-[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5>]{.cite}
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8>]{.cite}
+
+::: notes
+La sélection variétale participative et l'amélioration participative des plantes ont été formalisées dans les années 1990. Witcombe et ses collègues ont posé les deux approches. La sélection variétale participative est la voie la plus rapide et la moins chère pour trouver les variétés que préfèrent les agriculteurs quand elles existent, et l'amélioration participative est nécessaire quand elles n'existent pas (Witcombe et al. 1996). Sthapit et ses collègues les ont appliquées au riz au Népal (Sthapit et al. 1996). Ceccarelli et Grando ont porté la sélection elle-même à la ferme, avec les essais et la sélection en milieu paysan et les décisions clés prises ensemble par les agriculteurs et le sélectionneur (Ceccarelli et Grando 2007).
+:::
 
 ## Essais décentralisés en milieu paysan
 
@@ -175,7 +183,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 [Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
 
 ::: notes
-Sumberg, Okali et Reece soutiennent que la recherche formelle devrait confier aux agriculteurs, le plus tôt possible, des technologies partiellement définies, et les laisser achever la définition dans leurs propres fermes. Le type de technologie décide quand et comment les agriculteurs participent.
+Sumberg, Okali et Reece soutiennent que la recherche formelle devrait confier aux agriculteurs, le plus tôt possible, des technologies partiellement définies, et les laisser achever la définition dans leurs propres fermes. Le type de technologie décide quand et comment les agriculteurs participent. Atlin, Cooper et Bjørnstad ont comparé la sélection formelle et participative à l'aide de la théorie de la sélection, en réponse à la critique selon laquelle les programmes formels sélectionnaient pour une adaptation large plutôt que locale.
 :::
 
 ## Validité interne et externe
@@ -243,7 +251,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 
 [Faible fiabilité par ferme, forte fiabilité dans l'ensemble.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Pour aller plus loin
 
