@@ -2,12 +2,12 @@
 title: "Quién prefiere qué, y dónde"
 description: "Grupos de usuarios y clima como covariables, con pruebas de razón de verosimilitud y árboles de Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/laos-market.jpg
+  data-background-image: ../../assets/img/photos/vegetable-market-above.jpg
   data-background-size: cover
-  data-background-position: "center 80%"
-  data-credit: "Foto: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Foto: Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: c31678b
+source-commit: 5513c29
 translation: draft
 ---
 

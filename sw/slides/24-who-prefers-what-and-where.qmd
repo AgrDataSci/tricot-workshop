@@ -2,12 +2,12 @@
 title: "Nani anapendelea nini, na wapi"
 description: "Makundi ya watumiaji na hali ya hewa kama vigezo, kwa majaribio ya uwiano wa uwezekano na miti ya Plackett-Luce"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/laos-market.jpg
+  data-background-image: ../../assets/img/photos/vegetable-market-above.jpg
   data-background-size: cover
-  data-background-position: "center 80%"
-  data-credit: "Picha: Kauê de Sousa"
+  data-background-position: "center"
+  data-credit: "Picha: Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: c31678b
+source-commit: 5513c29
 translation: draft
 ---
 
