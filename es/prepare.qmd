@@ -1,7 +1,7 @@
 ---
 title: "Antes del taller"
 source: prepare.qmd
-source-commit: 9eca99c
+source-commit: 14847cf
 translation: reviewed
 ---
 

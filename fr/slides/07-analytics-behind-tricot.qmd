@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: 9eca99c
+source-commit: 14847cf
 translation: draft
 ---
 

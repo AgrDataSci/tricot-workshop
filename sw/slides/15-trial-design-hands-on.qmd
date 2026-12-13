@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 65%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/15-trial-design-hands-on.qmd
-source-commit: 9eca99c
+source-commit: 14847cf
 translation: draft
 ---
 
