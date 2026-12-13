@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/13-budgeting-for-tricot-trials.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Por qué importa estimar los costos {.split}

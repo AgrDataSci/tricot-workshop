@@ -47,7 +47,7 @@ Digital tools for design, data collection and analysis
 ::: {}
 ![](../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Farmers evaluating wheat in a field in Ethiopia"}
 
-[&nbsp;]{.credit-small}
+[Photo: Yosef G Kidane]{.credit-small}
 
 [Participatory research]{.cap}
 

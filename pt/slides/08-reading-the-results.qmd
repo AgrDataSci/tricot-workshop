@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Lendo o relatório de resultados

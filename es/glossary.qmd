@@ -3,7 +3,7 @@ title: "Términos clave"
 subtitle: "El significado breve de los términos usados en las sesiones, con enlaces a Wikipedia"
 source: glossary.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 El significado breve de los términos usados en las sesiones, escrito para este taller. Cada fila enlaza a Wikipedia para saber más. Los enlaces llevan al artículo en español cuando existe, si no al inglés, marcado (EN). Los significados están parafraseados. El texto de Wikipedia está bajo CC BY-SA, por eso no se copia en este material bajo CC BY.

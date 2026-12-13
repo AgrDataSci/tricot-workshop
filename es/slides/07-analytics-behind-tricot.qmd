@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Una evaluación de usuarios, como en marketing

@@ -2,7 +2,7 @@
 title: "Antes del taller"
 source: prepare.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Agricultores en Benín"}

@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Mapa de los sitios de ensayos tricot por grupo de cultivos"}

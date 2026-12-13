@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
@@ -50,7 +50,7 @@ Herramientas digitales para el diseño, la recolección y el análisis de datos
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agricultores evaluando trigo en un campo en Etiopía"}
 
-[&nbsp;]{.credit-small}
+[Foto: Yosef G Kidane]{.credit-small}
 
 [Investigación participativa]{.cap}
 

@@ -211,7 +211,6 @@ Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pour
 ## La sagesse des foules {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../../assets/img/figures/02/ox.png){fig-alt="Gravure d'un bœuf debout, vu de profil, tourné vers la droite"}
 :::
 

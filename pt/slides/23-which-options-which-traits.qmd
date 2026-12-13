@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Abolore Bello"
 source: slides/23-which-options-which-traits.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/honduras-feedback-meeting.jpg" background-size="cover" background-position="center" .photo}

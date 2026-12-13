@@ -2,6 +2,8 @@
 
 A targeted round on the French, Spanish, Portuguese and Swahili materials, after the multilingual review brief of 12 December 2026. Base: main at `11a9d39`. All translations stay `translation: draft` until a native speaker reviews them. Kauê de Sousa reviews es and pt, Rachel Chase reviews fr, and WorldVeg reviews sw.
 
+**Status, 13 December 2026.** Almendra reviewed es and Kauê de Sousa reviewed pt, so both are marked `translation: reviewed`. fr and sw stay `draft` and follow in a release patch.
+
 ## Scope
 
 Decided by the owner before the round.

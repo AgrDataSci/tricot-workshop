@@ -3,7 +3,7 @@ title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba abaixo. Use cada programação como guia de tempo e ordem, não como uma programação fixa. Substitua os marcadores pelo seu local, datas e responsáveis, e veja [conduzir uma oficina](facilitate.qmd) para adaptá-la.

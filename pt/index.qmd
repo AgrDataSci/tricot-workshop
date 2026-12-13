@@ -4,7 +4,7 @@ subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Colagem de cinco fotos, um mercado visto de cima, agricultores com amaranto no Benin, uma caminhada num arrozal na Colômbia, uma agricultora e uma recenseadora na Tanzânia, e agricultores lendo seus resultados em Honduras"}

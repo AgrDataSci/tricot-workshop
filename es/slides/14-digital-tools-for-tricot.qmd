@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/14-digital-tools-for-tricot.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Una plataforma para tricot

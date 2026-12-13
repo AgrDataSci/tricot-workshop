@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}

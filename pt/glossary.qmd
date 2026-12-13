@@ -3,7 +3,7 @@ title: "Termos-chave"
 subtitle: "O significado curto dos termos usados nas sessões, com links para a Wikipédia"
 source: glossary.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 O significado curto dos termos usados nas sessões, escrito para esta oficina. Cada linha leva à Wikipédia para saber mais. Os links levam ao artigo em português quando existe, senão ao inglês, marcado (EN). Os significados são parafraseados. O texto da Wikipédia está sob CC BY-SA, por isso não é copiado neste material sob CC BY.

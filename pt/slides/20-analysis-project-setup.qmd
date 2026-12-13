@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}

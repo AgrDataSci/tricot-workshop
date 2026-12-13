@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}

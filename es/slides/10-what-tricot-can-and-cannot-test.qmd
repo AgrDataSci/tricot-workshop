@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Cuatro tipos de opciones

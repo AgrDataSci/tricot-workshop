@@ -50,7 +50,7 @@ Des outils numériques pour la conception, la collecte et l'analyse des données
 ::: {}
 ![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Agriculteurs évaluant du blé dans un champ en Éthiopie"}
 
-[&nbsp;]{.credit-small}
+[Photo : Yosef G Kidane]{.credit-small}
 
 [Recherche participative]{.cap}
 

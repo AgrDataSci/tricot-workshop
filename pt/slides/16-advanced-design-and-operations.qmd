@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Ammaly Phengvilaysouk"
 source: slides/16-advanced-design-and-operations.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Resolver problemas

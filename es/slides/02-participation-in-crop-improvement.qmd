@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
@@ -211,7 +211,6 @@ Suppe, filósofo de la ciencia que también era agricultor, explicó en 1987 por
 ## La sabiduría de las multitudes {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../../assets/img/figures/02/ox.png){fig-alt="Grabado de un buey de pie, visto de perfil, mirando a la derecha"}
 :::
 

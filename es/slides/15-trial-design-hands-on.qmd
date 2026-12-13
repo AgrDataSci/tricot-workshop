@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/15-trial-design-hands-on.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/workshop-team-laptops.jpg" background-size="cover" background-position="center 45%" .photo}

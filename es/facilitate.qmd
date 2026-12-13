@@ -2,7 +2,7 @@
 title: "Organizar un taller"
 source: facilitate.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Un grupo del taller en círculo, Ecuador"}

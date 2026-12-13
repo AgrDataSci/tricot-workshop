@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/11-defining-the-trial.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}

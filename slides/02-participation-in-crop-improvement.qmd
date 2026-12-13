@@ -208,7 +208,6 @@ Suppe, a philosopher of science who also farmed, explained in 1987 why even the 
 ## The wisdom of crowds {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../assets/img/figures/02/ox.png){fig-alt="Engraving of an ox standing in side view, facing right"}
 :::
 

@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## Los datos no están en un solo lugar

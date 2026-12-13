@@ -2,7 +2,7 @@
 title: "Conduzir uma oficina"
 source: facilitate.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="Um grupo da oficina em círculo, Equador"}

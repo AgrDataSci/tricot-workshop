@@ -3,7 +3,7 @@ title: "Descripción del curso"
 subtitle: "Diseño de experimentos agroalimentarios con agricultores y consumidores, como curso completo para estudiantes"
 source: course.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 Las sesiones del taller forman un solo curso, primero el diseño y después el análisis, en una o dos semanas. El curso es apto para créditos en un programa de maestría o doctorado. La institución anfitriona fija los créditos, la evaluación y las fechas. La [agenda de ejemplo](agenda.qmd) muestra las dos semanas.

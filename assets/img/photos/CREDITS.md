@@ -70,7 +70,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | ecuador-workshop-03.jpg | Facilitator speaking to a seated group, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-04.jpg | Farmers and staff in a discussion circle, Ecuador | Kauê de Sousa | any | no |
 | ecuador-workshop-05.jpg | Farmers and staff seated in a discussion circle under posters on traditional knowledge, Ecuador | Kauê de Sousa | any | no |
-| ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Unknown, to confirm | any | ask |
+| ethiopia-wheat-farmers.jpg | Farmers in white shawls evaluating wheat in a field, Ethiopia | Yosef G Kidane | any | ask |
 | extension-worker.jpg | Man smiling in a young crop field | Georgina Smith (CIAT) | small | yes |
 | farmer-tablet.jpg | Two men in a field, one using a tablet | Manon Koningstein (CIAT) | small | yes |
 | farmer-weeding.jpg | Woman in a hat bending over a vegetable field | Miguel Mamon | small | yes |

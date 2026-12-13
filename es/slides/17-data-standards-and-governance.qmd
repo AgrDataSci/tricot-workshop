@@ -10,7 +10,7 @@ title-slide-attributes:
   data-credit: "Foto: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
 source-commit: f91a2cc
-translation: draft
+translation: reviewed
 ---
 
 ## {background-image="../../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}

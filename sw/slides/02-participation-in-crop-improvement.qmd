@@ -211,7 +211,6 @@ Suppe, mwanafalsafa wa sayansi ambaye pia alikuwa mkulima, alieleza mwaka 1987 k
 ## Hekima ya umati {.figtext .crowd}
 
 ::: {.fig}
-<!-- Ox engraving: source and credit to confirm -->
 ![](../../assets/img/figures/02/ox.png){fig-alt="Mchoro wa ng'ombe dume amesimama, akionekana kwa ubavu, akitazama kulia"}
 :::
 
