@@ -250,7 +250,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 [Devinez seul]{.ch}
 
 - Regardez le bocal, sans parler
-- Écrivez un nombre sur un papier
+- Envoyez un nombre dans le formulaire
 :::
 
 ::: {.card .alt}
@@ -267,7 +267,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
 ::: notes
-Avant la séance, remplissez un bocal transparent de chocolats et comptez-les. Entre 40 et 150, cela fonctionne bien. Juste après le bœuf de Galton, faites circuler le bocal dans la salle. Chacun écrit une estimation sur un papier, seul et sans parler, et la rend. Un co-facilitateur saisit les estimations dans un fichier CSV avec une colonne nommée guess pendant la séance. Avant la diapositive Pour aller plus loin, lancez le script avec le nombre dans le bocal, montrez le graphique et ouvrez le bocal. La salle partage le bocal quand la moyenne bat la plupart des estimations, donc le jeu porte sur la foule, pas sur un gagnant.
+Avant la séance, remplissez un bocal transparent de chocolats et comptez-les. Entre 40 et 150, cela fonctionne bien. Créez un Google Form avec une seule question à réponse courte, combien de chocolats dans le bocal, avec une validation de réponse de type nombre. Laissez le résumé des résultats désactivé, pour que personne ne voie les autres estimations. Imprimez le code QR du formulaire et posez-le à côté du bocal. Juste après le bœuf de Galton, faites circuler le bocal dans la salle. Chacun envoie une estimation, seul et sans parler. Sans connexion, utilisez des papiers et saisissez les estimations dans un fichier CSV avec une colonne nommée guess. Avant la diapositive Pour aller plus loin, téléchargez les réponses en CSV, lancez le script avec le nombre dans le bocal, montrez le graphique et ouvrez le bocal. La salle partage le bocal quand la moyenne bat la plupart des estimations, donc le jeu porte sur la foule, pas sur un gagnant.
 :::
 
 ## Chaque approche répond à une question différente

@@ -250,7 +250,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 [Adivine a solas]{.ch}
 
 - Mire el frasco, sin hablar
-- Escriba un número en un papel
+- Envíe un número en el formulario
 :::
 
 ::: {.card .alt}
@@ -267,7 +267,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
 ::: notes
-Antes de la sesión, llene un frasco transparente con chocolates y cuéntelos. Entre 40 y 150 funciona bien. Justo después del buey de Galton, haga circular el frasco por la sala. Cada persona escribe una estimación en un papel, a solas y sin hablar, y la entrega. Un cofacilitador ingresa las estimaciones en un archivo CSV con una columna llamada guess durante la sesión. Antes de la diapositiva Para aprender más, ejecute el script con el número del frasco, muestre el gráfico y abra el frasco. La sala comparte el frasco cuando el promedio supera a la mayoría de las estimaciones, así el juego es de la multitud y no de un ganador.
+Antes de la sesión, llene un frasco transparente con chocolates y cuéntelos. Entre 40 y 150 funciona bien. Cree un Google Form con una sola pregunta de respuesta corta, cuántos chocolates hay en el frasco, con validación de respuesta de tipo número. Deje desactivado el resumen de resultados, para que nadie vea las otras estimaciones. Imprima el código QR del formulario y póngalo junto al frasco. Justo después del buey de Galton, haga circular el frasco por la sala. Cada persona envía una estimación, a solas y sin hablar. Sin conexión, use papeles e ingrese las estimaciones en un archivo CSV con una columna llamada guess. Antes de la diapositiva Para aprender más, descargue las respuestas en CSV, ejecute el script con el número del frasco, muestre el gráfico y abra el frasco. La sala comparte el frasco cuando el promedio supera a la mayoría de las estimaciones, así el juego es de la multitud y no de un ganador.
 :::
 
 ## Cada enfoque responde a una pregunta distinta

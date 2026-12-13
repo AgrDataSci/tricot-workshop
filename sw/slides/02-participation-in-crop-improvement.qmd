@@ -250,7 +250,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 [Kisia peke yako]{.ch}
 
 - Tazama chupa, bila kuongea
-- Andika namba moja kwenye karatasi
+- Tuma namba moja kwenye fomu
 :::
 
 ::: {.card .alt}
@@ -267,7 +267,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 [[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
 ::: notes
-Kabla ya kipindi, jaza chupa ya kuona ndani kwa chokoleti na uzihesabu. Kati ya 40 na 150 inafaa. Mara baada ya ng'ombe wa Galton, pitisha chupa chumbani. Kila mtu anaandika makisio moja kwenye karatasi, peke yake na bila kuongea, na kuikabidhi. Mwezeshaji msaidizi anaandika makisio kwenye faili ya CSV yenye safu moja iitwayo guess kipindi kikiendelea. Kabla ya slaidi ya Kujifunza zaidi, endesha skripti kwa idadi iliyo kwenye chupa, onyesha mchoro na ufungue chupa. Chumba kinagawana chupa wastani unaposhinda makisio mengi, hivyo mchezo ni wa kundi, si wa mshindi mmoja.
+Kabla ya kipindi, jaza chupa ya kuona ndani kwa chokoleti na uzihesabu. Kati ya 40 na 150 inafaa. Tengeneza Google Form yenye swali moja la jibu fupi, kuna chokoleti ngapi kwenye chupa, na uthibitishaji wa jibu kuwa namba. Acha muhtasari wa matokeo umezimwa, ili mtu asione makisio ya wengine. Chapisha msimbo wa QR wa fomu na uuweke karibu na chupa. Mara baada ya ng'ombe wa Galton, pitisha chupa chumbani. Kila mtu anatuma makisio moja, peke yake na bila kuongea. Bila mtandao, tumia karatasi na uandike makisio kwenye faili ya CSV yenye safu moja iitwayo guess. Kabla ya slaidi ya Kujifunza zaidi, pakua majibu kama CSV, endesha skripti kwa idadi iliyo kwenye chupa, onyesha mchoro na ufungue chupa. Chumba kinagawana chupa wastani unaposhinda makisio mengi, hivyo mchezo ni wa kundi, si wa mshindi mmoja.
 :::
 
 ## Kila mbinu hujibu swali tofauti

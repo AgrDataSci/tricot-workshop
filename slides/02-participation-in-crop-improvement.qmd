@@ -247,7 +247,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 [Guess alone]{.ch}
 
 - Look at the jar, no talking
-- Write one number on a slip
+- Send one number in the form
 :::
 
 ::: {.card .alt}
@@ -264,7 +264,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
 ::: notes
-Fill a clear jar with chocolates before the session and count them. Between 40 and 150 works well. Right after Galton's ox, pass the jar around the room. Each person writes one guess on a slip, alone and without talking, and hands it in. A co-facilitator types the guesses into a CSV file with one column named guess while the session goes on. Before the further learning slide, run the script with the number in the jar, show the plot and open the jar. The room shares the jar when the average beats most guesses, so the game is about the crowd, not about one winner.
+Fill a clear jar with chocolates before the session and count them. Between 40 and 150 works well. Make a Google Form with one short-answer question, how many chocolates are in the jar, with response validation set to a number. Keep the results summary off, so nobody sees the other guesses. Print the form's QR code and put it next to the jar. Right after Galton's ox, pass the jar around the room. Each person sends one guess, alone and without talking. Without a connection, use slips of paper and type the guesses into a CSV file with one column named guess. Before the further learning slide, download the responses as CSV, run the script with the number in the jar, show the plot and open the jar. The room shares the jar when the average beats most guesses, so the game is about the crowd, not about one winner.
 :::
 
 ## Each approach answers a different question

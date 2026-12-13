@@ -1,17 +1,23 @@
 # Wisdom of crowds with a jar of chocolates, session 02.
 #
-# Before the session, fill a clear jar with chocolates and count them. Right
-# after the wisdom of crowds slide, each participant looks at the jar and writes
-# one guess on a slip, alone and without talking. Type the guesses into a CSV
-# file with one column named guess. Before the end of the session, run this
+# Before the session, fill a clear jar with chocolates and count them. Make a
+# Google Form with one short-answer question, how many chocolates are in the
+# jar, with response validation set to a number and the results summary off.
+# Right after the wisdom of crowds slide, each participant looks at the jar
+# and sends one guess, alone and without talking. Before the end of the
+# session, download the responses as CSV from the Responses tab, run this
 # script and open the jar.
 #
 # Run from the repository root:
-#   Rscript script/jar-wisdom-of-crowds.R guesses.csv 87
+#   Rscript script/jar-wisdom-of-crowds.R responses.csv 87
 #
 # The first argument is the CSV file, the second the number of chocolates in
-# the jar. The script prints the average and median guess, and how many people
-# the average beat. If the average beats most guesses, the room shares the jar.
+# the jar. The script reads the Google Forms download as it is, taking the
+# guesses from its last column. Without a connection, collect guesses on slips
+# and type them into a CSV file with one column named guess.
+#
+# The script prints the average and median guess, and how many people the
+# average beat. If the average beats most guesses, the room shares the jar.
 # It saves the plot as jar-wisdom-of-crowds.png next to the CSV file.
 
 library("ggplot2")
@@ -21,8 +27,13 @@ if (length(args) < 2) {
   stop("Usage: Rscript script/jar-wisdom-of-crowds.R guesses.csv NUMBER_IN_JAR")
 }
 
-guesses = read.csv(args[1])[["guess"]]
-guesses = as.numeric(guesses[!is.na(guesses)])
+responses = read.csv(args[1], check.names = FALSE)
+column = if ("guess" %in% names(responses)) "guess" else names(responses)[ncol(responses)]
+answers = trimws(as.character(responses[[column]]))
+answers = answers[!is.na(answers) & answers != "" & answers != "NA"]
+guesses = suppressWarnings(as.numeric(answers))
+if (any(is.na(guesses))) cat("Left out", sum(is.na(guesses)), "answer(s) that are not a number\n")
+guesses = guesses[!is.na(guesses)]
 truth = as.numeric(args[2])
 
 avg = mean(guesses)

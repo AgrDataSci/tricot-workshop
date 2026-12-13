@@ -53,7 +53,7 @@ Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi I](../guides/working-
 - Kusanya muhtasari wa kesi wiki moja kabla
 - Andaa chaguo 6 hadi 8 zenye misimbo kwa zoezi la kuonja
 - Tengeneza mradi wa mafunzo wa ClimMob kwa mazoezi
-- Jaza chupa ya kuona ndani kwa chokoleti na uzihesabu, kwa hekima ya umati katika kipindi 02
+- Jaza chupa ya kuona ndani kwa chokoleti na uzihesabu, na utengeneze Google Form yenye swali moja kwa makisio, kwa hekima ya umati katika kipindi 02
 - Andaa chupa sita zenye namba na idadi tofauti za chokoleti na uchapishe kadi kwa `script/jar-tricot.R`, kwa tricot ya chupa katika kipindi 03
 - Hakikisha kila timu ina simu yenye ODK Collect
 - Badilisha data za mfano kwa data za nchi mwenyeji, pale zilipo

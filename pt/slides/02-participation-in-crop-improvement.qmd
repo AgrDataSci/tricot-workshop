@@ -250,7 +250,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 [Estime sozinho]{.ch}
 
 - Olhe o pote, sem conversar
-- Escreva um número num papel
+- Envie um número no formulário
 :::
 
 ::: {.card .alt}
@@ -267,7 +267,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
 ::: notes
-Antes da sessão, encha um pote transparente com chocolates e conte-os. Entre 40 e 150 funciona bem. Logo depois do boi de Galton, passe o pote pela sala. Cada pessoa escreve um palpite num papel, sozinha e sem conversar, e entrega. Um cofacilitador digita os palpites num arquivo CSV com uma coluna chamada guess durante a sessão. Antes do slide Para aprender mais, rode o script com o número do pote, mostre o gráfico e abra o pote. A sala divide o pote quando a média vence a maioria dos palpites, então o jogo é do grupo e não de um vencedor.
+Antes da sessão, encha um pote transparente com chocolates e conte-os. Entre 40 e 150 funciona bem. Crie um Google Form com uma só pergunta de resposta curta, quantos chocolates há no pote, com validação de resposta do tipo número. Deixe o resumo dos resultados desativado, para que ninguém veja os outros palpites. Imprima o código QR do formulário e coloque-o ao lado do pote. Logo depois do boi de Galton, passe o pote pela sala. Cada pessoa envia um palpite, sozinha e sem conversar. Sem conexão, use papéis e digite os palpites num arquivo CSV com uma coluna chamada guess. Antes do slide Para aprender mais, baixe as respostas em CSV, rode o script com o número do pote, mostre o gráfico e abra o pote. A sala divide o pote quando a média vence a maioria dos palpites, então o jogo é do grupo e não de um vencedor.
 :::
 
 ## Cada abordagem responde a uma pergunta diferente
