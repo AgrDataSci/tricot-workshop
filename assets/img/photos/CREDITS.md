@@ -182,7 +182,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
 | training-pots-row-phones.jpg | Training participants score a row of potted plants on their phones, Uganda, portrait | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
-| tricot-collage.jpg | Five photos in curved panels, a market from above, farmers with amaranth in Benin, a rice field walk in Colombia, a farmer and an enumerator in Tanzania, farmers reading results in Honduras. Drawn by script/tricot-collage.py | Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke | any | yes |
+| tricot-collage.jpg | Five photos in curved panels, a market from above, farmers with amaranth in Benin, a rice field walk in Colombia, a farmer and an enumerator in Tanzania, farmers reading results in Honduras. Drawn by script/tricot-collage.py | Krishnasis Ghosh, Neil Palmer, Jonathan Steinke | any | yes |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |
 | vegetable-market-above.jpg | Vegetable market seen from above, a seller and a buyer over many kinds of produce | Krishnasis Ghosh (CC BY) | any | yes |

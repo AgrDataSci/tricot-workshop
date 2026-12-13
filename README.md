@@ -18,7 +18,7 @@ Open materials for a workshop that treats product testing with users as a design
 **Site and slides** [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)
 
 ![Collage of five photos, a market from above, farmers with amaranth in Benin, a walk in a rice field in Colombia, a farmer and an enumerator in Tanzania, and farmers reading their results in Honduras](assets/img/photos/tricot-collage.jpg)
-<sub>Photos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke</sub>
+<sub>Photos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke</sub>
 
 ## Use it
 

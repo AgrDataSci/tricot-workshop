@@ -5,7 +5,7 @@ title-slide-attributes:
   data-background-image: ../assets/img/photos/tricot-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Photos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke"
+  data-credit: "Photos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke"
 ---
 
 ## {background-image="../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}

@@ -5,7 +5,7 @@ toc: false
 ---
 
 ![](assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Collage of five photos, a market from above, farmers with amaranth in Benin, a walk in a rice field in Colombia, a farmer and an enumerator in Tanzania, and farmers reading their results in Honduras"}
-[Photos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke]{.hero-credit}
+[Photos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 Teams bring their own crop cases. They test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. The tricot basics are learned [before the workshop](prepare.qmd), so time together goes to the cases.
 
