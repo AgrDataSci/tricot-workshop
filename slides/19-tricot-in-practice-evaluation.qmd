@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/malawi-groundnut-evaluation.jpg" background-size="cover" background-position="center 60%" .photo}
+## {background-image="../assets/img/photos/laos-trait-scoring.jpg" background-size="cover" background-position="center 40%" .photo}
 
 [This time, you choose the traits.]{.band .bottom}
 
@@ -58,7 +58,7 @@ Discuss
 
 ## Rules for a good evaluation {.split}
 
-![](../assets/img/photos/training-pots-abc.jpg){.half fig-alt="Rules for a good evaluation"}
+![](../assets/img/photos/malawi-groundnut-evaluation.jpg){.half fig-alt="Training participants evaluate potted groundnut plants and record on their phones, Malawi"}
 
 ::: {.right}
 - One trait at a time
