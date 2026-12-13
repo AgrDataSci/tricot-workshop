@@ -17,11 +17,11 @@ title-slide-attributes:
 ## One answer, one ranking {.figtext}
 
 ::: {.fig}
-![](../assets/img/figures/03/observation-card.svg){fig-alt="Observation card of package FR-35. Best leaf development C, worst A. Best in winding B, worst C."}
+![](../assets/img/figures/03/observation-card.svg){fig-alt="Observation card of package FR-35. Best vigor C, worst A. Best growth habit B, worst C."}
 :::
 
 ::: {.right}
-- Best leaf development is C, worst is A
+- Best vigor is C, worst is A
 - So B is in the middle
 - $C \succ B \succ A$, a full ranking of three
 :::

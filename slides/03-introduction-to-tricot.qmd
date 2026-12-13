@@ -278,7 +278,11 @@ Breeders sometimes count a trial as failed when the farmer planted it on poor la
 
 ## Farmers make simple observations for different criteria {.figonly}
 
-![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best vigor, A for worst vigor, B for best growth habit and C for worst growth habit"}
+
+::: notes
+Vigor is how strongly the plants grow. Growth habit is whether the bean climbs or stays a bush, and it has no single best. Farmers who grow beans in the milpa, with maize as the support, prefer climbing types, while others prefer bush types. Each farmer marks best and worst for their own use, which is why preferences can split by user group (session 24).
+:::
 
 ## Data collection
 
