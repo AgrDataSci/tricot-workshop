@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 3bc58c0
+source-commit: c22d4c4
 translation: draft
 ---
 
@@ -260,7 +260,7 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 ::: {.card}
 [Pas toujours le meilleur sol]{.ch}
 
-- Sol peu profond, ombre, entrée d'eau froide
+- Sol peu profond, ombre, faible fertilité
 :::
 
 ::: {.card .alt}
@@ -276,7 +276,7 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049><br>Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174>]{.cite}
 
 ::: notes
-Les sélectionneurs considèrent parfois un essai comme raté quand l'agriculteur l'a planté sur une mauvaise terre ou l'a conduit autrement. Au Népal, Sthapit et ses collègues ont vu les agriculteurs tester le nouveau matériel de riz dans les parties les plus difficiles de leurs champs, près de l'entrée de l'eau d'irrigation froide, sur des zones de sol peu profond ou à l'ombre. Les agriculteurs évitent le risque et ne mettent pas une variété qu'ils ne connaissent pas sur leur meilleur sol. Joshi et ses collègues ont aussi constaté que les agriculteurs en excédent alimentaire, qui pouvaient prendre plus de risques, s'intéressaient davantage aux nouvelles variétés. C'est la réalité que les essais à la ferme doivent saisir. Une variété qui gagne sur la parcelle et avec la conduite choisies par l'agriculteur est une variété qu'il a des chances de cultiver. Notez les conditions de la parcelle, comme le sol, la pente, la position et la conduite, pour expliquer les résultats, plutôt que de demander aux agriculteurs de déplacer l'essai. Une revue de 172 expérimentations à la ferme publiées en Afrique a montré que 53 % ne décrivaient pas du tout l'historique de la parcelle, et que 15 % seulement donnaient la culture précédente (Kool et al. 2020). Le noter coûte peu et rend les résultats plus faciles à interpréter.
+Les sélectionneurs considèrent parfois un essai comme raté quand l'agriculteur l'a planté sur une mauvaise terre ou l'a conduit autrement. Au Népal, Sthapit et ses collègues ont vu les agriculteurs tester le nouveau matériel de riz dans les parties les plus difficiles de leurs champs, comme des zones de sol peu profond ou à l'ombre. Les agriculteurs évitent le risque et ne mettent pas une variété qu'ils ne connaissent pas sur leur meilleur sol. Joshi et ses collègues ont aussi constaté que les agriculteurs en excédent alimentaire, qui pouvaient prendre plus de risques, s'intéressaient davantage aux nouvelles variétés. C'est la réalité que les essais à la ferme doivent saisir. Une variété qui gagne sur la parcelle et avec la conduite choisies par l'agriculteur est une variété qu'il a des chances de cultiver. Notez les conditions de la parcelle, comme le sol, la pente, la position et la conduite, pour expliquer les résultats, plutôt que de demander aux agriculteurs de déplacer l'essai. Une revue de 172 expérimentations à la ferme publiées en Afrique a montré que 53 % ne décrivaient pas du tout l'historique de la parcelle, et que 15 % seulement donnaient la culture précédente (Kool et al. 2020). Le noter coûte peu et rend les résultats plus faciles à interpréter.
 :::
 
 ## Les agriculteurs font des observations simples sur différents critères {.figonly}
