@@ -3,12 +3,12 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: 6767862
+source-commit: 9da5b85
 translation: draft
 ---
 
-![](../assets/img/photos/tanzania-19.jpg){.hero fig-alt="Agricultores e investigadores en un campo en Tanzania"}
-[Foto: Neil Palmer]{.hero-credit}
+![](../assets/img/photos/honduras-farmer-plots.jpg){.hero style="object-position: center 25%" fig-alt="Un agricultor sostiene una tarjeta de observación entre parcelas de frijol marcadas A, B y C en Honduras"}
+[Foto: Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Traducción preliminar, en revisión. La versión en inglés es la de referencia. Los recursos externos marcados EN están en inglés.
