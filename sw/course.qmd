@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -63,7 +63,7 @@ Mihadhara mifupi, vikundi vya kazi kwa zao ambapo timu hufanya kazi kwenye visa 
 
 ## Mahitaji ya awali na programu
 
-Takwimu za msingi. Kwa uchambuzi, R au Python kwenye kompyuta mpakato, au R-Instat kwa njia isiyo na msimbo. Jukwaa la majaribio, kwa sasa ClimMob, hufanya kazi ndani ya kivinjari. Ukusanyaji wa data hutumia ODK Collect kwenye Android na FormShare kwenye iPhone.
+Takwimu za msingi. Kwa uchambuzi, R au Python kwenye kompyuta mpakato, au R-Instat kwa njia isiyo na msimbo. Jukwaa la majaribio, ClimMob, hufanya kazi ndani ya kivinjari. Ukusanyaji wa data hutumia ODK Collect kwenye Android na FormShare kwenye iPhone.
 
 ## Tathmini
 

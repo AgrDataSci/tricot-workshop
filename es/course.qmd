@@ -2,7 +2,7 @@
 title: "Descripción del curso"
 subtitle: "Diseño de experimentos agroalimentarios con agricultores y consumidores, como curso completo para estudiantes"
 source: course.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -63,7 +63,7 @@ Exposiciones cortas, grupos de trabajo por cultivo donde los equipos trabajan en
 
 ## Requisitos previos y programas
 
-Estadística básica. Para el análisis, R o Python en una computadora portátil, o R-Instat para una ruta sin código. La plataforma de ensayos, hoy ClimMob, funciona en un navegador web. La recolección de datos usa ODK Collect en Android y FormShare en iPhone.
+Estadística básica. Para el análisis, R o Python en una computadora portátil, o R-Instat para una ruta sin código. La plataforma de ensayos, ClimMob, funciona en un navegador web. La recolección de datos usa ODK Collect en Android y FormShare en iPhone.
 
 ## Evaluación
 

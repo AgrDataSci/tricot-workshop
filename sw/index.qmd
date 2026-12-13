@@ -3,7 +3,7 @@ title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
 subtitle: "Warsha kwa kutumia mbinu ya tricot"
 toc: false
 source: index.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -66,7 +66,7 @@ Kutoka matokeo hadi maamuzi, malengo ya jaribio na maswali ya utafiti.
 | **Kutoka matokeo hadi maamuzi**<br>[Karanga nchini Tanzania, kutoka kwenye mpangilio wa chaguo kulingana na upendeleo wa wakulima hadi maamuzi kuhusu uboreshaji wa mazao, mfumo wa mbegu na upanuzi.]{.muted} | 30 | [fungua](slides/09-from-results-to-decisions.qmd) |
 | **Kile ambacho tricot inaweza na haiwezi kupima**<br>[Aina za mazao, mbinu, bidhaa za chakula na dhana, kipimo cha kufaa na njia mbadala.]{.muted} | 30 | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina**<br>[Nini, kwa ajili ya nani, wapi. Aina za majaribio, aina za mazao za kulinganisha, sifa, ukubwa wa sampuli na nani anashiriki.]{.muted} | 25 | [fungua](slides/11-define-trial-objectives.qmd) |
-| **Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua](slides/12-crop-rooms-II.qmd) |
+| **Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti**<br>[Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti.]{.muted} | 60 | [fungua](slides/12-working-groups-by-crop-ii.qmd) |
 | **Bajeti ya majaribio ya tricot**<br>[Sababu zinazoathiri gharama za jaribio la tricot na violezo vya bajeti.]{.muted} | 30 | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Kusanifu
@@ -78,7 +78,7 @@ Usanifu wa jaribio, zana za kidijitali, usimamizi wa data na rasilimali za pamoj
 | **Zana za kidijitali kwa majaribio ya tricot**<br>[Jukwaa la majaribio linafanya nini katika jaribio lote, nani anafanya nini, na awamu tatu za mradi.]{.muted} | 30 | [fungua](slides/14-digital-tools-for-tricot.qmd) |
 | **Usanifu wa jaribio, kwa vitendo**<br>[Kila timu inaandaa mradi wake wa jaribio.]{.muted} | 45 | [fungua](slides/15-trial-design-hands-on.qmd) |
 | **Usanifu wa hali ya juu na uendeshaji**<br>[Kuendesha jaribio linaloendelea, kutatua matatizo, kuweka kumbukumbu, kushirikisha na API.]{.muted} | 35 | [fungua](slides/16-advanced-design-and-operations.qmd) |
-| **Viwango vya data, data ya kutosha tu na usimamizi**<br>[Vigezo vya kawaida, kukusanya kinachohitajika tu, ridhaa, mrejesho na data huria.]{.muted} | 35 | [fungua](slides/17-sops-data-governance.qmd) |
+| **Viwango vya data, data ya kutosha tu na usimamizi**<br>[Vigezo vya kawaida, kukusanya kinachohitajika tu, ridhaa, mrejesho na data huria.]{.muted} | 35 | [fungua](slides/17-data-standards-and-governance.qmd) |
 | **Rasilimali za pamoja za majaribio shambani**<br>[maniva, data huria ya tricot, mtiririko wa uchambuzi, hazina ya maarifa na kitabu cha mwongozo.]{.muted} | 45 | [fungua](slides/18-on-farm-testing-commons.qmd) |
 | **tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula**<br>[Tathmini ya sifa nyingi ambapo timu huchagua sifa na kurekodi mazingira.]{.muted} | 60 | [fungua](slides/19-tricot-in-practice-evaluation.qmd) |
 
@@ -91,7 +91,7 @@ Njia ya hiari kwa wachambuzi, wasimamizi wa data na wanafunzi, kama siku ya ziad
 | **Kuandaa mradi wa uchambuzi**<br>[Folda moja kwa kila uchambuzi, R au Python, na data zinatoka wapi.]{.muted} | 30 | [fungua](slides/20-analysis-project-setup.qmd) |
 | **Modeli ya Plackett-Luce**<br>[Jinsi upangaji wa baadhi ya machaguo kutoka mashamba mengi unavyoungana katika kipimo kimoja cha thamani.]{.muted} | 30 | [fungua](slides/21-plackett-luce-model.qmd) |
 | **Kutoka data za jaribio hadi upangaji wa daraja**<br>[Pata data kutoka mradi wa jaribio au tricot-data, jenga upangaji na uhakiki kabla ya kuendesha modeli.]{.muted} | 45 | [fungua](slides/22-from-trial-data-to-rankings.qmd) |
-| **Machaguo yapi, na sifa zipi**<br>[Thamani ikilinganishwa na chaguo la marejeo, uhakika wa mpangilio, na sifa zinazoongoza uchaguzi.]{.muted} | 45 | [fungua](slides/23-which-varieties-which-traits.qmd) |
+| **Machaguo yapi, na sifa zipi**<br>[Thamani ikilinganishwa na chaguo la marejeo, uhakika wa mpangilio, na sifa zinazoongoza uchaguzi.]{.muted} | 45 | [fungua](slides/23-which-options-which-traits.qmd) |
 | **Nani anapendelea nini, na wapi**<br>[Makundi ya watumiaji na hali ya hewa, kwa vipimo vya uwiano wa likelihood (likelihood ratio tests) na miti ya Plackett-Luce.]{.muted} | 60 | [fungua](slides/24-who-prefers-what-and-where.qmd) |
 | **Uchambuzi bila msimbo katika R-Instat**<br>[Menyu ya Tricot ya R-Instat, kutoka kuleta data hadi modeli za Plackett-Luce, kwa timu zisizoandika msimbo.]{.muted} | 30 | [fungua](slides/25-analysis-in-r-instat.qmd) |
 

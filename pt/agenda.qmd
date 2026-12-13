@@ -2,7 +2,7 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -45,7 +45,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | 09:45 | Dos resultados às decisões | FacilitadorOficina | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | O que o tricot pode e não pode testar | FacilitadorOficina | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Definir os objetivos do ensaio. Seleção de participantes e variedades | FacilitadorOficina | [abrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa | FacilitadorOficina | [abrir](slides/12-working-groups-by-crop-ii.qmd) |
 | 13:30 | Orçamento de ensaios tricot | FacilitadorOficina | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lições aprendidas com o tricot no país anfitrião | OrganizaçãoAnfitriã | |
 | 15:00 | Visita ao banco de germoplasma ou ao campo | OrganizaçãoAnfitriã | |
@@ -60,7 +60,7 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 | 09:00 | Ferramentas digitais para ensaios tricot | FacilitadorOficina | [abrir](slides/14-digital-tools-for-tricot.qmd) |
 | 09:30 | Planejamento do ensaio, na prática | FacilitadorOficina | [abrir](slides/15-trial-design-hands-on.qmd) |
 | 10:35 | Planejamento avançado e operação | FacilitadorOficina | [abrir](slides/16-advanced-design-and-operations.qmd) |
-| 11:10 | Padrões de dados, só os dados necessários e governança | FacilitadorOficina, líderes de projeto | [abrir](slides/17-sops-data-governance.qmd) |
+| 11:10 | Padrões de dados, só os dados necessários e governança | FacilitadorOficina, líderes de projeto | [abrir](slides/17-data-standards-and-governance.qmd) |
 | 11:45 | Os bens comuns dos ensaios na propriedade | FacilitadorOficina | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot na prática II. Avaliação de plantas ou produtos alimentares | FacilitadorOficina | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Outros casos (ferramentas de integração) do país anfitrião | OrganizaçãoAnfitriã | |
@@ -86,7 +86,7 @@ Planejamento do projeto e avaliação da oficina, só para as equipes do projeto
 | 09:00 | Preparar um projeto de análise | FacilitadorOficina | [abrir](slides/20-analysis-project-setup.qmd) |
 | 09:45 | O modelo de Plackett-Luce | FacilitadorOficina | [abrir](slides/21-plackett-luce-model.qmd) |
 | 10:45 | Dos dados do ensaio aos rankings | FacilitadorOficina | [abrir](slides/22-from-trial-data-to-rankings.qmd) |
-| 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-options-which-traits.qmd) |
 | 14:30 | Quem prefere o quê, e onde | FacilitadorOficina | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Análise sem código no R-Instat | FacilitadorOficina | [abrir](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Encerramento | | |

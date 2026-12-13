@@ -3,7 +3,7 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -66,7 +66,7 @@ De los resultados a las decisiones, objetivos del ensayo y preguntas de investig
 | **De los resultados a las decisiones**<br>[Maní en Tanzania, de los ordenamientos de preferencias de los agricultores a decisiones sobre mejoramiento genético, sistemas de semillas y escalamiento.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la evaluación de pertinencia y las alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Definir los objetivos del ensayo. Selección de participantes y variedades**<br>[Qué, para quién y dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
-| **Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
+| **Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-working-groups-by-crop-ii.qmd) |
 | **Presupuesto de ensayos tricot**<br>[Los factores de costo de un ensayo tricot y las plantillas de presupuesto.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Diseñar
@@ -78,7 +78,7 @@ Diseño del ensayo, herramientas digitales, gobernanza de datos y comunes.
 | **Herramientas digitales para ensayos tricot**<br>[Lo que hace una plataforma de ensayos a lo largo del ensayo, quién hace qué, y las tres fases de un proyecto.]{.muted} | 30 | [abrir](slides/14-digital-tools-for-tricot.qmd) |
 | **Diseño del ensayo, en la práctica**<br>[Cada equipo prepara su propio proyecto de ensayo.]{.muted} | 45 | [abrir](slides/15-trial-design-hands-on.qmd) |
 | **Diseño avanzado y gestión de ensayos**<br>[Conducir un ensayo en curso, resolver problemas, documentar, compartir y la API.]{.muted} | 35 | [abrir](slides/16-advanced-design-and-operations.qmd) |
-| **Estándares de datos, solo los datos necesarios y gobernanza**<br>[Variables estándar, recolectar solo lo necesario, consentimiento, retroalimentación y datos abiertos.]{.muted} | 35 | [abrir](slides/17-sops-data-governance.qmd) |
+| **Estándares de datos, solo los datos necesarios y gobernanza**<br>[Variables estándar, recolectar solo lo necesario, consentimiento, retroalimentación y datos abiertos.]{.muted} | 35 | [abrir](slides/17-data-standards-and-governance.qmd) |
 | **Los comunes de los ensayos en finca**<br>[maniva, datos tricot abiertos, flujos de análisis, la base de conocimiento y el manual.]{.muted} | 45 | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | **tricot en la práctica II. Evaluación de plantas o productos alimentarios**<br>[Una evaluación de varias características donde los equipos eligen las características y registran el contexto.]{.muted} | 60 | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 
@@ -91,7 +91,7 @@ Un recorrido opcional para analistas, gestores de datos y estudiantes, como un d
 | **Preparar un proyecto de análisis**<br>[Una carpeta por análisis, R o Python, y de dónde vienen los datos.]{.muted} | 30 | [abrir](slides/20-analysis-project-setup.qmd) |
 | **El modelo de Plackett-Luce**<br>[Cómo las clasificaciones parciales de muchas fincas se unen en una sola escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
 | **De los datos del ensayo a las clasificaciones**<br>[Obtener los datos de un proyecto de ensayo o de tricot-data, construir las clasificaciones y verificarlas antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-trial-data-to-rankings.qmd) |
-| **Qué opciones, y qué características**<br>[El valor frente al testigo, qué tan seguro es el orden, y las características que impulsan la elección.]{.muted} | 45 | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| **Qué opciones, y qué características**<br>[El valor frente al testigo, qué tan seguro es el orden, y las características que impulsan la elección.]{.muted} | 45 | [abrir](slides/23-which-options-which-traits.qmd) |
 | **Quién prefiere qué, y dónde**<br>[Grupos de usuarios y clima, con pruebas de razón de verosimilitud y árboles de Plackett-Luce.]{.muted} | 60 | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | **Análisis sin código en R-Instat**<br>[El menú Tricot de R-Instat, de la importación de datos a los modelos de Plackett-Luce, para equipos que no escriben código.]{.muted} | 30 | [abrir](slides/25-analysis-in-r-instat.qmd) |
 

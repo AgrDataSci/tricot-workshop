@@ -2,7 +2,7 @@
 title: "Ratiba ya mfano"
 subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
 source: agenda.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -45,7 +45,7 @@ Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fung
 | 09:45 | Kutoka matokeo hadi maamuzi | MwezeshajiWarsha | [fungua](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Kile ambacho tricot inaweza na haiwezi kupima | MwezeshajiWarsha | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina | MwezeshajiWarsha | [fungua](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti | MwezeshajiWarsha | [fungua](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti | MwezeshajiWarsha | [fungua](slides/12-working-groups-by-crop-ii.qmd) |
 | 13:30 | Bajeti ya majaribio ya tricot | MwezeshajiWarsha | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Mafunzo kutoka tricot katika nchi mwenyeji | TaasisiMwenyeji | |
 | 15:00 | Ziara ya benki ya jeni au shambani | TaasisiMwenyeji | |
@@ -60,7 +60,7 @@ Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fung
 | 09:00 | Zana za kidijitali kwa majaribio ya tricot | MwezeshajiWarsha | [fungua](slides/14-digital-tools-for-tricot.qmd) |
 | 09:30 | Usanifu wa jaribio, kwa vitendo | MwezeshajiWarsha | [fungua](slides/15-trial-design-hands-on.qmd) |
 | 10:35 | Usanifu wa hali ya juu na uendeshaji | MwezeshajiWarsha | [fungua](slides/16-advanced-design-and-operations.qmd) |
-| 11:10 | Viwango vya data, data ya kutosha tu na usimamizi | MwezeshajiWarsha, viongozi wa mradi | [fungua](slides/17-sops-data-governance.qmd) |
+| 11:10 | Viwango vya data, data ya kutosha tu na usimamizi | MwezeshajiWarsha, viongozi wa mradi | [fungua](slides/17-data-standards-and-governance.qmd) |
 | 11:45 | Rasilimali za pamoja za majaribio shambani | MwezeshajiWarsha | [fungua](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot kwa vitendo II. Tathmini ya mimea au bidhaa za chakula | MwezeshajiWarsha | [fungua](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Kesi nyingine (zana za kuunganisha) za nchi mwenyeji | TaasisiMwenyeji | |
@@ -86,7 +86,7 @@ Upangaji wa mradi na tathmini ya warsha, kwa timu za mradi pekee.
 | 09:00 | Kuandaa mradi wa uchambuzi | MwezeshajiWarsha | [fungua](slides/20-analysis-project-setup.qmd) |
 | 09:45 | Modeli ya Plackett-Luce | MwezeshajiWarsha | [fungua](slides/21-plackett-luce-model.qmd) |
 | 10:45 | Kutoka data za jaribio hadi upangaji wa daraja | MwezeshajiWarsha | [fungua](slides/22-from-trial-data-to-rankings.qmd) |
-| 13:30 | Machaguo yapi, na sifa zipi | MwezeshajiWarsha | [fungua](slides/23-which-varieties-which-traits.qmd) |
+| 13:30 | Machaguo yapi, na sifa zipi | MwezeshajiWarsha | [fungua](slides/23-which-options-which-traits.qmd) |
 | 14:30 | Nani anapendelea nini, na wapi | MwezeshajiWarsha | [fungua](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Uchambuzi bila msimbo katika R-Instat | MwezeshajiWarsha | [fungua](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Kufunga | | |

@@ -2,7 +2,7 @@
 title: "Descrição do curso"
 subtitle: "Planejamento de experimentos agroalimentares com agricultores e consumidores, como curso completo para estudantes"
 source: course.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -63,7 +63,7 @@ Exposições curtas, grupos de trabalho por cultura onde as equipes trabalham no
 
 ## Pré-requisitos e programas
 
-Estatística básica. Para a análise, R ou Python num computador portátil, ou R-Instat para um caminho sem código. A plataforma de ensaios, hoje o ClimMob, funciona num navegador web. A coleta de dados usa o ODK Collect no Android e o FormShare no iPhone.
+Estatística básica. Para a análise, R ou Python num computador portátil, ou R-Instat para um caminho sem código. A plataforma de ensaios, o ClimMob, funciona num navegador web. A coleta de dados usa o ODK Collect no Android e o FormShare no iPhone.
 
 ## Avaliação
 

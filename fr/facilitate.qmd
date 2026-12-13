@@ -1,7 +1,7 @@
 ---
 title: "Organiser un atelier"
 source: facilitate.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -46,7 +46,7 @@ Les équipes travaillent en groupes de travail par culture, regroupées par cult
 | II | Quelles options pourraient le résoudre, et que demandons-nous ? | Espace des solutions, question de recherche |
 | Planification | Que faisons-nous ensuite ? | Dispositif de l'essai, plan de données, actions |
 
-Imprimez le [guide et la fiche de travail Groupes de travail par culture I](../guides/crop-rooms-I.fr.pdf) et ceux de [Groupes de travail par culture II](../guides/crop-rooms-II.fr.pdf) (PDF, trois pages chacun, avec un exemple rempli), une copie de chaque fiche par groupe.
+Imprimez le [guide et la fiche de travail Groupes de travail par culture I](../guides/working-groups-by-crop-I.fr.pdf) et ceux de [Groupes de travail par culture II](../guides/working-groups-by-crop-II.fr.pdf) (PDF, trois pages chacun, avec un exemple rempli), une copie de chaque fiche par groupe.
 
 ## Se préparer en tant que facilitateur
 

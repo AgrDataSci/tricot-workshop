@@ -1,13 +1,15 @@
 ---
 title: "Quelles options, et quels caractères"
 description: "La valeur face au témoin, l'incertitude du classement et les caractères qui orientent la préférence globale"
+aliases:
+  - 23-which-varieties-which-traits.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Abolore Bello"
-source: slides/23-which-varieties-which-traits.qmd
-source-commit: d3e9f8e
+source: slides/23-which-options-which-traits.qmd
+source-commit: 6767862
 translation: draft
 ---
 

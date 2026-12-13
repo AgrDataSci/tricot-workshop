@@ -1,13 +1,15 @@
 ---
 title: "Qué opciones, y qué características"
 description: "El valor frente al testigo, qué tan seguro es el orden, y qué características impulsan la preferencia general"
+aliases:
+  - 23-which-varieties-which-traits.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Abolore Bello"
-source: slides/23-which-varieties-which-traits.qmd
-source-commit: d3e9f8e
+source: slides/23-which-options-which-traits.qmd
+source-commit: 6767862
 translation: draft
 ---
 

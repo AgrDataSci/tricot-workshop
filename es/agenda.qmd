@@ -2,7 +2,7 @@
 title: "Agenda de ejemplo"
 subtitle: "Lugar, del DD/MM al DD/MM AAAA, Ciudad, País"
 source: agenda.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -45,7 +45,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 | 09:45 | De los resultados a las decisiones | FacilitadorTaller | [abrir](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Lo que tricot puede y no puede evaluar | FacilitadorTaller | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | 11:05 | Definir los objetivos del ensayo. Selección de participantes y variedades | FacilitadorTaller | [abrir](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación | FacilitadorTaller | [abrir](slides/12-crop-rooms-II.qmd) |
+| 11:30 | Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación | FacilitadorTaller | [abrir](slides/12-working-groups-by-crop-ii.qmd) |
 | 13:30 | Presupuesto de ensayos tricot | FacilitadorTaller | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Lecciones aprendidas de tricot en el país anfitrión | OrganizaciónAnfitriona | |
 | 15:00 | Visita al banco de germoplasma o al campo | OrganizaciónAnfitriona | |
@@ -60,7 +60,7 @@ Tres programas usan las mismas sesiones. Elija uno en la tabla y abra su pestañ
 | 09:00 | Herramientas digitales para ensayos tricot | FacilitadorTaller | [abrir](slides/14-digital-tools-for-tricot.qmd) |
 | 09:30 | Diseño del ensayo, en la práctica | FacilitadorTaller | [abrir](slides/15-trial-design-hands-on.qmd) |
 | 10:35 | Diseño avanzado y gestión de ensayos | FacilitadorTaller | [abrir](slides/16-advanced-design-and-operations.qmd) |
-| 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-sops-data-governance.qmd) |
+| 11:10 | Estándares de datos, solo los datos necesarios y gobernanza | FacilitadorTaller, líderes de proyecto | [abrir](slides/17-data-standards-and-governance.qmd) |
 | 11:45 | Los comunes de los ensayos en finca | FacilitadorTaller | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot en la práctica II. Evaluación de plantas o productos alimentarios | FacilitadorTaller | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 | 14:50 | Otros casos (herramientas de integración) del país anfitrión | OrganizaciónAnfitriona | |
@@ -86,7 +86,7 @@ Planificación del proyecto y evaluación del taller, solo para los equipos del 
 | 09:00 | Preparar un proyecto de análisis | FacilitadorTaller | [abrir](slides/20-analysis-project-setup.qmd) |
 | 09:45 | El modelo de Plackett-Luce | FacilitadorTaller | [abrir](slides/21-plackett-luce-model.qmd) |
 | 10:45 | De los datos del ensayo a las clasificaciones | FacilitadorTaller | [abrir](slides/22-from-trial-data-to-rankings.qmd) |
-| 13:30 | Qué opciones, y qué características | FacilitadorTaller | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| 13:30 | Qué opciones, y qué características | FacilitadorTaller | [abrir](slides/23-which-options-which-traits.qmd) |
 | 14:30 | Quién prefiere qué, y dónde | FacilitadorTaller | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Análisis sin código en R-Instat | FacilitadorTaller | [abrir](slides/25-analysis-in-r-instat.qmd) |
 | 16:15 | Cierre | | |

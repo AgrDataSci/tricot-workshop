@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -46,7 +46,7 @@ As equipes trabalham em grupos de trabalho por cultura, agrupadas por cultura e 
 | II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
 | Planejamento | O que fazemos agora? | Planejamento do ensaio, plano de dados, ações |
 
-Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/crop-rooms-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/crop-rooms-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
+Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/working-groups-by-crop-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/working-groups-by-crop-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
 
 ## Preparar-se como facilitador
 

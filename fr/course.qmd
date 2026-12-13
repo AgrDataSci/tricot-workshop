@@ -2,7 +2,7 @@
 title: "Description du cours"
 subtitle: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs, en cours complet pour étudiants"
 source: course.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -63,7 +63,7 @@ De courts exposés, des groupes de travail par culture où les équipes travaill
 
 ## Prérequis et logiciels
 
-Des bases de statistique. Pour l'analyse, R ou Python sur un ordinateur portable, ou R-Instat pour une voie sans code. La plateforme d'essai, ClimMob aujourd'hui, fonctionne dans un navigateur web. La collecte des données utilise ODK Collect sur Android et FormShare sur iPhone.
+Des bases de statistique. Pour l'analyse, R ou Python sur un ordinateur portable, ou R-Instat pour une voie sans code. La plateforme d'essai, ClimMob, fonctionne dans un navigateur web. La collecte des données utilise ODK Collect sur Android et FormShare sur iPhone.
 
 ## Évaluation
 

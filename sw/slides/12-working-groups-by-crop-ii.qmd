@@ -1,13 +1,15 @@
 ---
 title: "Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti"
 description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
+aliases:
+  - 12-crop-rooms-II.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa"
-source: slides/12-crop-rooms-II.qmd
-source-commit: a30ad01
+source: slides/12-working-groups-by-crop-ii.qmd
+source-commit: 6767862
 translation: draft
 ---
 
@@ -83,7 +85,7 @@ Swali la utafiti
 
 :::
 
-[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/crop-rooms-II.sw.pdf)]{.lead}
+[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/working-groups-by-crop-II.sw.pdf)]{.lead}
 
 ## Sifa na G×E
 

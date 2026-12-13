@@ -1,13 +1,15 @@
 ---
 title: "Normes de données, juste assez de données et gouvernance"
 description: "Variables standard, ne collecter que le nécessaire, consentement, retour et données ouvertes"
+aliases:
+  - 17-sops-data-governance.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-14.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
-source: slides/17-sops-data-governance.qmd
-source-commit: c31678b
+source: slides/17-data-standards-and-governance.qmd
+source-commit: 6767862
 translation: draft
 ---
 

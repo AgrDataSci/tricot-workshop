@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: c31678b
+source-commit: 6767862
 translation: draft
 ---
 
@@ -46,7 +46,7 @@ Timu hufanya kazi katika vikundi vya kazi kwa zao, zikipangwa kwa zao na nchi. K
 | II | Chaguo gani zinaweza kulitatua, na tunauliza nini? | Wigo wa suluhisho, swali la utafiti |
 | Kupanga | Tunafanya nini baadaye? | Usanifu wa jaribio, mpango wa data, hatua |
 
-Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi kwa zao I](../guides/crop-rooms-I.sw.pdf) na ya [Vikundi vya kazi kwa zao II](../guides/crop-rooms-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila kikundi.
+Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi kwa zao I](../guides/working-groups-by-crop-I.sw.pdf) na ya [Vikundi vya kazi kwa zao II](../guides/working-groups-by-crop-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila kikundi.
 
 ## Kujiandaa kama mwezeshaji
 
