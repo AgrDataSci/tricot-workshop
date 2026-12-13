@@ -2,12 +2,12 @@
 title: "Introdução à abordagem tricot"
 description: "Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel das ferramentas digitais"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/honduras-farmers-observation-sheets.jpg
+  data-background-image: ../../assets/img/photos/abc-collage.jpg
   data-background-size: cover
-  data-background-position: "center 40%"
-  data-credit: "Foto: Jonathan Steinke"
+  data-background-position: "center"
+  data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 40cd38d
+source-commit: a3d131a
 translation: draft
 ---
 
