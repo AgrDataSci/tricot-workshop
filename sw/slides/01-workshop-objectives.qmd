@@ -2,13 +2,13 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: 44a60b3
+source-commit: fc1be10
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Picha: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke"
+  data-credit: "Picha: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke"
 ---
 
 ## {background-image="../../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}

@@ -2,13 +2,13 @@
 title: "Objetivos da oficina e o processo de design"
 description: "Por que a oficina é um processo de design com o tricot integrado, e com o que cada equipe sai"
 source: slides/01-workshop-objectives.qmd
-source-commit: 44a60b3
+source-commit: fc1be10
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
   data-background-size: cover
   data-background-position: "center"
-  data-credit: "Fotos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke"
+  data-credit: "Fotos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke"
 ---
 
 ## {background-image="../../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}

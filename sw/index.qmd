@@ -3,12 +3,12 @@ title: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji"
 subtitle: "Warsha kwa kutumia mbinu ya tricot"
 toc: false
 source: index.qmd
-source-commit: 44a60b3
+source-commit: fc1be10
 translation: draft
 ---
 
 ![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Picha tano kwa pamoja, soko likionekana kutoka juu, wakulima wenye mchicha nchini Benin, matembezi katika shamba la mpunga nchini Kolombia, mkulima na mdadisi nchini Tanzania, na wakulima wakisoma matokeo yao nchini Honduras"}
-[Picha: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke]{.hero-credit}
+[Picha: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza.

@@ -3,12 +3,12 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: 44a60b3
+source-commit: fc1be10
 translation: draft
 ---
 
 ![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Collage de cinco fotos, un mercado visto desde arriba, agricultores con amaranto en Benín, una caminata por un arrozal en Colombia, una agricultora y una encuestadora en Tanzania, y agricultores leyendo sus resultados en Honduras"}
-[Fotos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke]{.hero-credit}
+[Fotos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Traducción preliminar, en revisión. La versión en inglés es la de referencia. Los recursos externos marcados EN están en inglés.
