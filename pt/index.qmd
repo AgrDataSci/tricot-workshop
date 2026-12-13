@@ -3,7 +3,7 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: b4f74b0
+source-commit: 7ca58c1
 translation: reviewed
 ---
 

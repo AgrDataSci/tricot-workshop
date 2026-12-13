@@ -3,7 +3,7 @@ title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et
 subtitle: "Un atelier fondé sur l'approche tricot"
 toc: false
 source: index.qmd
-source-commit: b4f74b0
+source-commit: 7ca58c1
 translation: draft
 ---
 

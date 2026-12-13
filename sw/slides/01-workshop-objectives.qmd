@@ -2,7 +2,7 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: b4f74b0
+source-commit: 7ca58c1
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg

@@ -2,7 +2,7 @@
 title: "Description du cours"
 subtitle: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs, en cours complet pour étudiants"
 source: course.qmd
-source-commit: b4f74b0
+source-commit: 7ca58c1
 translation: draft
 ---
 
