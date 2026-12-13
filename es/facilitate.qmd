@@ -53,6 +53,8 @@ Imprima la [guía y hoja de trabajo de Grupos de trabajo I](../guides/working-gr
 - Recoger los resúmenes de caso una semana antes
 - Preparar 6 a 8 opciones codificadas para el ejercicio de degustación
 - Crear un proyecto de capacitación en ClimMob para los ejercicios
+- Llenar un frasco transparente con chocolates y contarlos, para la sabiduría de las multitudes de la sesión 02
+- Preparar seis frascos numerados con números distintos de chocolates e imprimir las tarjetas con `script/jar-tricot.R`, para el tricot de los frascos de la sesión 03
 - Verificar que cada equipo tenga un teléfono con ODK Collect
 - Reemplazar los datos de ejemplo con datos del país anfitrión, donde existan
 

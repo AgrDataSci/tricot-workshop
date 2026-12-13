@@ -17,6 +17,34 @@ translation: draft
 
 [Photo : Neil Palmer]{.credit}
 
+## Combien de chocolats dans le bocal ?
+
+::: {.cards}
+
+::: {.card}
+[Devinez seul]{.ch}
+
+- Regardez le bocal, sans parler
+- Écrivez un nombre sur un papier
+:::
+
+::: {.card .alt}
+[La foule joue aussi]{.ch}
+
+- Nous faisons la moyenne des estimations
+- Si la moyenne bat la plupart d'entre vous, la salle partage le bocal
+:::
+
+:::
+
+![](../../assets/img/figures/02/jar.svg){fig-alt="Un bocal transparent rempli de chocolats" style="height: 380px; display: block; margin: 0.5em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R) · Adapté de [tricot-training](https://github.com/AgrDataSci/tricot-training)]{.cite}
+
+::: notes
+Avant la séance, remplissez un bocal transparent de chocolats et comptez-les. Entre 40 et 150, cela fonctionne bien. Faites circuler le bocal pendant que les participants arrivent. Chacun écrit une estimation sur un papier, seul et sans parler, et la rend avant la première diapositive sur la conception expérimentale. Un co-facilitateur saisit les estimations dans un fichier CSV avec une colonne nommée guess. À la diapositive sur la sagesse des foules, lancez le script avec le nombre dans le bocal, montrez le graphique et ouvrez le bocal. La salle partage le bocal quand la moyenne bat la plupart des estimations, donc le jeu porte sur la foule, pas sur un gagnant.
+:::
+
 ## Ce que font les agriculteurs dans la recherche
 
 ::: {.trio}
@@ -237,7 +265,7 @@ poids réel du bœuf
 [Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
 
 ::: notes
-La théorie du consensus culturel donne le versant formel de cette idée. Elle met en commun les réponses de nombreuses personnes, estime la compétence de chacune et retrouve la réponse partagée sans la connaître à l'avance. tricot fait de même avec de nombreux classements partiels.
+Montrez d'abord le bocal. Lancez le script, montrez le graphique et ouvrez le bocal. Galton a vu la même chose en 1907, avec 800 estimations du poids d'un bœuf. La théorie du consensus culturel donne le versant formel de cette idée. Elle met en commun les réponses de nombreuses personnes, estime la compétence de chacune et retrouve la réponse partagée sans la connaître à l'avance. tricot fait de même avec de nombreux classements partiels.
 :::
 
 ## Chaque approche répond à une question différente

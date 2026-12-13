@@ -153,6 +153,34 @@ Ninguna finca prueba todas las variedades, y eso es el diseño, no un vacío. Lo
 - Opinión general, y por qué
 :::
 
+## Seis frascos, tres para cada uno
+
+::: {.cards}
+
+::: {.card}
+[Su tarjeta]{.ch}
+
+- Tres frascos, codificados A, B y C
+- Encierre el frasco con más y el frasco con menos chocolates
+:::
+
+::: {.card .alt}
+[La multitud]{.ch}
+
+- Nadie ve los seis frascos
+- Juntas, las tarjetas ordenan los seis
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis frascos numerados del 1 al 6, cada uno con un número distinto de chocolates" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Prepare seis frascos o vasos transparentes, numerados del 1 al 6, cada uno con un número distinto del mismo chocolate, por ejemplo 30, 45, 60, 75, 90 y 120. Números cercanos hacen el ejercicio más difícil y el resultado más convincente. Imprima una tarjeta por participante con el script, en el idioma de la sesión. Cada tarjeta lista tres frascos codificados A, B y C, como un agricultor recibe tres variedades. Los participantes miran solo sus tres frascos, encierran el de más y el de menos, y entregan la tarjeta. Un cofacilitador agrega las letras encerradas al archivo CSV durante la sesión. La revelación va antes de la diapositiva del piloto.
+:::
+
 ## Por qué pedimos elegir
 
 ::: {.cards}
@@ -450,6 +478,34 @@ ensayos abiertos en tricot&#8209;data
 
 ::: notes
 Parcelas al momento de de Sousa et al. (2024). El 27% compara el costo por unidad experimental equivalente en un solo estudio de caso en Ruanda, así que tómelo como ejemplo, no como regla. Repeticiones a partir de simulaciones y cuatro conjuntos de datos. Número de ensayos al momento de escribir.
+:::
+
+## De vuelta a los frascos
+
+::: {.cards}
+
+::: {.card}
+[El orden de la multitud]{.ch}
+
+- A partir de tres frascos por tarjeta
+- Ejecute el script y muestre el gráfico
+:::
+
+::: {.card .alt}
+[Abra los frascos]{.ch}
+
+- Cuéntelos frente a la sala
+- Frascos parecidos pueden invertirse, como variedades parecidas
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis frascos numerados del 1 al 6, cada uno con un número distinto de chocolates" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Un diseño de bloques incompletos. Ningún agricultor necesita probar todas las variedades.]{.lead}
+
+::: notes
+Ejecute primero el script sin los números y muestre el orden de la multitud. Luego abra los frascos, cuéntelos frente a la sala y ejecútelo de nuevo con los números. Por lo general el orden es correcto, o solo se invierten dos frascos parecidos. Nadie vio los seis frascos y aun así las tarjetas los ordenaron. Es el diseño de bloques incompletos de la diapositiva anterior. Esto responde a la preocupación de que los agricultores no prueban todas las variedades. El modelo detrás del gráfico es el modelo de Plackett-Luce de las sesiones 07 y 21.
 :::
 
 ## ¿Primera vez? Empiece con un piloto {.split}

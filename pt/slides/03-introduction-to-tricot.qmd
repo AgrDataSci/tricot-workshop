@@ -153,6 +153,34 @@ Nenhuma propriedade testa todas as variedades, e isso é o delineamento, não um
 - Opinião geral, e por quê
 :::
 
+## Seis potes, três para cada um
+
+::: {.cards}
+
+::: {.card}
+[Seu cartão]{.ch}
+
+- Três potes, codificados A, B e C
+- Circule o pote com mais e o pote com menos chocolates
+:::
+
+::: {.card .alt}
+[O grupo]{.ch}
+
+- Ninguém vê os seis potes
+- Juntos, os cartões ordenam os seis
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis potes numerados de 1 a 6, cada um com um número diferente de chocolates" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Prepare seis potes ou copos transparentes, numerados de 1 a 6, cada um com um número diferente do mesmo chocolate, por exemplo 30, 45, 60, 75, 90 e 120. Números próximos tornam o exercício mais difícil e o resultado mais convincente. Imprima um cartão por participante com o script, no idioma da sessão. Cada cartão lista três potes codificados A, B e C, como um agricultor recebe três variedades. Os participantes olham só os seus três potes, circulam o de mais e o de menos, e entregam o cartão. Um cofacilitador adiciona as letras circuladas ao arquivo CSV durante a sessão. A revelação vem antes do slide do piloto.
+:::
+
 ## Por que pedimos uma escolha
 
 ::: {.cards}
@@ -450,6 +478,34 @@ ensaios abertos no tricot&#8209;data
 
 ::: notes
 Parcelas na época de de Sousa et al. (2024). Os 27% comparam o custo por unidade experimental equivalente em um único estudo de caso em Ruanda, então tome como exemplo, não como regra. Repetições a partir de simulações e quatro conjuntos de dados. Número de ensaios na época da redação.
+:::
+
+## De volta aos potes
+
+::: {.cards}
+
+::: {.card}
+[O ranking do grupo]{.ch}
+
+- A partir de três potes por cartão
+- Rode o script e mostre o gráfico
+:::
+
+::: {.card .alt}
+[Abra os potes]{.ch}
+
+- Conte na frente da sala
+- Potes parecidos podem trocar de lugar, como variedades parecidas
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seis potes numerados de 1 a 6, cada um com um número diferente de chocolates" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Um delineamento em blocos incompletos. Nenhum agricultor precisa testar todas as variedades.]{.lead}
+
+::: notes
+Rode primeiro o script sem os números e mostre o ranking do grupo. Depois abra os potes, conte na frente da sala e rode de novo com os números. Em geral a ordem está certa, ou só dois potes parecidos trocam de lugar. Ninguém viu os seis potes e mesmo assim os cartões os ordenaram. É o delineamento em blocos incompletos do slide anterior. Isso responde à preocupação de que os agricultores não testam todas as variedades. O modelo por trás do gráfico é o modelo de Plackett-Luce das sessões 07 e 21.
 :::
 
 ## Primeira vez? Comece com um piloto {.split}
