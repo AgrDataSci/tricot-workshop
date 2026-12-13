@@ -242,7 +242,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 
 ## ¿Cuántos chocolates hay en el frasco? {.split}
 
-![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Un frasco de vidrio con cierre hermético, lleno hasta la mitad de huevos de chocolate envueltos"}
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Un frasco de vidrio con cierre hermético, lleno hasta la mitad de huevos de chocolate envueltos" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
 
 ::: {.right}
 
@@ -262,7 +262,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 
 :::
 
-[Foto: Kauê de Sousa]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

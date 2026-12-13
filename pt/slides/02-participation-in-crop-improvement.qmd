@@ -242,7 +242,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 
 ## Quantos chocolates há no pote? {.split}
 
-![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Um pote de vidro com fecho hermético, cheio até a metade de ovos de chocolate embrulhados"}
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Um pote de vidro com fecho hermético, cheio até a metade de ovos de chocolate embrulhados" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
 
 ::: {.right}
 
@@ -262,7 +262,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 
 :::
 
-[Foto: Kauê de Sousa]{.credit .left}
+[Foto: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

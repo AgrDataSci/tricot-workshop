@@ -242,7 +242,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 
 ## Combien de chocolats dans le bocal ? {.split}
 
-![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Un bocal en verre à fermeture mécanique, à moitié rempli d'œufs en chocolat emballés"}
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Un bocal en verre à fermeture mécanique, à moitié rempli d'œufs en chocolat emballés" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
 
 ::: {.right}
 
@@ -262,7 +262,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 
 :::
 
-[Photo : Kauê de Sousa]{.credit .left}
+[Photo : Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

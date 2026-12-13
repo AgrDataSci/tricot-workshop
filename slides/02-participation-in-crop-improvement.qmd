@@ -239,7 +239,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 ## How many chocolates are in the jar? {.split}
 
-![](../assets/img/photos/chocolate-jar.jpg){.half fig-alt="A clip-top glass jar half full of chocolate eggs in foil"}
+![](../assets/img/photos/chocolate-jar.png){.half fig-alt="A clip-top glass jar half full of chocolate eggs in foil" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
 
 ::: {.right}
 
@@ -259,7 +259,7 @@ Cultural consensus theory gives the formal side of this idea. It pools the answe
 
 :::
 
-[Photo: Kauê de Sousa]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
 
 [[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 

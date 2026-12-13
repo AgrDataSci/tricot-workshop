@@ -242,7 +242,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 
 ## Kuna chokoleti ngapi kwenye chupa? {.split}
 
-![](../../assets/img/photos/chocolate-jar.jpg){.half fig-alt="Chupa ya kioo yenye kifuniko cha klipu, nusu imejaa mayai ya chokoleti yaliyofungwa"}
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="Chupa ya kioo yenye kifuniko cha klipu, nusu imejaa mayai ya chokoleti yaliyofungwa" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
 
 ::: {.right}
 
@@ -262,7 +262,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 
 :::
 
-[Picha: Kauê de Sousa]{.credit .left}
+[Picha: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
 
 [[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
 
