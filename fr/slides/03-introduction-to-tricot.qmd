@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 2367ea7
+source-commit: 2ec5c7a
 translation: draft
 ---
 
@@ -64,6 +64,40 @@ Les agriculteurs comme acteurs de la recherche
 L'idée remonte à van Etten (2011), qui proposait de faire participer la foule à l'amélioration des cultures par téléphone mobile, en s'inspirant de la science citoyenne en ligne, pour que de nombreux agriculteurs évaluent et partagent des semences.
 :::
 
+## Une évaluation par les usagers, comme une étude de marché
+
+::: {.cards}
+
+::: {.card}
+[Peu de données suffisent]{.ch}
+
+- Netflix ne fait jamais noter tout son catalogue
+- Quelques notes par usager nourrissent ses recommandations
+:::
+
+::: {.card}
+[La significativité n'est pas une décision]{.ch}
+
+- p < 0,05 est une convention
+- Rapportez les effets et leur incertitude
+:::
+
+::: {.card .alt}
+[L'adoption est le vrai test]{.ch}
+
+- Les vieilles variétés restent aux champs
+- Visez des variétés que les agriculteurs adoptent
+:::
+
+:::
+
+[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+
+::: notes
+tricot est une évaluation par les usagers, plus proche d'une étude de marché que d'un essai en station. Les systèmes de recommandation, comme celui du Netflix Prize, apprennent de quelques notes par personne, jamais de tout le monde notant tout (Koren et al. 2009). tricot fonctionne de la même façon, avec trois options par ferme. Mises en commun, 12 409 parcelles gérées par des agriculteurs ont donné des recommandations de variétés différentes des précédentes (van Etten et al. 2019). La rigueur compte toujours, mais dans le dispositif, l'échantillon et l'honnêteté sur l'incertitude, pas dans un seul seuil. Plus de 800 scientifiques ont signé un appel à abandonner la significativité statistique comme ligne de partage (Amrhein et al. 2019). Le test qui compte est l'adoption. Dans les pays en développement, les agriculteurs cultivent souvent de vieilles variétés, et la sélection et les systèmes semenciers devraient viser des variétés de moins de dix ans (Atlin et al. 2017).
+:::
+
+
 ## Le déroulement tricot {.figonly background-color="white"}
 
 ![](../../assets/img/figures/03/tricot-workflow.fr.svg){.full-fig fig-alt="Déroulement tricot de la conception au retour"}
@@ -110,6 +144,32 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 - Chaque agriculteur reçoit 3 options, codées A, B et C
 - Il classe la meilleure et la pire pour chaque caractère
 - Un avis global, et pourquoi
+:::
+
+## Pourquoi on impose un choix
+
+::: {.cards}
+
+::: {.card}
+[Options semblables]{.ch}
+
+- L'agriculteur choisit quand même
+- Les choix au hasard s'annulent entre fermes
+:::
+
+::: {.card .alt}
+[Une égalité]{.ch}
+
+- Difficile à modéliser et à lire
+- On préfère même entre échantillons identiques
+:::
+
+:::
+
+[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+
+::: notes
+Le choix forcé est courant en analyse sensorielle, où le choix forcé entre deux options est un format habituel. Quand les options se valent vraiment, le choix de l'agriculteur est proche d'un pile ou face. Sur de nombreuses fermes, ces choix s'annulent et le modèle donne des valeurs proches avec de larges intervalles, ce qui est la réponse honnête. Repérez ce cas dans les données, pas au champ. Les signes sont l'absence de différence entre options dans une ANOVA d'un caractère mesuré comme le rendement, une parcelle voisine qui a dépassé les trois, ou des classements qui ressemblent à du bruit, avec un faible accord entre agriculteurs et de larges intervalles. Une option d'égalité rend les données plus difficiles à modéliser et à interpréter, et les études auprès des consommateurs montrent que beaucoup de personnes expriment une préférence même entre échantillons identiques (Christensen et al. 2014). Demandez donc à l'agriculteur de choisir.
 :::
 
 ## Équilibrer les options, pas le témoin

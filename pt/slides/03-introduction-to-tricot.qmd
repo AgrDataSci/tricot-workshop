@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 2367ea7
+source-commit: 2ec5c7a
 translation: draft
 ---
 
@@ -64,6 +64,40 @@ Os agricultores como participantes ativos da pesquisa
 A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de culturas pelo celular, inspirado na ciência cidadã on-line, para que muitos agricultores avaliem e compartilhem sementes.
 :::
 
+## Uma avaliação de usuários, como uma pesquisa de mercado
+
+::: {.cards}
+
+::: {.card}
+[Poucos dados bastam]{.ch}
+
+- A Netflix nunca pede para avaliar todo o catálogo
+- Poucas notas por usuário alimentam as recomendações
+:::
+
+::: {.card}
+[Significância não é decisão]{.ch}
+
+- p < 0,05 é uma convenção
+- Relate os efeitos e a sua incerteza
+:::
+
+::: {.card .alt}
+[A adoção é o teste]{.ch}
+
+- Variedades antigas continuam no campo
+- Mire em variedades que os agricultores adotem
+:::
+
+:::
+
+[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+
+::: notes
+O tricot é uma avaliação de usuários, mais próxima de uma pesquisa de mercado do que de um ensaio em estação. Sistemas de recomendação, como o do Netflix Prize, aprendem com poucas notas por pessoa, nunca com todos avaliando tudo (Koren et al. 2009). O tricot funciona do mesmo jeito, com três opções por propriedade. Juntas, 12.409 parcelas manejadas por agricultores geraram recomendações de variedades diferentes das anteriores (van Etten et al. 2019). O rigor continua importando, mas no delineamento, na amostra e na honestidade sobre a incerteza, não num único limiar. Mais de 800 cientistas assinaram um apelo para aposentar a significância estatística como linha divisória (Amrhein et al. 2019). O teste que conta é a adoção. Nos países em desenvolvimento os agricultores muitas vezes cultivam variedades antigas, e o melhoramento e os sistemas de sementes deveriam mirar em variedades com menos de dez anos (Atlin et al. 2017).
+:::
+
+
 ## O fluxo de trabalho tricot {.figonly background-color="white"}
 
 ![](../../assets/img/figures/03/tricot-workflow.pt.svg){.full-fig fig-alt="Fluxo de trabalho tricot do planejamento ao retorno"}
@@ -110,6 +144,32 @@ Delineie o ensaio numa plataforma digital, adicione as opções e deixe a plataf
 - Cada agricultor recebe 3 opções, codificadas A, B e C
 - Ranqueia a melhor e a pior para cada característica
 - Opinião geral, e por quê
+:::
+
+## Por que pedimos uma escolha
+
+::: {.cards}
+
+::: {.card}
+[Opções parecidas]{.ch}
+
+- O agricultor escolhe mesmo assim
+- Escolhas ao acaso se compensam entre propriedades
+:::
+
+::: {.card .alt}
+[Um empate]{.ch}
+
+- Difícil de modelar e de ler
+- Há preferência até entre amostras idênticas
+:::
+
+:::
+
+[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+
+::: notes
+A escolha forçada é comum na análise sensorial, onde a escolha forçada entre duas alternativas é um formato usual. Quando as opções rendem de fato igual, a escolha do agricultor fica perto de um cara ou coroa. Em muitas propriedades essas escolhas se compensam e o modelo dá valores próximos com intervalos largos, que é a resposta honesta. Detecte esse caso nos dados, não no campo. Os sinais são a ausência de diferença entre opções numa ANOVA de um caráter medido como a produtividade, uma parcela vizinha que superou as três, ou rankings que se comportam como ruído, com pouca concordância entre agricultores e intervalos largos. Uma opção de empate torna os dados mais difíceis de modelar e de interpretar, e estudos com consumidores mostram que muitas pessoas declaram preferência até entre amostras idênticas (Christensen et al. 2014). Por isso peça ao agricultor que escolha.
 :::
 
 ## Balancear as opções, não a testemunha
