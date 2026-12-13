@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: a3d131a
+source-commit: 4619288
 translation: draft
 ---
 
@@ -249,6 +249,32 @@ Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana 
 - Siku hiyo hiyo
 - Vidogo ili kuweza kulinganisha
 - Usimamizi sawa na shamba kuu (ikiwezekana)
+:::
+
+## Wakulima huchagua kishamba
+
+::: {.cards .two}
+
+::: {.card}
+[Si mara zote udongo bora]{.ch}
+
+- Aina mpya mara nyingi huenda pembe ngumu
+- Udongo mwembamba, kivuli, mlango wa maji baridi
+:::
+
+::: {.card .alt}
+[Hilo ndilo lengo]{.ch}
+
+- Jaribio hukutana na hatari halisi ya mkulima
+- Andika hali ya kishamba, usikihamishe
+:::
+
+:::
+
+[Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
+
+::: notes
+Wazalishaji wa mbegu wakati mwingine huhesabu jaribio kuwa limeshindwa mkulima alipolipanda kwenye ardhi duni au kulisimamia tofauti. Nchini Nepal, Sthapit na wenzake waliona wakulima wakijaribu mbegu mpya za mpunga katika sehemu ngumu zaidi za mashamba yao, karibu na mlango wa maji baridi ya umwagiliaji, kwenye sehemu zenye udongo mwembamba au kivulini. Wakulima huepuka hatari, na hawaweki aina wasiyoijua kwenye udongo wao bora. Joshi na wenzake pia waligundua kuwa wakulima wenye ziada ya chakula, walioweza kubeba hatari zaidi, walipenda zaidi kujaribu aina mpya. Huu ndio uhalisia ambao majaribio ya shambani yapo kuunasa. Aina inayoshinda kwenye kishamba na usimamizi alioouchagua mkulima ndiyo atakayoipanda. Andika hali ya kishamba, kama udongo, mteremko, mahali na usimamizi, ili kueleza matokeo, badala ya kumwomba mkulima kuhamisha jaribio.
 :::
 
 ## Wakulima hufanya uchunguzi rahisi kwa vigezo tofauti {.figonly}

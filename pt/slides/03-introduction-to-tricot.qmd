@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: a3d131a
+source-commit: 4619288
 translation: draft
 ---
 
@@ -249,6 +249,32 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 - No mesmo dia
 - Pequenas, para permitir a comparação
 - Mesmo manejo da parcela principal (de preferência)
+:::
+
+## Os agricultores escolhem a parcela
+
+::: {.cards .two}
+
+::: {.card}
+[Nem sempre o melhor solo]{.ch}
+
+- Variedades novas costumam ir para os cantos difíceis
+- Solo raso, sombra, entrada de água fria
+:::
+
+::: {.card .alt}
+[Esse é o objetivo]{.ch}
+
+- O ensaio enfrenta o risco real do agricultor
+- Registre a parcela, não a mude de lugar
+:::
+
+:::
+
+[Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
+
+::: notes
+Melhoristas às vezes consideram um ensaio perdido quando o agricultor o plantou em terra pobre ou o manejou de outro jeito. No Nepal, Sthapit e colegas viram agricultores testarem o material novo de arroz nas partes mais difíceis das suas lavouras, perto da entrada da água de irrigação fria, em manchas de solo raso ou na sombra. Os agricultores evitam risco e não colocam uma variedade que não conhecem no seu melhor solo. Joshi e colegas também viram que agricultores com excedente de alimentos, que podiam correr mais risco, tinham mais interesse em testar variedades novas. Essa é a realidade que os ensaios na propriedade existem para captar. Uma variedade que vence na parcela e no manejo que o agricultor escolheu é uma que ele provavelmente vai plantar. Registre as condições da parcela, como solo, declive, posição e manejo, para explicar os resultados, em vez de pedir ao agricultor que mude o ensaio de lugar.
 :::
 
 ## Os agricultores fazem observações simples para diferentes critérios {.figonly}
