@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: d0a6b43
+source-commit: 29399b4
 translation: draft
 ---
 
@@ -36,7 +36,7 @@ Recherche menée avec la participation du grand public, en tant que chercheurs a
 
 [Essais en milieu paysan]{.cap}
 
-Des technologies testées en conditions réelles
+Les relevés de traite que les éleveurs tiennent pour eux nourrissent la sélection laitière
 :::
 ::: {}
 ![](../../assets/img/photos/smart-phone.jpg){fig-alt="Femme utilisant une tablette au champ"}
@@ -58,10 +58,10 @@ Les agriculteurs comme acteurs de la recherche
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>[Citizen science, Wikipédia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Steinke et al. (2022) Agricultural Systems <https://doi.org/10.1016/j.agsy.2021.103313><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8><br>[Citizen science, Wikipédia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
 
 ::: notes
-L'idée remonte à van Etten (2011), qui proposait de faire participer la foule à l'amélioration des cultures par téléphone mobile, en s'inspirant de la science citoyenne en ligne, pour que de nombreux agriculteurs évaluent et partagent des semences.
+L'idée remonte à van Etten (2011), qui proposait de faire participer la foule à l'amélioration des cultures par téléphone mobile, en s'inspirant de la science citoyenne en ligne, pour que de nombreux agriculteurs évaluent et partagent des semences. Les bovins laitiers ont été parmi les premiers et les plus grands succès de la prédiction génomique. Une part de ce succès vient des relevés de traite, que les éleveurs tiennent pour leur propre gestion et qui donnent aux sélectionneurs des données d'une large gamme d'environnements. En sélection végétale, le programme paie tout le phénotypage, ce qui limite le nombre d'environnements cibles que la sélection peut représenter. tricot fonctionne comme les relevés de traite. Les agriculteurs évaluent pour leur propre bénéfice, et les données nourrissent la sélection (de Sousa et al. 2021). Les outils numériques fonctionnent quand ils sont conçus avec leurs usagers, comme le montrent Steinke et ses collègues à partir de la pratique de la recherche agricole pour le développement (Steinke et al. 2022). La recherche participative s'appuie sur des décennies de sélection variétale et d'amélioration participatives. Witcombe et ses collègues en ont posé les méthodes et leur effet sur la biodiversité (Witcombe et al. 1996), Sthapit et ses collègues les ont appliquées au riz au Népal (Sthapit et al. 1996), et Ceccarelli et Grando ont porté la sélection à la ferme, avec des décisions clés prises ensemble par les agriculteurs et le sélectionneur (Ceccarelli et Grando 2007).
 :::
 
 ## Évaluation par les usagers, comme en marketing

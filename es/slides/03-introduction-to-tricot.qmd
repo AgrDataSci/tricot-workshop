@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: d0a6b43
+source-commit: 29399b4
 translation: draft
 ---
 
@@ -36,7 +36,7 @@ Investigación con la participación del público en general, como investigadore
 
 [Ensayos en finca]{.cap}
 
-Tecnologías probadas en condiciones reales de finca
+Los registros de ordeño que los ganaderos llevan para sí alimentan la mejora lechera
 :::
 ::: {}
 ![](../../assets/img/photos/smart-phone.jpg){fig-alt="Mujer usando una tableta en el campo"}
@@ -58,10 +58,10 @@ Los agricultores como participantes activos de la investigación
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>[Citizen science, Wikipedia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Steinke et al. (2022) Agricultural Systems <https://doi.org/10.1016/j.agsy.2021.103313><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8><br>[Citizen science, Wikipedia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
 
 ::: notes
-La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento de cultivos por teléfono móvil, inspirado en la ciencia ciudadana en línea, para que muchos agricultores evalúen y compartan semillas.
+La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento de cultivos por teléfono móvil, inspirado en la ciencia ciudadana en línea, para que muchos agricultores evalúen y compartan semillas. El ganado lechero fue uno de los primeros y mayores éxitos de la predicción genómica. Parte de ese éxito vino de los registros de ordeño, que los ganaderos llevan para su propio manejo y que dan a los mejoradores datos de una amplia gama de ambientes. En el fitomejoramiento el programa paga todo el fenotipado, lo que limita cuántos ambientes objetivo puede representar la selección. tricot funciona igual que los registros de ordeño. Los agricultores evalúan para su propio beneficio, y los datos alimentan el mejoramiento (de Sousa et al. 2021). Las herramientas digitales funcionan cuando se diseñan con sus usuarios, como muestran Steinke y sus colegas desde la práctica de la investigación agrícola para el desarrollo (Steinke et al. 2022). La investigación participativa se basa en décadas de selección varietal y fitomejoramiento participativos. Witcombe y sus colegas plantearon los métodos y su efecto sobre la biodiversidad (Witcombe et al. 1996), Sthapit y sus colegas los aplicaron al arroz en Nepal (Sthapit et al. 1996), y Ceccarelli y Grando llevaron la selección a la finca, con las decisiones clave tomadas en conjunto por agricultores y fitomejoradores (Ceccarelli y Grando 2007).
 :::
 
 ## Una evaluación de usuarios, como en marketing
