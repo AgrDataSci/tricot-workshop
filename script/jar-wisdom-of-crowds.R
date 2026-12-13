@@ -1,9 +1,10 @@
 # Wisdom of crowds with a jar of chocolates, session 02.
 #
-# Before the session, fill a clear jar with chocolates and count them. At the
-# start of the session, each participant looks at the jar and writes one guess
-# on a slip, alone and without talking. Type the guesses into a CSV file with
-# one column named guess. At the wisdom of crowds slide, run this script.
+# Before the session, fill a clear jar with chocolates and count them. Right
+# after the wisdom of crowds slide, each participant looks at the jar and writes
+# one guess on a slip, alone and without talking. Type the guesses into a CSV
+# file with one column named guess. Before the end of the session, run this
+# script and open the jar.
 #
 # Run from the repository root:
 #   Rscript script/jar-wisdom-of-crowds.R guesses.csv 87
@@ -12,8 +13,6 @@
 # the jar. The script prints the average and median guess, and how many people
 # the average beat. If the average beats most guesses, the room shares the jar.
 # It saves the plot as jar-wisdom-of-crowds.png next to the CSV file.
-#
-# Adapted from the wisdom of crowds exercise in AgrDataSci/tricot-training.
 
 library("ggplot2")
 
