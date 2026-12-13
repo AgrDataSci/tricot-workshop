@@ -177,10 +177,10 @@ Participatory varietal selection and participatory plant breeding were formalise
 - Observations along the crop cycle
 :::
 
-[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
 ::: notes
-Sumberg, Okali and Reece argue that formal research should hand partially specified technologies to farmers as early as possible, and let farmers finish the specification on their own farms. The kind of technology decides when and how farmers take part. Atlin, Cooper and Bjørnstad used selection theory to compare formal and participatory breeding, answering the critique that formal programmes selected for broad rather than local adaptation.
+Atlin, Cooper and Bjørnstad used selection theory to compare formal and participatory breeding, answering the critique that formal programmes selected for broad rather than local adaptation.
 :::
 
 ## Internal and external validity
