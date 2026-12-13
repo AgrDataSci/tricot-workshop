@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: f91a2cc
+source-commit: b4f74b0
 translation: reviewed
 ---
 

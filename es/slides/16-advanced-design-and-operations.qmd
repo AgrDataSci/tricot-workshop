@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 55%"
   data-credit: "Foto: Ammaly Phengvilaysouk"
 source: slides/16-advanced-design-and-operations.qmd
-source-commit: f91a2cc
+source-commit: b4f74b0
 translation: reviewed
 ---
 

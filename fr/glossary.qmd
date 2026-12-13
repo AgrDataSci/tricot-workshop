@@ -2,7 +2,7 @@
 title: "Termes clés"
 subtitle: "Le sens court des termes utilisés dans les séances, avec des liens vers Wikipédia"
 source: glossary.qmd
-source-commit: f91a2cc
+source-commit: b4f74b0
 translation: draft
 ---
 
