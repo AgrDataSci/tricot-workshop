@@ -1,6 +1,6 @@
 ---
 title: "Course description"
-subtitle: "Design of agrifood experiments with farmers and consumers, as a full course for students"
+subtitle: "Design of agrifood trials with farmers and consumers, as a full course for students"
 ---
 
 The workshop sessions run as one course, design first and analysis after, over one or two weeks. The course is suitable for credits in a master's or PhD programme. The host sets the credits, the assessment and the dates. The [example agenda](agenda.qmd) shows both weeks.
