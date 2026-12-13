@@ -1,13 +1,13 @@
 ---
 title: "Introducción al enfoque tricot"
-description: "Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de ClimMob"
+description: "Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de las herramientas digitales"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 671bf54
+source-commit: c31678b
 translation: draft
 ---
 
@@ -69,7 +69,7 @@ La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento
 ![](../../assets/img/figures/03/tricot-workflow.es.svg){.full-fig fig-alt="Flujo de trabajo tricot del diseño a la retroalimentación"}
 
 ::: notes
-Diseñe en ClimMob, agregue las opciones y deje que ClimMob asigne tres opciones a cada finca de forma balanceada. Los paquetes a ciegas van a los agricultores registrados, que conducen el ensayo y clasifican las opciones. ClimMob une las clasificaciones con otros datos, y los resultados vuelven a cada agricultor, que descubre qué opción era A, B y C.
+Diseñe el ensayo en una plataforma digital, agregue las opciones y deje que la plataforma asigne tres opciones a cada finca de forma balanceada. Los paquetes a ciegas van a los agricultores registrados, que conducen el ensayo y clasifican las opciones. La plataforma une las clasificaciones con otros datos, y los resultados vuelven a cada agricultor, que descubre qué opción era A, B y C.
 :::
 
 ## Diseño de bloques incompletos
@@ -164,7 +164,7 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 
 [Foto: Neil Palmer]{.credit}
 
-## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Tres paquetes de semillas de ClimMob con códigos QR"}
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Tres paquetes de semillas con códigos QR"}
 
 [Foto: Neil Palmer]{.credit}
 

@@ -108,7 +108,7 @@ The two routes meet. R-Instat keeps a log of the R commands each dialog runs, so
 ::: {.step}
 [Import]{.chev}
 
-The tasting project from ClimMob
+The tasting project
 :::
 
 ::: {.step}

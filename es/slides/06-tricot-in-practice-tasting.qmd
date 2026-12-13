@@ -1,13 +1,13 @@
 ---
 title: "tricot en la práctica I. Ejercicio de degustación"
-description: "Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos en ClimMob"
+description: "Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/colombia-chontaduro-tasting.jpg
   data-background-size: cover
   data-background-position: "center 68%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: 34e158d
+source-commit: c31678b
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ translation: draft
 [Foto: Kauê de Sousa]{.credit}
 
 ::: notes
-Paquetes de degustación de chocolate, Arusha, Tanzania, 2026. Un paquete de ClimMob por catador, trozos codificados A, B y C.
+Paquetes de degustación de chocolate, Arusha, Tanzania, 2026. Un paquete por catador, trozos codificados A, B y C.
 :::
 
 ## Cada persona recibe opciones distintas {.figonly}
@@ -58,7 +58,7 @@ Mejor y peor, característica por característica
 ::: {.step}
 [Enviar]{.chev}
 
-A ClimMob
+En la aplicación
 :::
 
 :::

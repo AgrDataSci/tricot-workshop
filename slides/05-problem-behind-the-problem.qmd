@@ -260,7 +260,7 @@ What evidence tells them apart
 
 :::
 
-[[Group guide and worksheet (PDF)](../guides/crop-rooms-I.pdf)]{.lead}
+[[Group guide and worksheet (PDF)](../guides/working-groups-by-crop-I.pdf)]{.lead}
 
 ## Thank you {.thanks background-color="#ffffff"}
 

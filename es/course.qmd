@@ -2,7 +2,7 @@
 title: "Descripción del curso"
 subtitle: "Diseño de experimentos agroalimentarios con agricultores y consumidores, como curso completo para estudiantes"
 source: course.qmd
-source-commit: c32fc1a
+source-commit: 6767862
 translation: draft
 ---
 
@@ -12,7 +12,7 @@ Las sesiones del taller forman un solo curso, primero el diseño y después el a
 
 La innovación agrícola necesita productos probados en condiciones reales, con la diversidad de usuarios, ambientes y prácticas que decide su adopción. Los ensayos en estación pierden gran parte de esa diversidad. Los ensayos descentralizados prueban variedades, productos alimentarios y prácticas directamente con los usuarios, y las herramientas digitales hoy les permiten llegar a gran escala.
 
-El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema, los usuarios, el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot en ClimMob. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
+El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un caso, definen el problema, los usuarios, el producto y su segmento de mercado, y diseñan un ensayo con el enfoque tricot. Luego analizan datos tricot con modelos de rangos y convierten los resultados en decisiones para el mejoramiento, los sistemas de semillas y los productos alimentarios.
 
 ## Contenido
 
@@ -20,8 +20,8 @@ El curso sigue el camino de un ensayo con usuarios. Los estudiantes parten de un
 |---|---|---|
 | Comprender | 01 a 06 | La participación en el mejoramiento de cultivos, el enfoque tricot, lecciones aprendidas, el problema detrás del problema, un ejercicio de degustación |
 | Definir | 07 a 13 | Resultados y decisiones, lo que tricot puede probar, objetivos del ensayo, preguntas de investigación, presupuestos |
-| Elegir y diseñar | 14 a 19 | El diseño del ensayo en ClimMob, estándares y gobernanza de datos, datos FAIR, los bienes comunes de los ensayos en finca, un ejercicio de evaluación |
-| Analizar | 20 a 25 | Un flujo de trabajo por proyecto, el modelo de Plackett-Luce, clasificaciones desde ClimMob, opciones y características, grupos de usuarios, clima y ensayos combinados, R-Instat |
+| Elegir y diseñar | 14 a 19 | El diseño del ensayo en una plataforma digital, estándares y gobernanza de datos, datos FAIR, los bienes comunes de los ensayos en finca, un ejercicio de evaluación |
+| Analizar | 20 a 25 | Un flujo de trabajo por proyecto, el modelo de Plackett-Luce, clasificaciones a partir de los datos del ensayo, opciones y características, grupos de usuarios, clima y ensayos combinados, R-Instat |
 | Proyecto, opcional | Semana 2 | Un ensayo de tricot-data, desde la pregunta de investigación hasta un análisis redactado y su presentación |
 
 La institución anfitriona también puede ofrecer el curso como dos cursos con créditos, Pruebas de productos con usuarios para las sesiones 01 a 19, y Agricultura experimental basada en datos para las sesiones 20 a 25 y el proyecto.
@@ -43,7 +43,7 @@ El estudiante
 
 El estudiante sabe
 
-- diseñar un ensayo descentralizado para un objetivo definido, y configurarlo en ClimMob
+- diseñar un ensayo descentralizado para un objetivo definido, y configurarlo en una plataforma de ensayos
 - elegir las opciones, los testigos y los participantes de un ensayo
 - manejar los datos de un ensayo según los principios éticos y FAIR
 - analizar datos tricot en R o Python con un flujo de trabajo por proyecto, desde las clasificaciones hasta los modelos y árboles de Plackett-Luce
@@ -63,7 +63,7 @@ Exposiciones cortas, grupos de trabajo por cultivo donde los equipos trabajan en
 
 ## Requisitos previos y programas
 
-Estadística básica. Para el análisis, R o Python en una computadora portátil, o R-Instat para una ruta sin código. ClimMob funciona en un navegador web. La recolección de datos usa ODK Collect en Android y FormShare en iPhone.
+Estadística básica. Para el análisis, R o Python en una computadora portátil, o R-Instat para una ruta sin código. La plataforma de ensayos, ClimMob, funciona en un navegador web. La recolección de datos usa ODK Collect en Android y FormShare en iPhone.
 
 ## Evaluación
 

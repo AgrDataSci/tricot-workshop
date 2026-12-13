@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 4b42a76
+source-commit: c31678b
 translation: draft
 ---
 
@@ -73,9 +73,9 @@ Los equipos eligen el lenguaje que ya usan. Los ports de Python reproducen las f
 
 ::: {.trio}
 ::: {}
-![](../../assets/img/photos/benin-36.jpg){fig-alt="Manos con tres paquetes de semillas de ClimMob con códigos QR"}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Manos con tres paquetes de semillas con códigos QR"}
 
-[ClimMob. Su propio proyecto, por la API]{.cap}
+[Su plataforma de ensayos. Su propio proyecto, por la API]{.cap}
 
 [Foto: Neil Palmer]{.credit-small}
 :::

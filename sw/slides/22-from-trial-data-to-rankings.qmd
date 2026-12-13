@@ -1,0 +1,300 @@
+---
+title: "Kutoka data za jaribio hadi upangaji wa daraja"
+description: "Pata data kutoka mradi wa jaribio au tricot-data, geuza bora na mbaya zaidi kuwa upangaji wa daraja, na uhakiki kabla ya kuendesha modeli"
+aliases:
+  - 22-from-climmob-to-rankings.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-36.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Neil Palmer"
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: c31678b
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo}
+
+[Kila kifurushi ni shamba, na kila shamba ni jaribio dogo.]{.band .bottom}
+
+[Picha: Jonathan Steinke]{.credit}
+
+## Majibu yanavyofika
+
+| package | item_A | item_B | item_C | overall_pos | overall_neg |
+|---|---|---|---|---|---|
+| 1 | Aina 03 | Kigezo | Aina 07 | C | A |
+| 2 | Aina 01 | Aina 05 | Aina 02 | A | B |
+| 3 | Kigezo | Aina 04 | Aina 06 | Sare | B |
+
+[[Data za kuingiza, katika mfano wa matumizi wa upangaji wa daraja (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer#input-data)]{.cite}
+
+::: notes
+Safu moja kwa kila mshiriki, machaguo matatu na herufi ya bora na mbaya zaidi kwa kila sifa. Safu ya 3 ina sare, kwa hiyo haina upangaji kwa sifa hii. Majina hapa ni ya kubuni kwa ajili ya slaidi. Katika data za ClimMob, safu hubeba misimbo ya maswali ya mradi wako.
+:::
+
+## Pata mradi wako mwenyewe {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("ClimMobTools")
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+getProjectsCM(key = key, server = "climmob3")
+
+dat = getDataCM(key = key, project = "breadwheat",
+                userowner = "gosset", server = "climmob3")
+```
+
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools (EN)](https://github.com/AgrDataSci/pyClimMobTools) · Ufunguo wa API kutoka akaunti yako ya ClimMob]{.cite}
+
+::: notes
+Weka ufunguo wako nje ya hati, kwa mfano katika kigezo cha mazingira kinachosomwa kwa Sys.getenv("CLIMMOB_KEY") katika R au os.environ["CLIMMOB_KEY"] katika Python. pyClimMobTools inafuata ClimMobTools 1.9.0, kwa hiyo kazi, hoja na matokeo ni yaleyale katika lugha zote mbili.
+:::
+
+## Au anza na jaribio la umma {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("jsonlite")
+library("gosset")
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = read.csv(paste0(base, "datasets.csv"))
+dat = fromJSON(paste0(base, idx$path[idx$trial_id == "88f82a3f073e"]))
+
+plots = dat$plot_data
+ov = plots[plots$value_type == "rank" &
+           plots$trait == "overall_performance" &
+           plots$collection_moment == "Post-harvest 2", ]
+
+R = rank_tricot2(ov, id = "site_id", items = "genotype_name", input = "value")
+```
+
+### Python
+
+```python
+import json, urllib.request
+import pandas as pd
+from pygosset import rank_tricot2
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = pd.read_csv(base + "datasets.csv")
+path = idx.loc[idx["trial_id"] == "88f82a3f073e", "path"].iloc[0]
+dat = json.load(urllib.request.urlopen(base + path))
+
+plots = pd.DataFrame(dat["plot_data"])
+ov = plots[(plots["value_type"] == "rank")
+           & (plots["trait"] == "overall_performance")
+           & (plots["collection_moment"] == "Post-harvest 2")]
+
+R = rank_tricot2(ov, id="site_id", items="genotype_name", input="value")
+```
+
+:::
+
+[Viazi mviringo nchini Nigeria, CIP, wakulima 300. tricot-data, CC0 <https://doi.org/10.5281/zenodo.17112491><br>[Kupakia jaribio, katika skill ya tricot-data (EN)](https://github.com/AgrDataSci/tricot-data/blob/main/SKILL.md)]{.cite}
+
+::: notes
+datasets.csv inaorodhesha kila jaribio la umma pamoja na zao, nchi, mzalishaji wa data na sifa zilizopangwa. Kila faili ya jaribio ina data za maeneo na vitalu katika muundo mrefu, safu moja kwa kila kitalu, sifa na wakati wa ukusanyaji, kwa hiyo rank_tricot2() hujenga upangaji wa daraja. Jaribio hili liliuliza utendaji wa jumla mara mbili, Vegetative 2 na Post-harvest 2. Kwa kufuata kumbukumbu ya uamuzi kuhusu upangaji, msimbo unatumia la karibuni zaidi. Kwa toleo la Python hii inatoa upangaji halali 297.
+:::
+
+## Kutoka bora na mbaya zaidi hadi upangaji wa daraja {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+R = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                validate.rankings = TRUE)
+
+mod = PlackettLuce(R)
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+R = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   validate_rankings=True)
+
+mod = pl.PlackettLuce(R)
+```
+
+:::
+
+[Maharage ya kawaida nchini Nicaragua, van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+validate.rankings huweka sifuri safu zenye sare, thamani zinazokosekana au herufi zisizo A, B na C. Safu hubaki, kwa hiyo upangaji hudumisha uhusiano wake na vigezo vya kila shamba. Hesabu ngapi ziliwekwa kando na uripoti.
+:::
+
+## Aina ya mkulima mwenyewe inaingia kwenye upangaji wa daraja {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.sw.svg){.gfig fig-alt="Hatua tatu. Anachosema mkulima, B bora na kigezo mbaya zaidi, huku A na B zikiwa bora kuliko aina yake mwenyewe. Kile ClimMob inajenga, upangaji mmoja kwa kila shamba pamoja na jozi tatu na aina ya kienyeji. Mashamba yote pamoja, modeli moja yenye thamani ya logi kwa kila chaguo, aina ya kienyeji kwa zambarau na kigezo kwa machungwa."}
+
+[Kutoka kipindi 11, takwimu za mfano]{.cite}
+
+::: notes
+Kila mkulima pia anasema kama kila chaguo ni bora au baya kuliko aina anayolima. ClimMob huongeza majibu haya kama jozi tatu za ziada kwa kila shamba, aina ya kienyeji ikiwa kipengele kimoja zaidi, kisha modeli moja huweka aina ya mkulima mwenyewe kwenye kipimo kimoja na machaguo na kigezo.
+:::
+
+## Ongeza ulinganisho na aina ya kienyeji {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+G = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                group = TRUE,
+                additional.rank = beans[c("var_a", "var_b", "var_c")])
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+G = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   group=True,
+                   additional_rank=beans[["var_a", "var_b", "var_c"]])
+```
+
+:::
+
+[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>Kipindi 11, aina ya kienyeji kama kipimo cha marejeo]{.cite}
+
+::: notes
+Kila mkulima pia alisema kama kila chaguo lilikuwa bora au baya kuliko aina anayolima. Majibu haya yanaingia kama jozi tatu za ziada kwa kila shamba, aina ya kienyeji ikiwa kipengele kimoja zaidi. group = TRUE huweka pamoja upangaji wote wa shamba moja, jambo ambalo miti ya kipindi 24 inahitaji.
+:::
+
+## Hakiki kabla ya kuendesha modeli {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-observation-card.jpg){fig-alt="Mkono ukiweka alama kwenye kadi ya uchunguzi ya Kihispania, karibu"}
+
+[Picha: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
+- Hesabu safu zilizowekwa kando kwa sare au thamani zinazokosekana
+- Tumia swali la jumla la karibuni zaidi
+- Hakikisha kila chaguo limeunganika na mengine
+:::
+
+[[Kumbukumbu ya uamuzi kuhusu upangaji, tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Mradi wa ClimMob unaweza kuwa na swali moja tu lenye msimbo overall. Maswali ya jumla yanayofuata hubeba misimbo kama generalappreciation au generalpreference. Tumia swali la jumla la karibuni zaidi kama upendeleo wa jumla, na useme ulitumia lipi. Tumia grownext tu pale hakuna swali la jumla.
+:::
+
+## Mazoezi {.split}
+
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Vifurushi vya kuonja chokoleti vyenye lebo za QR, vipande vyenye misimbo A, B na C, Arusha"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Pata]{.chev}
+
+Data za kuonja kutoka kipindi 06
+:::
+
+::: {.step}
+[Panga]{.chev}
+
+Jumla, kisha kila sifa
+:::
+
+::: {.step}
+[Ripoti]{.chev}
+
+Safu halali na washiriki kwa kila chaguo
+:::
+
+:::
+:::
+
+[Picha: Kauê de Sousa]{.credit .left}
+
+[[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Mwezeshaji anashiriki ufunguo wa API wenye ruhusa ya kusoma kwenye mradi wa mafunzo wa ClimMob wa zoezi la kuonja. Timu zisizo na mtandao hutumia jaribio la zao lao kutoka tricot-data.
+:::
+
+## Kujifunza zaidi
+
+::: {.res .code}
+[Msimbo]{.kind} **[Washiriki wanapendelea aina zipi? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Mfano wa matumizi wenye ukaguzi, kwa R na Python, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[tricot-data (EN)](https://github.com/AgrDataSci/tricot-data)**<br>[Majaribio ya tricot ya umma na jinsi ya kuyapakia, sehemu ya maniva]{.muted}
+:::
+
+::: {.res .code}
+[Msimbo]{.kind} **[rank_tricot() (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Marejeo ya gosset, pamoja na ulinganisho wa kienyeji]{.muted}
+:::
+
+::: {.res .paper}
+[Makala (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

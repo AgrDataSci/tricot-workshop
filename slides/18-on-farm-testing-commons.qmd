@@ -171,7 +171,7 @@ Standard traits
 :::
 
 ::: {.step}
-[ClimMob]{.chev}
+[Platform]{.chev}
 
 Design and collect
 :::

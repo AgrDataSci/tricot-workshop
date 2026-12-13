@@ -1,13 +1,13 @@
 ---
 title: "Introduction à l'approche tricot"
-description: "Comparaisons triadiques, blocs incomplets, agriculteurs scientifiques citoyens et rôle de ClimMob"
+description: "Comparaisons triadiques, blocs incomplets, agriculteurs scientifiques citoyens et rôle des outils numériques"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 671bf54
+source-commit: c31678b
 translation: draft
 ---
 
@@ -69,7 +69,7 @@ L'idée remonte à van Etten (2011), qui proposait de faire participer la foule 
 ![](../../assets/img/figures/03/tricot-workflow.fr.svg){.full-fig fig-alt="Déroulement tricot de la conception au retour"}
 
 ::: notes
-Concevez dans ClimMob, ajoutez les options et laissez ClimMob attribuer trois options à chaque ferme de façon équilibrée. Les lots à l'aveugle vont aux agriculteurs inscrits, qui conduisent l'essai et classent les options. ClimMob relie les classements aux autres données, et les résultats reviennent à chaque agriculteur, qui découvre quelle option était A, B et C.
+Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez la plateforme attribuer trois options à chaque ferme de façon équilibrée. Les lots à l'aveugle vont aux agriculteurs inscrits, qui conduisent l'essai et classent les options. La plateforme relie les classements aux autres données, et les résultats reviennent à chaque agriculteur, qui découvre quelle option était A, B et C.
 :::
 
 ## Dispositif en blocs incomplets
@@ -164,7 +164,7 @@ Comme dans un championnat, aucune ferme ne teste toutes les options, mais tous l
 
 [Photo : Neil Palmer]{.credit}
 
-## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Trois lots de semences ClimMob avec des codes QR"}
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Trois lots de semences avec des codes QR"}
 
 [Photo : Neil Palmer]{.credit}
 

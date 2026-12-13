@@ -1,7 +1,7 @@
 ---
 title: "Organizar un taller"
 source: facilitate.qmd
-source-commit: c32fc1a
+source-commit: 6767862
 translation: draft
 ---
 
@@ -20,7 +20,7 @@ translation: draft
 | Duración | Mantener |
 |---|---|
 | Medio día | 01, 03, 05 y un grupo de trabajo por cultivo |
-| Dos días | Comprender y Definir, con una sesión de ClimMob |
+| Dos días | Comprender y Definir, con una sesión sobre herramientas digitales |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
 | Taller Analizar | Sesiones 20 a 25 en un día después del primer ensayo, y un segundo día opcional con el ensayo del equipo |
 | Curso completo para estudiantes | Una semana de diseño y análisis, y una segunda semana opcional para un proyecto con un ensayo de tricot-data |
@@ -46,7 +46,7 @@ Los equipos trabajan en grupos de trabajo por cultivo, agrupados por cultivo y p
 | II | ¿Qué opciones podrían resolverlo, y qué preguntamos? | Espacio de soluciones, pregunta de investigación |
 | Planificación | ¿Qué hacemos ahora? | Diseño del ensayo, plan de datos, acciones |
 
-Imprima la [guía y hoja de trabajo de Grupos de trabajo por cultivo I](../guides/crop-rooms-I.es.pdf) y la de [Grupos de trabajo por cultivo II](../guides/crop-rooms-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por grupo.
+Imprima la [guía y hoja de trabajo de Grupos de trabajo por cultivo I](../guides/working-groups-by-crop-I.es.pdf) y la de [Grupos de trabajo por cultivo II](../guides/working-groups-by-crop-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por grupo.
 
 ## Prepararse como facilitador
 

@@ -1,7 +1,7 @@
 ---
 title: "Kabla ya warsha"
 source: prepare.qmd
-source-commit: 71de0b6
+source-commit: c31678b
 translation: draft
 ---
 
@@ -43,7 +43,7 @@ Kila timu ya zao na nchi inaleta muhtasari wa ukurasa mmoja.
 
 - Akaunti kwenye [climmob.net](https://climmob.net)
 - Simu ya kukusanya data, yenye ODK Collect kwenye [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) au [FormShare](https://apps.apple.com/app/id6790811013) kwenye iPhone, au kivinjari
-- Kompyuta mpakato kwa vipindi vya ClimMob
+- Kompyuta mpakato kwa vipindi vya vitendo
 
 ## Ratiba
 

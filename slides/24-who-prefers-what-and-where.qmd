@@ -84,7 +84,7 @@ pg.likelihood_ratio(G, split=breadwheat["gender"])
 [Bread wheat in Vaishali, India, 2014 Rabi season, 493 farmers. Example data in gosset and pygosset]{.cite}
 
 ::: notes
-The data ship with gosset and pygosset, one row per farmer with the three varieties, the best and worst for each trait, and the farmer's gender, age, district and village. The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the ClimMob report. Report the size of every group, including those left out. Here 55 women and 438 men took part, so read the result with the size of the smaller group in mind. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
+The data ship with gosset and pygosset, one row per farmer with the three varieties, the best and worst for each trait, and the farmer's gender, age, district and village. The test compares one model per group with one model for everyone. Each group needs at least 20 valid answers for the trait, the rule of the standard results report. Report the size of every group, including those left out. Here 55 women and 438 men took part, so read the result with the size of the smaller group in mind. Participants are sampled in proportion to who grows the crop, so women and men need not be half and half.
 :::
 
 ## A group, or a place? {.inset}

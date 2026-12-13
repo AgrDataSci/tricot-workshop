@@ -1,0 +1,300 @@
+---
+title: "Des données d'essai aux classements"
+description: "Récupérer les données d'un projet d'essai ou de tricot-data, transformer le meilleur et le moins bon en classements, et les contrôler avant l'ajustement"
+aliases:
+  - 22-from-climmob-to-rankings.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-36.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: c31678b
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo}
+
+[Chaque lot est une exploitation, et chaque exploitation est une petite expérience.]{.band .bottom}
+
+[Photo : Jonathan Steinke]{.credit}
+
+## Comment arrivent les réponses
+
+| package | item_A | item_B | item_C | overall_pos | overall_neg |
+|---|---|---|---|---|---|
+| 1 | Variété 03 | Témoin | Variété 07 | C | A |
+| 2 | Variété 01 | Variété 05 | Variété 02 | A | B |
+| 3 | Témoin | Variété 04 | Variété 06 | Égalité | B |
+
+[[Données d'entrée, dans le cas d'usage sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer#input-data)]{.cite}
+
+::: notes
+Une ligne par participant, trois options et la lettre du meilleur et du moins bon pour chaque caractère. La ligne 3 a une égalité, elle ne donne donc pas de classement pour ce caractère. Les noms sont inventés pour la diapositive. Dans les données ClimMob, les colonnes portent les codes des questions de votre projet.
+:::
+
+## Récupérer votre propre projet {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("ClimMobTools")
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+getProjectsCM(key = key, server = "climmob3")
+
+dat = getDataCM(key = key, project = "breadwheat",
+                userowner = "gosset", server = "climmob3")
+```
+
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demo key with read access to the public breadwheat project
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools (EN)](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools (EN)](https://github.com/AgrDataSci/pyClimMobTools) · Clé API de votre compte ClimMob]{.cite}
+
+::: notes
+Gardez votre propre clé hors des scripts, par exemple dans une variable d'environnement lue avec Sys.getenv("CLIMMOB_KEY") en R ou os.environ["CLIMMOB_KEY"] en Python. pyClimMobTools reprend ClimMobTools 1.9.0, donc les fonctions, les arguments et les résultats sont les mêmes dans les deux langages.
+:::
+
+## Ou partir d'un essai public {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("jsonlite")
+library("gosset")
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = read.csv(paste0(base, "datasets.csv"))
+dat = fromJSON(paste0(base, idx$path[idx$trial_id == "88f82a3f073e"]))
+
+plots = dat$plot_data
+ov = plots[plots$value_type == "rank" &
+           plots$trait == "overall_performance" &
+           plots$collection_moment == "Post-harvest 2", ]
+
+R = rank_tricot2(ov, id = "site_id", items = "genotype_name", input = "value")
+```
+
+### Python
+
+```python
+import json, urllib.request
+import pandas as pd
+from pygosset import rank_tricot2
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = pd.read_csv(base + "datasets.csv")
+path = idx.loc[idx["trial_id"] == "88f82a3f073e", "path"].iloc[0]
+dat = json.load(urllib.request.urlopen(base + path))
+
+plots = pd.DataFrame(dat["plot_data"])
+ov = plots[(plots["value_type"] == "rank")
+           & (plots["trait"] == "overall_performance")
+           & (plots["collection_moment"] == "Post-harvest 2")]
+
+R = rank_tricot2(ov, id="site_id", items="genotype_name", input="value")
+```
+
+:::
+
+[Pomme de terre au Nigeria, CIP, 300 agriculteurs. tricot-data, CC0 <https://doi.org/10.5281/zenodo.17112491><br>[Charger un essai, dans la skill de tricot-data (EN)](https://github.com/AgrDataSci/tricot-data/blob/main/SKILL.md)]{.cite}
+
+::: notes
+datasets.csv liste chaque essai public avec la culture, le pays, le producteur des données et les caractères classés. Chaque fichier d'essai contient les données des sites et des parcelles en format long, une ligne par parcelle, caractère et moment de collecte, donc rank_tricot2() construit les classements. Cet essai a demandé la performance globale deux fois, à Vegetative 2 et à Post-harvest 2. Suivant la fiche de décision sur le classement, le code utilise la plus récente. Avec le portage Python, cela donne 297 classements valides.
+:::
+
+## Du meilleur et du moins bon au classement {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+R = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                validate.rankings = TRUE)
+
+mod = PlackettLuce(R)
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+R = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   validate_rankings=True)
+
+mod = pl.PlackettLuce(R)
+```
+
+:::
+
+[Haricot commun au Nicaragua, van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+validate.rankings met à zéro les lignes avec des égalités, des valeurs manquantes ou des lettres autres que A, B et C. Les lignes restent, donc les classements gardent leur lien avec les covariables de chaque exploitation. Comptez combien ont été écartées et rapportez-le.
+:::
+
+## La variété de l'agriculteur rejoint le classement {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.fr.svg){.gfig fig-alt="Trois étapes. Ce que dit l'agricultrice, B le meilleur et le témoin le moins bon, avec A et B meilleurs que sa propre variété. Ce que construit ClimMob, un classement par exploitation plus trois paires avec la variété locale. Toutes les exploitations ensemble, un modèle avec la log-valeur de chaque option, la variété locale en violet et le témoin en orange."}
+
+[De la séance 11, chiffres illustratifs]{.cite}
+
+::: notes
+Chaque agricultrice dit aussi si chaque option est meilleure ou moins bonne que la variété qu'elle cultive. ClimMob ajoute ces réponses comme trois paires de plus par exploitation, avec la variété locale comme élément supplémentaire, et un seul modèle place alors la variété de l'agricultrice sur la même échelle que les options et le témoin.
+:::
+
+## Ajouter la comparaison avec la variété locale {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+G = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                group = TRUE,
+                additional.rank = beans[c("var_a", "var_b", "var_c")])
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+G = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   group=True,
+                   additional_rank=beans[["var_a", "var_b", "var_c"]])
+```
+
+:::
+
+[[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>Séance 11, la variété locale comme référence]{.cite}
+
+::: notes
+Chaque agriculteur a aussi dit si chaque option était meilleure ou moins bonne que sa propre variété. Ces réponses entrent comme trois paires de plus par exploitation, avec la variété locale comme élément supplémentaire. group = TRUE garde ensemble tous les classements d'une exploitation, ce dont les arbres de la séance 24 ont besoin.
+:::
+
+## Contrôler avant l'ajustement {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-observation-card.jpg){fig-alt="Main remplissant une fiche d'observation en espagnol, gros plan"}
+
+[Photo : Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
+- Comptez les lignes écartées pour égalités ou valeurs manquantes
+- Utilisez la question globale la plus récente
+- Vérifiez que chaque option est reliée aux autres
+:::
+
+[[Fiche de décision sur le classement, tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Un projet ClimMob ne peut contenir qu'une seule question codée overall. Les questions globales posées ensuite portent des codes comme generalappreciation ou generalpreference. Utilisez la question globale la plus récente comme préférence globale, et indiquez laquelle. N'utilisez grownext que s'il n'y a aucune question globale.
+:::
+
+## Pratique {.split}
+
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Lots de dégustation de chocolat avec étiquettes QR, morceaux codés A, B et C, Arusha"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Récupérer]{.chev}
+
+Les données de dégustation de la séance 06
+:::
+
+::: {.step}
+[Classer]{.chev}
+
+Global, puis chaque caractère
+:::
+
+::: {.step}
+[Rapporter]{.chev}
+
+Lignes valides et participants par option
+:::
+
+:::
+:::
+
+[Photo : Kauê de Sousa]{.credit .left}
+
+[[Quelles variétés les participants préfèrent-ils ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Le facilitateur partage une clé API avec accès en lecture au projet de formation ClimMob de l'exercice de dégustation. Les équipes sans connexion utilisent un essai de leur culture dans tricot-data.
+:::
+
+## Pour aller plus loin
+
+::: {.res .code}
+[Code]{.kind} **[Quelles variétés les participants préfèrent-ils ? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Cas d'usage avec contrôles, en R et en Python, partie de maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[tricot-data (EN)](https://github.com/AgrDataSci/tricot-data)**<br>[Essais tricot publics et comment les charger, partie de maniva]{.muted}
+:::
+
+::: {.res .code}
+[Code]{.kind} **[rank_tricot() (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Référence de gosset, avec la comparaison locale]{.muted}
+:::
+
+::: {.res .paper}
+[Article (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

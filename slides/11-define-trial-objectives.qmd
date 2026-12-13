@@ -155,7 +155,7 @@ This follows the beans example in the PlackettLuce vignette by Heather Turner. E
 [[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
 
 ::: notes
-From the trial size page of the handbook, by Joost van Heerwaarden and Marie-Angélique Laporte. Estimates for one area become unreliable with fewer than 10 to 20 farms, so plan at least that many per location if you want to compare locations. With the same number of farms in each location, the ClimMob design stays balanced within each location, so every pair of options is compared about equally often everywhere. Sample several locations within each zone rather than one, and weigh coverage against travel cost. In their example, 20 options in 7 locations need 467 farms, about 67 per location. If the options are expected to respond differently to the environments, the number of farmers grows in proportion.
+From the trial size page of the handbook, by Joost van Heerwaarden and Marie-Angélique Laporte. Estimates for one area become unreliable with fewer than 10 to 20 farms, so plan at least that many per location if you want to compare locations. With the same number of farms in each location, the design stays balanced within each location, so every pair of options is compared about equally often everywhere. Sample several locations within each zone rather than one, and weigh coverage against travel cost. In their example, 20 options in 7 locations need 467 farms, about 67 per location. If the options are expected to respond differently to the environments, the number of farmers grows in proportion.
 :::
 
 ## Same rule across agroecologies {.gslide}

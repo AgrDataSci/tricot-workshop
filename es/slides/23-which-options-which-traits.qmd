@@ -1,0 +1,185 @@
+---
+title: "Qué opciones, y qué características"
+description: "El valor frente al testigo, qué tan seguro es el orden, y qué características impulsan la preferencia general"
+aliases:
+  - 23-which-varieties-which-traits.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Abolore Bello"
+source: slides/23-which-options-which-traits.qmd
+source-commit: 6767862
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/honduras-feedback-meeting.jpg" background-size="cover" background-position="center" .photo}
+
+[¿Qué opción prefiere la gente, y por qué?]{.band .bottom}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## ¿Qué opciones prefieren los participantes? {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/23/log-worth.svg){fig-alt="Log-valor de nueve variedades en verde azulado y el testigo en naranja en cero, con intervalos del 95 %. Cuatro variedades quedan por encima del testigo y cinco por debajo."}
+:::
+
+::: {.right}
+- Cero es el testigo
+- A la derecha de cero, preferida al testigo
+- Barras que se superponen, sin diferencia clara
+:::
+
+[Datos sintéticos · [Script de R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/01-analysis.R) · [Traducción a Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Log-valor relativo al testigo, con intervalos del 95 % a partir de cuasi errores estándar. Son los datos sintéticos del caso de uso, así que cada equipo obtiene esta misma figura al ejecutar el script. Luego el equipo pone sus propios datos.
+:::
+
+## Tres números para cada opción
+
+::: {.cards}
+
+::: {.card}
+[Superar al testigo]{.ch}
+
+Probabilidad de ser preferida al testigo
+:::
+
+::: {.card .alt}
+[Primera]{.ch}
+
+Cuántas veces queda primera al remuestrear las fincas
+:::
+
+::: {.card}
+[Tres primeras]{.ch}
+
+Cuántas veces se mantiene entre las tres mejores
+:::
+
+:::
+
+[[¿Qué variedades prefieren los participantes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[gosset::reliability()](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+El caso de uso escribe los tres en output/variety-preference.csv. Superar al testigo es lo primero que pregunta un comité de liberación. Las probabilidades bootstrap muestran qué tan estable es el orden. Una opción que queda primera solo en la mitad de los remuestreos no es una ganadora clara, sea cual sea su estimación puntual.
+:::
+
+## ¿Qué características impulsan la elección? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/23/trait-drivers.svg){fig-alt="Dos paneles para cuatro características. A la izquierda, tau de Kendall con la preferencia general. A la derecha, correlación parcial. Rendimiento y sabor son altos en ambos. El color tiene un tau pequeño que cae a cero en el panel parcial. La sequía está cerca de cero en ambos. Todos los puntos en verde azulado con intervalos del 95 %."}
+:::
+
+::: {.right}
+- Rendimiento y sabor van primero
+- El color se desvanece cuando se los incluye
+:::
+
+[Datos sintéticos · [Script de R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/01-analysis.R) · [Traducción a Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/python/01-analysis.py)]{.cite}
+
+::: notes
+El tau de Kendall compara la clasificación de cada característica con la clasificación general de la misma persona. Una característica puede parecer importante solo porque va junto con otra. La correlación parcial tiene en cuenta las demás características. Aquí el color tiene un vínculo pequeño con la preferencia general que desaparece cuando rendimiento y sabor entran al modelo.
+:::
+
+## Solo los datos necesarios {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="Agricultor con una tarjeta de observación entre las parcelas de frijol A, B y C"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Temporada 1]{.chev}
+
+Clasificar todas las características candidatas
+:::
+
+::: {.step}
+[Kendall]{.chev}
+
+Encontrar las características que impulsan la general
+:::
+
+::: {.step}
+[Temporada 2]{.chev}
+
+Mantener esas, más la general
+:::
+
+:::
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+[[Registro de decisión sobre asociaciones entre características (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/trait-associations.md)<br>Sesión 17, estándares de datos y solo los datos necesarios]{.cite}
+
+::: notes
+Después de una o dos temporadas, la correlación con la general muestra qué características impulsan la preferencia. Mantenga esas y las características básicas, general, comerciabilidad y rendimiento, y deje el resto. Menos preguntas, mejores respuestas. Vea la sesión 17.
+:::
+
+## Práctica {.split}
+
+![](../../assets/img/photos/ecuador-workshop-03.jpg){.half fig-alt="Facilitador hablando a un grupo sentado, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Ejecutar]{.chev}
+
+Los dos casos de uso con sus datos sintéticos
+:::
+
+::: {.step}
+[Cambiar]{.chev}
+
+Sus datos de degustación o un ensayo público
+:::
+
+::: {.step}
+[Escribir]{.chev}
+
+Una frase para un mejorador
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[¿Qué variedades prefieren los participantes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[¿Qué características impulsan la preferencia? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)]{.cite}
+
+::: notes
+La frase nombra las opciones que superan al testigo, qué tan seguro está el equipo y las características detrás de la elección. Por ejemplo, qué opciones debería volver a probar un mejorador la próxima temporada, y en qué características.
+:::
+
+## Para aprender más
+
+::: {.res .code}
+[Código]{.kind} **[¿Qué variedades prefieren los participantes? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Caso de uso y registro de decisión sobre clasificación, en R y Python]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[¿Qué características impulsan la preferencia? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)**<br>[Caso de uso y registro de decisión sobre asociaciones entre características, en R y Python]{.muted}
+:::
+
+::: {.res .code}
+[Código]{.kind} **[Pruebas con consumidores de gari y eba (EN)](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[Viñeta 2 de gosset, confiabilidad y tau de Kendall con datos reales]{.muted}
+:::
+
+::: {.res .paper}
+[Artículo (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) en Bellon y Reeves (eds.), CIMMYT]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

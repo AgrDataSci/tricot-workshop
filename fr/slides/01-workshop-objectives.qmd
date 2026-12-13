@@ -2,7 +2,7 @@
 title: "Objectifs de l'atelier et démarche de conception"
 description: "Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire"
 source: slides/01-workshop-objectives.qmd
-source-commit: 5b7fc39
+source-commit: c31678b
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-05.jpg
@@ -57,7 +57,7 @@ Des problèmes validés aux questions de recherche
 ::: {.step}
 [Concevoir]{.chev}
 
-ClimMob, plan d'essai, protocoles d'enquête et gouvernance des données
+Plan d'essai, outils numériques, protocoles d'enquête et gouvernance des données
 :::
 
 ::: {.step}
@@ -126,7 +126,7 @@ Le canevas du cas est le fil conducteur de l'atelier. Les équipes en remplissen
 
 ::: {.right}
 - Groupes par culture, agriculteurs et personnel technique ensemble
-- Apprendre en faisant, avec de vraies données dans ClimMob
+- Apprendre en faisant, avec de vraies données
 :::
 
 [Photo : Kauê de Sousa]{.credit .left}

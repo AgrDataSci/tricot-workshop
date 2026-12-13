@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: bb1d04f
+source-commit: c31678b
 translation: draft
 ---
 
@@ -94,13 +94,13 @@ Reporte el log-valor relativo al testigo con cuasi errores estándar, para compa
 ::: {.right}
 - Una finca prueba tres opciones de muchas
 - Cada par coincide en alguna finca
-- ClimMob equilibra quién coincide con quién
+- El diseño equilibra quién coincide con quién
 :::
 
-[Ilustración · [Diseño del ensayo en ClimMob, sesión 15](15-trial-design-on-climmob.qmd) · [Controles del diseño en el registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Ilustración · [Diseño del ensayo, sesión 15](15-trial-design-hands-on.qmd) · [Controles del diseño en el registro de decisión sobre clasificación (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
-Un diseño clásico pone cada opción en cada bloque. Con diez opciones o más eso no cabe en una finca, así que tricot da a cada finca un bloque incompleto de tres. Cada opción va al mismo número de fincas, y cada par de opciones coincide en aproximadamente el mismo número de fincas, de modo que cada comparación tiene casi la misma precisión. La siguiente diapositiva muestra la red que forman estos bloques. La sesión 15 muestra cómo ClimMob aleatoriza los paquetes.
+Un diseño clásico pone cada opción en cada bloque. Con diez opciones o más eso no cabe en una finca, así que tricot da a cada finca un bloque incompleto de tres. Cada opción va al mismo número de fincas, y cada par de opciones coincide en aproximadamente el mismo número de fincas, de modo que cada comparación tiene casi la misma precisión. La siguiente diapositiva muestra la red que forman estos bloques. La sesión 15 muestra cómo la plataforma aleatoriza los paquetes.
 :::
 
 ## Todas las clasificaciones se unen en una red {.gslide}
@@ -110,7 +110,7 @@ Un diseño clásico pone cada opción en cada bloque. Con diez opciones o más e
 [Variedades de amaranto, tres ensayos tricot combinados, por eso la red no está balanceada]{.cite}
 
 ::: notes
-Cada línea es un par de opciones que coincidieron en la misma finca. El modelo necesita que la red esté conectada, para que cada opción pueda compararse con todas las demás a través de una cadena de fincas. La aleatorización en ClimMob construye una red conectada y balanceada para un ensayo. Combinar ensayos puede romper el balance, como aquí.
+Cada línea es un par de opciones que coincidieron en la misma finca. El modelo necesita que la red esté conectada, para que cada opción pueda compararse con todas las demás a través de una cadena de fincas. La aleatorización construye una red conectada y balanceada para un ensayo. Combinar ensayos puede romper el balance, como aquí.
 :::
 
 ## Lo que supone el modelo {.gslide}

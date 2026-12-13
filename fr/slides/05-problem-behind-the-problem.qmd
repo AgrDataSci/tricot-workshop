@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 34e158d
+source-commit: 6767862
 translation: draft
 ---
 
@@ -263,7 +263,7 @@ Quelles preuves permettent de les départager
 
 :::
 
-[[Guide de groupe et fiche de travail (PDF)](../../guides/crop-rooms-I.fr.pdf)]{.lead}
+[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-by-crop-I.fr.pdf)]{.lead}
 
 ## Merci {.thanks background-color="#ffffff"}
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 60%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/25-analysis-in-r-instat.qmd
-source-commit: 2103768
+source-commit: c31678b
 translation: draft
 ---
 
@@ -111,7 +111,7 @@ Njia hizi mbili hukutana. R-Instat huhifadhi kumbukumbu ya amri za R ambazo kila
 ::: {.step}
 [Leta]{.chev}
 
-Mradi wa kuonja kutoka ClimMob
+Mradi wa kuonja
 :::
 
 ::: {.step}

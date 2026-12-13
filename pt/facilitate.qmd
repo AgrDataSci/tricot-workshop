@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: c32fc1a
+source-commit: 6767862
 translation: draft
 ---
 
@@ -20,7 +20,7 @@ translation: draft
 | Duração | Manter |
 |---|---|
 | Meio dia | 01, 03, 05 e um grupo de trabalho por cultura |
-| Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
+| Dois dias | Compreender e Enquadrar, com uma sessão sobre ferramentas digitais |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
 | Oficina de análise de dados | Sessões 20 a 25 num dia depois do primeiro ensaio, e um segundo dia opcional com o ensaio da equipe |
 | Curso completo para estudantes | Uma semana de planejamento e análise, e uma segunda semana opcional para um projeto com um ensaio do tricot-data |
@@ -46,7 +46,7 @@ As equipes trabalham em grupos de trabalho por cultura, agrupadas por cultura e 
 | II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
 | Planejamento | O que fazemos agora? | Planejamento do ensaio, plano de dados, ações |
 
-Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/crop-rooms-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/crop-rooms-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
+Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/working-groups-by-crop-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/working-groups-by-crop-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
 
 ## Preparar-se como facilitador
 

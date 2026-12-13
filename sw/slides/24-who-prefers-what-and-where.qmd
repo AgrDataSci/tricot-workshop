@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: d03adbf
+source-commit: c31678b
 translation: draft
 ---
 
@@ -87,7 +87,7 @@ pg.likelihood_ratio(G, split=breadwheat["gender"])
 [Ngano ya mkate huko Vaishali, India, msimu wa Rabi 2014, wakulima 493. Data za mfano katika gosset na pygosset]{.cite}
 
 ::: notes
-Data zinakuja na gosset na pygosset, safu moja kwa kila mkulima yenye aina tatu, bora na mbaya zaidi kwa kila sifa, na jinsia, umri, wilaya na kijiji. Jaribio linalinganisha modeli moja kwa kila kundi na modeli moja kwa wote. Kila kundi linahitaji angalau majibu 20 halali kwa sifa hiyo, kanuni ya ripoti ya ClimMob. Ripoti ukubwa wa kila kundi, pamoja na yaliyoachwa. Hapa walishiriki wanawake 55 na wanaume 438, kwa hiyo soma matokeo ukizingatia ukubwa wa kundi dogo. Washiriki huchaguliwa kulingana na wanaolima zao, kwa hiyo wanawake na wanaume si lazima wawe nusu kwa nusu.
+Data zinakuja na gosset na pygosset, safu moja kwa kila mkulima yenye aina tatu, bora na mbaya zaidi kwa kila sifa, na jinsia, umri, wilaya na kijiji. Jaribio linalinganisha modeli moja kwa kila kundi na modeli moja kwa wote. Kila kundi linahitaji angalau majibu 20 halali kwa sifa hiyo, kanuni ya ripoti ya kawaida ya matokeo. Ripoti ukubwa wa kila kundi, pamoja na yaliyoachwa. Hapa walishiriki wanawake 55 na wanaume 438, kwa hiyo soma matokeo ukizingatia ukubwa wa kundi dogo. Washiriki huchaguliwa kulingana na wanaolima zao, kwa hiyo wanawake na wanaume si lazima wawe nusu kwa nusu.
 :::
 
 ## Kundi, au mahali? {.inset}

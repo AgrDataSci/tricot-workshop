@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: bb1d04f
+source-commit: c31678b
 translation: draft
 ---
 
@@ -94,13 +94,13 @@ Rapportez la log-valeur par rapport au témoin avec des quasi-erreurs types, pou
 ::: {.right}
 - Une exploitation teste trois options parmi beaucoup
 - Chaque paire se rencontre dans une exploitation
-- ClimMob équilibre qui rencontre qui
+- Le dispositif équilibre qui rencontre qui
 :::
 
-[Illustration · [Concevoir un essai dans ClimMob, séance 15](15-trial-design-on-climmob.qmd) · [Contrôles du plan dans la fiche de décision sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Illustration · [Conception d'essai, séance 15](15-trial-design-hands-on.qmd) · [Contrôles du plan dans la fiche de décision sur le classement (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
-Un plan classique met chaque option dans chaque bloc. Avec dix options ou plus, cela ne tient pas dans une exploitation, donc tricot donne à chaque exploitation un bloc incomplet de trois. Chaque option va au même nombre d'exploitations, et chaque paire d'options se rencontre dans à peu près le même nombre d'exploitations, si bien que chaque comparaison a à peu près la même précision. La diapositive suivante montre le réseau que ces blocs construisent. La séance 15 montre comment ClimMob randomise les lots.
+Un plan classique met chaque option dans chaque bloc. Avec dix options ou plus, cela ne tient pas dans une exploitation, donc tricot donne à chaque exploitation un bloc incomplet de trois. Chaque option va au même nombre d'exploitations, et chaque paire d'options se rencontre dans à peu près le même nombre d'exploitations, si bien que chaque comparaison a à peu près la même précision. La diapositive suivante montre le réseau que ces blocs construisent. La séance 15 montre comment la plateforme randomise les lots.
 :::
 
 ## Tous les classements se rejoignent dans un réseau {.gslide}
@@ -110,7 +110,7 @@ Un plan classique met chaque option dans chaque bloc. Avec dix options ou plus, 
 [Variétés d'amarante, trois essais tricot réunis, donc le réseau n'est pas équilibré]{.cite}
 
 ::: notes
-Chaque ligne est une paire d'options qui se sont rencontrées dans la même exploitation. Le modèle a besoin d'un réseau connecté, pour que chaque option puisse être comparée à toutes les autres par une chaîne d'exploitations. La randomisation dans ClimMob construit un réseau connecté et équilibré pour un essai. Réunir des essais peut rompre l'équilibre, comme ici.
+Chaque ligne est une paire d'options qui se sont rencontrées dans la même exploitation. Le modèle a besoin d'un réseau connecté, pour que chaque option puisse être comparée à toutes les autres par une chaîne d'exploitations. La randomisation construit un réseau connecté et équilibré pour un essai. Réunir des essais peut rompre l'équilibre, comme ici.
 :::
 
 ## Ce que le modèle suppose {.gslide}

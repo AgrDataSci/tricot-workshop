@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -158,7 +158,7 @@ Isto segue o exemplo do feijão na vinheta do PlackettLuce de Heather Turner. Ca
 [[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
 
 ::: notes
-Da página sobre o tamanho do ensaio do manual, de Joost van Heerwaarden e Marie-Angélique Laporte. As estimativas para uma área ficam pouco confiáveis com menos de 10 a 20 propriedades, então planeje pelo menos esse número por local se quiser comparar locais. Com o mesmo número de propriedades em cada local, o delineamento do ClimMob fica balanceado dentro de cada local, e cada par de opções é comparado mais ou menos igual em toda parte. Amostre vários locais por zona em vez de um, e pese a cobertura contra o custo das viagens. No exemplo deles, 20 opções em 7 locais exigem 467 propriedades, cerca de 67 por local. Se as opções devem responder de forma diferente aos ambientes, o número de agricultores cresce na mesma proporção.
+Da página sobre o tamanho do ensaio do manual, de Joost van Heerwaarden e Marie-Angélique Laporte. As estimativas para uma área ficam pouco confiáveis com menos de 10 a 20 propriedades, então planeje pelo menos esse número por local se quiser comparar locais. Com o mesmo número de propriedades em cada local, o delineamento fica balanceado dentro de cada local, e cada par de opções é comparado mais ou menos igual em toda parte. Amostre vários locais por zona em vez de um, e pese a cobertura contra o custo das viagens. No exemplo deles, 20 opções em 7 locais exigem 467 propriedades, cerca de 67 por local. Se as opções devem responder de forma diferente aos ambientes, o número de agricultores cresce na mesma proporção.
 :::
 
 ## A mesma regra entre agroecologias {.gslide}

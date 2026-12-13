@@ -1,0 +1,193 @@
+---
+title: "Trial design, hands-on"
+description: "Each team drafts its own trial project"
+aliases:
+  - 15-trial-design-on-climmob.html
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/workshop-laptops-icraf.jpg
+  data-background-size: cover
+  data-background-position: "center 65%"
+  data-credit: "Photo: Kauê de Sousa"
+---
+
+## {background-image="../assets/img/photos/tanzania-19.jpg" background-size="cover" background-position="center" .photo}
+
+[Each team leaves with a draft project.]{.band .bottom}
+
+[Photo: Neil Palmer]{.credit}
+
+## 1. Create the project {.inset}
+
+::: {.pic}
+![](../assets/img/photos/smart-phone.jpg){fig-alt="1. Create the project"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Name it crop, place, year
+- Training project, on-farm, SOP template
+:::
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 2. Add the options {.inset}
+
+::: {.pic}
+![](../assets/img/photos/bean-diversity.jpg){fig-alt="2. Add the options"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- From the technology library
+- Official name and identifier
+:::
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## 3. Build the moments {.inset}
+
+::: {.pic}
+![](../assets/img/photos/cassava-farmer.jpg){fig-alt="3. Build the moments"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Start from the SOP
+- Planting date and location first
+:::
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## Moments follow the crop to the plate
+
+::: {.flow}
+
+::: {.step}
+[1 to 12 months]{.chev}
+
+Emergence, vigour, weeds, pests, early roots
+:::
+
+::: {.step}
+[Harvest]{.chev}
+
+Yield, root size, rot, dry matter
+:::
+
+::: {.step}
+[Gari]{.chev}
+
+Peeling, mash colour, water release, gari yield
+:::
+
+::: {.step}
+[Eba]{.chev}
+
+Swelling, mouldability, stretch, taste
+:::
+
+::: {.step}
+[Replant]{.chev}
+
+Best and worst to plant again
+:::
+
+:::
+
+[The final choice comes last, after the food is made.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+
+::: notes
+Cassava in Nigeria, 2023 to 2024. Farmers ranked the plants at 1, 3, 6, 9 and 12 months after planting, then at harvest, during gari processing, as fresh eba and as eba after storage. Last, each household chose which of its three varieties to plant again. On the platform, each of these is one data collection moment with its own questions.
+:::
+
+## 4. Add field agents {.inset}
+
+::: {.pic}
+![](../assets/img/photos/extension-worker.jpg){fig-alt="4. Add field agents"}
+
+[Photo: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Train them before registration
+- One agent for 10 to 25 farmers
+:::
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## Pre-register, then deliver seed {.inset}
+
+::: {.pic}
+![](../assets/img/photos/benin-36.jpg){fig-alt="Three seed packages with QR codes"}
+
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Register farmers first, without seed
+- Close registration and build the trial
+- Pack only for farmers who registered
+- Deliver seed as the first moment
+:::
+
+[No packages wasted on farmers who drop out.]{.lead}
+
+::: notes
+Field agents register farmers before planting, with no seed in hand. Once registration closes, the trial is built on the platform for the farmers who signed up, and the packages are randomized and packed for them. Seed delivery then becomes the first data collection moment, which also records who received which package and when.
+:::
+
+## 5. Randomize and pack {.inset}
+
+::: {.pic}
+![](../assets/img/photos/benin-11.jpg){fig-alt="5. Randomize and pack"}
+
+[Photo: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Finalize options first
+- Check labels against the list
+:::
+
+::: notes
+Hands-on. Facilitators circulate between teams.
+:::
+
+## Ask maniva {.askslide}
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Want support to set up your trial project? Ask maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
+
+[Paste the link into any AI assistant with web access, then describe your trial.]{.paste}
+
+::: notes
+maniva answers from its protocols, open trial data, knowledge base and analysis workflows. Show it live if there is a connection.
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

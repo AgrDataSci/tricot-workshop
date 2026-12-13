@@ -1,0 +1,125 @@
+---
+title: "Herramientas digitales para ensayos tricot"
+description: "Lo que hace una plataforma de ensayos a lo largo del ensayo, quién hace qué, y las tres fases de un proyecto"
+aliases:
+  - 14-introduction-to-climmob.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/training-petunias-climmob.jpg
+  data-background-size: cover
+  data-background-position: "center 20%"
+  data-credit: "Foto: Kauê de Sousa"
+source: slides/14-digital-tools-for-tricot.qmd
+source-commit: c31678b
+translation: draft
+---
+
+## Una plataforma para tricot
+
+::: {.cards}
+
+::: {.card}
+[tricot]{.ch}
+
+El enfoque para ensayos descentralizados en finca
+:::
+
+::: {.card}
+[ClimMob]{.ch}
+
+Software en línea gratuito para diseñar, conducir y analizar un ensayo tricot
+:::
+
+:::
+
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+## Tres fases, dieciséis pasos
+
+::: {.flow}
+
+::: {.step}
+[Antes]{.chev}
+
+Proyecto, técnicos de campo y opciones<br>Registro, aleatorización y paquetes
+:::
+
+::: {.step}
+[Durante]{.chev}
+
+Momentos de recolección de datos<br>Monitoreo
+:::
+
+::: {.step}
+[Después]{.chev}
+
+Documentación e informe<br>Retroalimentación y difusión
+:::
+
+:::
+
+## Quién hace qué {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmer-tablet.jpg){fig-alt="Quién hace qué"}
+
+[Foto: Manon Koningstein (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Los ejecutores diseñan y verifican
+- Los técnicos de campo registran y recogen datos
+- Los agricultores cultivan, clasifican y reciben resultados
+:::
+
+## Recolección de datos
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Mapa del mundo con líneas de ClimMob a grupos de agricultores en Centroamérica, África occidental, África oriental y Asia del Sur"}
+
+- App ODK (Android e iOS)
+- Datos recogidos en papel y enviados por Enketo o una plantilla de Excel
+- Código QR, a cargo del agricultor (probado en Noruega)
+:::
+
+## Errores comunes {.big-list}
+
+- Menos de 30 pruebas por opción
+- Paquetes después de preparar el terreno
+- Formularios de registro largos
+- Nombres de opciones escritos a mano
+- Sin fecha de siembra ni ubicación
+- Entregar semilla antes de cerrar el registro
+
+## Antes de la próxima sesión
+
+::: {.cards}
+
+::: {.card}
+[Cuenta]{.ch}
+
+climmob.net
+:::
+
+::: {.card}
+[Teléfono]{.ch}
+
+ODK Collect
+:::
+
+::: {.card}
+[Su caso]{.ch}
+
+Opciones y características
+:::
+
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

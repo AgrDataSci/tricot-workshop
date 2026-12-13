@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-problem-behind-the-problem.qmd
-source-commit: 34e158d
+source-commit: 6767862
 translation: draft
 ---
 
@@ -263,7 +263,7 @@ Que evidência as diferencia
 
 :::
 
-[[Guia do grupo e folha de trabalho (PDF)](../../guides/crop-rooms-I.pt.pdf)]{.lead}
+[[Guia do grupo e folha de trabalho (PDF)](../../guides/working-groups-by-crop-I.pt.pdf)]{.lead}
 
 ## Obrigado {.thanks background-color="#ffffff"}
 

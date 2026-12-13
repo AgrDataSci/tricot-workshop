@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: bb1d04f
+source-commit: c31678b
 translation: draft
 ---
 
@@ -94,13 +94,13 @@ Reporte o log-valor em relação à testemunha com quase erros-padrão, para com
 ::: {.right}
 - Uma propriedade testa três opções entre muitas
 - Cada par se encontra em alguma propriedade
-- O ClimMob equilibra quem encontra quem
+- O delineamento equilibra quem encontra quem
 :::
 
-[Ilustração · [Planejamento do ensaio no ClimMob, sessão 15](15-trial-design-on-climmob.qmd) · [Verificações do delineamento no registro de decisão sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Ilustração · [Planejamento do ensaio, sessão 15](15-trial-design-hands-on.qmd) · [Verificações do delineamento no registro de decisão sobre ranking (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
-Um delineamento clássico coloca cada opção em cada bloco. Com dez opções ou mais isso não cabe numa propriedade, então o tricot dá a cada propriedade um bloco incompleto de três. Cada opção vai para o mesmo número de propriedades, e cada par de opções se encontra em aproximadamente o mesmo número de propriedades, de modo que cada comparação tem quase a mesma precisão. O próximo slide mostra a rede que esses blocos formam. A sessão 15 mostra como o ClimMob aleatoriza os pacotes.
+Um delineamento clássico coloca cada opção em cada bloco. Com dez opções ou mais isso não cabe numa propriedade, então o tricot dá a cada propriedade um bloco incompleto de três. Cada opção vai para o mesmo número de propriedades, e cada par de opções se encontra em aproximadamente o mesmo número de propriedades, de modo que cada comparação tem quase a mesma precisão. O próximo slide mostra a rede que esses blocos formam. A sessão 15 mostra como a plataforma aleatoriza os pacotes.
 :::
 
 ## Todos os rankings se juntam numa rede {.gslide}
@@ -110,7 +110,7 @@ Um delineamento clássico coloca cada opção em cada bloco. Com dez opções ou
 [Variedades de amaranto, três ensaios tricot combinados, por isso a rede não é balanceada]{.cite}
 
 ::: notes
-Cada linha é um par de opções que se encontraram na mesma propriedade. O modelo precisa que a rede esteja conectada, para que cada opção possa ser comparada com todas as outras por uma cadeia de propriedades. A aleatorização no ClimMob constrói uma rede conectada e balanceada para um ensaio. Combinar ensaios pode quebrar o balanceamento, como aqui.
+Cada linha é um par de opções que se encontraram na mesma propriedade. O modelo precisa que a rede esteja conectada, para que cada opção possa ser comparada com todas as outras por uma cadeia de propriedades. A aleatorização constrói uma rede conectada e balanceada para um ensaio. Combinar ensaios pode quebrar o balanceamento, como aqui.
 :::
 
 ## O que o modelo supõe {.gslide}

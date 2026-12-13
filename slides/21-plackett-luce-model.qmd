@@ -91,13 +91,13 @@ Report log-worth relative to the check with quasi standard errors, so each optio
 ::: {.right}
 - A farm tests three options out of many
 - Every pair meets on some farm
-- ClimMob balances who meets whom
+- The design balances who meets whom
 :::
 
-[Illustration · [Trial design on ClimMob, session 15](15-trial-design-on-climmob.qmd) · [Design checks in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Illustration · [Trial design, session 15](15-trial-design-hands-on.qmd) · [Design checks in the ranking decision record](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
-A classical design puts every option in every block. With ten or more options that cannot fit on one farm, so tricot gives each farm an incomplete block of three. Each option goes to the same number of farms, and each pair of options meets on about the same number of farms, so every comparison has about the same precision. The next slide shows the network these blocks build. Session 15 shows how ClimMob randomises the packages.
+A classical design puts every option in every block. With ten or more options that cannot fit on one farm, so tricot gives each farm an incomplete block of three. Each option goes to the same number of farms, and each pair of options meets on about the same number of farms, so every comparison has about the same precision. The next slide shows the network these blocks build. Session 15 shows how the platform randomises the packages.
 :::
 
 ## All rankings join in one network {.gslide}
@@ -107,7 +107,7 @@ A classical design puts every option in every block. With ten or more options th
 [Amaranth varieties, three tricot trials pooled, so the network is not balanced]{.cite}
 
 ::: notes
-Each line is a pair of options that met on the same farm. The model needs the network to be connected, so every option can be compared with every other through a chain of farms. The randomisation in ClimMob builds a connected and balanced network for one trial. Pooling trials can break the balance, as here.
+Each line is a pair of options that met on the same farm. The model needs the network to be connected, so every option can be compared with every other through a chain of farms. The randomisation builds a connected and balanced network for one trial. Pooling trials can break the balance, as here.
 :::
 
 ## What the model assumes {.gslide}

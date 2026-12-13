@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: d03adbf
+source-commit: c31678b
 translation: draft
 ---
 
@@ -87,7 +87,7 @@ pg.likelihood_ratio(G, split=breadwheat["gender"])
 [Trigo harinero en Vaishali, India, temporada Rabi 2014, 493 agricultores. Datos de ejemplo de gosset y pygosset]{.cite}
 
 ::: notes
-Los datos vienen con gosset y pygosset, una fila por participante con las tres variedades, la mejor y la peor para cada característica, y el género, la edad, el distrito y la aldea. La prueba compara un modelo por grupo con un modelo para todos. Cada grupo necesita al menos 20 respuestas válidas para la característica, la regla del informe de ClimMob. Reporte el tamaño de cada grupo, incluidos los que quedaron fuera. Aquí participaron 55 mujeres y 438 hombres, así que lea el resultado teniendo en cuenta el tamaño del grupo más pequeño. Las personas participantes se muestrean en proporción a quién cultiva, así que mujeres y hombres no tienen por qué ser mitad y mitad.
+Los datos vienen con gosset y pygosset, una fila por participante con las tres variedades, la mejor y la peor para cada característica, y el género, la edad, el distrito y la aldea. La prueba compara un modelo por grupo con un modelo para todos. Cada grupo necesita al menos 20 respuestas válidas para la característica, la regla del informe de resultados estándar. Reporte el tamaño de cada grupo, incluidos los que quedaron fuera. Aquí participaron 55 mujeres y 438 hombres, así que lea el resultado teniendo en cuenta el tamaño del grupo más pequeño. Las personas participantes se muestrean en proporción a quién cultiva, así que mujeres y hombres no tienen por qué ser mitad y mitad.
 :::
 
 ## ¿Un grupo, o un lugar? {.inset}

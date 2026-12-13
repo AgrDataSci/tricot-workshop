@@ -1,0 +1,188 @@
+---
+title: "Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti"
+description: "Panga chaguo kwenye kategoria nne, chagua sifa, na andika swali la utafiti"
+aliases:
+  - 12-crop-rooms-II.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Picha: Kauê de Sousa"
+source: slides/12-working-groups-by-crop-ii.qmd
+source-commit: 6767862
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Pangeni chaguo pamoja.]{.band .bottom}
+
+[Picha: Kauê de Sousa]{.credit}
+
+## Kategoria nne kwa tatizo moja
+
+::: {.cards .two}
+
+::: {.card}
+[Aina za mazao]{.ch}
+
+Uboreshaji wa kijenetiki wa mazao, mbegu
+:::
+
+::: {.card}
+[Usimamizi]{.ch}
+
+Nafasi, rutuba, miti
+:::
+
+::: {.card}
+[Baada ya mavuno]{.ch}
+
+Ukaushaji, uhifadhi, upishi
+:::
+
+::: {.card}
+[Masoko]{.ch}
+
+Wanunuzi, bei, mifumo ya mbegu
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard na wenzake wanachambua jinsi ya kusanifu mifumo ya kilimo pamoja na wakulima, kuanzia mwanzo au hatua kwa hatua. Ronner na wenzake walisanifu pamoja kikapu cha chaguo za maharage ya kutambaa na wakulima nchini Uganda katika mizunguko mitatu ya maonyesho, tathmini na usanifu upya. Alama za wakulima hazikufuata mavuno kila mara, kwa sababu wakulima walitathmini kwa vigezo kadhaa.
+:::
+
+## Kazi (dak 60)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Eleza tatizo upya
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Panga na weka chaguo kwa daraja
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Sifa ambazo wakulima wanaweza kutathmini
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Swali la utafiti
+:::
+
+:::
+
+[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/working-groups-by-crop-II.sw.pdf)]{.lead}
+
+## Sifa na G×E
+
+::: {.cards}
+
+::: {.card}
+[Hubadilika mara nyingi]{.ch}
+
+- Ukame na joto
+- Magonjwa
+- Kukomaa
+- Mavuno
+:::
+
+::: {.card .alt}
+[Huwa thabiti]{.ch}
+
+- Rangi
+- Ukubwa wa mbegu
+- Ladha
+- Uuzikaji
+:::
+
+:::
+
+## Usizalishe kwa kila kundi
+
+::: {.cards}
+
+::: {.card}
+[Ramani]{.ch}
+
+Wakulima, wasindikaji, wafanyabiashara na walaji wa zao
+:::
+
+::: {.card}
+[Chagua]{.ch}
+
+Makundi yenye uzito mkubwa kwa matokeo
+:::
+
+::: {.card}
+[Fuatilia]{.ch}
+
+Sifa ambazo makundi mengine hayawezi kuzikosa
+:::
+
+:::
+
+[Programu moja haiwezi kuhudumia kila kundi.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, ya McGuire, Leeuwis, Rietveld na Teeken, husaidia timu kubaini jinsia na tofauti nyingine za kijamii miongoni mwa watumiaji wa ubunifu, na kutarajia madhara yasiyokusudiwa kwa kila kundi. Kwa muhogo, aina yenye mavuno mengi inayostahimili magonjwa inaweza kufaa soko, huku wanawake wanaosindika gari wakihitaji pia kumenya kwa urahisi, unga mbichi wenye rangi angavu na kiasi kikubwa cha gari. Chora ramani ya watumiaji, chagua makundi ambayo programu inayahudumia, na uzitunze sifa muhimu za mengine kama viwango vya chini.
+:::
+
+## Rasimu ya wasifu wa bidhaa
+
+| Sifa | Muhimu au inapendeza | Kipimo | Lengo |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Swali la utafiti** [watumiaji] wanapendelea chaguo zipi kwa [sifa] katika [kanda]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale na Weltzien wanaeleza njia kutoka mahitaji ya soko hadi wasifu wa bidhaa, vipaumbele na maamuzi ya uboreshaji wa kijenetiki wa mazao. Zana za G+ za CGIAR Gender and Breeding Initiative husaidia timu kueleza kwanza kundi la wateja, kisha kukagua athari ya kila sifa ya wasifu kwa wanawake na wanaume.
+:::
+
+## Uliza maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Unahitaji msaada kuandika swali lako la utafiti? Uliza maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
+```
+
+[Bandika kiungo kwenye msaidizi wa AI wenye mtandao, kisha eleza jaribio lako.]{.paste}
+
+::: notes
+maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
+:::
+
+## Asanteni {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
+
+[Slaidi na Kauê de Sousa]{.byline}
+
+[Vipindi vyote na nyaraka zote]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}

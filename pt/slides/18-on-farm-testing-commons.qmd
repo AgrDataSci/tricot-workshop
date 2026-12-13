@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/18-on-farm-testing-commons.qmd
-source-commit: d03adbf
+source-commit: c31678b
 translation: draft
 ---
 
@@ -174,7 +174,7 @@ Características padrão
 :::
 
 ::: {.step}
-[ClimMob]{.chev}
+[Plataforma]{.chev}
 
 Planejar e coletar
 :::

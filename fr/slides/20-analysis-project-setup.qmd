@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 4b42a76
+source-commit: c31678b
 translation: draft
 ---
 
@@ -73,9 +73,9 @@ Les équipes choisissent le langage qu'elles utilisent déjà. Les portages Pyth
 
 ::: {.trio}
 ::: {}
-![](../../assets/img/photos/benin-36.jpg){fig-alt="Mains tenant trois lots de semences ClimMob avec des codes QR"}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Mains tenant trois lots de semences avec des codes QR"}
 
-[ClimMob. Votre propre projet, par l'API]{.cap}
+[Votre plateforme d'essai. Votre propre projet, par l'API]{.cap}
 
 [Photo : Neil Palmer]{.credit-small}
 :::

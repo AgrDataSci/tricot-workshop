@@ -54,7 +54,7 @@ From validated problems to research questions
 ::: {.step}
 [Design]{.chev}
 
-ClimMob, trial design, survey protocols and data governance
+Trial design, digital tools, survey protocols and data governance
 :::
 
 ::: {.step}
@@ -123,7 +123,7 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 
 ::: {.right}
 - Groups by crop, farmers and technical staff together
-- Learn by doing, with real data in ClimMob
+- Learn by doing, with real data
 :::
 
 [Photo: Kauê de Sousa]{.credit .left}

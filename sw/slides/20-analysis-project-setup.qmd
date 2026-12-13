@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: 4b42a76
+source-commit: c31678b
 translation: draft
 ---
 
@@ -73,9 +73,9 @@ Timu huchagua lugha ambayo tayari wanaitumia. Matoleo ya Python yanafuata kazi, 
 
 ::: {.trio}
 ::: {}
-![](../../assets/img/photos/benin-36.jpg){fig-alt="Mikono ikishika vifurushi vitatu vya mbegu vya ClimMob vyenye misimbo ya QR"}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Mikono ikishika vifurushi vitatu vya mbegu vyenye misimbo ya QR"}
 
-[ClimMob. Mradi wako mwenyewe, kupitia API]{.cap}
+[Jukwaa lako la majaribio. Mradi wako mwenyewe, kupitia API]{.cap}
 
 [Picha: Neil Palmer]{.credit-small}
 :::

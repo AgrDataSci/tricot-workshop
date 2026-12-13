@@ -1,17 +1,17 @@
 ---
 title: "Lendo os resultados"
-description: "Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação"
+description: "Uma recapitulação e uma leitura guiada do relatório de resultados do exercício de degustação"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 34e158d
+source-commit: c31678b
 translation: draft
 ---
 
-## Lendo o relatório do ClimMob
+## Lendo o relatório de resultados
 
 | Seção | O que ela diz |
 |---|---|

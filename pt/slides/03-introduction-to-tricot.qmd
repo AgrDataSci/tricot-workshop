@@ -1,13 +1,13 @@
 ---
 title: "Introdução à abordagem tricot"
-description: "Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel do ClimMob"
+description: "Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel das ferramentas digitais"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 671bf54
+source-commit: c31678b
 translation: draft
 ---
 
@@ -69,7 +69,7 @@ A ideia vem de van Etten (2011), que propôs o crowdsourcing do melhoramento de 
 ![](../../assets/img/figures/03/tricot-workflow.pt.svg){.full-fig fig-alt="Fluxo de trabalho tricot do planejamento ao retorno"}
 
 ::: notes
-Delineie no ClimMob, adicione as opções e deixe o ClimMob atribuir três opções a cada propriedade de forma balanceada. Os pacotes às cegas vão para os agricultores cadastrados, que conduzem o ensaio e ranqueiam as opções. O ClimMob junta os rankings a outros dados, e os resultados voltam a cada agricultor, que descobre qual opção era A, B e C.
+Delineie o ensaio numa plataforma digital, adicione as opções e deixe a plataforma atribuir três opções a cada propriedade de forma balanceada. Os pacotes às cegas vão para os agricultores cadastrados, que conduzem o ensaio e ranqueiam as opções. A plataforma junta os rankings a outros dados, e os resultados voltam a cada agricultor, que descobre qual opção era A, B e C.
 :::
 
 ## Delineamento em blocos incompletos
@@ -164,7 +164,7 @@ Como em um campeonato, nenhuma propriedade testa todas as opções, mas todos os
 
 [Foto: Neil Palmer]{.credit}
 
-## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Três pacotes de sementes do ClimMob com códigos QR"}
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Três pacotes de sementes com códigos QR"}
 
 [Foto: Neil Palmer]{.credit}
 

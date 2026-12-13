@@ -2,7 +2,7 @@
 title: "Description du cours"
 subtitle: "Conception d'expérimentations agroalimentaires avec les agriculteurs et les consommateurs, en cours complet pour étudiants"
 source: course.qmd
-source-commit: c32fc1a
+source-commit: 6767862
 translation: draft
 ---
 
@@ -12,7 +12,7 @@ Les séances de l'atelier forment un seul cours, la conception d'abord et l'anal
 
 L'innovation agricole a besoin de produits testés en conditions réelles, avec la diversité des utilisateurs, des milieux et des pratiques qui décide de leur adoption. Les essais en station manquent une grande partie de cette diversité. Les essais décentralisés testent des variétés, des produits alimentaires et des pratiques directement avec les utilisateurs, et les outils numériques leur permettent aujourd'hui de passer à grande échelle.
 
-Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent d'un cas, définissent le problème et les utilisateurs, cadrent le produit et son segment de marché, et conçoivent un essai avec l'approche tricot dans ClimMob. Ils analysent ensuite des données tricot avec des modèles de rangs et traduisent les résultats en décisions pour la sélection, les systèmes semenciers et les produits alimentaires.
+Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent d'un cas, définissent le problème et les utilisateurs, cadrent le produit et son segment de marché, et conçoivent un essai avec l'approche tricot. Ils analysent ensuite des données tricot avec des modèles de rangs et traduisent les résultats en décisions pour la sélection, les systèmes semenciers et les produits alimentaires.
 
 ## Contenu
 
@@ -20,8 +20,8 @@ Le cours suit le chemin d'un essai avec les utilisateurs. Les étudiants partent
 |---|---|---|
 | Comprendre | 01 à 06 | La participation dans l'amélioration des cultures, l'approche tricot, les leçons apprises, le problème derrière le problème, un exercice de dégustation |
 | Cadrer | 07 à 13 | Résultats et décisions, ce que tricot peut tester, objectifs de l'essai, questions de recherche, budgets |
-| Choisir et concevoir | 14 à 19 | La conception de l'essai dans ClimMob, normes et gouvernance des données, données FAIR, les communs de l'expérimentation en milieu paysan, un exercice d'évaluation |
-| Analyser | 20 à 25 | Un flux de travail par projet, le modèle de Plackett-Luce, les classements depuis ClimMob, options et caractères, groupes d'utilisateurs, climat et essais regroupés, R-Instat |
+| Choisir et concevoir | 14 à 19 | La conception de l'essai sur une plateforme numérique, normes et gouvernance des données, données FAIR, les communs de l'expérimentation en milieu paysan, un exercice d'évaluation |
+| Analyser | 20 à 25 | Un flux de travail par projet, le modèle de Plackett-Luce, les classements à partir des données d'essai, options et caractères, groupes d'utilisateurs, climat et essais regroupés, R-Instat |
 | Projet, facultatif | Semaine 2 | Un essai de tricot-data, de la question de recherche à une analyse rédigée et sa présentation |
 
 L'hôte peut aussi proposer le cours en deux cours à crédits, Tests de produits avec les utilisateurs pour les séances 01 à 19, et Agriculture expérimentale fondée sur les données pour les séances 20 à 25 et le projet.
@@ -43,7 +43,7 @@ L'étudiant
 
 L'étudiant sait
 
-- concevoir un essai décentralisé pour un objectif défini, et le mettre en place dans ClimMob
+- concevoir un essai décentralisé pour un objectif défini, et le mettre en place sur une plateforme d'essai
 - choisir les options, les témoins et les participants d'un essai
 - gérer les données d'un essai selon les principes éthiques et FAIR
 - analyser des données tricot en R ou en Python avec un flux de travail par projet, des classements aux modèles et aux arbres de Plackett-Luce
@@ -63,7 +63,7 @@ De courts exposés, des groupes de travail par culture où les équipes travaill
 
 ## Prérequis et logiciels
 
-Des bases de statistique. Pour l'analyse, R ou Python sur un ordinateur portable, ou R-Instat pour une voie sans code. ClimMob fonctionne dans un navigateur web. La collecte des données utilise ODK Collect sur Android et FormShare sur iPhone.
+Des bases de statistique. Pour l'analyse, R ou Python sur un ordinateur portable, ou R-Instat pour une voie sans code. La plateforme d'essai, ClimMob, fonctionne dans un navigateur web. La collecte des données utilise ODK Collect sur Android et FormShare sur iPhone.
 
 ## Évaluation
 

@@ -70,9 +70,9 @@ Teams choose the language they already use. The Python ports mirror the R functi
 
 ::: {.trio}
 ::: {}
-![](../assets/img/photos/benin-36.jpg){fig-alt="Hands holding three ClimMob seed packages with QR codes"}
+![](../assets/img/photos/benin-36.jpg){fig-alt="Hands holding three seed packages with QR codes"}
 
-[ClimMob. Your own project, through the API]{.cap}
+[Your trial platform. Your own project, through the API]{.cap}
 
 [Photo: Neil Palmer]{.credit-small}
 :::

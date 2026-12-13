@@ -3,7 +3,7 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: c32fc1a
+source-commit: 6767862
 translation: draft
 ---
 
@@ -27,7 +27,7 @@ De problemas validados a perguntas de pesquisa
 :::
 ::: {}
 **Estruturar**
-ClimMob, planejamento do ensaio, protocolos e governança
+Planejamento do ensaio, ferramentas digitais, protocolos e governança
 :::
 ::: {}
 **Planejar**
@@ -35,7 +35,7 @@ Ações, papéis e apoio
 :::
 :::
 
-Uma trilha opcional **Analisar** leva analistas e estudantes de um projeto do ClimMob a resultados que podem defender, em R ou Python.
+Uma trilha opcional **Analisar** leva analistas e estudantes dos dados do ensaio a resultados que podem defender, em R ou Python.
 
 As sessões abaixo são módulos independentes. Escolha e ordene conforme a sua oficina, veja [conduzir uma oficina](facilitate.qmd) e a [programação de exemplo](agenda.qmd).
 
@@ -50,10 +50,10 @@ Por que usar o tricot, como funciona e como identificar o problema real.
 |---|---|---|
 | **Objetivos da oficina e o processo de planejamento**<br>[Por que a oficina é um processo de planejamento com o tricot integrado, e os resultados esperados de cada equipe.]{.muted} | 10 | [abrir](slides/01-workshop-objectives.qmd) |
 | **A participação no melhoramento de plantas**<br>[De Fisher e Gosset à participação dos agricultores e aos ensaios descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
-| **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel do ClimMob.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
+| **Introdução à abordagem tricot**<br>[Comparações triádicas, blocos incompletos, agricultores como cientistas cidadãos e o papel das ferramentas digitais.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
 | **Lições aprendidas com o tricot**<br>[O que uma década de ensaios tricot mostrou, com exemplos da Tanzânia e de outros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
 | **O problema por trás do problema**<br>[Três histórias em que o problema relatado não era o real, e ferramentas para achar a causa. Termina com Grupos de trabalho por cultura I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
-| **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados no ClimMob.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
+| **tricot na prática I. Exercício de degustação**<br>[Uma degustação às cegas com três opções por participante, dos pacotes aos dados.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Enquadrar
 
@@ -62,23 +62,23 @@ Dos resultados às decisões, objetivos do ensaio e perguntas de pesquisa.
 | Sessão | Min | Slides |
 |---|---|---|
 | **Como analisar os dados do tricot**<br>[Como o modelo de Plackett-Luce transforma rankings parciais em respostas, com o pacote R gosset.]{.muted} | 15 | [abrir](slides/07-analytics-behind-tricot.qmd) |
-| **Interpretação dos resultados**<br>[Uma recapitulação e uma leitura guiada do relatório do ClimMob do exercício de degustação.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
+| **Interpretação dos resultados**<br>[Uma recapitulação e uma leitura guiada do relatório de resultados do exercício de degustação.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
 | **Dos resultados às decisões**<br>[Amendoim na Tanzânia, das preferências dos agricultores às decisões sobre melhoramento genético, sistemas de sementes e ampliação de escala.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **O que o tricot pode e não pode testar**<br>[Variedades, práticas, produtos alimentares e conceitos, o teste de adequação e as alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
 | **Definir os objetivos do ensaio. Seleção de participantes e variedades**<br>[O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
-| **Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro categorias, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir](slides/12-crop-rooms-II.qmd) |
+| **Grupos de trabalho por cultura II. Espaço de soluções e perguntas de pesquisa**<br>[Mapear as opções em quatro categorias, escolher características e escrever a pergunta de pesquisa.]{.muted} | 60 | [abrir](slides/12-working-groups-by-crop-ii.qmd) |
 | **Orçamento de ensaios tricot**<br>[Os fatores de custo de um ensaio tricot e os modelos de orçamento.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Estruturar
 
-ClimMob, planejamento do ensaio, governança de dados e bens comuns.
+Planejamento do ensaio, ferramentas digitais, governança de dados e bens comuns.
 
 | Sessão | Min | Slides |
 |---|---|---|
-| **Introdução ao ClimMob**<br>[O que o ClimMob faz ao longo do ensaio, quem faz o quê, e as três fases de um projeto.]{.muted} | 30 | [abrir](slides/14-introduction-to-climmob.qmd) |
-| **Planejamento do ensaio no ClimMob**<br>[Prática. Cada equipe prepara o seu próprio projeto no ClimMob.]{.muted} | 45 | [abrir](slides/15-trial-design-on-climmob.qmd) |
-| **ClimMob avançado, planejamento e operação**<br>[Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API.]{.muted} | 35 | [abrir](slides/16-climmob-advanced.qmd) |
-| **Padrões de dados, só os dados necessários e governança**<br>[Variáveis padrão, coletar só o necessário, consentimento, retorno e dados abertos.]{.muted} | 35 | [abrir](slides/17-sops-data-governance.qmd) |
+| **Ferramentas digitais para ensaios tricot**<br>[O que uma plataforma de ensaios faz ao longo do ensaio, quem faz o quê, e as três fases de um projeto.]{.muted} | 30 | [abrir](slides/14-digital-tools-for-tricot.qmd) |
+| **Planejamento do ensaio, na prática**<br>[Cada equipe prepara o seu próprio projeto de ensaio.]{.muted} | 45 | [abrir](slides/15-trial-design-hands-on.qmd) |
+| **Planejamento avançado e operação**<br>[Conduzir um ensaio em andamento, resolver problemas, documentar, compartilhar e a API.]{.muted} | 35 | [abrir](slides/16-advanced-design-and-operations.qmd) |
+| **Padrões de dados, só os dados necessários e governança**<br>[Variáveis padrão, coletar só o necessário, consentimento, retorno e dados abertos.]{.muted} | 35 | [abrir](slides/17-data-standards-and-governance.qmd) |
 | **Os bens comuns dos ensaios em propriedades rurais**<br>[maniva, dados tricot abertos, fluxos de análise, a base de conhecimento e o manual.]{.muted} | 45 | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | **tricot na prática II. Avaliação de plantas ou produtos alimentares**<br>[Uma avaliação de várias características em que as equipes escolhem as características e registram o contexto.]{.muted} | 60 | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
 
@@ -90,10 +90,10 @@ Uma trilha opcional para analistas, gestores de dados e estudantes, como um dia 
 |---|---|---|
 | **Preparar um projeto de análise**<br>[Uma pasta por análise, R ou Python, e de onde vêm os dados.]{.muted} | 30 | [abrir](slides/20-analysis-project-setup.qmd) |
 | **O modelo de Plackett-Luce**<br>[Como os rankings parciais de muitas propriedades se juntam numa só escala de valor.]{.muted} | 30 | [abrir](slides/21-plackett-luce-model.qmd) |
-| **Do ClimMob aos rankings**<br>[Obter os dados do ClimMob ou do tricot-data, construir os rankings e verificá-los antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-climmob-to-rankings.qmd) |
-| **Quais opções, e quais características**<br>[O valor relativo à testemunha, a incerteza na ordem de preferência e as características que orientam a escolha.]{.muted} | 45 | [abrir](slides/23-which-varieties-which-traits.qmd) |
+| **Dos dados do ensaio aos rankings**<br>[Obter os dados de um projeto de ensaio ou do tricot-data, construir os rankings e verificá-los antes de ajustar.]{.muted} | 45 | [abrir](slides/22-from-trial-data-to-rankings.qmd) |
+| **Quais opções, e quais características**<br>[O valor relativo à testemunha, a incerteza na ordem de preferência e as características que orientam a escolha.]{.muted} | 45 | [abrir](slides/23-which-options-which-traits.qmd) |
 | **Quem prefere o quê, e onde**<br>[Grupos de usuários e clima, com testes da razão de verossimilhança e árvores de Plackett-Luce.]{.muted} | 60 | [abrir](slides/24-who-prefers-what-and-where.qmd) |
-| **Análise sem código no R-Instat**<br>[O menu Tricot do R-Instat, da importação do ClimMob aos modelos de Plackett-Luce, para equipes que não escrevem código.]{.muted} | 30 | [abrir](slides/25-analysis-in-r-instat.qmd) |
+| **Análise sem código no R-Instat**<br>[O menu Tricot do R-Instat, da importação dos dados aos modelos de Plackett-Luce, para equipes que não escrevem código.]{.muted} | 30 | [abrir](slides/25-analysis-in-r-instat.qmd) |
 
 ## Planejar
 

@@ -1,17 +1,17 @@
 ---
 title: "Lire les résultats"
-description: "Un récapitulatif et une lecture guidée du rapport ClimMob de l'exercice de dégustation"
+description: "Un récapitulatif et une lecture guidée du rapport de résultats de l'exercice de dégustation"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 34e158d
+source-commit: c31678b
 translation: draft
 ---
 
-## Lire le rapport ClimMob
+## Lire le rapport de résultats
 
 | Section | Ce qu'elle vous dit |
 |---|---|
