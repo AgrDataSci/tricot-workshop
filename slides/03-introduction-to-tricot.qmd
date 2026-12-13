@@ -66,10 +66,11 @@ The idea goes back to van Etten (2011), who proposed crowdsourcing crop improvem
 ::: {.cards}
 
 ::: {.card}
-[Sparse data works]{.ch}
+[Sparse data, rich context]{.ch}
 
 - Netflix never asks you to rate its catalogue
-- A few ratings per user feed its recommendations
+- A few ratings, joined with user data and context
+- tricot joins climate, socio-economic and breeding data
 :::
 
 ::: {.card}
@@ -88,10 +89,10 @@ The idea goes back to van Etten (2011), who proposed crowdsourcing crop improvem
 
 :::
 
-[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-tricot is a user evaluation, closer to market research than to a station trial. Recommender systems such as the one behind the Netflix Prize learn from a few ratings per person, never from everyone rating everything (Koren et al. 2009). tricot works the same way, with three options per farm. Pooled, 12,409 farmer-managed plots produced variety recommendations that differed from earlier ones (van Etten et al. 2019). Rigour still matters, but in the design, the sample and the honesty of the uncertainty, not in a single threshold. More than 800 scientists signed a call to retire statistical significance as a bright line (Amrhein et al. 2019). The test that counts is adoption. Farmers in the developing world often grow old varieties, and breeding and seed systems should aim for varieties developed in the last ten years (Atlin et al. 2017).
+tricot is a user evaluation, closer to market research than to a station trial. Recommender systems such as the one behind the Netflix Prize learn from a few ratings per person, never from everyone rating everything. Their value comes from integration, joining ratings with what people watch, who they are and when (Koren et al. 2009). tricot works the same way, with three options per farm. Rankings join climate, socio-economic and breeding data. Plackett-Luce trees split farmers by climate or household covariates, and pladmm() models the worth of options from their traits or genomic data. Pooled, 12,409 farmer-managed plots produced variety recommendations that differed from earlier ones (van Etten et al. 2019). Rigour still matters, but in the design, the sample and the honesty of the uncertainty, not in a single threshold. More than 800 scientists signed a call to retire statistical significance as a bright line (Amrhein et al. 2019). The test that counts is adoption. Farmers in the developing world often grow old varieties, and breeding and seed systems should aim for varieties developed in the last ten years (Atlin et al. 2017).
 :::
 
 
@@ -163,7 +164,7 @@ Design the trial on a digital platform, add the options, and let the platform as
 
 :::
 
-[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
 
 ::: notes
 Forced choice is standard in sensory testing, where a two-alternative forced choice is a common format. When options truly perform alike, the farmer's pick is close to a coin toss. Across many farms these picks cancel, and the model returns similar worth with wide intervals, which is the honest answer. Detect this case in the data, not in the field. Signs are no difference between the options in an ANOVA of a measured trait such as yield, a neighbouring plot that outperformed all three, or rankings that behave like noise, with low agreement among farmers and wide intervals. A tie option makes the data harder to model and to interpret, and consumer studies show that many people state a preference even between identical samples (Christensen et al. 2014). So ask the farmer to choose.
@@ -179,7 +180,7 @@ Forced choice is standard in sensory testing, where a two-alternative forced cho
 - Check embedded in the design
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [How packages are assigned, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [How packages are assigned, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html)<br>Dumville et al. (2006) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2005.08.003><br>Peckham et al. (2015) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2015.05.017>]{.cite}
 
 ::: notes
 Like a league, no farm tests every option, yet all results join one table. Each line is a pair of options on the same farm. Left, every option is ranked on three farms, so the model compares them on equal terms. Right, a check on every farm is ranked nine times and the other options two or three, so the check dominates the network and its estimate is not comparable to the others. Put the check in as one option among the others, or as a fourth plot outside the triad. The idea comes from clinical trials with unequal allocation. More patients receive the new treatment than the placebo or standard care, because the trial exists to learn about the new treatment. Reviews of these trials list gaining experience with the new treatment among the reasons for this choice (Dumville et al. 2006; Peckham et al. 2015). Packages are assigned by the randomize() function of the ClimMobTools R package, which builds a balanced incomplete block design.
