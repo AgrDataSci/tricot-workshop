@@ -248,14 +248,15 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 - Same management as the main plot (preferably)
 :::
 
-## Farmers choose the plot
+## Farmers choose the plot {.split}
 
-::: {.cards .two}
+![](../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Farmers setting up tricot plots A, B and C on a forested slope in Laos"}
+
+::: {.right}
 
 ::: {.card}
 [Not always the best soil]{.ch}
 
-- New varieties often go to stressed corners
 - Shallow soil, shade, cold water inlets
 :::
 
@@ -265,8 +266,9 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 - The trial meets the farmer's real risk
 - Record the plot, do not move it
 :::
-
 :::
+
+[Photo: Ammaly Phengvilaysouk]{.credit .left}
 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049>]{.cite}
 
