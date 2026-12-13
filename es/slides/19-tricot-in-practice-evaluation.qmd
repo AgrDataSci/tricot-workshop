@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: d0a6b43
+source-commit: f91a2cc
 translation: draft
 ---
 

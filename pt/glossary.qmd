@@ -2,7 +2,7 @@
 title: "Termos-chave"
 subtitle: "O significado curto dos termos usados nas sessões, com links para a Wikipédia"
 source: glossary.qmd
-source-commit: 71de0b6
+source-commit: f91a2cc
 translation: draft
 ---
 

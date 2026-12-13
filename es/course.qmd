@@ -2,7 +2,7 @@
 title: "Descripción del curso"
 subtitle: "Diseño de experimentos agroalimentarios con agricultores y consumidores, como curso completo para estudiantes"
 source: course.qmd
-source-commit: fa748f3
+source-commit: f91a2cc
 translation: draft
 ---
 

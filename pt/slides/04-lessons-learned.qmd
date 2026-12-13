@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/04-lessons-learned.qmd
-source-commit: 5b7fc39
+source-commit: f91a2cc
 translation: draft
 ---
 

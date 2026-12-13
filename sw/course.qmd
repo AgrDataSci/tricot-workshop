@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: fa748f3
+source-commit: f91a2cc
 translation: draft
 ---
 

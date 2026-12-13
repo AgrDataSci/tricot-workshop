@@ -10,7 +10,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/12-exploring-the-solution-space.qmd
-source-commit: fa748f3
+source-commit: f91a2cc
 translation: draft
 ---
 

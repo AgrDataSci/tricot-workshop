@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 45%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/11-defining-the-trial.qmd
-source-commit: fa748f3
+source-commit: f91a2cc
 translation: draft
 ---
 

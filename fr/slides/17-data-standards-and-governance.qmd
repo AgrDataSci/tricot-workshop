@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 7db2073
+source-commit: f91a2cc
 translation: draft
 ---
 
