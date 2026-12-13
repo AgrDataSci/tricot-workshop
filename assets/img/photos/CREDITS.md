@@ -122,6 +122,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | norway-potato-rows.jpg | Potato rows at a research station, Norway, cropped to the field | Kauê de Sousa | any | no |
 | norway-potato-trial.jpg | Potato field with station buildings, Norway, portrait | Kauê de Sousa | half | no |
 | norway-spring-farm.jpg | Stubble field with snow in spring, red barn and forested hills, Norway, portrait | Kauê de Sousa | any | no |
+| participation-collage.jpg | Five photos in curved panels of farmers taking part in research, scoring traits in Laos, reading observation sheets in Honduras, a discussion circle in Ecuador, a field agent with women farmers in Benin and a farmer showing her amaranth to a researcher in Tanzania. Drawn by script/tricot-collage.py | Kauê de Sousa, Jonathan Steinke, Neil Palmer | any | no |
 | peru-potato-huayro.jpg | Tubers of the Peruvian potato cultivar Huayro | Steven Damron, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Papa_huayro_1.jpg) (CC BY 2.0) | small | yes |
 | rice-panicles-01.jpg | Rice panicles close, forest behind | Kauê de Sousa | small | no |
 | rice-panicles-02.jpg | Rice panicles against forest and blue sky | Kauê de Sousa | small | no |
