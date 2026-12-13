@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 06b6c99
+source-commit: cee57a8
 translation: draft
 ---
 
@@ -180,10 +180,10 @@ A seleção varietal participativa e o melhoramento participativo de plantas for
 - Observações ao longo do ciclo
 :::
 
-[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
 ::: notes
-Sumberg, Okali e Reece defendem que a pesquisa formal entregue aos agricultores tecnologias parcialmente especificadas o quanto antes, e deixe que eles terminem a especificação nas próprias propriedades. O tipo de tecnologia decide quando e como os agricultores participam. Atlin, Cooper e Bjørnstad compararam o melhoramento formal e o participativo com a teoria da seleção, em resposta à crítica de que os programas formais selecionavam para adaptação ampla e não local.
+Atlin, Cooper e Bjørnstad compararam o melhoramento formal e o participativo com a teoria da seleção, em resposta à crítica de que os programas formais selecionavam para adaptação ampla e não local.
 :::
 
 ## Validade interna e externa

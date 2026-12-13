@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 06b6c99
+source-commit: cee57a8
 translation: draft
 ---
 
@@ -180,10 +180,10 @@ Uteuzi shirikishi wa aina na uzalishaji shirikishi wa mbegu viliratibiwa rasmi m
 - Uchunguzi katika mzunguko mzima wa zao
 :::
 
-[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
 ::: notes
-Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknolojia zilizokamilika kwa sehemu mapema iwezekanavyo, na kuwaacha wakulima wazikamilishe katika mashamba yao. Aina ya teknolojia huamua lini na jinsi wakulima wanavyoshiriki. Atlin, Cooper na Bjørnstad walilinganisha uzalishaji rasmi na shirikishi kwa nadharia ya uteuzi, wakijibu ukosoaji kwamba programu rasmi zilichagua kwa ajili ya ustahimilivu mpana badala ya wa mahali husika.
+Atlin, Cooper na Bjørnstad walilinganisha uzalishaji rasmi na shirikishi kwa nadharia ya uteuzi, wakijibu ukosoaji kwamba programu rasmi zilichagua kwa ajili ya ustahimilivu mpana badala ya wa mahali husika.
 :::
 
 ## Uhalali wa ndani na wa nje

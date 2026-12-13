@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: 06b6c99
+source-commit: cee57a8
 translation: draft
 ---
 
@@ -180,10 +180,10 @@ La sélection variétale participative et l'amélioration participative des plan
 - Des observations tout au long du cycle
 :::
 
-[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656>]{.cite}
 
 ::: notes
-Sumberg, Okali et Reece soutiennent que la recherche formelle devrait confier aux agriculteurs, le plus tôt possible, des technologies partiellement définies, et les laisser achever la définition dans leurs propres fermes. Le type de technologie décide quand et comment les agriculteurs participent. Atlin, Cooper et Bjørnstad ont comparé la sélection formelle et participative à l'aide de la théorie de la sélection, en réponse à la critique selon laquelle les programmes formels sélectionnaient pour une adaptation large plutôt que locale.
+Atlin, Cooper et Bjørnstad ont comparé la sélection formelle et participative à l'aide de la théorie de la sélection, en réponse à la critique selon laquelle les programmes formels sélectionnaient pour une adaptation large plutôt que locale.
 :::
 
 ## Validité interne et externe
