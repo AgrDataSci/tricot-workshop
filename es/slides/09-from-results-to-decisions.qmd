@@ -2,12 +2,12 @@
 title: "De los resultados a las decisiones"
 description: "Maní en Tanzania, de las clasificaciones de los agricultores a decisiones de mejoramiento, semillas y escalamiento"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/nepal-rice-field.jpg
+  data-background-image: ../../assets/img/photos/groundnut-varieties-pots.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 55%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 980820c
+source-commit: df99d18
 translation: draft
 ---
 

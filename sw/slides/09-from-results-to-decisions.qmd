@@ -2,12 +2,12 @@
 title: "Kutoka matokeo hadi maamuzi"
 description: "Karanga nchini Tanzania, kutoka upangaji wa wakulima hadi maamuzi ya uboreshaji wa kijenetiki wa mazao, mfumo wa mbegu na upanuzi"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/nepal-rice-field.jpg
+  data-background-image: ../../assets/img/photos/groundnut-varieties-pots.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 55%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 980820c
+source-commit: df99d18
 translation: draft
 ---
 

@@ -2,12 +2,12 @@
 title: "Des résultats aux décisions"
 description: "L'arachide en Tanzanie, des classements des agriculteurs aux décisions de sélection, de semences et de mise à l'échelle"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/nepal-rice-field.jpg
+  data-background-image: ../../assets/img/photos/groundnut-varieties-pots.jpg
   data-background-size: cover
-  data-background-position: "center"
+  data-background-position: "center 55%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 980820c
+source-commit: df99d18
 translation: draft
 ---
 
