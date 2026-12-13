@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/brazil-market-roots.jpg" background-size="cover" background-position="center 25%" .photo}
+## {background-image="../assets/img/photos/bean-seed-lot-selection.jpg" background-size="cover" background-position="center 55%" .photo}
 
 [From rankings to recommendations, for breeding, seed systems and scaling.]{.band .bottom}
 

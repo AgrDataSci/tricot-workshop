@@ -7,6 +7,8 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | File | Description | Credit | Use | Reports |
 |---|---|---|---|---|
 | bean-diversity.jpg | Woman smiling, holding a basket of many bean varieties | Georgina Smith (CIAT) | small | yes |
+| bean-seed-bags-pickup.jpg | Bags of bean seed from trial plots, labelled by plot and variety, on the tailgate of a pickup | Kauê de Sousa | any | no |
+| bean-seed-lot-selection.jpg | Bean seed lot in a paper bag with a handwritten selection label, from above, portrait | Kauê de Sousa | any | no |
 | beans-bowls.jpg | Bowls of red bean varieties with labels, on a desk | Stephanie Malyon (CIAT) | small | yes |
 | beans-field.jpg | Man smiling in a bean field | Neil Palmer (CIAT) | small | yes |
 | benin-01.jpg | Man in a hat tending a leafy vegetable plot | Neil Palmer | any | yes |
