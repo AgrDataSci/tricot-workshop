@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: a3d131a
+source-commit: 3bc58c0
 translation: draft
 ---
 
@@ -249,6 +249,34 @@ Como en una liga, ninguna finca prueba todas las opciones, pero todos los result
 - El mismo día
 - Pequeñas, para poder comparar
 - Mismo manejo que la parcela principal (de preferencia)
+:::
+
+## Los agricultores eligen la parcela {.split}
+
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Agricultores instalando parcelas tricot A, B y C en una ladera boscosa en Laos"}
+
+::: {.right}
+
+::: {.card}
+[No siempre el mejor suelo]{.ch}
+
+- Suelo poco profundo, sombra, entrada de agua fría
+:::
+
+::: {.card .alt}
+[Ese es el objetivo]{.ch}
+
+- El ensayo enfrenta el riesgo real del agricultor
+- Registre la parcela, no la cambie
+:::
+:::
+
+[Foto: Ammaly Phengvilaysouk]{.credit .left}
+
+[Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049><br>Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174>]{.cite}
+
+::: notes
+Los fitomejoradores a veces dan por fallido un ensayo cuando el agricultor lo sembró en tierra pobre o lo manejó de otra forma. En Nepal, Sthapit y sus colegas vieron que los agricultores probaban el material nuevo de arroz en las partes más difíciles de sus campos, cerca de la entrada del agua de riego fría, en manchas de suelo poco profundo o bajo sombra. Los agricultores evitan el riesgo y no ponen una variedad que no conocen en su mejor suelo. Joshi y sus colegas también encontraron que los agricultores con excedente de alimentos, que podían asumir más riesgo, mostraban más interés en probar variedades nuevas. Esa es la realidad que los ensayos en finca deben captar. Una variedad que gana en la parcela y con el manejo que eligió el agricultor es una que probablemente cultivará. Registre las condiciones de la parcela, como suelo, pendiente, posición y manejo, para explicar los resultados, en lugar de pedir al agricultor que cambie el ensayo de lugar. Una revisión de 172 experimentos en finca publicados en África encontró que el 53 % no describía el historial de la parcela y que solo el 15 % indicaba el cultivo anterior (Kool et al. 2020). Registrarlo cuesta poco y hace que los resultados sean más fáciles de interpretar.
 :::
 
 ## Los agricultores hacen observaciones simples sobre distintos criterios {.figonly}
