@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: c24503f
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -23,11 +23,15 @@ Uma rodada de treino com três vasos, A, B e C, avaliados no celular.
 
 ## Os agricultores fazem observações simples para diferentes critérios {.figonly}
 
-![](../../assets/img/figures/03/observation-card-blank.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação em branco, etapa 1 após 30 dias, com número do pacote, data e quatro perguntas, melhor e pior desenvolvimento das folhas e melhor e pior enrolamento, cada uma respondida circulando A, B ou C"}
+![](../../assets/img/figures/03/observation-card-blank.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação em branco, etapa 1 após 30 dias, com número do pacote, data e quatro perguntas, melhor e pior vigor e melhor e pior hábito de crescimento, cada uma respondida circulando A, B ou C"}
 
 ## Um cartão preenchido {.figonly}
 
-![](../../assets/img/figures/03/observation-card.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação preenchido, etapa 1 após 30 dias, pacote FR-35. O agricultor circulou C para o melhor desenvolvimento das folhas, A para o pior, B para o melhor enrolamento e C para o pior"}
+![](../../assets/img/figures/03/observation-card.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação preenchido, etapa 1 após 30 dias, pacote FR-35. O agricultor circulou C para o melhor vigor, A para o pior, B para o melhor hábito de crescimento e C para o pior"}
+
+::: notes
+O vigor é a força com que as plantas crescem. O hábito de crescimento indica se o feijão é trepador ou de moita, e não tem um melhor único. Agricultores que plantam feijão na milpa, com o milho como tutor, preferem os trepadores, enquanto outros preferem os de moita. Cada agricultor marca o melhor e o pior para o seu próprio uso, por isso as preferências podem se dividir por grupo de usuários (sessão 24).
+:::
 
 ## Como funciona (60 min)
 

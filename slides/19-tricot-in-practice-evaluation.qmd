@@ -20,11 +20,15 @@ A training round with three pots, A, B and C, scored on the phone.
 
 ## Farmers make simple observations for different criteria {.figonly}
 
-![](../assets/img/figures/03/observation-card-blank.svg){.full-fig style="max-height: 640px" fig-alt="Blank observation card, step 1 after 30 days, with a package number, a date and four questions, best and worst leaf development and best and worst in winding, each answered by circling A, B or C"}
+![](../assets/img/figures/03/observation-card-blank.svg){.full-fig style="max-height: 640px" fig-alt="Blank observation card, step 1 after 30 days, with a package number, a date and four questions, best and worst vigor and best and worst growth habit, each answered by circling A, B or C"}
 
 ## A filled card {.figonly}
 
-![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best vigor, A for worst vigor, B for best growth habit and C for worst growth habit"}
+
+::: notes
+Vigor is how strongly the plants grow. Growth habit is whether the bean climbs or stays a bush, and it has no single best. Farmers who grow beans in the milpa, with maize as the support, prefer climbing types, while others prefer bush types. Each farmer marks best and worst for their own use, which is why preferences can split by user group (session 24).
+:::
 
 ## How it runs (60 min)
 

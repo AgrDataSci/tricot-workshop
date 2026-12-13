@@ -21,28 +21,28 @@ LABELS = {
         'when': 'After 30 days',
         'package': 'Package number',
         'date': 'Date',
-        'best_leaf': ['Best leaf', 'development'],
-        'worst_leaf': ['Worst leaf', 'development'],
-        'best_wind': ['Best in', 'winding'],
-        'worst_wind': ['Worst in', 'winding'],
+        'best_leaf': ['Best', 'vigor'],
+        'worst_leaf': ['Worst', 'vigor'],
+        'best_wind': ['Best growth', 'habit'],
+        'worst_wind': ['Worst growth', 'habit'],
         'example_date': '10 November 2018',
     },
     'fr': {'step': 'Étape 1', 'when': 'Après 30 jours', 'package': 'Numéro du lot', 'date': 'Date',
-           'best_leaf': ['Meilleur', 'feuillage'], 'worst_leaf': ['Pire', 'feuillage'],
-           'best_wind': ['Meilleur', 'enroulement'], 'worst_wind': ['Pire', 'enroulement'], 'example_date': '10/11/2018'},
+           'best_leaf': ['Meilleure', 'vigueur'], 'worst_leaf': ['Pire', 'vigueur'],
+           'best_wind': ['Meilleur port', 'de la plante'], 'worst_wind': ['Pire port', 'de la plante'], 'example_date': '10/11/2018'},
     'es': {'step': 'Paso 1', 'when': 'Después de 30 días', 'package': 'Número de paquete', 'date': 'Fecha',
-           'best_leaf': ['Mejor desarrollo', 'de hojas'], 'worst_leaf': ['Peor desarrollo', 'de hojas'],
-           'best_wind': ['Mejor', 'enrollamiento'], 'worst_wind': ['Peor', 'enrollamiento'], 'example_date': '10/11/2018'},
+           'best_leaf': ['Mejor', 'vigor'], 'worst_leaf': ['Peor', 'vigor'],
+           'best_wind': ['Mejor hábito', 'de crecimiento'], 'worst_wind': ['Peor hábito', 'de crecimiento'], 'example_date': '10/11/2018'},
     'pt': {'step': 'Etapa 1', 'when': 'Após 30 dias', 'package': 'Número do pacote', 'date': 'Data',
-           'best_leaf': ['Melhor desenvolvimento', 'das folhas'], 'worst_leaf': ['Pior desenvolvimento', 'das folhas'],
-           'best_wind': ['Melhor', 'enrolamento'], 'worst_wind': ['Pior', 'enrolamento'], 'example_date': '10/11/2018'},
+           'best_leaf': ['Melhor', 'vigor'], 'worst_leaf': ['Pior', 'vigor'],
+           'best_wind': ['Melhor hábito', 'de crescimento'], 'worst_wind': ['Pior hábito', 'de crescimento'], 'example_date': '10/11/2018'},
     'sw': {'step': 'Hatua ya 1', 'when': 'Baada ya siku 30', 'package': 'Namba ya kifurushi', 'date': 'Tarehe',
-           'best_leaf': ['Ukuaji bora', 'wa majani'], 'worst_leaf': ['Ukuaji duni', 'wa majani'],
-           'best_wind': ['Bora katika', 'kujizungusha'], 'worst_wind': ['Duni katika', 'kujizungusha'], 'example_date': '10/11/2018'},
+           'best_leaf': ['Nguvu bora', 'ya mmea'], 'worst_leaf': ['Nguvu duni', 'ya mmea'],
+           'best_wind': ['Tabia bora', 'ya ukuaji'], 'worst_wind': ['Tabia duni', 'ya ukuaji'], 'example_date': '10/11/2018'},
 }
 
-# filled-in example: package FR-35, C best and A worst for leaf development,
-# B best and C worst for winding
+# filled-in example: package FR-35, C best and A worst for vigor,
+# B best and C worst for growth habit (climbing or bush)
 EXAMPLE = {'package': 'FR-35', 'best_leaf': 'C', 'worst_leaf': 'A', 'best_wind': 'B', 'worst_wind': 'C'}
 
 COL = {

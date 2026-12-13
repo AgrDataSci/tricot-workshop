@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: c31678b
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -20,11 +20,11 @@ translation: draft
 ## Une réponse, un classement {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/03/observation-card.fr.svg){fig-alt="Fiche d'observation du lot FR-35. Meilleur développement foliaire C, moins bon A. Meilleur enroulement B, moins bon C."}
+![](../../assets/img/figures/03/observation-card.fr.svg){fig-alt="Fiche d'observation du lot FR-35. Meilleure vigueur C, pire A. Meilleur port B, pire C."}
 :::
 
 ::: {.right}
-- Meilleur développement foliaire C, moins bon A
+- La meilleure vigueur est C, la pire est A
 - Donc B est au milieu
 - $C \succ B \succ A$, un classement complet des trois
 :::

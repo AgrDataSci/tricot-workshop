@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: c24503f
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -23,11 +23,15 @@ Una ronda de práctica con tres macetas, A, B y C, calificadas en el teléfono.
 
 ## Los agricultores hacen observaciones simples sobre distintos criterios {.figonly}
 
-![](../../assets/img/figures/03/observation-card-blank.es.svg){.full-fig style="max-height: 640px" fig-alt="Tarjeta de observación en blanco, paso 1 después de 30 días, con número de paquete, fecha y cuatro preguntas, mejor y peor desarrollo de hojas y mejor y peor enrollamiento, cada una respondida marcando A, B o C"}
+![](../../assets/img/figures/03/observation-card-blank.es.svg){.full-fig style="max-height: 640px" fig-alt="Tarjeta de observación en blanco, paso 1 después de 30 días, con número de paquete, fecha y cuatro preguntas, mejor y peor vigor y mejor y peor hábito de crecimiento, cada una respondida marcando A, B o C"}
 
 ## Una tarjeta llena {.figonly}
 
-![](../../assets/img/figures/03/observation-card.es.svg){.full-fig style="max-height: 640px" fig-alt="Tarjeta de observación llena, paso 1 después de 30 días, paquete FR-35. El agricultor marcó C para el mejor desarrollo de hojas, A para el peor, B para el mejor enrollamiento y C para el peor"}
+![](../../assets/img/figures/03/observation-card.es.svg){.full-fig style="max-height: 640px" fig-alt="Tarjeta de observación llena, paso 1 después de 30 días, paquete FR-35. El agricultor marcó C para el mejor vigor, A para el peor, B para el mejor hábito de crecimiento y C para el peor"}
+
+::: notes
+El vigor es la fuerza con que crecen las plantas. El hábito de crecimiento indica si el frijol es de guía o de mata, y no tiene un mejor único. Los agricultores que siembran frijol en la milpa, con el maíz como tutor, prefieren los de guía, mientras otros prefieren los de mata. Cada agricultor marca el mejor y el peor según su propio uso, por eso las preferencias pueden dividirse por grupo de usuarios (sesión 24).
+:::
 
 ## Cómo funciona (60 min)
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: c31678b
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -20,11 +20,11 @@ translation: draft
 ## Uma resposta, um ranking {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/03/observation-card.pt.svg){fig-alt="Cartão de observação do pacote FR-35. Melhor desenvolvimento foliar C, pior A. Melhor enrolamento B, pior C."}
+![](../../assets/img/figures/03/observation-card.pt.svg){fig-alt="Cartão de observação do pacote FR-35. Melhor vigor C, pior A. Melhor hábito de crescimento B, pior C."}
 :::
 
 ::: {.right}
-- Melhor desenvolvimento foliar C, pior A
+- O melhor vigor é C, o pior é A
 - Então B fica no meio
 - $C \succ B \succ A$, um ranking completo das três
 :::

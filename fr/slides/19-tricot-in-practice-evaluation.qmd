@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: c24503f
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -23,11 +23,15 @@ Un tour de formation avec trois pots, A, B et C, notés sur le téléphone.
 
 ## Les agriculteurs font des observations simples sur différents critères {.figonly}
 
-![](../../assets/img/figures/03/observation-card-blank.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation vierge, étape 1 après 30 jours, avec un numéro de lot, une date et quatre questions, meilleur et pire feuillage et meilleur et pire enroulement, chacune répondue en entourant A, B ou C"}
+![](../../assets/img/figures/03/observation-card-blank.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation vierge, étape 1 après 30 jours, avec un numéro de lot, une date et quatre questions, meilleure et pire vigueur, meilleur et pire port de la plante, chacune en entourant A, B ou C"}
 
 ## Une fiche remplie {.figonly}
 
-![](../../assets/img/figures/03/observation-card.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation remplie, étape 1 après 30 jours, lot FR-35. L'agriculteur a entouré C pour le meilleur feuillage, A pour le pire feuillage, B pour le meilleur enroulement et C pour le pire enroulement"}
+![](../../assets/img/figures/03/observation-card.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation remplie, étape 1 après 30 jours, lot FR-35. L'agriculteur a entouré C pour la meilleure vigueur, A pour la pire, B pour le meilleur port de la plante et C pour le pire"}
+
+::: notes
+La vigueur, c'est la force de croissance des plantes. Le port indique si le haricot grimpe ou reste nain, et il n'a pas de meilleur absolu. Les agriculteurs qui cultivent le haricot dans la milpa, avec le maïs comme tuteur, préfèrent les types grimpants, d'autres préfèrent les types nains. Chaque agriculteur marque le meilleur et le pire selon son propre usage, c'est pourquoi les préférences peuvent se séparer par groupe d'usagers (session 24).
+:::
 
 ## Déroulement (60 min)
 

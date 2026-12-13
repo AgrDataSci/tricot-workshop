@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: c31678b
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -20,11 +20,11 @@ translation: draft
 ## Jibu moja, upangaji mmoja wa daraja {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/03/observation-card.sw.svg){fig-alt="Kadi ya uchunguzi ya kifurushi FR-35. Ukuaji bora wa majani C, mbaya zaidi A. Bora katika kujizungusha B, mbaya zaidi C."}
+![](../../assets/img/figures/03/observation-card.sw.svg){fig-alt="Kadi ya uchunguzi ya kifurushi FR-35. Nguvu bora ya mmea C, duni A. Tabia bora ya ukuaji B, duni C."}
 :::
 
 ::: {.right}
-- Ukuaji bora wa majani ni C, mbaya zaidi ni A
+- Nguvu bora ni C, duni zaidi ni A
 - Kwa hiyo B iko katikati
 - $C \succ B \succ A$, upangaji kamili wa daraja wa zote tatu
 :::

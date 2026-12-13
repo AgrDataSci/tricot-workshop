@@ -257,7 +257,7 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 ::: {.card}
 [Not always the best soil]{.ch}
 
-- Shallow soil, shade, cold water inlets
+- Shallow soil, shade, low fertility
 :::
 
 ::: {.card .alt}
@@ -273,12 +273,16 @@ Like a league, no farm tests every option, yet all results join one table. Each 
 [Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049><br>Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174>]{.cite}
 
 ::: notes
-Breeders sometimes count a trial as failed when the farmer planted it on poor land or managed it differently. In Nepal, Sthapit and colleagues saw farmers test new rice material in the more stressed parts of their fields, near the inlet of cold irrigation water, on patches of shallow soil or under shade. Farmers avoid risk, and they will not put a variety they do not know on their best soil. Joshi and colleagues also found that farmers with a food surplus, who could take more risk, were more interested in testing new varieties. This is the reality on-farm testing exists to capture. A variety that wins on the plot and under the management the farmer chose is one the farmer is likely to grow. Record the plot conditions, such as soil, slope, position and management, so they can explain the results, rather than asking farmers to move the trial. A review of 172 published on-farm experiments in Africa found that 53% did not describe the field history at all, and only 15% gave the previous crop (Kool et al. 2020). Recording it costs little and makes the results easier to interpret.
+Breeders sometimes count a trial as failed when the farmer planted it on poor land or managed it differently. In Nepal, Sthapit and colleagues saw farmers test new rice material in the more stressed parts of their fields, such as patches of shallow soil or shade. Farmers avoid risk, and they will not put a variety they do not know on their best soil. Joshi and colleagues also found that farmers with a food surplus, who could take more risk, were more interested in testing new varieties. This is the reality on-farm testing exists to capture. A variety that wins on the plot and under the management the farmer chose is one the farmer is likely to grow. Record the plot conditions, such as soil, slope, position and management, so they can explain the results, rather than asking farmers to move the trial. A review of 172 published on-farm experiments in Africa found that 53% did not describe the field history at all, and only 15% gave the previous crop (Kool et al. 2020). Recording it costs little and makes the results easier to interpret.
 :::
 
 ## Farmers make simple observations for different criteria {.figonly}
 
-![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best leaf development, A for worst leaf development, B for best in winding and C for worst in winding"}
+![](../assets/img/figures/03/observation-card.svg){.full-fig style="max-height: 640px" fig-alt="Filled observation card, step 1 after 30 days, package FR-35. The farmer circled C for best vigor, A for worst vigor, B for best growth habit and C for worst growth habit"}
+
+::: notes
+Vigor is how strongly the plants grow. Growth habit is whether the bean climbs or stays a bush, and it has no single best. Farmers who grow beans in the milpa, with maize as the support, prefer climbing types, while others prefer bush types. Each farmer marks best and worst for their own use, which is why preferences can split by user group (session 24).
+:::
 
 ## Data collection
 
