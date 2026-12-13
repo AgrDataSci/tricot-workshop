@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 2ec5c7a
+source-commit: c24503f
 translation: draft
 ---
 
@@ -69,10 +69,11 @@ Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katik
 ::: {.cards}
 
 ::: {.card}
-[Data chache zinatosha]{.ch}
+[Data chache, muktadha mwingi]{.ch}
 
 - Netflix haikuombi kutathmini filamu zake zote
-- Tathmini chache kwa kila mtumiaji hulisha mapendekezo yake
+- Tathmini chache, pamoja na data na muktadha wa mtumiaji
+- tricot huunganisha hali ya hewa, data za kijamii na kiuchumi, na za uzalishaji
 :::
 
 ::: {.card}
@@ -91,10 +92,10 @@ Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katik
 
 :::
 
-[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio la kituoni. Mifumo ya mapendekezo, kama ule wa Netflix Prize, hujifunza kutoka tathmini chache kwa kila mtu, si kwa kila mtu kutathmini kila kitu (Koren et al. 2009). tricot hufanya kazi vivyo hivyo, kwa chaguo tatu kwa kila shamba. Kwa pamoja, vishamba 12,409 vilivyosimamiwa na wakulima vilitoa mapendekezo ya aina tofauti na yale ya awali (van Etten et al. 2019). Umakini bado ni muhimu, lakini katika usanifu, sampuli na uaminifu kuhusu kutokuwa na uhakika, si katika kizingiti kimoja. Wanasayansi zaidi ya 800 walitia saini wito wa kuacha umuhimu wa kitakwimu kama mstari wa kugawa (Amrhein et al. 2019). Kipimo kinachohesabika ni upokeaji. Katika nchi zinazoendelea wakulima mara nyingi hulima aina za zamani, na uzalishaji wa mbegu na mifumo ya mbegu inapaswa kulenga aina zilizotengenezwa katika miaka kumi iliyopita (Atlin et al. 2017).
+tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio la kituoni. Mifumo ya mapendekezo, kama ule wa Netflix Prize, hujifunza kutoka tathmini chache kwa kila mtu, si kwa kila mtu kutathmini kila kitu. Thamani yake inatokana na kuunganisha data, yaani tathmini pamoja na kile watu wanachotazama, wao ni nani na lini (Koren et al. 2009). tricot hufanya kazi vivyo hivyo, kwa chaguo tatu kwa kila shamba. Upangaji huunganishwa na data za hali ya hewa, za kijamii na kiuchumi, na za uzalishaji wa mbegu. Miti ya Plackett-Luce hugawa wakulima kwa hali ya hewa au sifa za kaya, na pladmm() huunda modeli ya thamani ya chaguo kutokana na sifa zake au data za kijenomu. Kwa pamoja, vishamba 12,409 vilivyosimamiwa na wakulima vilitoa mapendekezo ya aina tofauti na yale ya awali (van Etten et al. 2019). Umakini bado ni muhimu, lakini katika usanifu, sampuli na uaminifu kuhusu kutokuwa na uhakika, si katika kizingiti kimoja. Wanasayansi zaidi ya 800 walitia saini wito wa kuacha umuhimu wa kitakwimu kama mstari wa kugawa (Amrhein et al. 2019). Kipimo kinachohesabika ni upokeaji. Katika nchi zinazoendelea wakulima mara nyingi hulima aina za zamani, na uzalishaji wa mbegu na mifumo ya mbegu inapaswa kulenga aina zilizotengenezwa katika miaka kumi iliyopita (Atlin et al. 2017).
 :::
 
 
@@ -166,7 +167,7 @@ Sanifu jaribio kwenye jukwaa la kidijitali, ongeza chaguo, na acha jukwaa ligawe
 
 :::
 
-[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
 
 ::: notes
 Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima kati ya mbadala mbili ni muundo wa kawaida. Chaguo zinapofanya kazi sawa kweli, uchaguzi wa mkulima ni kama kurusha sarafu. Katika mashamba mengi uchaguzi huo hufutana, na modeli hutoa thamani zinazokaribiana zenye vipindi vipana, ambalo ndilo jibu la kweli. Tambua hali hii kwenye data, si shambani. Dalili ni kukosekana kwa tofauti kati ya chaguo katika ANOVA ya sifa iliyopimwa kama mavuno, kishamba jirani kilichozidi vyote vitatu, au upangaji unaofanana na kelele, wenye makubaliano madogo kati ya wakulima na vipindi vipana. Chaguo la sare hufanya data kuwa ngumu kuunda modeli na kutafsiri, na tafiti za walaji zinaonyesha kuwa watu wengi hutaja upendeleo hata kati ya sampuli zinazofanana kabisa (Christensen et al. 2014). Kwa hiyo mwombe mkulima achague.
@@ -182,7 +183,7 @@ Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima 
 - Kigezo ni sehemu ya usanifu
 :::
 
-[[Msimbo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Jinsi vifurushi vinavyogawiwa, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
+[[Msimbo](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Jinsi vifurushi vinavyogawiwa, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html)<br>Dumville et al. (2006) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2005.08.003><br>Peckham et al. (2015) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2015.05.017>]{.cite}
 
 ::: notes
 Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana katika jedwali moja. Kila mstari ni jozi ya chaguo katika shamba moja. Kushoto, kila chaguo hupangwa katika mashamba matatu, hivyo modeli huvilinganisha kwa usawa. Kulia, kigezo kilicho katika kila shamba hupangwa mara tisa na chaguo nyingine mara mbili au tatu, hivyo kigezo hutawala mtandao na makadirio yake hayalinganishwi na mengine. Weka kigezo kama chaguo mojawapo, au kama kipande cha nne nje ya watatu. Wazo hili linatoka kwenye majaribio ya kitabibu yenye mgawanyo usio sawa. Wagonjwa wengi zaidi hupewa tiba mpya kuliko placebo au tiba ya kawaida, kwa sababu jaribio lipo ili kujifunza kuhusu tiba mpya. Mapitio ya majaribio haya yanataja kupata uzoefu wa tiba mpya kama mojawapo ya sababu za uamuzi huu (Dumville et al. 2006; Peckham et al. 2015). Vifurushi hugawiwa na kazi randomize() ya kifurushi cha R ClimMobTools, ambayo hujenga usanifu wa vitalu visivyokamilika wenye uwiano.

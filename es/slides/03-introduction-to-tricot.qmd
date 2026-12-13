@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 2ec5c7a
+source-commit: c24503f
 translation: draft
 ---
 
@@ -64,15 +64,16 @@ Los agricultores como participantes activos de la investigación
 La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento de cultivos por teléfono móvil, inspirado en la ciencia ciudadana en línea, para que muchos agricultores evalúen y compartan semillas.
 :::
 
-## Una evaluación de usuarios, como un estudio de mercado
+## Una evaluación de usuarios, como en marketing
 
 ::: {.cards}
 
 ::: {.card}
-[Pocos datos bastan]{.ch}
+[Pocos datos, mucho contexto]{.ch}
 
 - Netflix nunca pide calificar todo su catálogo
-- Unas pocas calificaciones por usuario alimentan sus recomendaciones
+- Pocas calificaciones, unidas a datos y contexto del usuario
+- tricot une clima, datos socioeconómicos y de mejoramiento
 :::
 
 ::: {.card}
@@ -91,10 +92,10 @@ La idea viene de van Etten (2011), que propuso el crowdsourcing del mejoramiento
 
 :::
 
-[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-tricot es una evaluación de usuarios, más cercana a un estudio de mercado que a un ensayo en estación. Los sistemas de recomendación, como el del Netflix Prize, aprenden de unas pocas calificaciones por persona, nunca de que todos califiquen todo (Koren et al. 2009). tricot funciona igual, con tres opciones por finca. Juntas, 12.409 parcelas manejadas por agricultores dieron recomendaciones de variedades distintas de las anteriores (van Etten et al. 2019). El rigor sigue importando, pero en el diseño, la muestra y la honestidad sobre la incertidumbre, no en un solo umbral. Más de 800 científicos firmaron un llamado a retirar la significancia estadística como línea divisoria (Amrhein et al. 2019). La prueba que cuenta es la adopción. En los países en desarrollo los agricultores suelen sembrar variedades viejas, y el mejoramiento y los sistemas de semillas deberían apuntar a variedades de menos de diez años (Atlin et al. 2017).
+tricot es una evaluación de usuarios, más cercana a un estudio de mercado que a un ensayo en estación. Los sistemas de recomendación, como el del Netflix Prize, aprenden de unas pocas calificaciones por persona, nunca de que todos califiquen todo. Su valor viene de la integración, que une las calificaciones con lo que la gente mira, quién es y cuándo (Koren et al. 2009). tricot funciona igual, con tres opciones por finca. Los rankings se unen con datos de clima, socioeconómicos y de mejoramiento. Los árboles de Plackett-Luce separan a los agricultores según el clima o las características del hogar, y pladmm() modela el valor de las opciones a partir de sus caracteres o de datos genómicos. Juntas, 12.409 parcelas manejadas por agricultores dieron recomendaciones de variedades distintas de las anteriores (van Etten et al. 2019). El rigor sigue importando, pero en el diseño, la muestra y la honestidad sobre la incertidumbre, no en un solo umbral. Más de 800 científicos firmaron un llamado a retirar la significancia estadística como línea divisoria (Amrhein et al. 2019). La prueba que cuenta es la adopción. En los países en desarrollo los agricultores suelen sembrar variedades viejas, y el mejoramiento y los sistemas de semillas deberían apuntar a variedades de menos de diez años (Atlin et al. 2017).
 :::
 
 
@@ -166,7 +167,7 @@ Diseñe el ensayo en una plataforma digital, agregue las opciones y deje que la 
 
 :::
 
-[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
 
 ::: notes
 La elección forzada es habitual en el análisis sensorial, donde la elección forzada entre dos alternativas es un formato común. Cuando las opciones rinden realmente igual, la elección del agricultor se parece a lanzar una moneda. En muchas fincas esas elecciones se compensan y el modelo da valores parecidos con intervalos amplios, que es la respuesta honesta. Detecte este caso en los datos, no en el campo. Las señales son la ausencia de diferencias entre opciones en un ANOVA de un carácter medido como el rendimiento, una parcela vecina que superó a las tres, o clasificaciones que se comportan como ruido, con poco acuerdo entre agricultores e intervalos amplios. Una opción de empate hace los datos más difíciles de modelar y de interpretar, y los estudios con consumidores muestran que muchas personas declaran una preferencia incluso entre muestras idénticas (Christensen et al. 2014). Por eso pida al agricultor que elija.
@@ -182,7 +183,7 @@ La elección forzada es habitual en el análisis sensorial, donde la elección f
 - El testigo integrado en el diseño
 :::
 
-[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Cómo se asignan los paquetes, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html) · [Dumville et al. 2006](https://doi.org/10.1016/j.cct.2005.08.003) · [Peckham et al. 2015](https://doi.org/10.1016/j.cct.2015.05.017)]{.cite}
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Cómo se asignan los paquetes, randomize()](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html)<br>Dumville et al. (2006) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2005.08.003><br>Peckham et al. (2015) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2015.05.017>]{.cite}
 
 ::: notes
 Como en una liga, ninguna finca prueba todas las opciones, pero todos los resultados forman una sola tabla. Cada línea une dos opciones en la misma finca. A la izquierda, cada opción se clasifica en tres fincas, así que el modelo las compara en igualdad. A la derecha, un testigo en cada finca se clasifica nueve veces y las demás opciones dos o tres, así que el testigo domina la red y su estimación no es comparable con las otras. Ponga el testigo como una opción más, o como una cuarta parcela fuera del trío. La idea viene de los ensayos clínicos con asignación desigual. Más pacientes reciben el nuevo tratamiento que el placebo o el tratamiento estándar, porque el ensayo existe para conocer el nuevo tratamiento. Las revisiones de estos ensayos mencionan la experiencia con el nuevo tratamiento entre las razones de esta elección (Dumville et al. 2006; Peckham et al. 2015). Los paquetes se asignan con la función randomize() del paquete de R ClimMobTools, que construye un diseño de bloques incompletos balanceado.

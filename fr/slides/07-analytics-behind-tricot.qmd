@@ -7,19 +7,20 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: c149f55
+source-commit: c24503f
 translation: draft
 ---
 
-## Une évaluation par les usagers, comme une étude de marché
+## Évaluation par les usagers, comme en marketing
 
 ::: {.cards}
 
 ::: {.card}
-[Peu de données suffisent]{.ch}
+[Peu de données, beaucoup de contexte]{.ch}
 
 - Netflix ne fait jamais noter tout son catalogue
-- Quelques notes par usager nourrissent ses recommandations
+- Quelques notes, jointes aux données et au contexte des usagers
+- tricot joint climat, données socio-économiques et de sélection
 :::
 
 ::: {.card}
@@ -38,10 +39,10 @@ translation: draft
 
 :::
 
-[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-tricot est une évaluation par les usagers, plus proche d'une étude de marché que d'un essai en station. Les systèmes de recommandation, comme celui du Netflix Prize, apprennent de quelques notes par personne, jamais de tout le monde notant tout (Koren et al. 2009). tricot fonctionne de la même façon, avec trois options par ferme. Mises en commun, 12 409 parcelles gérées par des agriculteurs ont donné des recommandations de variétés différentes des précédentes (van Etten et al. 2019). La rigueur compte toujours, mais dans le dispositif, l'échantillon et l'honnêteté sur l'incertitude, pas dans un seul seuil. Plus de 800 scientifiques ont signé un appel à abandonner la significativité statistique comme ligne de partage (Amrhein et al. 2019). Le test qui compte est l'adoption. Dans les pays en développement, les agriculteurs cultivent souvent de vieilles variétés, et la sélection et les systèmes semenciers devraient viser des variétés de moins de dix ans (Atlin et al. 2017).
+tricot est une évaluation par les usagers, plus proche d'une étude de marché que d'un essai en station. Les systèmes de recommandation, comme celui du Netflix Prize, apprennent de quelques notes par personne, jamais de tout le monde notant tout. Leur valeur vient de l'intégration, qui joint les notes à ce que les gens regardent, à qui ils sont et au moment (Koren et al. 2009). tricot fonctionne de la même façon, avec trois options par ferme. Les classements se joignent aux données climatiques, socio-économiques et de sélection. Les arbres de Plackett-Luce séparent les agriculteurs selon le climat ou les caractéristiques du ménage, et pladmm() modélise la valeur des options à partir de leurs caractères ou de données génomiques. Mises en commun, 12 409 parcelles gérées par des agriculteurs ont donné des recommandations de variétés différentes des précédentes (van Etten et al. 2019). La rigueur compte toujours, mais dans le dispositif, l'échantillon et l'honnêteté sur l'incertitude, pas dans un seul seuil. Plus de 800 scientifiques ont signé un appel à abandonner la significativité statistique comme ligne de partage (Amrhein et al. 2019). Le test qui compte est l'adoption. Dans les pays en développement, les agriculteurs cultivent souvent de vieilles variétés, et la sélection et les systèmes semenciers devraient viser des variétés de moins de dix ans (Atlin et al. 2017).
 :::
 
 

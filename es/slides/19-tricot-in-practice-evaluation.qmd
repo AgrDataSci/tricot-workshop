@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: c149f55
+source-commit: c24503f
 translation: draft
 ---
 
@@ -91,7 +91,7 @@ Discutir
 
 :::
 
-[[Christensen et al. (2014) Food Quality and Preference](https://doi.org/10.1016/j.foodqual.2013.06.005)]{.cite}
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
 
 ::: notes
 La elección forzada es habitual en el análisis sensorial, donde la elección forzada entre dos alternativas es un formato común. Cuando las opciones rinden realmente igual, la elección del agricultor se parece a lanzar una moneda. En muchas fincas esas elecciones se compensan y el modelo da valores parecidos con intervalos amplios, que es la respuesta honesta. Detecte este caso en los datos, no en el campo. Las señales son la ausencia de diferencias entre opciones en un ANOVA de un carácter medido como el rendimiento, una parcela vecina que superó a las tres, o clasificaciones que se comportan como ruido, con poco acuerdo entre agricultores e intervalos amplios. Una opción de empate hace los datos más difíciles de modelar y de interpretar, y los estudios con consumidores muestran que muchas personas declaran una preferencia incluso entre muestras idénticas (Christensen et al. 2014). Por eso pida al agricultor que elija.
