@@ -8,7 +8,7 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
-## {background-image="../assets/img/photos/training-pots-team.jpg" background-size="cover" background-position="center 35%" .photo}
+## {background-image="../assets/img/photos/malawi-groundnut-evaluation.jpg" background-size="cover" background-position="center 60%" .photo}
 
 [This time, you choose the traits.]{.band .bottom}
 

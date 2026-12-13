@@ -7,6 +7,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | File | Description | Credit | Use | Reports |
 |---|---|---|---|---|
 | bean-diversity.jpg | Woman smiling, holding a basket of many bean varieties | Georgina Smith (CIAT) | small | yes |
+| bean-plants-evaluation.jpg | Two women farmers evaluate bean plants in three bags while a young woman records their answers on a phone, portrait | Kauê de Sousa | any | no |
 | bean-seed-bags-pickup.jpg | Bags of bean seed from trial plots, labelled by plot and variety, on the tailgate of a pickup | Kauê de Sousa | any | no |
 | bean-seed-lot-selection.jpg | Bean seed lot in a paper bag with a handwritten selection label, from above, portrait | Kauê de Sousa | any | no |
 | beans-bowls.jpg | Bowls of red bean varieties with labels, on a desk | Stephanie Malyon (CIAT) | small | yes |
@@ -102,6 +103,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | maize-field.jpg | Maize rows under a big cloudy sky, portrait | Neil Palmer | small | yes |
 | maize-harvest.jpg | Young man with harvested maize cobs on a sack | Peter Lowe (CIMMYT) | small | yes |
 | maize-seed-shop.jpg | Seed seller in an agro-dealer shop presenting a resilient maize variety, concept video | Rutsaert et al. (2023), CIMMYT | small | yes |
+| malawi-groundnut-evaluation.jpg | Training participants evaluate potted groundnut plants and record on phones, Malawi, name badges blurred, portrait | Kauê de Sousa | any | no |
 | mali-fonio-harvest.jpg | Fonio harvested and stacked in the field, Mali | Toujours Passages, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fonio_moissonn%C3%A9_et_entass%C3%A9_au_champ_(Mali).jpg) (CC BY 2.0) | any | yes |
 | mexico-milpa.jpg | Milpa full of maize, Mexico | Feria de Productores, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maices_en_la_milpa.jpg) (CC BY 2.0) | any | yes |
 | nepal-rice-field.jpg | Rice field before harvest below a forested slope and a suspension bridge, Nepal | Kauê de Sousa | any | no |
@@ -174,6 +176,7 @@ Photos marked small are about 800 pixels wide or less. Use them only in the inse
 | training-petunias-climmob.jpg | Three potted petunias labelled A, B and C beside a laptop and a tablet showing a ClimMob project, training course, participant name on screen blurred, portrait | Kauê de Sousa | any | no |
 | training-petunias-team.jpg | Training participants at laptops and tablets recording a petunia evaluation, a package QR label on the table, portrait | Kauê de Sousa | any | no |
 | training-pots-abc.jpg | Three potted plants labelled A, B and C on grass | Kauê de Sousa | any | no |
+| training-pots-row-phones.jpg | Training participants score a row of potted plants on their phones, portrait | Kauê de Sousa | any | no |
 | training-pots-team.jpg | Team scoring three potted plants on a phone, training round | Kauê de Sousa | any | no |
 | uganda-finger-millet.jpg | Woman harvesting finger millet, northern Uganda | Pete Lewis, Department for International Development, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Harvesting_hope_after_war_in_the_fields_of_northern_Uganda_(6721493499).jpg) (CC BY 2.0) | any | yes |
 | uganda-workshop-pots.jpg | Farmers in a tricot workshop evaluating plants in three pots labelled A, B and C, Uganda | Kauê de Sousa | any | no |

@@ -373,7 +373,7 @@ Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensiti
 
 ## Farmers are data contributors {.split}
 
-![](../assets/img/photos/tanzania-22.jpg){.half fig-alt="Farmers are data contributors"}
+![](../assets/img/photos/bean-plants-evaluation.jpg){.half fig-alt="Two women farmers evaluate bean plants while a young woman records their answers on a phone"}
 
 ::: {.right}
 - Informed consent, right to withdraw
@@ -381,7 +381,7 @@ Pseudonymization replaces real IDs with pseudo codes. Data masking hides sensiti
 - Results back to every farmer
 :::
 
-[Photo: Neil Palmer]{.credit .left}
+[Photo: Kauê de Sousa]{.credit .left}
 
 ## FAIR and CARE {.split}
 
