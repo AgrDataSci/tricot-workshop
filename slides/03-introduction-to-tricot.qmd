@@ -173,7 +173,7 @@ Forced choice is standard in sensory testing, where a two-alternative forced cho
 ## Balance the options, not the check
 
 ::: {.figside}
-![](../assets/img/figures/03/balanced-network.svg){fig-alt="Two networks of options compared on the same farm. Left, nine options each on three farms. Right, a check on all nine farms and the other options on two or three"}
+![](../assets/img/figures/03/balanced-network.svg){fig-alt="Two networks of options compared on the same farm. Left, nine options each on three farms, the check among them. Right, a check on all nine farms and the other options on two or three"}
 
 - Every option tested equally
 - All farms (incomplete blocks) join one network (trial)

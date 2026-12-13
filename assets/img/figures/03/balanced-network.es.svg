@@ -210,7 +210,7 @@ C 341.478112 393.938801 337.945825 402.466495 337.945825 411.35713
 C 337.945825 420.247765 341.478112 428.775459 347.76474 435.062088 
 C 354.051368 441.348716 362.579062 444.881002 371.469697 444.881002 
 z
-" clip-path="url(#p015e83067b)" style="fill: #1b9e77; stroke: #ffffff; stroke-width: 2"/>
+" clip-path="url(#p015e83067b)" style="fill: #d95f02; stroke: #ffffff; stroke-width: 2"/>
    </g>
    <g id="text_1">
     <g clip-path="url(#p015e83067b)">
@@ -278,15 +278,15 @@ z
    </g>
    <g id="text_9">
     <g clip-path="url(#p015e83067b)">
-     <text style="font-weight: 700; font-size: 23.4px; font-family: 'Inter'; fill: #ffffff" transform="translate(368.184556 405.712794)">I</text>
+     <text style="font-weight: 700; font-size: 14.3px; font-family: 'Inter'; fill: #ffffff" transform="translate(345.533072 407.907814)">Testigo</text>
     </g>
     <g clip-path="url(#p015e83067b)">
-     <text style="font-weight: 700; font-size: 23.4px; font-family: 'Inter'; fill: #ffffff" transform="translate(355.976338 434.02588)">×3</text>
+     <text style="font-weight: 700; font-size: 14.3px; font-family: 'Inter'; fill: #ffffff" transform="translate(362.001533 425.210255)">×3</text>
     </g>
    </g>
    <g id="text_10">
-    <text style="font-size: 20px; font-family: 'Inter'; fill: #4b5a4e" transform="translate(30.24 84.61691)">9 opciones, 9 fincas, cada opción</text>
-    <text style="font-size: 20px; font-family: 'Inter'; fill: #4b5a4e" transform="translate(30.24 114.360074)">en 3 fincas</text>
+    <text style="font-size: 20px; font-family: 'Inter'; fill: #4b5a4e" transform="translate(30.24 84.499723)">9 fincas, el testigo y cada opción</text>
+    <text style="font-size: 20px; font-family: 'Inter'; fill: #4b5a4e" transform="translate(30.24 114.125699)">en 3</text>
    </g>
    <g id="text_11">
     <text style="font-weight: 700; font-size: 28px; font-family: 'Inter'; text-anchor: start; fill: #18231a" x="30.24" y="58.030094" transform="rotate(-0 30.24 58.030094)">Balanceado</text>
