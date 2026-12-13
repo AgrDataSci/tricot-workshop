@@ -2,12 +2,12 @@
 title: "Definir los objetivos del ensayo. Selección de participantes y variedades"
 description: "Qué, quiénes, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
 title-slide-attributes:
-  data-background-image: ../../assets/img/photos/benin-08.jpg
+  data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
   data-background-size: cover
-  data-background-position: "center"
-  data-credit: "Foto: Neil Palmer"
+  data-background-position: "center 45%"
+  data-credit: "Foto: Kauê de Sousa"
 source: slides/11-define-trial-objectives.qmd
-source-commit: c31678b
+source-commit: cb63ce7
 translation: draft
 ---
 
