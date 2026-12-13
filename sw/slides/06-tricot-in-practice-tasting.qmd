@@ -1,13 +1,13 @@
 ---
 title: "tricot kwa vitendo I. Zoezi la kuonja"
-description: "Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data ndani ya ClimMob"
+description: "Kuonja bila kujua majina, chaguo tatu kwa kila mshiriki, kutoka vifurushi hadi data"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/colombia-chontaduro-tasting.jpg
   data-background-size: cover
   data-background-position: "center 68%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/06-tricot-in-practice-tasting.qmd
-source-commit: 34e158d
+source-commit: c31678b
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ translation: draft
 [Picha: Kauê de Sousa]{.credit}
 
 ::: notes
-Vifurushi vya kuonja chokoleti, Arusha, Tanzania, 2026. Kifurushi kimoja cha ClimMob kwa kila mwonjaji, vipande vyenye alama A, B na C.
+Vifurushi vya kuonja chokoleti, Arusha, Tanzania, 2026. Kifurushi kimoja kwa kila mwonjaji, vipande vyenye alama A, B na C.
 :::
 
 ## Kila mtu anapata chaguo tofauti {.figonly}
@@ -58,7 +58,7 @@ Bora na duni, sifa kwa sifa
 ::: {.step}
 [Tuma]{.chev}
 
-Ndani ya ClimMob
+Ndani ya programu
 :::
 
 :::

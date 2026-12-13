@@ -1,13 +1,15 @@
 ---
-title: "ClimMob avancé, conception et opérations"
+title: "Conception avancée et opérations"
 description: "Conduire un essai en cours, résoudre les problèmes, documenter, partager et l'API"
+aliases:
+  - 16-climmob-advanced.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/laos-workshop-circle.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
-source: slides/16-climmob-advanced.qmd
-source-commit: a30ad01
+source: slides/16-advanced-design-and-operations.qmd
+source-commit: c31678b
 translation: draft
 ---
 

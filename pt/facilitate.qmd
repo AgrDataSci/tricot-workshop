@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: c32fc1a
+source-commit: c31678b
 translation: draft
 ---
 
@@ -20,7 +20,7 @@ translation: draft
 | Duração | Manter |
 |---|---|
 | Meio dia | 01, 03, 05 e um grupo de trabalho por cultura |
-| Dois dias | Compreender e Enquadrar, com uma sessão de ClimMob |
+| Dois dias | Compreender e Enquadrar, com uma sessão sobre ferramentas digitais |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
 | Oficina de análise de dados | Sessões 20 a 25 num dia depois do primeiro ensaio, e um segundo dia opcional com o ensaio da equipe |
 | Curso completo para estudantes | Uma semana de planejamento e análise, e uma segunda semana opcional para um projeto com um ensaio do tricot-data |

@@ -2,7 +2,7 @@
 title: "Objetivos da oficina e o processo de design"
 description: "Por que a oficina é um processo de design com o tricot integrado, e com o que cada equipe sai"
 source: slides/01-workshop-objectives.qmd
-source-commit: 5b7fc39
+source-commit: c31678b
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-05.jpg
@@ -57,7 +57,7 @@ De problemas validados a perguntas de pesquisa
 ::: {.step}
 [Estruturar]{.chev}
 
-ClimMob, planejamento do ensaio, protocolos de levantamento e governança de dados
+Planejamento do ensaio, ferramentas digitais, protocolos de levantamento e governança de dados
 :::
 
 ::: {.step}
@@ -126,7 +126,7 @@ O canvas do caso é o fio condutor da oficina. As equipes preenchem um bloco dep
 
 ::: {.right}
 - Grupos por cultura, agricultores e equipe técnica juntos
-- Aprender fazendo, com dados reais no ClimMob
+- Aprender fazendo, com dados reais
 :::
 
 [Foto: Kauê de Sousa]{.credit .left}

@@ -1,13 +1,15 @@
 ---
-title: "Conception d'essai dans ClimMob"
-description: "Pratique. Chaque équipe prépare son propre projet ClimMob"
+title: "Conception d'essai, en pratique"
+description: "Chaque équipe prépare son propre projet d'essai"
+aliases:
+  - 15-trial-design-on-climmob.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/workshop-laptops-icraf.jpg
   data-background-size: cover
   data-background-position: "center 65%"
   data-credit: "Photo : Kauê de Sousa"
-source: slides/15-trial-design-on-climmob.qmd
-source-commit: 2103768
+source: slides/15-trial-design-hands-on.qmd
+source-commit: c31678b
 translation: draft
 ---
 
@@ -109,7 +111,7 @@ La meilleure et la pire à replanter
 [IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
 
 ::: notes
-Manioc au Nigeria, 2023 à 2024. Les agriculteurs ont classé les plantes à 1, 3, 6, 9 et 12 mois après la plantation, puis à la récolte, pendant la transformation en gari, en eba frais et en eba après stockage. Enfin, chaque ménage a choisi laquelle de ses trois variétés replanter. Dans ClimMob, chacun de ces moments est un moment de collecte avec ses propres questions.
+Manioc au Nigeria, 2023 à 2024. Les agriculteurs ont classé les plantes à 1, 3, 6, 9 et 12 mois après la plantation, puis à la récolte, pendant la transformation en gari, en eba frais et en eba après stockage. Enfin, chaque ménage a choisi laquelle de ses trois variétés replanter. Sur la plateforme, chacun de ces moments est un moment de collecte avec ses propres questions.
 :::
 
 ## 4. Ajouter les agents de terrain {.inset}
@@ -132,7 +134,7 @@ Pratique. Les facilitateurs circulent entre les équipes.
 ## Pré-inscrire, puis livrer les semences {.inset}
 
 ::: {.pic}
-![](../../assets/img/photos/benin-36.jpg){fig-alt="Trois lots de semences ClimMob avec codes QR"}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Trois lots de semences avec codes QR"}
 
 [Photo : Neil Palmer]{.credit-small}
 :::
@@ -147,7 +149,7 @@ Pratique. Les facilitateurs circulent entre les équipes.
 [Aucun lot perdu pour des agriculteurs qui abandonnent.]{.lead}
 
 ::: notes
-Les agents de terrain inscrivent les agriculteurs avant le semis, sans semences. Une fois les inscriptions closes, l'essai est construit dans ClimMob pour les agriculteurs inscrits, et les lots sont randomisés et préparés pour eux. La livraison des semences devient alors le premier moment de collecte, qui enregistre aussi qui a reçu quel lot et quand.
+Les agents de terrain inscrivent les agriculteurs avant le semis, sans semences. Une fois les inscriptions closes, l'essai est construit sur la plateforme pour les agriculteurs inscrits, et les lots sont randomisés et préparés pour eux. La livraison des semences devient alors le premier moment de collecte, qui enregistre aussi qui a reçu quel lot et quand.
 :::
 
 ## 5. Randomiser et emballer {.inset}
@@ -171,7 +173,7 @@ Pratique. Les facilitateurs circulent entre les équipes.
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
 
-[Besoin d'aide pour monter votre projet ClimMob ? Demandez à maniva.]{.lead}
+[Besoin d'aide pour monter votre projet d'essai ? Demandez à maniva.]{.lead}
 
 ```{=html}
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>

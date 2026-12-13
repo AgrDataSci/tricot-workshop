@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 80%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: d03adbf
+source-commit: c31678b
 translation: draft
 ---
 
@@ -87,7 +87,7 @@ pg.likelihood_ratio(G, split=breadwheat["gender"])
 [Blé tendre à Vaishali, Inde, saison Rabi 2014, 493 agriculteurs. Données d'exemple de gosset et pygosset]{.cite}
 
 ::: notes
-Les données sont fournies avec gosset et pygosset, une ligne par agriculteur avec les trois variétés, le meilleur et le moins bon pour chaque caractère, et le genre, l'âge, le district et le village. Le test compare un modèle par groupe à un modèle pour tous. Chaque groupe a besoin d'au moins 20 réponses valides pour le caractère, la règle du rapport ClimMob. Indiquez la taille de chaque groupe, y compris ceux laissés de côté. Ici 55 femmes et 438 hommes ont participé, lisez donc le résultat en gardant à l'esprit la taille du plus petit groupe. Les participants sont échantillonnés en proportion de qui cultive la culture, femmes et hommes n'ont donc pas à être moitié-moitié.
+Les données sont fournies avec gosset et pygosset, une ligne par agriculteur avec les trois variétés, le meilleur et le moins bon pour chaque caractère, et le genre, l'âge, le district et le village. Le test compare un modèle par groupe à un modèle pour tous. Chaque groupe a besoin d'au moins 20 réponses valides pour le caractère, la règle du rapport de résultats standard. Indiquez la taille de chaque groupe, y compris ceux laissés de côté. Ici 55 femmes et 438 hommes ont participé, lisez donc le résultat en gardant à l'esprit la taille du plus petit groupe. Les participants sont échantillonnés en proportion de qui cultive la culture, femmes et hommes n'ont donc pas à être moitié-moitié.
 :::
 
 ## Un groupe, ou un lieu ? {.inset}

@@ -1,17 +1,17 @@
 ---
 title: "Kusoma matokeo"
-description: "Muhtasari na usomaji unaoongozwa wa ripoti ya ClimMob ya zoezi la kuonja"
+description: "Muhtasari na usomaji unaoongozwa wa ripoti ya matokeo ya zoezi la kuonja"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/08-reading-the-results.qmd
-source-commit: 34e158d
+source-commit: c31678b
 translation: draft
 ---
 
-## Kusoma ripoti ya ClimMob
+## Kusoma ripoti ya matokeo
 
 | Sehemu | Inachokueleza |
 |---|---|

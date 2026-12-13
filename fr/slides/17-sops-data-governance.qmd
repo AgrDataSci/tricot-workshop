@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -233,7 +233,7 @@ Les réseaux de sélection s'accordent sur ce que les agriculteurs peuvent éval
 ::: {.step}
 [Modèle]{.chev}
 
-Construit dans ClimMob en anglais, avec les termes de la Crop Ontology
+Construit comme modèle d'essai en anglais, avec les termes de la Crop Ontology
 :::
 
 ::: {.step}
@@ -259,7 +259,7 @@ Zenodo garde les versions et donne la citation
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Commencez par GloMIP, les caractères des profils de produit cibles. Convenez avec les réseaux de sélection, comme CGIAR Breeding for Tomorrow, de ce que les agriculteurs peuvent évaluer en milieu paysan. Construisez et révisez le modèle dans ClimMob, avec l'anglais comme langue de base. La Crop Ontology fait le pont entre les termes de ClimMob et ceux de l'Enterprise Breeding System, pour que les données puissent être intégrées. Traduisez et révisez. L'API ClimMob produit le PDF, publié sur ClimMob.net/blog. Zenodo archive chaque version et donne une citation formelle.
+Commencez par GloMIP, les caractères des profils de produit cibles. Convenez avec les réseaux de sélection, comme CGIAR Breeding for Tomorrow, de ce que les agriculteurs peuvent évaluer en milieu paysan. Construisez et révisez le modèle sur la plateforme d'essai, avec l'anglais comme langue de base. La Crop Ontology fait le pont entre les termes de ClimMob et ceux de l'Enterprise Breeding System, pour que les données puissent être intégrées. Traduisez et révisez. L'API ClimMob produit le PDF, publié sur ClimMob.net/blog. Zenodo archive chaque version et donne une citation formelle.
 :::
 
 ## Des protocoles publiés sur Zenodo
@@ -269,13 +269,13 @@ Commencez par GloMIP, les caractères des profils de produit cibles. Convenez av
 
 - Un DOI pour chaque protocole de culture
 - Chaque auteur crédité selon son rôle
-- Produit à partir du modèle ClimMob
+- Produit à partir du modèle d'essai
 :::
 
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'abord sur ce qu'il faut mesurer en milieu paysan, cela est codé dans un modèle ClimMob, les variables sont reliées par la Crop Ontology, et le PDF est produit à partir du modèle. Le PDF est une vue d'un modèle de données standardisé. Chercheurs, curateur de données, gestionnaire de données et éditeur apparaissent chacun avec leur rôle.
+Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'abord sur ce qu'il faut mesurer en milieu paysan, cela est codé dans un modèle d'essai, les variables sont reliées par la Crop Ontology, et le PDF est produit à partir du modèle. Le PDF est une vue d'un modèle de données standardisé. Chercheurs, curateur de données, gestionnaire de données et éditeur apparaissent chacun avec leur rôle.
 :::
 
 ## Une variété, trois noms
@@ -314,7 +314,7 @@ Le protocole n'est pas qu'un document. Les réseaux de sélection s'accordent d'
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
 ::: notes
-Exemple du manioc. La Crop Ontology donne à chaque variable des sélectionneurs un identifiant unique. ClimMob et les systèmes de sélection décrivent les observations avec les mêmes définitions de caractères tout en gardant leurs propres méthodes et échelles.
+Exemple du manioc. La Crop Ontology donne à chaque variable des sélectionneurs un identifiant unique. La plateforme d'essai et les systèmes de sélection décrivent les observations avec les mêmes définitions de caractères tout en gardant leurs propres méthodes et échelles.
 :::
 
 ## Données à caractère personnel {.iconcards}
@@ -337,7 +337,7 @@ Noms, numéros de téléphone, e-mail, coordonnées GPS
 :::
 
 ::: {.card .alt}
-[Comment ClimMob les protège]{.ch}
+[Comment la plateforme les protège]{.ch}
 
 ::: {.ico}
 ![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}

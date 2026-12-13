@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: c32fc1a
+source-commit: c31678b
 translation: draft
 ---
 
@@ -12,7 +12,7 @@ Vipindi vya warsha vinaunda kozi moja, usanifu kwanza na uchambuzi baadaye, kwa 
 
 Ubunifu wa kilimo unahitaji bidhaa zilizojaribiwa katika hali halisi, pamoja na utofauti wa watumiaji, mazingira na mbinu ambao huamua kama zitapokelewa. Majaribio ya vituo vya utafiti hukosa sehemu kubwa ya utofauti huo. Majaribio yaliyotawanywa hujaribu aina za mazao, bidhaa za chakula na mbinu moja kwa moja na watumiaji, na zana za kidijitali sasa zinayawezesha kufanyika kwa kiwango kikubwa.
 
-Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua tatizo na watumiaji, hueleza bidhaa na sehemu yake ya soko, na husanifu jaribio kwa mbinu ya tricot ndani ya ClimMob. Kisha huchambua data za tricot kwa modeli za madaraja na hugeuza matokeo kuwa maamuzi kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na bidhaa za chakula.
+Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua tatizo na watumiaji, hueleza bidhaa na sehemu yake ya soko, na husanifu jaribio kwa mbinu ya tricot. Kisha huchambua data za tricot kwa modeli za madaraja na hugeuza matokeo kuwa maamuzi kwa uboreshaji wa kijenetiki wa mazao, mifumo ya mbegu na bidhaa za chakula.
 
 ## Maudhui
 
@@ -20,8 +20,8 @@ Kozi inafuata njia ya jaribio na watumiaji. Wanafunzi huanza na kisa, hufafanua 
 |---|---|---|
 | Kuelewa | 01 hadi 06 | Ushiriki katika uboreshaji wa mazao, mbinu ya tricot, mafunzo tuliyopata, tatizo nyuma ya tatizo, zoezi la kuonja |
 | Kufafanua | 07 hadi 13 | Matokeo na maamuzi, kile tricot inaweza kupima, malengo ya jaribio, maswali ya utafiti, bajeti |
-| Kuchagua na kusanifu | 14 hadi 19 | Usanifu wa jaribio ndani ya ClimMob, viwango na usimamizi wa data, data za FAIR, rasilimali za pamoja za majaribio shambani, zoezi la tathmini |
-| Kuchambua | 20 hadi 25 | Mtiririko wa kazi kwa mradi, modeli ya Plackett-Luce, upangaji wa daraja kutoka ClimMob, machaguo na sifa, makundi ya watumiaji, hali ya hewa na majaribio yaliyounganishwa, R-Instat |
+| Kuchagua na kusanifu | 14 hadi 19 | Usanifu wa jaribio kwenye jukwaa la kidijitali, viwango na usimamizi wa data, data za FAIR, rasilimali za pamoja za majaribio shambani, zoezi la tathmini |
+| Kuchambua | 20 hadi 25 | Mtiririko wa kazi kwa mradi, modeli ya Plackett-Luce, upangaji wa daraja kutoka data za jaribio, machaguo na sifa, makundi ya watumiaji, hali ya hewa na majaribio yaliyounganishwa, R-Instat |
 | Mradi, wa hiari | Wiki ya 2 | Jaribio kutoka tricot-data, kuanzia swali la utafiti hadi uchambuzi ulioandikwa na uwasilishaji wake |
 
 Mwenyeji anaweza pia kutoa kozi hii kama kozi mbili zenye alama, Kujaribu bidhaa na watumiaji kwa vipindi 01 hadi 19, na Kilimo cha majaribio kinachoongozwa na data kwa vipindi 20 hadi 25 na mradi.
@@ -43,7 +43,7 @@ Mwanafunzi
 
 Mwanafunzi anaweza
 
-- kusanifu jaribio lililotawanywa kwa lengo maalum, na kuliandaa ndani ya ClimMob
+- kusanifu jaribio lililotawanywa kwa lengo maalum, na kuliandaa kwenye jukwaa la majaribio
 - kuchagua machaguo, vilinganishi na washiriki wa jaribio
 - kusimamia data za jaribio kwa kufuata kanuni za maadili na za FAIR
 - kuchambua data za tricot kwa R au Python kwa mtiririko wa kazi wa mradi, kuanzia upangaji wa daraja hadi modeli na miti ya Plackett-Luce
@@ -63,7 +63,7 @@ Mihadhara mifupi, vikundi vya kazi kwa zao ambapo timu hufanya kazi kwenye visa 
 
 ## Mahitaji ya awali na programu
 
-Takwimu za msingi. Kwa uchambuzi, R au Python kwenye kompyuta mpakato, au R-Instat kwa njia isiyo na msimbo. ClimMob hufanya kazi ndani ya kivinjari. Ukusanyaji wa data hutumia ODK Collect kwenye Android na FormShare kwenye iPhone.
+Takwimu za msingi. Kwa uchambuzi, R au Python kwenye kompyuta mpakato, au R-Instat kwa njia isiyo na msimbo. Jukwaa la majaribio, kwa sasa ClimMob, hufanya kazi ndani ya kivinjari. Ukusanyaji wa data hutumia ODK Collect kwenye Android na FormShare kwenye iPhone.
 
 ## Tathmini
 

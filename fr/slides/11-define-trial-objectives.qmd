@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/11-define-trial-objectives.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -158,7 +158,7 @@ Cela suit l'exemple des haricots de la vignette PlackettLuce de Heather Turner. 
 [[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
 
 ::: notes
-D'après la page sur la taille de l'essai du manuel, de Joost van Heerwaarden et Marie-Angélique Laporte. Les estimations pour une zone deviennent peu fiables avec moins de 10 à 20 fermes, prévoyez donc au moins ce nombre par site si vous voulez comparer les sites. Avec le même nombre de fermes dans chaque site, le dispositif de ClimMob reste équilibré dans chaque site, et chaque paire d'options est comparée à peu près aussi souvent partout. Échantillonnez plusieurs sites par zone plutôt qu'un seul, et pesez la couverture contre le coût des déplacements. Dans leur exemple, 20 options dans 7 sites demandent 467 fermes, environ 67 par site. Si les options doivent réagir différemment selon les environnements, le nombre d'agriculteurs augmente en proportion.
+D'après la page sur la taille de l'essai du manuel, de Joost van Heerwaarden et Marie-Angélique Laporte. Les estimations pour une zone deviennent peu fiables avec moins de 10 à 20 fermes, prévoyez donc au moins ce nombre par site si vous voulez comparer les sites. Avec le même nombre de fermes dans chaque site, le dispositif reste équilibré dans chaque site, et chaque paire d'options est comparée à peu près aussi souvent partout. Échantillonnez plusieurs sites par zone plutôt qu'un seul, et pesez la couverture contre le coût des déplacements. Dans leur exemple, 20 options dans 7 sites demandent 467 fermes, environ 67 par site. Si les options doivent réagir différemment selon les environnements, le nombre d'agriculteurs augmente en proportion.
 :::
 
 ## La même règle entre agroécologies {.gslide}

@@ -1,13 +1,15 @@
 ---
-title: "Kutoka ClimMob hadi upangaji wa daraja"
-description: "Pata data kutoka ClimMob au tricot-data, geuza bora na mbaya zaidi kuwa upangaji wa daraja, na uhakiki kabla ya kuendesha modeli"
+title: "Kutoka data za jaribio hadi upangaji wa daraja"
+description: "Pata data kutoka mradi wa jaribio au tricot-data, geuza bora na mbaya zaidi kuwa upangaji wa daraja, na uhakiki kabla ya kuendesha modeli"
+aliases:
+  - 22-from-climmob-to-rankings.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-36.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
-source: slides/22-from-climmob-to-rankings.qmd
-source-commit: 40cb9d8
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: c31678b
 translation: draft
 ---
 
@@ -235,7 +237,7 @@ Mradi wa ClimMob unaweza kuwa na swali moja tu lenye msimbo overall. Maswali ya 
 
 ## Mazoezi {.split}
 
-![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Vifurushi vya kuonja chokoleti vyenye lebo za QR za ClimMob, vipande vyenye misimbo A, B na C, Arusha"}
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Vifurushi vya kuonja chokoleti vyenye lebo za QR, vipande vyenye misimbo A, B na C, Arusha"}
 
 ::: {.right}
 ::: {.flow .vertical}

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -233,7 +233,7 @@ Las redes de mejoramiento acuerdan qué pueden evaluar los agricultores en finca
 ::: {.step}
 [Plantilla]{.chev}
 
-Construida en ClimMob en inglés, con términos de la Crop Ontology
+Construida como plantilla de ensayo en inglés, con términos de la Crop Ontology
 :::
 
 ::: {.step}
@@ -259,7 +259,7 @@ Zenodo guarda las versiones y da la cita
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Empiece con GloMIP, las características de los perfiles de producto objetivo. Acuerde con las redes de mejoramiento, como CGIAR Breeding for Tomorrow, qué pueden evaluar los agricultores en finca. Construya y cure la plantilla en ClimMob, con el inglés como idioma base. La Crop Ontology une los términos de ClimMob con los del Enterprise Breeding System, para que los datos se puedan integrar. Traduzca y cure. La API de ClimMob genera el PDF, publicado en ClimMob.net/blog. Zenodo archiva cada versión y da una cita formal.
+Empiece con GloMIP, las características de los perfiles de producto objetivo. Acuerde con las redes de mejoramiento, como CGIAR Breeding for Tomorrow, qué pueden evaluar los agricultores en finca. Construya y cure la plantilla en la plataforma de ensayos, con el inglés como idioma base. La Crop Ontology une los términos de ClimMob con los del Enterprise Breeding System, para que los datos se puedan integrar. Traduzca y cure. La API de ClimMob genera el PDF, publicado en ClimMob.net/blog. Zenodo archiva cada versión y da una cita formal.
 :::
 
 ## Protocolos publicados en Zenodo
@@ -269,13 +269,13 @@ Empiece con GloMIP, las características de los perfiles de producto objetivo. A
 
 - Un DOI para cada protocolo de cultivo
 - Cada autor reconocido por su rol
-- Generado a partir de la plantilla de ClimMob
+- Generado a partir de la plantilla del ensayo
 :::
 
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-El protocolo no es solo un documento. Las redes de mejoramiento acuerdan primero qué medir en finca, eso se codifica como plantilla de ClimMob, las variables se vinculan con la Crop Ontology, y el PDF se genera desde la plantilla. El PDF es una vista de un modelo de datos estandarizado. Investigadores, curador de datos, gestor de datos y editor aparecen cada uno con su rol.
+El protocolo no es solo un documento. Las redes de mejoramiento acuerdan primero qué medir en finca, eso se codifica como plantilla de ensayo, las variables se vinculan con la Crop Ontology, y el PDF se genera desde la plantilla. El PDF es una vista de un modelo de datos estandarizado. Investigadores, curador de datos, gestor de datos y editor aparecen cada uno con su rol.
 :::
 
 ## Una variedad, tres nombres
@@ -314,7 +314,7 @@ El protocolo no es solo un documento. Las redes de mejoramiento acuerdan primero
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
 ::: notes
-Ejemplo de yuca. La Crop Ontology da a cada variable de los mejoradores un identificador único. ClimMob y los sistemas de mejoramiento describen las observaciones con las mismas definiciones de características y mantienen sus propios métodos y escalas.
+Ejemplo de yuca. La Crop Ontology da a cada variable de los mejoradores un identificador único. La plataforma de ensayos y los sistemas de mejoramiento describen las observaciones con las mismas definiciones de características y mantienen sus propios métodos y escalas.
 :::
 
 ## Información de identificación personal {.iconcards}
@@ -337,7 +337,7 @@ Nombres, números de teléfono, correo electrónico, coordenadas GPS
 :::
 
 ::: {.card .alt}
-[Cómo la protege ClimMob]{.ch}
+[Cómo la protege la plataforma]{.ch}
 
 ::: {.ico}
 ![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}

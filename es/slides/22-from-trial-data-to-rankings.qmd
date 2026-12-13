@@ -1,13 +1,15 @@
 ---
-title: "De ClimMob a las clasificaciones"
-description: "Obtener los datos de ClimMob o de tricot-data, convertir la mejor y la peor en clasificaciones, y verificarlas antes de ajustar el modelo"
+title: "De los datos del ensayo a las clasificaciones"
+description: "Obtener los datos de un proyecto de ensayo o de tricot-data, convertir la mejor y la peor en clasificaciones, y verificarlas antes de ajustar el modelo"
+aliases:
+  - 22-from-climmob-to-rankings.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-36.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
-source: slides/22-from-climmob-to-rankings.qmd
-source-commit: 40cb9d8
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: c31678b
 translation: draft
 ---
 
@@ -235,7 +237,7 @@ Un proyecto de ClimMob solo puede tener una pregunta con el código overall. Las
 
 ## Práctica {.split}
 
-![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Paquetes de degustación de chocolate con etiquetas QR de ClimMob, trozos codificados A, B y C, Arusha"}
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Paquetes de degustación de chocolate con etiquetas QR, trozos codificados A, B y C, Arusha"}
 
 ::: {.right}
 ::: {.flow .vertical}

@@ -1,7 +1,7 @@
 ---
 title: "Organiser un atelier"
 source: facilitate.qmd
-source-commit: c32fc1a
+source-commit: c31678b
 translation: draft
 ---
 
@@ -20,7 +20,7 @@ translation: draft
 | Durée | À garder |
 |---|---|
 | Une demi-journée | 01, 03, 05 et un groupe de travail par culture |
-| Deux jours | Comprendre et Cadrer, avec une séance ClimMob |
+| Deux jours | Comprendre et Cadrer, avec une séance sur les outils numériques |
 | Quatre jours | Toutes les séances en trois jours, et une demi-journée de planification pour les équipes de projet |
 | Atelier Analyser | Séances 20 à 25 en une journée après le premier essai, et une deuxième journée facultative sur l'essai de l'équipe |
 | Cours complet pour étudiants | Une semaine de conception et d'analyse, et une deuxième semaine facultative pour un projet sur un essai de tricot-data |

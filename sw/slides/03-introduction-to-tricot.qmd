@@ -1,13 +1,13 @@
 ---
 title: "Utangulizi wa mbinu ya tricot"
-description: "Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya ClimMob"
+description: "Ulinganisho wa mitatu, vitalu pungufu, wakulima kama wanasayansi raia na nafasi ya zana za kidijitali"
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tanzania-28.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 671bf54
+source-commit: c31678b
 translation: draft
 ---
 
@@ -69,7 +69,7 @@ Wazo hili linatoka kwa van Etten (2011), aliyependekeza kushirikisha umati katik
 ![](../../assets/img/figures/03/tricot-workflow.sw.svg){.full-fig fig-alt="Mtiririko wa tricot kutoka usanifu hadi mrejesho"}
 
 ::: notes
-Sanifu ndani ya ClimMob, ongeza chaguo, na acha ClimMob igawe chaguo tatu kwa kila shamba kwa uwiano. Vifurushi visivyo na majina huenda kwa wakulima waliosajiliwa, ambao hulima jaribio na kupanga chaguo kwa daraja. ClimMob huunganisha upangaji huo na data nyingine, na matokeo hurudi kwa kila mkulima, anayejifunza chaguo gani lilikuwa A, B na C.
+Sanifu jaribio kwenye jukwaa la kidijitali, ongeza chaguo, na acha jukwaa ligawe chaguo tatu kwa kila shamba kwa uwiano. Vifurushi visivyo na majina huenda kwa wakulima waliosajiliwa, ambao hulima jaribio na kupanga chaguo kwa daraja. Jukwaa huunganisha upangaji huo na data nyingine, na matokeo hurudi kwa kila mkulima, anayejifunza chaguo gani lilikuwa A, B na C.
 :::
 
 ## Usanifu wa vitalu pungufu
@@ -164,7 +164,7 @@ Kama ligi, hakuna shamba linalojaribu kila chaguo, lakini matokeo yote huungana 
 
 [Picha: Neil Palmer]{.credit}
 
-## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Vifurushi vitatu vya mbegu vya ClimMob vyenye misimbo ya QR"}
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Vifurushi vitatu vya mbegu vyenye misimbo ya QR"}
 
 [Picha: Neil Palmer]{.credit}
 

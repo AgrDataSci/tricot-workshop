@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -233,7 +233,7 @@ Mitandao ya uzalishaji inakubaliana kile ambacho wakulima wanaweza kutathmini sh
 ::: {.step}
 [Kiolezo]{.chev}
 
-Kimejengwa ndani ya ClimMob kwa Kiingereza, kwa istilahi za Crop Ontology
+Kimejengwa kama kiolezo cha jaribio kwa Kiingereza, kwa istilahi za Crop Ontology
 :::
 
 ::: {.step}
@@ -259,7 +259,7 @@ Zenodo huhifadhi matoleo na hutoa nukuu
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Anza na GloMIP, sifa zilizo katika wasifu wa bidhaa lengwa. Kubaliana na mitandao ya uzalishaji, kama CGIAR Breeding for Tomorrow, kile ambacho wakulima wanaweza kutathmini shambani. Jenga na hakiki kiolezo ndani ya ClimMob, Kiingereza kikiwa lugha ya msingi. Crop Ontology huunganisha istilahi za ClimMob na za Enterprise Breeding System, ili data ziweze kuunganishwa. Tafsiri na hakiki. API ya ClimMob hutengeneza PDF, inayochapishwa kwenye ClimMob.net/blog. Zenodo huhifadhi kila toleo na hutoa nukuu rasmi.
+Anza na GloMIP, sifa zilizo katika wasifu wa bidhaa lengwa. Kubaliana na mitandao ya uzalishaji, kama CGIAR Breeding for Tomorrow, kile ambacho wakulima wanaweza kutathmini shambani. Jenga na hakiki kiolezo kwenye jukwaa la majaribio, Kiingereza kikiwa lugha ya msingi. Crop Ontology huunganisha istilahi za ClimMob na za Enterprise Breeding System, ili data ziweze kuunganishwa. Tafsiri na hakiki. API ya ClimMob hutengeneza PDF, inayochapishwa kwenye ClimMob.net/blog. Zenodo huhifadhi kila toleo na hutoa nukuu rasmi.
 :::
 
 ## Itifaki zilizochapishwa kwenye Zenodo
@@ -269,13 +269,13 @@ Anza na GloMIP, sifa zilizo katika wasifu wa bidhaa lengwa. Kubaliana na mitanda
 
 - DOI kwa kila itifaki ya zao
 - Kila mwandishi anatambuliwa kwa jukumu lake
-- Imetengenezwa kutoka kiolezo cha ClimMob
+- Imetengenezwa kutoka kiolezo cha jaribio
 :::
 
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Itifaki si hati tu. Mitandao ya uzalishaji kwanza hukubaliana kipimwe nini shambani, hilo huwekwa kama kiolezo cha ClimMob, vigezo huunganishwa kupitia Crop Ontology, na PDF hutengenezwa kutoka kiolezo. PDF ni mtazamo mmoja wa modeli ya data iliyosanifishwa. Watafiti, mhakiki wa data, msimamizi wa data na mhariri kila mmoja anaonekana na jukumu lake.
+Itifaki si hati tu. Mitandao ya uzalishaji kwanza hukubaliana kipimwe nini shambani, hilo huwekwa kama kiolezo cha jaribio, vigezo huunganishwa kupitia Crop Ontology, na PDF hutengenezwa kutoka kiolezo. PDF ni mtazamo mmoja wa modeli ya data iliyosanifishwa. Watafiti, mhakiki wa data, msimamizi wa data na mhariri kila mmoja anaonekana na jukumu lake.
 :::
 
 ## Aina moja, majina matatu
@@ -314,7 +314,7 @@ Itifaki si hati tu. Mitandao ya uzalishaji kwanza hukubaliana kipimwe nini shamb
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
 ::: notes
-Mfano wa muhogo. Crop Ontology hupa kila kigezo cha wazalishaji kitambulisho cha kipekee. ClimMob na mifumo ya uzalishaji huelezea uchunguzi kwa ufafanuzi uleule wa sifa huku zikibaki na mbinu na vipimo vyao.
+Mfano wa muhogo. Crop Ontology hupa kila kigezo cha wazalishaji kitambulisho cha kipekee. Jukwaa la majaribio na mifumo ya uzalishaji huelezea uchunguzi kwa ufafanuzi uleule wa sifa huku zikibaki na mbinu na vipimo vyao.
 :::
 
 ## Taarifa binafsi zinazomtambulisha mtu {.iconcards}
@@ -337,7 +337,7 @@ Majina, namba za simu, barua pepe, viwianishi vya GPS
 :::
 
 ::: {.card .alt}
-[ClimMob inavyozilinda]{.ch}
+[Jukwaa linavyozilinda]{.ch}
 
 ::: {.ico}
 ![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}

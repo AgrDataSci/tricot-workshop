@@ -1,13 +1,15 @@
 ---
-title: "Do ClimMob aos rankings"
-description: "Obter os dados do ClimMob ou do tricot-data, transformar a melhor e a pior em rankings, e verificá-los antes de ajustar o modelo"
+title: "Dos dados do ensaio aos rankings"
+description: "Obter os dados de um projeto de ensaio ou do tricot-data, transformar a melhor e a pior em rankings, e verificá-los antes de ajustar o modelo"
+aliases:
+  - 22-from-climmob-to-rankings.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/benin-36.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
-source: slides/22-from-climmob-to-rankings.qmd
-source-commit: 40cb9d8
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: c31678b
 translation: draft
 ---
 
@@ -235,7 +237,7 @@ Um projeto do ClimMob só pode ter uma pergunta com o código overall. As pergun
 
 ## Prática {.split}
 
-![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Pacotes de degustação de chocolate com etiquetas QR do ClimMob, pedaços codificados A, B e C, Arusha"}
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Pacotes de degustação de chocolate com etiquetas QR, pedaços codificados A, B e C, Arusha"}
 
 ::: {.right}
 ::: {.flow .vertical}

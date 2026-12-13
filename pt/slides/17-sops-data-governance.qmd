@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/17-sops-data-governance.qmd
-source-commit: a30ad01
+source-commit: c31678b
 translation: draft
 ---
 
@@ -233,7 +233,7 @@ As redes de melhoramento acordam o que os agricultores podem avaliar na propried
 ::: {.step}
 [Modelo]{.chev}
 
-Construído no ClimMob em inglês, com termos da Crop Ontology
+Construído como modelo de ensaio em inglês, com termos da Crop Ontology
 :::
 
 ::: {.step}
@@ -259,7 +259,7 @@ O Zenodo guarda as versões e dá a citação
 [Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-Comece pelo GloMIP, as características dos perfis de produto-alvo. Acorde com as redes de melhoramento, como o CGIAR Breeding for Tomorrow, o que os agricultores podem avaliar na propriedade. Construa e revise o modelo no ClimMob, com o inglês como língua base. A Crop Ontology liga os termos do ClimMob aos do Enterprise Breeding System, para que os dados possam ser integrados. Traduza e revise. A API do ClimMob gera o PDF, publicado no ClimMob.net/blog. O Zenodo arquiva cada versão e dá uma citação formal.
+Comece pelo GloMIP, as características dos perfis de produto-alvo. Acorde com as redes de melhoramento, como o CGIAR Breeding for Tomorrow, o que os agricultores podem avaliar na propriedade. Construa e revise o modelo na plataforma de ensaios, com o inglês como língua base. A Crop Ontology liga os termos do ClimMob aos do Enterprise Breeding System, para que os dados possam ser integrados. Traduza e revise. A API do ClimMob gera o PDF, publicado no ClimMob.net/blog. O Zenodo arquiva cada versão e dá uma citação formal.
 :::
 
 ## Protocolos publicados no Zenodo
@@ -269,13 +269,13 @@ Comece pelo GloMIP, as características dos perfis de produto-alvo. Acorde com a
 
 - Um DOI para cada protocolo de cultura
 - Cada autor creditado pelo seu papel
-- Gerado a partir do modelo do ClimMob
+- Gerado a partir do modelo do ensaio
 :::
 
 [Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
 
 ::: notes
-O protocolo não é só um documento. As redes de melhoramento primeiro acordam o que medir na propriedade, isso vira um modelo do ClimMob, as variáveis são ligadas pela Crop Ontology, e o PDF é gerado a partir do modelo. O PDF é uma vista de um modelo de dados padronizado. Pesquisadores, curador de dados, gestor de dados e editor aparecem cada um com seu papel.
+O protocolo não é só um documento. As redes de melhoramento primeiro acordam o que medir na propriedade, isso vira um modelo de ensaio, as variáveis são ligadas pela Crop Ontology, e o PDF é gerado a partir do modelo. O PDF é uma vista de um modelo de dados padronizado. Pesquisadores, curador de dados, gestor de dados e editor aparecem cada um com seu papel.
 :::
 
 ## Uma variedade, três nomes
@@ -314,7 +314,7 @@ O protocolo não é só um documento. As redes de melhoramento primeiro acordam 
 [Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
 
 ::: notes
-Exemplo da mandioca. A Crop Ontology dá a cada variável dos melhoristas um identificador único. O ClimMob e os sistemas de melhoramento descrevem as observações com as mesmas definições de características, mantendo seus próprios métodos e escalas.
+Exemplo da mandioca. A Crop Ontology dá a cada variável dos melhoristas um identificador único. A plataforma de ensaios e os sistemas de melhoramento descrevem as observações com as mesmas definições de características, mantendo seus próprios métodos e escalas.
 :::
 
 ## Informações pessoais identificáveis {.iconcards}
@@ -337,7 +337,7 @@ Nomes, números de telefone, e-mail, coordenadas GPS
 :::
 
 ::: {.card .alt}
-[Como o ClimMob as protege]{.ch}
+[Como a plataforma as protege]{.ch}
 
 ::: {.ico}
 ![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}

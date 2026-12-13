@@ -2,7 +2,7 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: 5b7fc39
+source-commit: c31678b
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-05.jpg
@@ -57,7 +57,7 @@ Kutoka matatizo yaliyothibitishwa hadi maswali ya utafiti
 ::: {.step}
 [Kusanifu]{.chev}
 
-ClimMob, usanifu wa jaribio, itifaki za dodoso na usimamizi wa data
+Usanifu wa jaribio, zana za kidijitali, itifaki za dodoso na usimamizi wa data
 :::
 
 ::: {.step}
@@ -126,7 +126,7 @@ Turubai ya kesi ndiyo uzi unaounganisha warsha nzima. Timu hujaza sehemu moja ba
 
 ::: {.right}
 - Vikundi kwa zao, wakulima na wataalamu pamoja
-- Kujifunza kwa vitendo, kwa data halisi ndani ya ClimMob
+- Kujifunza kwa vitendo, kwa data halisi
 :::
 
 [Picha: Kauê de Sousa]{.credit .left}

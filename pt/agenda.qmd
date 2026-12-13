@@ -2,7 +2,7 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: c32fc1a
+source-commit: c31678b
 translation: draft
 ---
 
@@ -57,9 +57,9 @@ Três programas usam as mesmas sessões. Escolha um na tabela e abra a sua aba a
 
 | Horário | Sessão | Responsável | Slides |
 |---|---|---|---|
-| 09:00 | Introdução ao ClimMob | FacilitadorOficina | [abrir](slides/14-introduction-to-climmob.qmd) |
-| 09:30 | Planejamento do ensaio no ClimMob | FacilitadorOficina | [abrir](slides/15-trial-design-on-climmob.qmd) |
-| 10:35 | ClimMob avançado, planejamento e operação | FacilitadorOficina | [abrir](slides/16-climmob-advanced.qmd) |
+| 09:00 | Ferramentas digitais para ensaios tricot | FacilitadorOficina | [abrir](slides/14-digital-tools-for-tricot.qmd) |
+| 09:30 | Planejamento do ensaio, na prática | FacilitadorOficina | [abrir](slides/15-trial-design-hands-on.qmd) |
+| 10:35 | Planejamento avançado e operação | FacilitadorOficina | [abrir](slides/16-advanced-design-and-operations.qmd) |
 | 11:10 | Padrões de dados, só os dados necessários e governança | FacilitadorOficina, líderes de projeto | [abrir](slides/17-sops-data-governance.qmd) |
 | 11:45 | Os bens comuns dos ensaios na propriedade | FacilitadorOficina | [abrir](slides/18-on-farm-testing-commons.qmd) |
 | 13:30 | tricot na prática II. Avaliação de plantas ou produtos alimentares | FacilitadorOficina | [abrir](slides/19-tricot-in-practice-evaluation.qmd) |
@@ -85,7 +85,7 @@ Planejamento do projeto e avaliação da oficina, só para as equipes do projeto
 |---|---|---|---|
 | 09:00 | Preparar um projeto de análise | FacilitadorOficina | [abrir](slides/20-analysis-project-setup.qmd) |
 | 09:45 | O modelo de Plackett-Luce | FacilitadorOficina | [abrir](slides/21-plackett-luce-model.qmd) |
-| 10:45 | Do ClimMob aos rankings | FacilitadorOficina | [abrir](slides/22-from-climmob-to-rankings.qmd) |
+| 10:45 | Dos dados do ensaio aos rankings | FacilitadorOficina | [abrir](slides/22-from-trial-data-to-rankings.qmd) |
 | 13:30 | Quais opções, e quais características | FacilitadorOficina | [abrir](slides/23-which-varieties-which-traits.qmd) |
 | 14:30 | Quem prefere o quê, e onde | FacilitadorOficina | [abrir](slides/24-who-prefers-what-and-where.qmd) |
 | 15:40 | Análise sem código no R-Instat | FacilitadorOficina | [abrir](slides/25-analysis-in-r-instat.qmd) |

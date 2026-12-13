@@ -2,7 +2,7 @@
 title: "Objetivos del taller y el proceso de diseño"
 description: "Por qué el taller es un proceso de diseño con tricot integrado, y con qué se va cada equipo"
 source: slides/01-workshop-objectives.qmd
-source-commit: 5b7fc39
+source-commit: c31678b
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/ecuador-workshop-05.jpg
@@ -57,7 +57,7 @@ De problemas validados a preguntas de investigación
 ::: {.step}
 [Diseñar]{.chev}
 
-ClimMob, diseño del ensayo, protocolos de encuesta y gobernanza de datos
+Diseño del ensayo, herramientas digitales, protocolos de encuesta y gobernanza de datos
 :::
 
 ::: {.step}
@@ -126,7 +126,7 @@ El lienzo del caso es el hilo conductor del taller. Los equipos llenan un bloque
 
 ::: {.right}
 - Grupos por cultivo, agricultores y personal técnico juntos
-- Aprender haciendo, con datos reales en ClimMob
+- Aprender haciendo, con datos reales
 :::
 
 [Foto: Kauê de Sousa]{.credit .left}

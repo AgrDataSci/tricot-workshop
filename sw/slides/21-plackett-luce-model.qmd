@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: bb1d04f
+source-commit: c31678b
 translation: draft
 ---
 
@@ -94,13 +94,13 @@ Ripoti thamani ya logi ikilinganishwa na kigezo pamoja na makosa sanifu ya karib
 ::: {.right}
 - Shamba hujaribu machaguo matatu kati ya mengi
 - Kila jozi hukutana kwenye shamba fulani
-- ClimMob husawazisha nani hukutana na nani
+- Usanifu husawazisha nani hukutana na nani
 :::
 
-[Mchoro · [Usanifu wa jaribio ndani ya ClimMob, kipindi 15](15-trial-design-on-climmob.qmd) · [Ukaguzi wa usanifu katika kumbukumbu ya maamuzi kuhusu upangaji (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+[Mchoro · [Usanifu wa jaribio, kipindi 15](15-trial-design-hands-on.qmd) · [Ukaguzi wa usanifu katika kumbukumbu ya maamuzi kuhusu upangaji (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
 
 ::: notes
-Usanifu wa kawaida huweka kila chaguo katika kila kitalu. Kwa machaguo kumi au zaidi hilo haliwezekani shambani, kwa hiyo tricot inampa kila shamba kitalu pungufu cha machaguo matatu. Kila chaguo linakwenda kwenye idadi sawa ya mashamba, na kila jozi ya machaguo hukutana kwenye takriban idadi sawa ya mashamba, kwa hiyo kila ulinganisho una usahihi unaokaribiana. Slaidi inayofuata inaonyesha mtandao ambao vitalu hivi hujenga. Kipindi 15 kinaonyesha jinsi ClimMob inavyopanga vifurushi kwa nasibu.
+Usanifu wa kawaida huweka kila chaguo katika kila kitalu. Kwa machaguo kumi au zaidi hilo haliwezekani shambani, kwa hiyo tricot inampa kila shamba kitalu pungufu cha machaguo matatu. Kila chaguo linakwenda kwenye idadi sawa ya mashamba, na kila jozi ya machaguo hukutana kwenye takriban idadi sawa ya mashamba, kwa hiyo kila ulinganisho una usahihi unaokaribiana. Slaidi inayofuata inaonyesha mtandao ambao vitalu hivi hujenga. Kipindi 15 kinaonyesha jinsi jukwaa linavyopanga vifurushi kwa nasibu.
 :::
 
 ## Upangaji wote huungana katika mtandao mmoja {.gslide}
@@ -110,7 +110,7 @@ Usanifu wa kawaida huweka kila chaguo katika kila kitalu. Kwa machaguo kumi au z
 [Aina za mchicha, majaribio matatu ya tricot yameunganishwa, kwa hiyo mtandao haujasawazishwa]{.cite}
 
 ::: notes
-Kila mstari ni jozi ya machaguo yaliyokutana kwenye shamba moja. Modeli inahitaji mtandao uliounganika, ili kila chaguo liweze kulinganishwa na mengine yote kupitia mnyororo wa mashamba. Ugawaji wa nasibu ndani ya ClimMob hujenga mtandao uliounganika na uliosawazishwa kwa jaribio moja. Kuunganisha majaribio kunaweza kuvunja usawa, kama hapa.
+Kila mstari ni jozi ya machaguo yaliyokutana kwenye shamba moja. Modeli inahitaji mtandao uliounganika, ili kila chaguo liweze kulinganishwa na mengine yote kupitia mnyororo wa mashamba. Ugawaji wa nasibu hujenga mtandao uliounganika na uliosawazishwa kwa jaribio moja. Kuunganisha majaribio kunaweza kuvunja usawa, kama hapa.
 :::
 
 ## Modeli inachukulia nini {.gslide}

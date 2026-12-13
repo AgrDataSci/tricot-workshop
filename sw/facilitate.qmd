@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: c32fc1a
+source-commit: c31678b
 translation: draft
 ---
 
@@ -20,7 +20,7 @@ translation: draft
 | Muda | Kubaki na |
 |---|---|
 | Nusu siku | 01, 03, 05 na kikundi kimoja cha kazi kwa zao |
-| Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha ClimMob |
+| Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha zana za kidijitali |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
 | Warsha ya Kuchambua | Vipindi 20 hadi 25 kwa siku moja baada ya jaribio la kwanza, na siku ya pili ya hiari kwa jaribio la timu |
 | Kozi kamili kwa wanafunzi | Wiki moja ya usanifu na uchambuzi, na wiki ya pili ya hiari kwa mradi kwenye jaribio kutoka tricot-data |
