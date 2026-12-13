@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c22d4c4
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -281,7 +281,11 @@ Les sélectionneurs considèrent parfois un essai comme raté quand l'agriculteu
 
 ## Les agriculteurs font des observations simples sur différents critères {.figonly}
 
-![](../../assets/img/figures/03/observation-card.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation remplie, étape 1 après 30 jours, lot FR-35. L'agriculteur a entouré C pour le meilleur feuillage, A pour le pire feuillage, B pour le meilleur enroulement et C pour le pire enroulement"}
+![](../../assets/img/figures/03/observation-card.fr.svg){.full-fig style="max-height: 640px" fig-alt="Fiche d'observation remplie, étape 1 après 30 jours, lot FR-35. L'agriculteur a entouré C pour la meilleure vigueur, A pour la pire, B pour le meilleur port de la plante et C pour le pire"}
+
+::: notes
+La vigueur, c'est la force de croissance des plantes. Le port indique si le haricot grimpe ou reste nain, et il n'a pas de meilleur absolu. Les agriculteurs qui cultivent le haricot dans la milpa, avec le maïs comme tuteur, préfèrent les types grimpants, d'autres préfèrent les types nains. Chaque agriculteur marque le meilleur et le pire selon son propre usage, c'est pourquoi les préférences peuvent se séparer par groupe d'usagers (session 24).
+:::
 
 ## Collecte des données
 

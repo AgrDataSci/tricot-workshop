@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c22d4c4
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -281,7 +281,11 @@ Melhoristas às vezes consideram um ensaio perdido quando o agricultor o plantou
 
 ## Os agricultores fazem observações simples para diferentes critérios {.figonly}
 
-![](../../assets/img/figures/03/observation-card.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação preenchido, etapa 1 após 30 dias, pacote FR-35. O agricultor circulou C para o melhor desenvolvimento das folhas, A para o pior, B para o melhor enrolamento e C para o pior"}
+![](../../assets/img/figures/03/observation-card.pt.svg){.full-fig style="max-height: 640px" fig-alt="Cartão de observação preenchido, etapa 1 após 30 dias, pacote FR-35. O agricultor circulou C para o melhor vigor, A para o pior, B para o melhor hábito de crescimento e C para o pior"}
+
+::: notes
+O vigor é a força com que as plantas crescem. O hábito de crescimento indica se o feijão é trepador ou de moita, e não tem um melhor único. Agricultores que plantam feijão na milpa, com o milho como tutor, preferem os trepadores, enquanto outros preferem os de moita. Cada agricultor marca o melhor e o pior para o seu próprio uso, por isso as preferências podem se dividir por grupo de usuários (sessão 24).
+:::
 
 ## Coleta de dados
 

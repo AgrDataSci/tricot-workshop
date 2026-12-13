@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: c22d4c4
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -281,7 +281,11 @@ Wazalishaji wa mbegu wakati mwingine huhesabu jaribio kuwa limeshindwa mkulima a
 
 ## Wakulima hufanya uchunguzi rahisi kwa vigezo tofauti {.figonly}
 
-![](../../assets/img/figures/03/observation-card.sw.svg){.full-fig style="max-height: 640px" fig-alt="Kadi ya uchunguzi iliyojazwa, hatua ya 1 baada ya siku 30, kifurushi FR-35. Mkulima alizungushia C kwa ukuaji bora wa majani, A kwa ukuaji duni, B kwa bora katika kujizungusha na C kwa duni"}
+![](../../assets/img/figures/03/observation-card.sw.svg){.full-fig style="max-height: 640px" fig-alt="Kadi ya uchunguzi iliyojazwa, hatua ya 1 baada ya siku 30, kifurushi FR-35. Mkulima alizungushia C kwa nguvu bora ya mmea, A kwa nguvu duni, B kwa tabia bora ya ukuaji na C kwa tabia duni"}
+
+::: notes
+Nguvu ya mmea ni jinsi mimea inavyokua kwa nguvu. Tabia ya ukuaji ni kama maharagwe yanapanda juu au yanabaki mafupi, na haina bora moja. Wakulima wanaopanda maharagwe katika milpa, mahindi yakiwa kiegemezo, hupendelea aina zinazopanda, wengine hupendelea aina fupi. Kila mkulima huweka bora na duni kwa matumizi yake mwenyewe, ndiyo maana mapendeleo yanaweza kutofautiana kwa kundi la watumiaji (kipindi 24).
+:::
 
 ## Ukusanyaji wa data
 

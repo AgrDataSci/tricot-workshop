@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: c31678b
+source-commit: d0a6b43
 translation: draft
 ---
 
@@ -20,11 +20,11 @@ translation: draft
 ## Una respuesta, una clasificación {.figtext}
 
 ::: {.fig}
-![](../../assets/img/figures/03/observation-card.es.svg){fig-alt="Tarjeta de observación del paquete FR-35. Mejor desarrollo foliar C, peor A. Mejor enredamiento B, peor C."}
+![](../../assets/img/figures/03/observation-card.es.svg){fig-alt="Tarjeta de observación del paquete FR-35. Mejor vigor C, peor A. Mejor hábito de crecimiento B, peor C."}
 :::
 
 ::: {.right}
-- Mejor desarrollo foliar C, peor A
+- El mejor vigor es C, el peor es A
 - Entonces B queda en el medio
 - $C \succ B \succ A$, una clasificación completa de las tres
 :::
