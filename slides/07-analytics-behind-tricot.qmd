@@ -8,6 +8,40 @@ title-slide-attributes:
   data-credit: "Photo: Kauê de Sousa"
 ---
 
+## A user evaluation, like market research
+
+::: {.cards}
+
+::: {.card}
+[Sparse data works]{.ch}
+
+- Netflix never asks you to rate its catalogue
+- A few ratings per user feed its recommendations
+:::
+
+::: {.card}
+[Significance is not a decision]{.ch}
+
+- p < 0.05 is a convention
+- Report effects and their uncertainty
+:::
+
+::: {.card .alt}
+[Adoption is the test]{.ch}
+
+- Old varieties stay in fields
+- Aim for varieties farmers take up
+:::
+
+:::
+
+[[Koren et al. 2009](https://doi.org/10.1109/MC.2009.263) · [van Etten et al. 2019](https://doi.org/10.1073/pnas.1813720116) · [Amrhein et al. 2019](https://doi.org/10.1038/d41586-019-00857-9) · [Atlin et al. 2017](https://doi.org/10.1016/j.gfs.2017.01.008)]{.cite}
+
+::: notes
+tricot is a user evaluation, closer to market research than to a station trial. Recommender systems such as the one behind the Netflix Prize learn from a few ratings per person, never from everyone rating everything (Koren et al. 2009). tricot works the same way, with three options per farm. Pooled, 12,409 farmer-managed plots produced variety recommendations that differed from earlier ones (van Etten et al. 2019). Rigour still matters, but in the design, the sample and the honesty of the uncertainty, not in a single threshold. More than 800 scientists signed a call to retire statistical significance as a bright line (Amrhein et al. 2019). The test that counts is adoption. Farmers in the developing world often grow old varieties, and breeding and seed systems should aim for varieties developed in the last ten years (Atlin et al. 2017).
+:::
+
+
 ## From partial rankings to one scale {.split}
 
 ![](../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="From partial rankings to one scale"}
