@@ -3,12 +3,12 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: 9da5b85
+source-commit: 44a60b3
 translation: draft
 ---
 
-![](../assets/img/photos/honduras-farmer-plots.jpg){.hero style="object-position: center 25%" fig-alt="Um agricultor segura um cartão de observação entre parcelas de feijão marcadas A, B e C em Honduras"}
-[Foto: Jonathan Steinke]{.hero-credit}
+![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Colagem de cinco fotos, um mercado visto de cima, agricultores com amaranto no Benin, uma caminhada num arrozal na Colômbia, uma agricultora e uma recenseadora na Tanzânia, e agricultores lendo seus resultados em Honduras"}
+[Fotos: Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Tradução preliminar, em revisão. A versão em inglês é a referência. Os recursos externos marcados EN estão em inglês.

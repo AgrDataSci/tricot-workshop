@@ -3,12 +3,12 @@ title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et
 subtitle: "Un atelier fondé sur l'approche tricot"
 toc: false
 source: index.qmd
-source-commit: 9da5b85
+source-commit: 44a60b3
 translation: draft
 ---
 
-![](../assets/img/photos/honduras-farmer-plots.jpg){.hero style="object-position: center 25%" fig-alt="Un agriculteur tient une fiche d'observation parmi des parcelles de haricot marquées A, B et C au Honduras"}
-[Photo : Jonathan Steinke]{.hero-credit}
+![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Collage de cinq photos, un marché vu d'en haut, des agriculteurs avec de l'amarante au Bénin, une marche dans une rizière en Colombie, une agricultrice et une enquêtrice en Tanzanie, et des agriculteurs qui lisent leurs résultats au Honduras"}
+[Photos : Krishnasis Ghosh (CC BY), Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
 Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par la mention EN sont en anglais.
