@@ -15,7 +15,7 @@ The course follows the path of a trial with users. Students start from a case, d
 
 | Part | Sessions | Content |
 |---|---|---|
-| Understand | 01 to 06 | Participation in crop improvement, the tricot approach, lessons learned, the problem behind the problem, a tasting exercise |
+| Understand | 01 to 06 | Participation in crop improvement, the tricot approach, lessons learned, reframing the problem, a tasting exercise |
 | Frame | 07 to 13 | Results and decisions, what tricot can test, trial objectives, research questions, budgets |
 | Choose and design | 14 to 19 | Trial design on a digital platform, data standards and governance, FAIR data, the on-farm testing commons, an evaluation exercise |
 | Analyse | 20 to 25 | A project-oriented workflow, the Plackett-Luce model, rankings from trial data, options and traits, user groups, climate and pooled trials, R-Instat |
@@ -56,7 +56,7 @@ The student can
 
 ## Teaching and working methods
 
-Short lectures, working groups by crop where teams work on their own cases, hands-on exercises on tested use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), and, in week 2, a project on a public trial from [tricot-data](https://github.com/AgrDataSci/tricot-data).
+Short lectures, working groups where teams work on their own cases, hands-on exercises on tested use cases of [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows), and, in week 2, a project on a public trial from [tricot-data](https://github.com/AgrDataSci/tricot-data).
 
 ## Prerequisites and software
 

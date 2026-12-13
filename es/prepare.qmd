@@ -1,7 +1,7 @@
 ---
 title: "Antes del taller"
 source: prepare.qmd
-source-commit: c31678b
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -31,7 +31,7 @@ Siete módulos cortos. Todos los videos están en la [carpeta del curso](https:/
 
 ## Su caso
 
-Cada equipo por cultivo y país trae un resumen de una página.
+Cada equipo por caso y país trae un resumen de una página.
 
 - Cultivo y zona objetivo
 - Usuarios objetivo

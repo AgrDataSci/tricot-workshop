@@ -1,0 +1,189 @@
+---
+title: "Explorar el espacio de soluciones"
+description: "Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación, en Grupos de trabajo II"
+aliases:
+  - 12-working-groups-by-crop-ii.html
+  - 12-crop-rooms-II.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Kauê de Sousa"
+source: slides/12-exploring-the-solution-space.qmd
+source-commit: fa748f3
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Mapear las opciones juntos.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## Cuatro categorías para un problema
+
+::: {.cards .two}
+
+::: {.card}
+[Variedades]{.ch}
+
+Mejoramiento, semilla
+:::
+
+::: {.card}
+[Manejo]{.ch}
+
+Distanciamiento, fertilidad, árboles
+:::
+
+::: {.card}
+[Poscosecha]{.ch}
+
+Secado, almacenamiento, cocción
+:::
+
+::: {.card}
+[Mercados]{.ch}
+
+Compradores, precios, sistemas de semillas
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard y sus colegas revisan cómo diseñar sistemas de cultivo con los agricultores, desde cero o paso a paso. Ronner y sus colegas codiseñaron una canasta de opciones de frijol voluble con agricultores en Uganda durante tres ciclos de demostración, evaluación y rediseño. Las puntuaciones de los agricultores no siempre siguieron al rendimiento, porque juzgaban con varios criterios.
+:::
+
+## La tarea (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Replantear el problema
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Mapear y clasificar opciones
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Características que los agricultores pueden juzgar
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Pregunta de investigación
+:::
+
+:::
+
+[[Guía del grupo y hoja de trabajo (PDF)](../../guides/working-groups-II.es.pdf)]{.lead}
+
+## Características y G×E
+
+::: {.cards}
+
+::: {.card}
+[Suelen cambiar]{.ch}
+
+- Sequía y calor
+- Enfermedades
+- Madurez
+- Rendimiento
+:::
+
+::: {.card .alt}
+[Suelen ser estables]{.ch}
+
+- Color
+- Tamaño de semilla
+- Sabor
+- Comerciabilidad
+:::
+
+:::
+
+## No mejore para cada segmento
+
+::: {.cards}
+
+::: {.card}
+[Mapear]{.ch}
+
+Agricultores, procesadoras, comerciantes y consumidores del cultivo
+:::
+
+::: {.card}
+[Elegir]{.ch}
+
+Los segmentos que más pesan para el impacto
+:::
+
+::: {.card}
+[Vigilar]{.ch}
+
+Las características que los demás segmentos no pueden perder
+:::
+
+:::
+
+[Un solo programa no puede servir a todos los segmentos.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, de McGuire, Leeuwis, Rietveld y Teeken, ayuda a los equipos a identificar el género y otras diferencias sociales entre los usuarios de una innovación, y a anticipar consecuencias no deseadas para cada grupo. En yuca, una variedad productiva y resistente a enfermedades puede servir al mercado, mientras que las mujeres que procesan gari también necesitan un pelado fácil, una masa clara y un buen rendimiento de gari. Mapee a los usuarios, elija los segmentos que sirve el programa y mantenga las características críticas de los demás como umbrales.
+:::
+
+## Borrador del perfil de producto
+
+| Característica | Esencial o deseable | Referencia | Meta |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Pregunta de investigación** ¿qué opciones prefieren los [usuarios] para las [características] en las [zonas]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale y Weltzien trazan el camino de la demanda del mercado a los perfiles de producto, las prioridades y las decisiones de mejoramiento. Las herramientas G+ de la CGIAR Gender and Breeding Initiative ayudan a los equipos a describir primero el segmento de clientes y luego revisar el efecto de cada característica del perfil en mujeres y hombres.
+:::
+
+## Pregunte a maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[¿Quiere apoyo para escribir su pregunta de investigación? Pregunte a maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Pegue el enlace en un asistente de IA con acceso a la web y describa su ensayo.]{.paste}
+
+::: notes
+maniva responde a partir de sus protocolos, los datos abiertos de ensayos, su base de conocimiento y sus flujos de análisis. Muéstrelo en vivo si hay conexión.
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

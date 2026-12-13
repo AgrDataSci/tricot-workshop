@@ -42,7 +42,7 @@ title-slide-attributes:
 ::: {.step}
 [Understand]{.chev}
 
-Why tricot, and the problem behind the problem
+Why tricot, and reframing the problem
 :::
 
 ::: {.step}
@@ -122,7 +122,7 @@ The case canvas is the thread of the workshop. Teams fill one block after each g
 ![](../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="How we work"}
 
 ::: {.right}
-- Groups by crop, farmers and technical staff together
+- Groups by case, farmers and technical staff together
 - Learn by doing, with real data
 :::
 

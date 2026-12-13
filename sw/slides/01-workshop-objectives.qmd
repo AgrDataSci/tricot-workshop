@@ -2,7 +2,7 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: fc1be10
+source-commit: fa748f3
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -45,7 +45,7 @@ title-slide-attributes:
 ::: {.step}
 [Kuelewa]{.chev}
 
-Kwa nini tricot, na tatizo lililo nyuma ya tatizo
+Kwa nini tricot, na kuliangalia tatizo upya
 :::
 
 ::: {.step}
@@ -125,7 +125,7 @@ Turubai ya kesi ndiyo uzi unaounganisha warsha nzima. Timu hujaza sehemu moja ba
 ![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Jinsi tunavyofanya kazi"}
 
 ::: {.right}
-- Vikundi kwa zao, wakulima na wataalamu pamoja
+- Vikundi kwa kesi, wakulima na wataalamu pamoja
 - Kujifunza kwa vitendo, kwa data halisi
 :::
 

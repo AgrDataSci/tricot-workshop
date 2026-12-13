@@ -1,0 +1,186 @@
+---
+title: "Exploring the solution space"
+description: "Map options across four categories, choose traits, and write the research question, in Working groups II"
+aliases:
+  - 12-working-groups-by-crop-ii.html
+  - 12-crop-rooms-II.html
+title-slide-attributes:
+  data-background-image: ../assets/img/photos/laos-workshop-web.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo: Kauê de Sousa"
+---
+
+## {background-image="../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Map the options together.]{.band .bottom}
+
+[Photo: Kauê de Sousa]{.credit}
+
+## Four categories for one problem
+
+::: {.cards .two}
+
+::: {.card}
+[Varieties]{.ch}
+
+Breeding, seed
+:::
+
+::: {.card}
+[Management]{.ch}
+
+Spacing, fertility, trees
+:::
+
+::: {.card}
+[Post-harvest]{.ch}
+
+Drying, storage, cooking
+:::
+
+::: {.card}
+[Markets]{.ch}
+
+Buyers, prices, seed systems
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard and colleagues review how to design farming systems with farmers, either from scratch or step by step. Ronner and colleagues co-designed a basket of climbing bean options with farmers in Uganda over three cycles of demonstration, evaluation and redesign. Farmer scores did not always follow yield, because farmers judged on several criteria.
+:::
+
+## The task (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Restate the problem
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Map and rank options
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Traits farmers can judge
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Research question
+:::
+
+:::
+
+[[Group guide and worksheet (PDF)](../guides/working-groups-II.pdf)]{.lead}
+
+## Traits and G×E
+
+::: {.cards}
+
+::: {.card}
+[Often shift]{.ch}
+
+- Drought and heat
+- Diseases
+- Maturity
+- Yield
+:::
+
+::: {.card .alt}
+[Often stable]{.ch}
+
+- Colour
+- Seed size
+- Taste
+- Marketability
+:::
+
+:::
+
+## Do not breed for every segment
+
+::: {.cards}
+
+::: {.card}
+[Map]{.ch}
+
+Farmers, processors, traders and consumers of the crop
+:::
+
+::: {.card}
+[Choose]{.ch}
+
+The segments that matter most for impact
+:::
+
+::: {.card}
+[Monitor]{.ch}
+
+The traits other segments cannot lose
+:::
+
+:::
+
+[One pipeline cannot serve every segment.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, from McGuire, Leeuwis, Rietveld and Teeken, helps teams find the gender and other social differences among the users of an innovation and anticipate unintended consequences for each group. In cassava, a high-yielding, disease-resistant variety may suit the market, while women who process gari also need easy peeling, a bright mash and a high gari yield. Map the users, choose the segments the programme serves, and keep the critical traits of the others as thresholds.
+:::
+
+## Draft product profile
+
+| Trait | Essential or nice | Benchmark | Target |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Research question** which options do [users] prefer for [traits] in [zones]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale and Weltzien set out the path from market demand to product profiles, breeding priorities and breeding decisions. The G+ tools of the CGIAR Gender and Breeding Initiative help teams describe the customer segment first, then check each trait of the profile for its effect on women and men.
+:::
+
+## Ask maniva {.askslide}
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Want support to write your research question? Ask maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
+```
+
+[Paste the link into any AI assistant with web access, then describe your trial.]{.paste}
+
+::: notes
+maniva answers from its protocols, open trial data, knowledge base and analysis workflows. Show it live if there is a connection.
+:::
+
+## Thank you {.thanks background-color="#ffffff"}
+
+![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
+
+[Slides by Kauê de Sousa]{.byline}
+
+[All sessions and materials]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}

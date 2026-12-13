@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: 6767862
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -12,14 +12,14 @@ translation: draft
 
 - **Kesi ndiyo kazi.** tricot ni moja ya zana. Timu hufanya kazi kwenye zao lao na tatizo lao.
 - **Misingi kabla, kesi pamoja.** Washiriki hujifunza misingi ya tricot [kabla ya warsha](prepare.qmd).
-- **Wakulima ukumbini.** Vipindi vya vikundi huchanganya wakulima na wataalamu, kwa zao na nchi. Wakulima huzungumza kwanza.
+- **Wakulima ukumbini.** Vipindi vya vikundi huchanganya wakulima na wataalamu, kwa kesi na nchi. Wakulima huzungumza kwanza.
 - **Maandishi machache, vitendo zaidi.** Kila kipindi ni kifupi na huishia na kazi kwa vikundi.
 
 ## Kurekebisha ratiba
 
 | Muda | Kubaki na |
 |---|---|
-| Nusu siku | 01, 03, 05 na kikundi kimoja cha kazi kwa zao |
+| Nusu siku | 01, 03, 05 na kikundi kimoja cha kazi |
 | Siku mbili | Kuelewa na Kufafanua, pamoja na kipindi kimoja cha zana za kidijitali |
 | Siku nne | Vipindi vyote kwa siku tatu, na nusu siku kwa timu za mradi kupanga |
 | Warsha ya Kuchambua | Vipindi 20 hadi 25 kwa siku moja baada ya jaribio la kwanza, na siku ya pili ya hiari kwa jaribio la timu |
@@ -38,7 +38,7 @@ Uchambuzi ni kwa watakaochambua data, si kwa washiriki wote wa warsha ya usanifu
 
 ## Vipindi vya vikundi
 
-Timu hufanya kazi katika vikundi vya kazi kwa zao, zikipangwa kwa zao na nchi. Kila kikundi hujaza sehemu moja ya turubai ya kesi kutoka kipindi 01.
+Timu hufanya kazi katika vikundi vya kazi, zikipangwa kwa kesi na nchi. Kila kikundi hujaza sehemu moja ya turubai ya kesi kutoka kipindi 01.
 
 | Kikundi | Swali | Matokeo |
 |---|---|---|
@@ -46,7 +46,7 @@ Timu hufanya kazi katika vikundi vya kazi kwa zao, zikipangwa kwa zao na nchi. K
 | II | Chaguo gani zinaweza kulitatua, na tunauliza nini? | Wigo wa suluhisho, swali la utafiti |
 | Kupanga | Tunafanya nini baadaye? | Usanifu wa jaribio, mpango wa data, hatua |
 
-Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi kwa zao I](../guides/working-groups-by-crop-I.sw.pdf) na ya [Vikundi vya kazi kwa zao II](../guides/working-groups-by-crop-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila kikundi.
+Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi I](../guides/working-groups-I.sw.pdf) na ya [Vikundi vya kazi II](../guides/working-groups-II.sw.pdf) (PDF za kurasa tatu kila moja zenye mfano uliojazwa), nakala moja ya kila karatasi kwa kila kikundi.
 
 ## Kujiandaa kama mwezeshaji
 

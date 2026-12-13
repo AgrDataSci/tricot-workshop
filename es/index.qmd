@@ -3,7 +3,7 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: fc1be10
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -19,7 +19,7 @@ Los equipos de investigación participantes traen sus propios estudios de caso s
 ::: {.phases}
 ::: {}
 **Comprender**
-Por qué tricot, y el problema detrás del problema
+Por qué tricot, y la reformulación del problema
 :::
 ::: {}
 **Definir**
@@ -44,7 +44,7 @@ Las diapositivas se abren en el navegador. Presione `S` para las notas del orado
 
 ## Comprender
 
-Por qué tricot, cómo funciona, y el problema detrás del problema.
+Por qué tricot, cómo funciona, y la reformulación del problema.
 
 | Sesión | Min | Diapositivas |
 |---|---|---|
@@ -52,7 +52,7 @@ Por qué tricot, cómo funciona, y el problema detrás del problema.
 | **La participación en el mejoramiento de cultivos**<br>[De Fisher y Gosset a la participación de agricultores y los ensayos descentralizados.]{.muted} | 30 | [abrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introducción al enfoque tricot**<br>[Comparaciones triádicas, bloques incompletos, agricultores como científicos ciudadanos y el papel de las herramientas digitales.]{.muted} | 30 | [abrir](slides/03-introduction-to-tricot.qmd) |
 | **Lecciones aprendidas de tricot**<br>[Lo que una década de ensayos tricot ha mostrado, con ejemplos de Tanzania y otros países.]{.muted} | 40 | [abrir](slides/04-lessons-learned.qmd) |
-| **El problema detrás del problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa. Cierra con Grupos de trabajo por cultivo I.]{.muted} | 20 | [abrir](slides/05-problem-behind-the-problem.qmd) |
+| **Reformular el problema**<br>[Tres historias en las que el problema reportado no era el real, y herramientas para encontrar la causa. Cierra con Grupos de trabajo I.]{.muted} | 20 | [abrir](slides/05-reframing-the-problem.qmd) |
 | **tricot en la práctica I. Ejercicio de degustación**<br>[Una degustación a ciegas con tres opciones por participante, de los paquetes a los datos.]{.muted} | 50 | [abrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Definir
@@ -65,8 +65,8 @@ De los resultados a las decisiones, objetivos del ensayo y preguntas de investig
 | **Leer los resultados**<br>[Un resumen y una lectura guiada del informe de resultados del ejercicio de degustación.]{.muted} | 30 | [abrir](slides/08-reading-the-results.qmd) |
 | **De los resultados a las decisiones**<br>[Maní en Tanzania, de los ordenamientos de preferencias de los agricultores a decisiones sobre mejoramiento genético, sistemas de semillas y escalamiento.]{.muted} | 30 | [abrir](slides/09-from-results-to-decisions.qmd) |
 | **Lo que tricot puede y no puede evaluar**<br>[Variedades, prácticas, productos alimentarios y conceptos, la evaluación de pertinencia y las alternativas.]{.muted} | 30 | [abrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| **Definir los objetivos del ensayo. Selección de participantes y variedades**<br>[Qué, para quién y dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir](slides/11-define-trial-objectives.qmd) |
-| **Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-working-groups-by-crop-ii.qmd) |
+| **Definir el ensayo**<br>[Qué, para quién y dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa.]{.muted} | 25 | [abrir](slides/11-defining-the-trial.qmd) |
+| **Explorar el espacio de soluciones**<br>[Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación.]{.muted} | 60 | [abrir](slides/12-exploring-the-solution-space.qmd) |
 | **Presupuesto de ensayos tricot**<br>[Los factores de costo de un ensayo tricot y las plantillas de presupuesto.]{.muted} | 30 | [abrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Diseñar

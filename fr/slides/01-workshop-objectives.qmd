@@ -2,7 +2,7 @@
 title: "Objectifs de l'atelier et démarche de conception"
 description: "Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire"
 source: slides/01-workshop-objectives.qmd
-source-commit: fc1be10
+source-commit: fa748f3
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -45,7 +45,7 @@ title-slide-attributes:
 ::: {.step}
 [Comprendre]{.chev}
 
-Pourquoi tricot, et le problème derrière le problème
+Pourquoi tricot, et le recadrage du problème
 :::
 
 ::: {.step}
@@ -125,7 +125,7 @@ Le canevas du cas est le fil conducteur de l'atelier. Les équipes en remplissen
 ![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Notre façon de travailler"}
 
 ::: {.right}
-- Groupes par culture, agriculteurs et personnel technique ensemble
+- Groupes par cas, agriculteurs et personnel technique ensemble
 - Apprendre en faisant, avec de vraies données
 :::
 

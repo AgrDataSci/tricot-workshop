@@ -1,0 +1,381 @@
+---
+title: "Definir el ensayo"
+description: "Qué, quiénes, dónde. Tipos de ensayo, testigos, características, tamaño de muestra y quién participa"
+aliases:
+  - 11-define-trial-objectives.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
+  data-background-size: cover
+  data-background-position: "center 45%"
+  data-credit: "Foto: Kauê de Sousa"
+source: slides/11-defining-the-trial.qmd
+source-commit: fa748f3
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
+
+[¿Qué estamos probando, con quiénes y dónde?]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Cuatro tipos de ensayos
+
+:::: {.columns}
+
+::: {.column width="58%"}
+| Tipo | Opciones | Testigos | Regla |
+|---|---|---|---|
+| Premejoramiento, banco de germoplasma | Desde 25 | 3 variedades locales | 30 pruebas por opción |
+| Etapa final, liberación | 8 a 14 | 30% | Dos temporadas, quedarse con la mitad |
+| Sistema de semillas, promoción | 5 a 10 | 30% | 30 pruebas por opción |
+| Consumidores, producto | Hasta 8 | Un producto del mercado | 50 pruebas por opción |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.es.svg){fig-alt="Red de nueve opciones, cada una en tres fincas. Tres son testigos, en naranja"}
+:::
+
+::::
+
+[[Módulo 5. Definir los objetivos del ensayo (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Perfil de producto objetivo
+
+:::: {.tpp}
+
+::: {.cards}
+
+::: {.card}
+[Esencial]{.ch}
+
+- Características umbral, al menos tan buenas como la referencia
+- Características a mejorar, mejores que la referencia
+:::
+
+::: {.card .alt}
+[Deseable]{.ch}
+
+- Agregan valor
+- Una ventaja competitiva, no obligatoria
+:::
+
+:::
+
+::: {}
+| Requisito | ID | Tipo | Característica |
+|:--|:--|:--|:--|
+| [Esencial: mantener]{.req .m} | TR-00275 | Biótico - plagas | Daño por milpiés |
+| [Esencial: mejorar]{.req .i} | TR-00274 | Fisiológico | Índice de supervivencia |
+| [Esencial: mantener]{.req .m} | TR-00273 | Fenológico | Madurez |
+| [Esencial: mantener]{.req .m} | TR-00271 | Biótico - plagas | Reacción al gorgojo del camote |
+| [Esencial: mantener]{.req .m} | TR-00270 | Biótico - enfermedades | Síntomas de virus |
+| [Deseable]{.req .n} | TR-00268 | Morfológico | Hábito de crecimiento |
+| [Esencial: mantener]{.req .m} | TR-00267 | Agronómico | Vigor de las guías |
+| [Esencial: mejorar]{.req .i} | TR-00266 | Agronómico | Rendimiento total de follaje |
+| [Esencial: mantener]{.req .m} | TR-00264 | Calidad - visual | Forma principal de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00263 | Calidad - visual | Tamaño de la raíz reservante |
+| [Esencial: mantener]{.req .m} | TR-00262 | Morfológico | Número de raíces reservantes por planta cosechada |
+| [Esencial: mejorar]{.req .i} | TR-00261 | Agronómico | Rendimiento total de raíces reservantes |
+
+[Camote, África oriental y austral. 12 de 23 características. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
+
+[La referencia es el líder del mercado en el segmento. Entra al ensayo como testigo.]{.lead}
+
+## Dos tipos de testigos {.gslide}
+
+![](../../assets/img/figures/11/checks-two-kinds.es.svg){.gfig fig-alt="Tres fincas. Cada una clasifica tres opciones, a veces con el testigo integrado, y las compara con su propia variedad en una cuarta parcela"}
+
+[Un testigo es la vara de medir. Los testigos integrados responden «¿mejor que lo que ofrece el mercado?», el testigo local «¿mejor que lo que yo siembro?»]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Un testigo es una variedad conocida que sirve de vara de medir para las nuevas opciones. tricot usa dos tipos. Los testigos integrados forman parte de las opciones. El agricultor no sabe qué parcela tiene el testigo y lo clasifica junto con las otras dos, de modo que cada finca aporta evidencia de cómo se comparan las nuevas opciones con el mismo testigo. El testigo local es la variedad del agricultor, sembrada como cuarta parcela junto a las tres. Cambia de una finca a otra, por eso no se clasifica con A, B y C. En su lugar, el agricultor dice, para cada opción, si fue mejor o peor que la variedad local. El manual pide no tratar la variedad local como una cuarta opción D en la clasificación.
+:::
+
+## Elegir los testigos integrados
+
+::: {.figside}
+![](../../assets/img/figures/11/checks-choosing.es.svg){fig-alt="Diez opciones en cuadrícula. Siete nuevas en verde azulado, y un testigo de mercado, una criolla popular y una liberada en 2022 en naranja"}
+
+- De las referencias del TPP, cuando existe
+- Siempre un testigo de mercado y una criolla popular
+- Y la última liberada, si la hay
+:::
+
+[Cerca del 30% de las opciones son testigos. Entran en el diseño como cualquier otra opción.]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Parta del perfil de producto objetivo. Sus referencias son las variedades que un nuevo producto debe igualar o superar, por eso son los testigos naturales. En cualquier caso, incluya al menos tres tipos. Un testigo de mercado, la variedad comercial líder del segmento, muestra si una nueva opción puede competir donde se vende la semilla. Una variedad criolla popular muestra si supera lo que los agricultores guardan y aprecian. La variedad liberada en los años anteriores, cuando la hay, muestra el avance desde la última liberación, la ganancia genética. Registre el tipo de entrada de cada testigo, por ejemplo testigo comercial, del agricultor o histórico, para que el análisis sepa cuál es cuál.
+:::
+
+## La variedad local como referencia {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Campo de frijol en Honduras con las parcelas A, B y C marcadas junto a la parcela principal del agricultor"}
+
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
+- ¿A es mejor o peor que la local?
+- ¿B es mejor o peor que la local?
+- ¿C es mejor o peor que la local?
+:::
+
+[Registre el nombre de la variedad local.]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Cómo usa el análisis los testigos {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.es.svg){.gfig fig-alt="Una finca de 300 al frente. Cada finca da una clasificación de tres y tres pares con Local, y todas las fincas entran en un solo modelo. El resultado muestra el log-valor de cada opción y de Local, con el testigo fijado en cero"}
+
+[Ambos testigos entran en un solo modelo. Local es un ítem más, así que cada opción se compara con el testigo y con lo que siembran los agricultores.]{.lead}
+
+[[PlackettLuce vignette, beans example](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
+
+::: notes
+Esto sigue el ejemplo de frijol de la viñeta de PlackettLuce de Heather Turner. Cada agricultor da una clasificación de tres, de mejor a peor, y tres comparaciones con la variedad local. Cada comparación se convierte en una clasificación de dos, la opción contra un ítem llamado Local, y las cuatro clasificaciones se unen en el mismo objeto de clasificaciones. Local se estima entonces como cualquier variedad, en la misma escala de valor que las opciones y los testigos integrados, y puede usarse como referencia. Para modelar el efecto del ambiente con un árbol de Plackett-Luce, agrupe las cuatro clasificaciones por agricultor, para que el árbol divida agricultores y no comparaciones sueltas. gosset::rank_tricot() hace esta preparación con el argumento additional.rank, y gosset::reliability() da luego la probabilidad de que una opción sea preferida al testigo o a Local, donde 0,5 significa igualdad. Como Local es una variedad distinta en cada finca, representa lo que los agricultores siembran hoy, no una variedad concreta. En el ejemplo, B queda primera, Local queda por encima del testigo de mercado y C queda por debajo de ambos. El gráfico muestra el log-valor con el testigo fijado en cero. Las opciones a la derecha de la línea son preferidas al testigo, y las barras muestran la incertidumbre.
+:::
+
+## Elegir los ambientes
+
+::: {.figside .env}
+![](../../assets/img/figures/11/environments.es.svg){fig-alt="Una región objetivo en tres zonas, tierras bajas, zona media y tierras altas, con dos sitios por zona y 12 fincas en cada uno, unidos por la ruta más corta"}
+
+- Cubra las zonas donde se sembrará el producto
+- Varios sitios por zona, 10 a 20 fincas en cada uno
+- El mismo número de fincas en cada sitio
+:::
+
+[Más ambientes, más fincas. Equilibre la cobertura con los viajes.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+De la página sobre el tamaño del ensayo del manual, de Joost van Heerwaarden y Marie-Angélique Laporte. Las estimaciones para un área se vuelven poco fiables con menos de 10 a 20 fincas, así que planifique al menos ese número por sitio si quiere comparar sitios. Con el mismo número de fincas en cada sitio, el diseño queda balanceado dentro de cada sitio, y cada par de opciones se compara más o menos igual en todas partes. Muestree varios sitios por zona en lugar de uno, y equilibre la cobertura con el costo de los viajes. En su ejemplo, 20 opciones en 7 sitios requieren 467 fincas, unas 67 por sitio. Si se espera que las opciones respondan distinto según el ambiente, el número de agricultores crece en proporción.
+:::
+
+## La misma regla entre agroecologías {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.es.svg){.gfig fig-alt="Dos agroecologías lado a lado, la zona central semiárida y la zona del lago subhúmeda, cada una con tres sitios de 12 fincas"}
+
+[Dos agroecologías cualesquiera funcionan igual. El mismo número de fincas en cada sitio.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+A algunos participantes el ejemplo de la altitud les resulta abstracto. Use dos agroecologías que conozcan, como la zona central semiárida y la zona del lago subhúmeda de Tanzania. Cada zona recibe varios sitios, repartidos en la zona, con el mismo número de fincas en cada uno. El diseño queda balanceado dentro de cada zona, así los resultados describen cada zona y se comparan entre zonas. Si se espera que las opciones respondan distinto en las dos zonas, planifique 10 a 20 fincas por sitio y más fincas en total.
+:::
+
+## Quién participa {.split}
+
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Quién participa"}
+
+::: {.right}
+- Planificar la muestra, no sortearla al azar
+- Cubrir tipos de finca, género y ambientes
+- Luego asignar las opciones al azar
+:::
+
+[Foto: Asian Development Bank (CC BY 2.0)]{.credit .left}
+
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre y sus colegas compararon una clave experta simple, basada en unidades de ganado y área cultivada, con una tipología estadística de 273 fincas del sur de Etiopía. La clave experta tomaba minutos en el campo, y el enfoque estadístico captó más de la diversidad de fincas. Ambas pueden guiar qué tipos de finca debe cubrir la muestra.
+:::
+
+## Muestrear por rol, no por etiqueta
+
+::: {.cards .two}
+
+::: {.card}
+[Marco]{.ch}
+
+Comunidades donde el cultivo está muy extendido
+:::
+
+::: {.card}
+[Roles]{.ch}
+
+Cultivo, procesamiento, comercialización, en todas las edades
+:::
+
+::: {.card}
+[Proporción]{.ch}
+
+Grupos sociales aproximadamente como en la comunidad
+:::
+
+::: {.card}
+[Abandonos]{.ch}
+
+Reemplazar con alguien del mismo grupo y rol
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Ejemplo de yuca en Nigeria. Diez participantes por comunidad, bajo un agricultor líder elegido por los propios participantes. Empiece uno a dos meses antes de entregar el material de siembra.
+:::
+
+## Cada tarea, su evaluador
+
+::: {.cards .two}
+
+::: {.card}
+[Campo]{.ch}
+
+El agricultor que maneja la parcela clasifica las plantas
+:::
+
+::: {.card}
+[Procesamiento]{.ch}
+
+Quien procesa clasifica el producto, aunque se le pague por el trabajo
+:::
+
+::: {.card}
+[Elección final]{.ch}
+
+El hogar decide en conjunto qué variedad volver a sembrar
+:::
+
+::: {.card}
+[Díadas]{.ch}
+
+Una mujer y un hombre clasifican cada momento del mismo ensayo
+:::
+
+:::
+
+[Pregunte a quien hace el trabajo.]{.lead}
+
+[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+El enfoque de grupo de tarea, de los ensayos de yuca de IITA y NRCRI en Nigeria. Las plantas las clasificó el agricultor que manejaba el ensayo, el gari y el eba la procesadora o el procesador del hogar, incluidas las personas pagadas para procesar. Después, el hogar eligió en conjunto qué variedad volver a sembrar. Las díadas, una mujer y un hombre por ensayo, comparan las clasificaciones de mujeres y hombres en las mismas parcelas, con la finca constante.
+:::
+
+## El agricultor líder {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Capacitación de agricultores líderes"}
+
+[Foto: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Elegido por los diez participantes, no por el proyecto
+- Capacitado con otros líderes antes de la siembra
+- Características discutidas y traducidas a la lengua local
+- Acompaña a cada hogar con un cuadernillo de preguntas
+:::
+
+[Construya sobre las instituciones locales.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+En Nigeria, cada comunidad tenía diez agricultores tricot que, juntos, tenían todas las variedades del bloque incompleto. Eligieron a un agricultor líder de confianza, por su liderazgo y su lugar en la comunidad. Los líderes se capacitaron en grupo, acordaron cómo decir cada característica en la lengua local y ayudaron a cada hogar a clasificar plantas y alimentos con quien hacía la tarea. Un cuadernillo daba una pregunta de mejor y una de peor por característica, con una casilla de no observado.
+:::
+
+## Dónde encontrar participantes
+
+::: {.cards}
+
+::: {.card}
+[Técnicos de campo]{.ch}
+
+Reclutan en sus propias comunidades
+:::
+
+::: {.card}
+[Carteles]{.ch}
+
+Tiendas, salones comunales
+:::
+
+::: {.card}
+[Grupos]{.ch}
+
+Comités, cooperativas, con una finca anfitriona
+:::
+
+::: {.card}
+[Extensión]{.ch}
+
+Redes de confianza generan apropiación
+:::
+
+:::
+
+[Vuelva a invitar a los agricultores cada temporada.]{.lead}
+
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+
+::: notes
+Hauser y sus colegas muestran que los agricultores que se suman a la investigación participativa asumen nuevos roles en el hogar y la comunidad, y que los extensionistas que entienden esas transiciones mantienen a los agricultores comprometidos. Los grupos de investigación de mujeres, cada uno a cargo de varias parcelas, aumentan la proporción de mujeres. Los agricultores con experiencia ayudan a los nuevos en el siguiente ciclo. Cairns et al. (2025) compararon 191 anfitriones de ensayos elegidos por extensión con una tipología de 2.040 fincas de maíz encuestadas. Los anfitriones coincidían con los tipos de finca, pero producían más maíz que el resto, cerca de 20 a 30%. Voss et al. (2023), un proyecto de maíz del CIMMYT en Kenia que pasó los ensayos en finca a tricot y a científicos sociales, alcanzó más de la mitad de mujeres como anfitrionas.
+:::
+
+## Muestrear en proporción al segmento {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.es.svg){.gfig fig-alt="Un segmento de mercado de 20 agricultores, 14 mujeres y 6 hombres. Se eligen diez, 7 mujeres y 3 hombres, con 70% de mujeres como en el segmento"}
+
+[Equilibre mujeres y hombres como en el segmento de mercado, no 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Es una muestra estratificada. Primero averigüe quién forma el segmento de mercado, por ejemplo con una encuesta o el perfil de producto. Si el 70% de quienes siembran y procesan el cultivo para este segmento son mujeres, cerca del 70% de los agricultores del ensayo deben ser mujeres. Una tasa fija de 50-50 sobrerrepresenta a un grupo y subrepresenta al otro, y los resultados describen una población que no existe. Use la misma lógica para otros grupos que importan, como la edad o la tarea, y registre el grupo de cada agricultor para que el análisis pueda compararlos.
+:::
+
+## Pregunte a maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[¿Quiere apoyo para elegir testigos, sitios y participantes? Pregunte a maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
+```
+
+[Pegue el enlace en un asistente de IA con acceso a la web y describa su ensayo.]{.paste}
+
+::: notes
+maniva responde a partir de sus protocolos, los datos abiertos de ensayos, su base de conocimiento y sus flujos de análisis. Muéstrelo en vivo si hay conexión.
+:::
+
+## Para aprender más
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Módulo 4. Heterogeneidad en el mejoramiento participativo](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, ambientes objetivo y tipologías de fincas]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Módulo 5. Definición de los objetivos del ensayo](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Perfiles de producto, tipos de ensayo y tamaño de muestra]{.muted}
+:::
+
+::: {.res .book}
+[Libro (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Capítulos 2 y 3, con las calculadoras]{.muted}
+:::
+
+## Gracias {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+
+[Diapositivas de Kauê de Sousa]{.byline}
+
+[Todas las sesiones y materiales]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}

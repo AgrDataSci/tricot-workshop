@@ -1,0 +1,278 @@
+---
+title: "Recadrer le problème"
+description: "Trois histoires où le problème signalé n'était pas le vrai, et des outils pour trouver la cause"
+aliases:
+  - 05-problem-behind-the-problem.html
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-07.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Photo : Neil Palmer"
+source: slides/05-reframing-the-problem.qmd
+source-commit: fa748f3
+translation: draft
+---
+
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
+
+[« Travaillons-nous sur le bon problème ? »]{.band .center}
+
+[Photo : José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
+
+::: notes
+Le premier risque cité par Erika Hall dans Just Enough Research (2013). Demandez un exemple à la salle.
+:::
+
+## Histoire 1. Éleusine, Ouganda {.split}
+
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Histoire 1. Éleusine, Ouganda"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Signalé]{.chev}
+
+Le grain tombe. Les agriculteurs demandent des épis compacts.
+:::
+
+::: {.step}
+[Constaté]{.chev}
+
+Les épis sèchent à même le sol.
+:::
+
+::: {.step}
+[Catégorie]{.chev}
+
+Post-récolte. Une bâche pour le séchage, pas un programme de sélection.
+:::
+
+:::
+:::
+
+[Photo : Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
+
+::: notes
+La demande de caractère était réelle. La cause se trouvait après la récolte. La photo montre une agricultrice qui récolte de l'éleusine dans le nord de l'Ouganda.
+:::
+
+## Histoire 2. Fonio, Nigeria et Bénin {.split}
+
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio moissonné et entassé au champ, Mali"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Signalé]{.chev}
+
+Les plantes versent. Les agriculteurs demandent des variétés résistantes.
+:::
+
+::: {.step}
+[Constaté]{.chev}
+
+Des vents forts.
+:::
+
+::: {.step}
+[Catégorie]{.chev}
+
+Conduite. Des arbres en brise-vent, avec d'autres bénéfices.
+:::
+
+:::
+:::
+
+[Photo : Toujours Passages (CC BY 2.0)]{.credit .left}
+
+::: notes
+La réponse par la sélection n'est pas fausse, ce n'est simplement pas l'option la moins chère. La photo donne le contexte et ne montre pas la culture de l'histoire.
+:::
+
+## Histoire 3. Palmier pêche, Colombie {.split}
+
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Histoire 3. Palmier pêche, Colombie"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Signalé]{.chev}
+
+Ravageurs et maladies.
+:::
+
+::: {.step}
+[Constaté]{.chev}
+
+Des plantes mal nourries sur des sols pauvres, à forte densité.
+:::
+
+::: {.step}
+[Catégorie]{.chev}
+
+Conduite. Fertilité du sol et espacement.
+:::
+
+:::
+:::
+
+[Photo : Kauê de Sousa]{.credit .left}
+
+::: notes
+Les biopesticides traitent le symptôme. La photo montre des fruits de palmier pêche sur un marché de Belém, au Brésil.
+:::
+
+## Questionner le problème signalé {.split}
+
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Questionner le problème signalé"}
+
+::: {.right}
+- Le problème de qui ?
+- Quand et où se produit-il ?
+- Combien est perdu ?
+- Qu'ont essayé les agriculteurs ?
+:::
+
+[Photo : J'ram DJ (CC BY 2.0)]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+En recherche en design, cette étape s'appelle le recadrage (Wedell-Wedellsborg 2017, Harvard Business Review). Les agriculteurs répondent d'abord, le personnel technique ensuite. van Asten et ses collègues montrent trois raisons pour lesquelles les observations des agriculteurs et des chercheurs diffèrent. Aucun des deux ne voit tout le système, ils utilisent des cadres de référence différents, et la façon de poser la question peut pousser les agriculteurs à donner la réponse qui, pensent-ils, leur apportera un avantage.
+:::
+
+## Demander pourquoi, cinq fois
+
+| Pourquoi | Réponse |
+|---|---|
+| Pourquoi les agriculteurs perdent-ils du grain ? | Le grain tombe avant le grenier |
+| Pourquoi tombe-t-il ? | Il se détache des épis pendant le séchage |
+| Pourquoi est-il perdu ? | Les épis sèchent sur le sol |
+| Pourquoi sur le sol ? | Pas de bâche sous la main |
+| Pourquoi pas ? | Personne n'a testé d'options de séchage avec les agriculteurs |
+
+[Chaîne illustrative construite sur l'histoire de l'éleusine]{.cite}
+
+## Dessiner l'arbre à problèmes
+
+::: {.tree}
+::: {.row}
+[Revenu plus faible]{.leaf} [Moins de nourriture]{.leaf} [Moins de producteurs]{.leaf}
+:::
+
+[▲ effets]{.muted}
+
+[Le problème tel que les agriculteurs le formulent]{.trunk}
+
+[▲ causes]{.muted}
+
+::: {.row}
+[Génétique]{.root} [Conduite]{.root} [Post-récolte]{.root} [Marchés]{.root}
+:::
+:::
+
+## Un verbe que l'on peut mener à terme
+
+::: {.cards}
+
+::: {.card}
+[À utiliser]{.ch}
+
+- décrire
+- évaluer
+- identifier
+- comparer
+:::
+
+::: {.card .alt}
+[À éviter]{.ch}
+
+- comprendre
+- explorer
+- améliorer
+:::
+
+:::
+
+[Hall (2013) Just Enough Research]{.cite}
+
+## La méthode façonne le problème que l'on trouve
+
+::: {.cards}
+
+::: {.card}
+[Qui conduit le processus]{.ch}
+
+- Les agriculteurs ou les scientifiques
+:::
+
+::: {.card .alt}
+[Quel point de vue compte]{.ch}
+
+- Celui des agriculteurs ou des scientifiques
+:::
+
+:::
+
+[Groupes de discussion, enquêtes et données de terrain ont désigné des contraintes différentes aux mêmes endroits. Choisissez la méthode à dessein, et utilisez-en plusieurs.]{.lead}
+
+[Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
+
+::: notes
+Kraaijvanger et ses collègues ont passé en revue 16 études sur les contraintes de productivité des cultures et classé les méthodes selon qui contrôle le processus et dont l'avis est représenté. Ils ont ensuite comparé groupes de discussion, enquêtes individuelles et données de terrain dans quatre localités du Tigré, en Éthiopie. Les méthodes ne s'accordaient pas sur les contraintes. Les enquêtes et les données de terrain donnaient aussi des classements semblables dans les quatre localités, et masquaient donc les différences entre lieux. Leur conseil est de justifier le choix de la méthode avant de commencer. Dans les groupes de travail, demandez comment chaque explication a été trouvée.
+:::
+
+## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Les agriculteurs parlent en premier.]{.band .bottom}
+
+[Photo : Kauê de Sousa]{.credit}
+
+::: notes
+Groupe de travail en Équateur. Groupes par cas et par pays, agriculteurs et personnel technique ensemble.
+:::
+
+## Groupes de travail I (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Énoncer le problème signalé
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Les agriculteurs expliquent quand, où, comment
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Trois explications alternatives
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Quelles preuves permettent de les départager
+:::
+
+:::
+
+[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-I.fr.pdf)]{.lead}
+
+## Merci {.thanks background-color="#ffffff"}
+
+![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
+
+[Diapositives de Kauê de Sousa]{.byline}
+
+[Toutes les séances et tous les supports]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}

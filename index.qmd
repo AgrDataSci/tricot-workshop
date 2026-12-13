@@ -12,7 +12,7 @@ Teams bring their own crop cases. They test whether the reported problem is the 
 ::: {.phases}
 ::: {}
 **Understand**
-Why tricot, and the problem behind the problem
+Why tricot, and reframing the problem
 :::
 ::: {}
 **Frame**
@@ -37,7 +37,7 @@ Slides open in the browser. Press `S` for speaker notes, `F` for full screen, an
 
 ## Understand
 
-Why tricot, how it works, and the problem behind the problem.
+Why tricot, how it works, and how to reframe the problem.
 
 | Session | Min | Slides |
 |---|---|---|
@@ -45,7 +45,7 @@ Why tricot, how it works, and the problem behind the problem.
 | **Participation in crop improvement**<br>[From Fisher and Gosset to farmer participation and decentralized testing.]{.muted} | 30 | [open](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction to the tricot approach**<br>[Triadic comparisons, incomplete blocks, farmers as citizen scientists and the role of digital tools.]{.muted} | 30 | [open](slides/03-introduction-to-tricot.qmd) |
 | **Lessons learned from tricot**<br>[What a decade of tricot trials has shown, with examples from Tanzania and other countries.]{.muted} | 40 | [open](slides/04-lessons-learned.qmd) |
-| **The problem behind the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Ends with Working groups by crop I.]{.muted} | 20 | [open](slides/05-problem-behind-the-problem.qmd) |
+| **Reframing the problem**<br>[Three stories where the reported problem was not the real one, and tools to find the cause. Ends with Working groups I.]{.muted} | 20 | [open](slides/05-reframing-the-problem.qmd) |
 | **tricot in practice I. Tasting exercise**<br>[A blind tasting with three options per participant, from packages to data.]{.muted} | 50 | [open](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Frame
@@ -58,8 +58,8 @@ From results to decisions, trial objectives and research questions.
 | **Reading the results**<br>[A recap and a guided reading of the results report from the tasting exercise.]{.muted} | 30 | [open](slides/08-reading-the-results.qmd) |
 | **From results to decisions**<br>[Groundnut in Tanzania, from farmer rankings to breeding, seed system and scaling decisions.]{.muted} | 30 | [open](slides/09-from-results-to-decisions.qmd) |
 | **What tricot can and cannot test**<br>[Varieties, practices, food products and concepts, the fit check, and the alternatives.]{.muted} | 30 | [open](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| **Define trial objectives. Selection of participants and varieties**<br>[What, for whom, where. Trial types, checks, traits, sample size and who takes part.]{.muted} | 25 | [open](slides/11-define-trial-objectives.qmd) |
-| **Working groups by crop II. Solution space and research questions**<br>[Map options across four categories, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-working-groups-by-crop-ii.qmd) |
+| **Defining the trial**<br>[What, for whom, where. Trial types, checks, traits, sample size and who takes part.]{.muted} | 25 | [open](slides/11-defining-the-trial.qmd) |
+| **Exploring the solution space**<br>[Map options across four categories, choose traits, and write the research question.]{.muted} | 60 | [open](slides/12-exploring-the-solution-space.qmd) |
 | **Budgeting for tricot trials**<br>[Cost drivers of a tricot trial and the costing templates.]{.muted} | 30 | [open](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Design

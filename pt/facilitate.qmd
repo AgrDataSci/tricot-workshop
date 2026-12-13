@@ -1,7 +1,7 @@
 ---
 title: "Conduzir uma oficina"
 source: facilitate.qmd
-source-commit: 6767862
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -12,14 +12,14 @@ translation: draft
 
 - **O caso é o trabalho.** O tricot é uma das ferramentas. As equipes trabalham na sua própria cultura e no seu próprio problema.
 - **O básico antes, os casos juntos.** Os participantes aprendem o básico do tricot [antes da oficina](prepare.qmd).
-- **Agricultores na sala.** As sessões em grupo misturam agricultores e equipe técnica, por cultura e país. Os agricultores falam primeiro.
+- **Agricultores na sala.** As sessões em grupo misturam agricultores e equipe técnica, por caso e país. Os agricultores falam primeiro.
 - **Menos texto, mais prática.** Cada sessão é curta e termina com uma tarefa para os grupos.
 
 ## Adaptar o programa
 
 | Duração | Manter |
 |---|---|
-| Meio dia | 01, 03, 05 e um grupo de trabalho por cultura |
+| Meio dia | 01, 03, 05 e um grupo de trabalho |
 | Dois dias | Compreender e Enquadrar, com uma sessão sobre ferramentas digitais |
 | Quatro dias | Todas as sessões em três dias, e meio dia para as equipes de projeto planejarem |
 | Oficina de análise de dados | Sessões 20 a 25 num dia depois do primeiro ensaio, e um segundo dia opcional com o ensaio da equipe |
@@ -38,7 +38,7 @@ A análise é para quem vai analisar os dados, não para a sala toda de uma ofic
 
 ## Sessões em grupo
 
-As equipes trabalham em grupos de trabalho por cultura, agrupadas por cultura e país. Cada grupo preenche um bloco do canvas do caso da sessão 01.
+As equipes trabalham em grupos de trabalho, agrupadas por caso e país. Cada grupo preenche um bloco do canvas do caso da sessão 01.
 
 | Grupo | Pergunta | Resultado |
 |---|---|---|
@@ -46,7 +46,7 @@ As equipes trabalham em grupos de trabalho por cultura, agrupadas por cultura e 
 | II | Que opções poderiam resolvê-lo, e o que perguntamos? | Espaço de soluções, pergunta de pesquisa |
 | Planejamento | O que fazemos agora? | Planejamento do ensaio, plano de dados, ações |
 
-Imprima o [guia e a folha de trabalho dos Grupos de trabalho por cultura I](../guides/working-groups-by-crop-I.pt.pdf) e os dos [Grupos de trabalho por cultura II](../guides/working-groups-by-crop-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
+Imprima o [guia e a folha de trabalho dos Grupos de trabalho I](../guides/working-groups-I.pt.pdf) e os dos [Grupos de trabalho II](../guides/working-groups-II.pt.pdf) (PDF de três páginas cada, com um exemplo preenchido), uma cópia de cada folha por grupo.
 
 ## Preparar-se como facilitador
 
