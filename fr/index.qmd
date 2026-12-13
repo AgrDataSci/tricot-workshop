@@ -3,7 +3,7 @@ title: "Conception d'expérimentations agroalimentaires avec les agriculteurs et
 subtitle: "Un atelier fondé sur l'approche tricot"
 toc: false
 source: index.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -52,7 +52,7 @@ L'intérêt de tricot, son fonctionnement et le recadrage du problème.
 | **La participation à l'amélioration des plantes**<br>[De Fisher et Gosset à la participation des agriculteurs et à l'expérimentation décentralisée.]{.muted} | 30 | [ouvrir](slides/02-participation-in-crop-improvement.qmd) |
 | **Introduction à l'approche tricot**<br>[Comparaisons triadiques, blocs incomplets, agriculteurs acteurs de la science participative, et rôle des outils numériques.]{.muted} | 30 | [ouvrir](slides/03-introduction-to-tricot.qmd) |
 | **Enseignements tirés des essais tricot**<br>[Ce que dix ans d'essais tricot ont montré, avec des exemples en Tanzanie et dans d'autres pays.]{.muted} | 40 | [ouvrir](slides/04-lessons-learned.qmd) |
-| **Recadrer le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause. Se termine par Groupes de travail par culture I.]{.muted} | 20 | [ouvrir](slides/05-reframing-the-problem.qmd) |
+| **Recadrer le problème**<br>[Trois histoires où le problème signalé n'était pas le vrai, et des outils pour remonter à la cause. Se termine par Groupes de travail I.]{.muted} | 20 | [ouvrir](slides/05-reframing-the-problem.qmd) |
 | **tricot en pratique I : exercice de dégustation**<br>[Une dégustation à l'aveugle avec trois options par participant, de la préparation des lots à la saisie des données.]{.muted} | 50 | [ouvrir](slides/06-tricot-in-practice-tasting.qmd) |
 
 ## Cadrer
@@ -65,8 +65,8 @@ Passer des résultats aux décisions, puis définir les objectifs de l'essai et 
 | **Lire les résultats**<br>[Récapitulatif et lecture guidée du rapport de résultats issu de l'exercice de dégustation.]{.muted} | 30 | [ouvrir](slides/08-reading-the-results.qmd) |
 | **Des résultats aux décisions**<br>[L'arachide en Tanzanie : des classements des agriculteurs aux décisions en matière d'amélioration variétale, de systèmes semenciers et de changement d'échelle.]{.muted} | 30 | [ouvrir](slides/09-from-results-to-decisions.qmd) |
 | **Ce que tricot permet de tester, et ses limites**<br>[Variétés, pratiques, produits alimentaires et concepts ; vérifier l'adéquation de tricot ; les autres approches possibles.]{.muted} | 30 | [ouvrir](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| **Objectifs de l'essai, choix des participants et des variétés**<br>[Quoi, pour qui, où : types d'essais, témoins, caractères, taille de l'échantillon et participants.]{.muted} | 25 | [ouvrir](slides/11-define-trial-objectives.qmd) |
-| **Groupes de travail par culture II. Espace des solutions et questions de recherche**<br>[Répartir les options en quatre catégories, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-working-groups-by-crop-ii.qmd) |
+| **Définir l'essai**<br>[Quoi, pour qui, où : types d'essais, témoins, caractères, taille de l'échantillon et participants.]{.muted} | 25 | [ouvrir](slides/11-defining-the-trial.qmd) |
+| **Explorer l'espace des solutions**<br>[Répartir les options en quatre catégories, choisir les caractères et formuler la question de recherche.]{.muted} | 60 | [ouvrir](slides/12-exploring-the-solution-space.qmd) |
 | **Budgétiser un essai tricot**<br>[Les principaux postes de dépenses d'un essai tricot et les modèles de budget.]{.muted} | 30 | [ouvrir](slides/13-budgeting-for-tricot-trials.qmd) |
 
 ## Concevoir

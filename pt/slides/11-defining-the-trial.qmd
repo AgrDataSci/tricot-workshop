@@ -1,13 +1,15 @@
 ---
-title: "Definir os objetivos do ensaio. Seleção de participantes e variedades"
+title: "Definir o ensaio"
 description: "O quê, para quem, onde. Tipos de ensaio, testemunhas, características, tamanho da amostra e quem participa"
+aliases:
+  - 11-define-trial-objectives.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
   data-background-size: cover
   data-background-position: "center 45%"
   data-credit: "Foto: Kauê de Sousa"
-source: slides/11-define-trial-objectives.qmd
-source-commit: cb63ce7
+source: slides/11-defining-the-trial.qmd
+source-commit: fa748f3
 translation: draft
 ---
 

@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -222,7 +222,7 @@ Katika utafiti wa usanifu, hatua hii huitwa kuliangalia tatizo upya (Wedell-Wede
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vikundi vya kazi kwa zao, uliza kila maelezo yalipatikanaje.
+Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya mazao na kupanga mbinu kwa nani anadhibiti mchakato na maoni ya nani yanawakilishwa. Kisha walilinganisha majadiliano ya vikundi, dodoso binafsi na data za shambani katika maeneo manne ya Tigray, Ethiopia. Mbinu hazikukubaliana juu ya vikwazo. Dodoso na data za shambani pia zilitoa upangaji unaofanana katika maeneo yote manne, hivyo zilificha tofauti kati ya maeneo. Ushauri wao ni kueleza sababu ya kuchagua mbinu kabla ya kuanza. Katika vikundi vya kazi, uliza kila maelezo yalipatikanaje.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -232,10 +232,10 @@ Kraaijvanger na wenzake walichambua tafiti 16 zilizobaini vikwazo vya tija ya ma
 [Picha: Kauê de Sousa]{.credit}
 
 ::: notes
-Kikundi cha kazi kwa zao nchini Ecuador. Vikundi kwa zao na nchi, wakulima na wataalamu pamoja.
+Kikundi cha kazi nchini Ecuador. Vikundi kwa kesi na nchi, wakulima na wataalamu pamoja.
 :::
 
-## Vikundi vya kazi kwa zao I (dak 60)
+## Vikundi vya kazi I (dak 60)
 
 ::: {.flow}
 
@@ -265,7 +265,7 @@ Ushahidi gani unayatofautisha
 
 :::
 
-[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/working-groups-by-crop-I.sw.pdf)]{.lead}
+[[Mwongozo wa kikundi na karatasi ya kazi (PDF)](../../guides/working-groups-I.sw.pdf)]{.lead}
 
 ## Asanteni {.thanks background-color="#ffffff"}
 

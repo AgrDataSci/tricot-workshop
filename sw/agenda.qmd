@@ -2,7 +2,7 @@
 title: "Ratiba ya mfano"
 subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
 source: agenda.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -30,7 +30,7 @@ Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fung
 | 10:30 | Ushiriki katika uboreshaji wa mazao | MwezeshajiWarsha | [fungua](slides/02-participation-in-crop-improvement.qmd) |
 | 11:20 | Utangulizi wa mbinu ya tricot | MwezeshajiWarsha | [fungua](slides/03-introduction-to-tricot.qmd) |
 | 11:50 | Mafunzo kutoka tricot katika nchi mwenyeji na nchi nyingine | MwezeshajiWarsha | [fungua](slides/04-lessons-learned.qmd) |
-| 13:30 | Kuliangalia tatizo upya, na Vikundi vya kazi kwa zao I | MwezeshajiWarsha, wawezeshaji wa vikundi | [fungua](slides/05-reframing-the-problem.qmd) |
+| 13:30 | Kuliangalia tatizo upya, na Vikundi vya kazi I | MwezeshajiWarsha, wawezeshaji wa vikundi | [fungua](slides/05-reframing-the-problem.qmd) |
 | 15:10 | tricot kwa vitendo I. Kuonja chokoleti | MwezeshajiWarsha | [fungua](slides/06-tricot-in-practice-tasting.qmd) |
 | 16:00 | Kufunga | | |
 
@@ -44,8 +44,8 @@ Programu tatu zinatumia vipindi vilevile. Chagua moja kwenye jedwali, kisha fung
 | 09:15 | Marudio na matokeo ya chokoleti | MwezeshajiWarsha | [fungua](slides/08-reading-the-results.qmd) |
 | 09:45 | Kutoka matokeo hadi maamuzi | MwezeshajiWarsha | [fungua](slides/09-from-results-to-decisions.qmd) |
 | 10:35 | Kile ambacho tricot inaweza na haiwezi kupima | MwezeshajiWarsha | [fungua](slides/10-what-tricot-can-and-cannot-test.qmd) |
-| 11:05 | Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina | MwezeshajiWarsha | [fungua](slides/11-define-trial-objectives.qmd) |
-| 11:30 | Vikundi vya kazi kwa zao II. Wigo wa suluhisho na maswali ya utafiti | MwezeshajiWarsha | [fungua](slides/12-working-groups-by-crop-ii.qmd) |
+| 11:05 | Kufafanua jaribio | MwezeshajiWarsha | [fungua](slides/11-defining-the-trial.qmd) |
+| 11:30 | Kuchunguza wigo wa suluhisho | MwezeshajiWarsha | [fungua](slides/12-exploring-the-solution-space.qmd) |
 | 13:30 | Bajeti ya majaribio ya tricot | MwezeshajiWarsha | [fungua](slides/13-budgeting-for-tricot-trials.qmd) |
 | 14:00 | Mafunzo kutoka tricot katika nchi mwenyeji | TaasisiMwenyeji | |
 | 15:00 | Ziara ya benki ya jeni au shambani | TaasisiMwenyeji | |

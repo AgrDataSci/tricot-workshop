@@ -2,7 +2,7 @@
 title: "Objetivos del taller y el proceso de diseño"
 description: "Por qué el taller es un proceso de diseño con tricot integrado, y con qué se va cada equipo"
 source: slides/01-workshop-objectives.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -125,7 +125,7 @@ El lienzo del caso es el hilo conductor del taller. Los equipos llenan un bloque
 ![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Cómo trabajamos"}
 
 ::: {.right}
-- Grupos por cultivo, agricultores y personal técnico juntos
+- Grupos por caso, agricultores y personal técnico juntos
 - Aprender haciendo, con datos reales
 :::
 

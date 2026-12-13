@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -222,7 +222,7 @@ En recherche en design, cette étape s'appelle le recadrage (Wedell-Wedellsborg 
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger et ses collègues ont passé en revue 16 études sur les contraintes de productivité des cultures et classé les méthodes selon qui contrôle le processus et dont l'avis est représenté. Ils ont ensuite comparé groupes de discussion, enquêtes individuelles et données de terrain dans quatre localités du Tigré, en Éthiopie. Les méthodes ne s'accordaient pas sur les contraintes. Les enquêtes et les données de terrain donnaient aussi des classements semblables dans les quatre localités, et masquaient donc les différences entre lieux. Leur conseil est de justifier le choix de la méthode avant de commencer. Dans les groupes de travail par culture, demandez comment chaque explication a été trouvée.
+Kraaijvanger et ses collègues ont passé en revue 16 études sur les contraintes de productivité des cultures et classé les méthodes selon qui contrôle le processus et dont l'avis est représenté. Ils ont ensuite comparé groupes de discussion, enquêtes individuelles et données de terrain dans quatre localités du Tigré, en Éthiopie. Les méthodes ne s'accordaient pas sur les contraintes. Les enquêtes et les données de terrain donnaient aussi des classements semblables dans les quatre localités, et masquaient donc les différences entre lieux. Leur conseil est de justifier le choix de la méthode avant de commencer. Dans les groupes de travail, demandez comment chaque explication a été trouvée.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -232,10 +232,10 @@ Kraaijvanger et ses collègues ont passé en revue 16 études sur les contrainte
 [Photo : Kauê de Sousa]{.credit}
 
 ::: notes
-Groupe de travail par culture en Équateur. Groupes par culture et par pays, agriculteurs et personnel technique ensemble.
+Groupe de travail en Équateur. Groupes par cas et par pays, agriculteurs et personnel technique ensemble.
 :::
 
-## Groupes de travail par culture I (60 min)
+## Groupes de travail I (60 min)
 
 ::: {.flow}
 
@@ -265,7 +265,7 @@ Quelles preuves permettent de les départager
 
 :::
 
-[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-by-crop-I.fr.pdf)]{.lead}
+[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-I.fr.pdf)]{.lead}
 
 ## Merci {.thanks background-color="#ffffff"}
 

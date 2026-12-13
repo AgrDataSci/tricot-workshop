@@ -2,7 +2,7 @@
 title: "Maelezo ya kozi"
 subtitle: "Usanifu wa majaribio ya kilimo na chakula pamoja na wakulima na walaji, kama kozi kamili kwa wanafunzi"
 source: course.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -59,7 +59,7 @@ Mwanafunzi anaweza
 
 ## Mbinu za kufundisha na kufanya kazi
 
-Mihadhara mifupi, vikundi vya kazi kwa zao ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Mihadhara mifupi, vikundi vya kazi ambapo timu hufanya kazi kwenye visa vyao, mazoezi ya vitendo kwa mifano ya matumizi iliyojaribiwa ya [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) na, katika wiki ya 2, mradi kwenye jaribio la wazi kutoka [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Mahitaji ya awali na programu
 

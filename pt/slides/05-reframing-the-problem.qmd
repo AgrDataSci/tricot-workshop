@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -222,7 +222,7 @@ Na pesquisa em design, esta etapa se chama reformulação (Wedell-Wedellsborg 20
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram rankings parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho por cultura, pergunte como cada explicação foi encontrada.
+Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade de culturas e classificaram os métodos por quem controla o processo e qual opinião é representada. Depois compararam grupos focais, questionários individuais e dados de campo em quatro localidades de Tigray, Etiópia. Os métodos não concordaram sobre as restrições. Os questionários e os dados de campo também deram rankings parecidos nas quatro localidades, escondendo as diferenças entre lugares. O conselho deles é justificar a escolha do método antes de começar. Nos grupos de trabalho, pergunte como cada explicação foi encontrada.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -232,10 +232,10 @@ Kraaijvanger e colegas revisaram 16 estudos sobre restrições de produtividade 
 [Foto: Kauê de Sousa]{.credit}
 
 ::: notes
-Grupo de trabalho por cultura no Equador. Grupos por cultura e país, agricultores e equipe técnica juntos.
+Grupo de trabalho no Equador. Grupos por caso e país, agricultores e equipe técnica juntos.
 :::
 
-## Grupos de trabalho por cultura I (60 min)
+## Grupos de trabalho I (60 min)
 
 ::: {.flow}
 
@@ -265,7 +265,7 @@ Que evidência as diferencia
 
 :::
 
-[[Guia do grupo e folha de trabalho (PDF)](../../guides/working-groups-by-crop-I.pt.pdf)]{.lead}
+[[Guia do grupo e folha de trabalho (PDF)](../../guides/working-groups-I.pt.pdf)]{.lead}
 
 ## Obrigado {.thanks background-color="#ffffff"}
 

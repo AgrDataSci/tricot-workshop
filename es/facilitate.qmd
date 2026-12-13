@@ -1,7 +1,7 @@
 ---
 title: "Organizar un taller"
 source: facilitate.qmd
-source-commit: 6767862
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -12,14 +12,14 @@ translation: draft
 
 - **El caso es el trabajo.** tricot es una de las herramientas. Los equipos trabajan en su propio cultivo y su propio problema.
 - **Lo básico antes, los casos juntos.** Los participantes aprenden lo básico de tricot [antes del taller](prepare.qmd).
-- **Agricultores en la sala.** Las sesiones de grupo mezclan agricultores y personal técnico, por cultivo y país. Los agricultores hablan primero.
+- **Agricultores en la sala.** Las sesiones de grupo mezclan agricultores y personal técnico, por caso y país. Los agricultores hablan primero.
 - **Menos texto, más práctica.** Cada sesión es corta y termina con una tarea para los grupos.
 
 ## Adaptar el programa
 
 | Duración | Mantener |
 |---|---|
-| Medio día | 01, 03, 05 y un grupo de trabajo por cultivo |
+| Medio día | 01, 03, 05 y un grupo de trabajo |
 | Dos días | Comprender y Definir, con una sesión sobre herramientas digitales |
 | Cuatro días | Todas las sesiones en tres días, y medio día para que los equipos de proyecto planifiquen |
 | Taller Analizar | Sesiones 20 a 25 en un día después del primer ensayo, y un segundo día opcional con el ensayo del equipo |
@@ -38,7 +38,7 @@ El análisis es para quienes van a analizar los datos, no para toda la sala de u
 
 ## Sesiones de grupo
 
-Los equipos trabajan en grupos de trabajo por cultivo, agrupados por cultivo y país. Cada grupo llena un bloque del lienzo del caso de la sesión 01.
+Los equipos trabajan en grupos de trabajo, agrupados por caso y país. Cada grupo llena un bloque del lienzo del caso de la sesión 01.
 
 | Grupo | Pregunta | Resultado |
 |---|---|---|
@@ -46,7 +46,7 @@ Los equipos trabajan en grupos de trabajo por cultivo, agrupados por cultivo y p
 | II | ¿Qué opciones podrían resolverlo, y qué preguntamos? | Espacio de soluciones, pregunta de investigación |
 | Planificación | ¿Qué hacemos ahora? | Diseño del ensayo, plan de datos, acciones |
 
-Imprima la [guía y hoja de trabajo de Grupos de trabajo por cultivo I](../guides/working-groups-by-crop-I.es.pdf) y la de [Grupos de trabajo por cultivo II](../guides/working-groups-by-crop-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por grupo.
+Imprima la [guía y hoja de trabajo de Grupos de trabajo I](../guides/working-groups-I.es.pdf) y la de [Grupos de trabajo II](../guides/working-groups-II.es.pdf) (PDF de tres páginas cada una, con un ejemplo completado), una copia de cada hoja por grupo.
 
 ## Prepararse como facilitador
 

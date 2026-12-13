@@ -1,15 +1,16 @@
 ---
-title: "Groupes de travail par culture II. Espace des solutions et questions de recherche"
-description: "Situer les options sur quatre catégories, choisir les caractères et écrire la question de recherche"
+title: "Explorer l'espace des solutions"
+description: "Situer les options sur quatre catégories, choisir les caractères et écrire la question de recherche, en Groupes de travail II"
 aliases:
+  - 12-working-groups-by-crop-ii.html
   - 12-crop-rooms-II.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Photo : Kauê de Sousa"
-source: slides/12-working-groups-by-crop-ii.qmd
-source-commit: 6767862
+source: slides/12-exploring-the-solution-space.qmd
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -85,7 +86,7 @@ Question de recherche
 
 :::
 
-[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-by-crop-II.fr.pdf)]{.lead}
+[[Guide de groupe et fiche de travail (PDF)](../../guides/working-groups-II.fr.pdf)]{.lead}
 
 ## Caractères et G×E
 

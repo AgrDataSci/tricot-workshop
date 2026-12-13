@@ -1,13 +1,15 @@
 ---
-title: "Kuweka malengo ya jaribio. Uteuzi wa washiriki na aina"
+title: "Kufafanua jaribio"
 description: "Nini, kwa ajili ya nani, wapi. Aina za majaribio, vigezo, sifa, ukubwa wa sampuli na nani anashiriki"
+aliases:
+  - 11-define-trial-objectives.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
   data-background-size: cover
   data-background-position: "center 45%"
   data-credit: "Picha: Kauê de Sousa"
-source: slides/11-define-trial-objectives.qmd
-source-commit: cb63ce7
+source: slides/11-defining-the-trial.qmd
+source-commit: fa748f3
 translation: draft
 ---
 

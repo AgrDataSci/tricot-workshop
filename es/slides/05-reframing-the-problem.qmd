@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Neil Palmer"
 source: slides/05-reframing-the-problem.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -222,7 +222,7 @@ En la investigación en diseño, este paso se llama reformulación (Wedell-Wedel
 [Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
 
 ::: notes
-Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productividad de cultivos y ordenaron los métodos según quién controla el proceso y qué opinión se representa. Luego compararon grupos focales, encuestas individuales y datos de campo en cuatro localidades de Tigray, Etiopía. Los métodos no coincidieron en las limitaciones. Las encuestas y los datos de campo también dieron clasificaciones similares en las cuatro localidades, así que ocultaron las diferencias entre lugares. Su consejo es justificar la elección del método antes de empezar. En los grupos de trabajo por cultivo, pregunte cómo se encontró cada explicación.
+Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productividad de cultivos y ordenaron los métodos según quién controla el proceso y qué opinión se representa. Luego compararon grupos focales, encuestas individuales y datos de campo en cuatro localidades de Tigray, Etiopía. Los métodos no coincidieron en las limitaciones. Las encuestas y los datos de campo también dieron clasificaciones similares en las cuatro localidades, así que ocultaron las diferencias entre lugares. Su consejo es justificar la elección del método antes de empezar. En los grupos de trabajo, pregunte cómo se encontró cada explicación.
 :::
 
 ## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
@@ -232,10 +232,10 @@ Kraaijvanger y sus colegas revisaron 16 estudios sobre limitaciones de productiv
 [Foto: Kauê de Sousa]{.credit}
 
 ::: notes
-Grupo de trabajo por cultivo en Ecuador. Grupos por cultivo y país, agricultores y personal técnico juntos.
+Grupo de trabajo en Ecuador. Grupos por caso y país, agricultores y personal técnico juntos.
 :::
 
-## Grupos de trabajo por cultivo I (60 min)
+## Grupos de trabajo I (60 min)
 
 ::: {.flow}
 
@@ -265,7 +265,7 @@ Qué evidencia las distingue
 
 :::
 
-[[Guía del grupo y hoja de trabajo (PDF)](../../guides/working-groups-by-crop-I.es.pdf)]{.lead}
+[[Guía del grupo y hoja de trabajo (PDF)](../../guides/working-groups-I.es.pdf)]{.lead}
 
 ## Gracias {.thanks background-color="#ffffff"}
 

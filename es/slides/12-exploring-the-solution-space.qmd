@@ -1,15 +1,16 @@
 ---
-title: "Grupos de trabajo por cultivo II. Espacio de soluciones y preguntas de investigación"
-description: "Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación"
+title: "Explorar el espacio de soluciones"
+description: "Ubicar las opciones en cuatro categorías, elegir características y escribir la pregunta de investigación, en Grupos de trabajo II"
 aliases:
+  - 12-working-groups-by-crop-ii.html
   - 12-crop-rooms-II.html
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
   data-background-size: cover
   data-background-position: "center"
   data-credit: "Foto: Kauê de Sousa"
-source: slides/12-working-groups-by-crop-ii.qmd
-source-commit: 6767862
+source: slides/12-exploring-the-solution-space.qmd
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -85,7 +86,7 @@ Pregunta de investigación
 
 :::
 
-[[Guía del grupo y hoja de trabajo (PDF)](../../guides/working-groups-by-crop-II.es.pdf)]{.lead}
+[[Guía del grupo y hoja de trabajo (PDF)](../../guides/working-groups-II.es.pdf)]{.lead}
 
 ## Características y G×E
 

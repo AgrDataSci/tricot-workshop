@@ -2,7 +2,7 @@
 title: "Descripción del curso"
 subtitle: "Diseño de experimentos agroalimentarios con agricultores y consumidores, como curso completo para estudiantes"
 source: course.qmd
-source-commit: 68b4674
+source-commit: fa748f3
 translation: draft
 ---
 
@@ -59,7 +59,7 @@ El estudiante sabe
 
 ## Métodos de enseñanza y de trabajo
 
-Exposiciones cortas, grupos de trabajo por cultivo donde los equipos trabajan en sus propios casos, ejercicios prácticos con casos de uso probados de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) y, en la semana 2, un proyecto con un ensayo público de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+Exposiciones cortas, grupos de trabajo donde los equipos trabajan en sus propios casos, ejercicios prácticos con casos de uso probados de [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN) y, en la semana 2, un proyecto con un ensayo público de [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
 
 ## Requisitos previos y programas
 
