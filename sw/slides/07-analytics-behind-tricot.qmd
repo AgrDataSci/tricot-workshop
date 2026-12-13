@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: dc9f026
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -69,10 +69,10 @@ tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio 
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Upangaji wote huunda mtandao mmoja"}
 
-[Aina za mchicha, majaribio matatu ya tricot yaliyounganishwa, hivyo mtandao hauna uwiano]{.cite}
+[Aina za mchicha, majaribio matatu ya tricot yaliyounganishwa, hivyo mtandao hauna uwiano<br>[PlackettLuce::connectivity()](https://hturner.github.io/PlackettLuce/reference/connectivity.html)]{.cite}
 
 ::: notes
-Kila mstari ni jozi ya aina zilizokutana katika shamba moja. Plackett-Luce inahitaji mtandao huu uunganike. Kwa kuwa majaribio matatu yameunganishwa hapa, baadhi ya aina hukutana mara nyingi na nyingine mara chache.
+Kila mstari ni jozi ya aina zilizokutana katika shamba moja. Plackett-Luce inahitaji mtandao huu uunganike. Kwa kuwa majaribio matatu yameunganishwa hapa, baadhi ya aina hukutana mara nyingi na nyingine mara chache. Kagua hili kabla ya uchambuzi kwa PlackettLuce::connectivity(), inayoonyesha kama chaguo zote ziko katika mtandao mmoja au katika makundi tofauti.
 :::
 
 ## Kila swali lina amri yake ya R

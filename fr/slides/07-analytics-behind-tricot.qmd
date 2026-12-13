@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: dc9f026
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -69,10 +69,10 @@ tricot est une évaluation par les usagers, plus proche d'une étude de marché 
 
 ![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Tous les classements forment un seul réseau"}
 
-[Variétés d'amarante, trois essais tricot regroupés, donc le réseau n'est pas équilibré]{.cite}
+[Variétés d'amarante, trois essais tricot regroupés, donc le réseau n'est pas équilibré<br>[PlackettLuce::connectivity()](https://hturner.github.io/PlackettLuce/reference/connectivity.html)]{.cite}
 
 ::: notes
-Chaque trait relie deux variétés qui se sont rencontrées dans la même ferme. Plackett-Luce a besoin d'un réseau connecté. Comme trois essais sont regroupés ici, certaines variétés se rencontrent souvent et d'autres rarement.
+Chaque trait relie deux variétés qui se sont rencontrées dans la même ferme. Plackett-Luce a besoin d'un réseau connecté. Comme trois essais sont regroupés ici, certaines variétés se rencontrent souvent et d'autres rarement. Vérifiez-le avant l'analyse avec PlackettLuce::connectivity(), qui indique si toutes les options forment un seul réseau ou des groupes séparés.
 :::
 
 ## Une question, une fonction

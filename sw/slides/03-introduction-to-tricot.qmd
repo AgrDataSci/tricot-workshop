@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 6b8eb20
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -109,6 +109,8 @@ Sanifu jaribio kwenye jukwaa la kidijitali, ongeza chaguo, na acha jukwaa ligawe
 
 ## Usanifu wa vitalu pungufu
 
+[Hakuna shamba linalojaribu aina zote, kama katika alpha-lattice kituoni]{.lead style="margin-top: 0; margin-bottom: .4em"}
+
 ::: {.figpair .ibd}
 ```
     var_a   var_b   var_c
@@ -131,7 +133,11 @@ Sanifu jaribio kwenye jukwaa la kidijitali, ongeza chaguo, na acha jukwaa ligawe
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+Hakuna shamba linalojaribu aina zote, na huo ndio usanifu, si pengo. Majaribio ya kituoni yenye aina nyingi hutumia wazo hilo hilo. Katika alpha-lattice kila kitalu pungufu kina sehemu tu ya aina, na usanifu huziunganisha ili zote zilinganishwe kwenye kipimo kimoja (Patterson na Williams 1976). Katika tricot shamba ndilo kitalu. Kujaribu aina zote katika kila shamba si jambo la vitendo zinapokuwa nyingi, na si lengo. Usahihi unatokana na idadi ya mashamba na jinsi chaguo zinavyounganishwa, jambo ambalo kipindi 04 kinaonyesha kwa idadi ya waangalizi wanaohitajika kutofautisha aina.
+:::
 
 ## Chaguo tatu, bora na duni {.inset}
 

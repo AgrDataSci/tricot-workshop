@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Foto: Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 6b8eb20
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -109,6 +109,8 @@ Diseñe el ensayo en una plataforma digital, agregue las opciones y deje que la 
 
 ## Diseño de bloques incompletos
 
+[Ninguna finca prueba todas las variedades, como en un alfa-látice en estación]{.lead style="margin-top: 0; margin-bottom: .4em"}
+
 ::: {.figpair .ibd}
 ```
     var_a   var_b   var_c
@@ -131,7 +133,11 @@ Diseñe el ensayo en una plataforma digital, agregue las opciones y deje que la 
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+Ninguna finca prueba todas las variedades, y eso es el diseño, no un vacío. Los ensayos en estación con muchas entradas siguen la misma idea. En un alfa-látice cada bloque incompleto tiene solo parte de las entradas, y el diseño las conecta para que todas se comparen en una misma escala (Patterson y Williams 1976). En tricot la finca es el bloque. Probar todas las variedades en cada finca no es práctico cuando son muchas, y no es el objetivo. La precisión viene del número de fincas y de qué tan bien se conectan las opciones, lo que la sesión 04 muestra con el número de observadores necesarios para distinguir variedades.
+:::
 
 ## Tres opciones, la mejor y la peor {.inset}
 

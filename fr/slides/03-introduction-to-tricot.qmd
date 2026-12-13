@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Photo : Jonathan Steinke"
 source: slides/03-introduction-to-tricot.qmd
-source-commit: 6b8eb20
+source-commit: 40cd38d
 translation: draft
 ---
 
@@ -109,6 +109,8 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 
 ## Dispositif en blocs incomplets
 
+[Aucune ferme ne teste toutes les variétés, comme dans un alpha-lattice en station]{.lead style="margin-top: 0; margin-bottom: .4em"}
+
 ::: {.figpair .ibd}
 ```
     var_a   var_b   var_c
@@ -131,7 +133,11 @@ Concevez l'essai sur une plateforme numérique, ajoutez les options et laissez l
 :::
 :::
 
-[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+Aucune ferme ne teste toutes les variétés, et c'est le dispositif, pas une lacune. Les essais en station avec beaucoup d'entrées suivent la même idée. Dans un alpha-lattice, chaque bloc incomplet ne contient qu'une partie des entrées, et le dispositif les relie pour que toutes soient comparées sur une même échelle (Patterson et Williams 1976). Dans tricot, la ferme est le bloc. Tester toutes les variétés dans chaque ferme n'est pas pratique quand elles sont nombreuses, et ce n'est pas le but. La précision vient du nombre de fermes et de la bonne connexion entre options, ce que la session 04 montre avec le nombre d'observateurs nécessaires pour distinguer les variétés.
+:::
 
 ## Trois options, la meilleure et la pire {.inset}
 
