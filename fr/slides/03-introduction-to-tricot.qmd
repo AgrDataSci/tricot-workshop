@@ -306,7 +306,7 @@ La vigueur, c'est la force de croissance des plantes. Le port indique si le hari
 ## {.treaty aria-label="tricot et l'article 9 du Traité international sur les ressources phytogénétiques"}
 
 ::: {.quote}
-« L'approche tricot aide à mettre en œuvre l'article 9 du Traité international sur les ressources phytogénétiques en reliant les connaissances, les technologies et les capacités des agriculteurs et des chercheurs. »
+« L'approche tricot aide à mettre en œuvre l'article 9 du Traité international en reliant les connaissances, les technologies et les capacités des agriculteurs et des chercheurs. »
 
 [Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
@@ -372,7 +372,7 @@ La vigueur, c'est la force de croissance des plantes. Le port indique si le hari
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## Le retour aux agriculteurs, en chiffres {.split .wide}
+## Le retour, en chiffres {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Agent de terrain souriant qui parle avec un groupe d'agricultrices assises dehors"}
 
@@ -443,7 +443,7 @@ essais ouverts dans tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Photo : Jonathan Steinke]{.credit .left}
@@ -488,7 +488,7 @@ Passez au dispositif complet à la deuxième saison, une fois que l'équipe et l
 :::
 
 ::: {.res .paper}
-[Article (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[L'approche tricot, un cadre agile]{.muted}
+[Article (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[L'approche tricot, un cadre agile]{.muted}
 :::
 
 ## Merci {.thanks background-color="#ffffff"}

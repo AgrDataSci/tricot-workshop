@@ -258,7 +258,7 @@ A woman and a man rank each moment of the same trial
 
 [Ask the person who does the work.]{.lead}
 
-[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+[Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
 The task group approach, from the cassava trials of IITA and NRCRI in Nigeria. Plants were ranked by the farmer who managed the trial, gari and eba by the processor in the farmer's household, including people paid to process. The household then chose together which variety to plant again. Dyads, one woman and one man per trial, compare the rankings of women and men on the same plots, with the farm held constant.
@@ -319,7 +319,7 @@ Trusted networks build ownership
 
 [Invite farmers back every season.]{.lead}
 
-[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+[[Chase et al. (2026) Recruitment](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Frontiers in Sociology <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser and colleagues show that farmers who join participatory research take on new roles in the household and the community, and that extension workers who understand these role transitions keep farmers engaged. Women research groups, each in charge of several plots, raise the share of women. Experienced farmers help newcomers in the next cycle. Cairns et al. (2025) compared 191 extension-selected trial hosts with a typology of 2,040 surveyed maize farms. Hosts matched the farm types, but produced more maize than the rest, about 20 to 30%. Voss et al. (2023), a CIMMYT maize project in Kenya that moved on-farm trials to tricot and social scientists, reached more than half women as hosts.

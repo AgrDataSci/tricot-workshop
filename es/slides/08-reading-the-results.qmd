@@ -53,7 +53,7 @@ Pegue aquí el gráfico de log-worth del informe
 
 :::
 
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
 La degustación da una muestra pequeña, así que los intervalos se solapan. La sesión 04 muestra la evidencia de la columna derecha.

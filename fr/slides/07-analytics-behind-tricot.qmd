@@ -98,7 +98,7 @@ Chacune des diapositives suivantes répond à une question avec une fonction. Le
 
 [`PlackettLuce()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth avec intervalles. Les options à droite sont préférées. Des intervalles qui se chevauchent signifient pas de différence claire.
@@ -110,7 +110,7 @@ Log-worth avec intervalles. Les options à droite sont préférées. Des interva
 
 [`reliability()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Probabilité d'être préférée au témoin, Obasanjo-2. Au-dessus de 0,5, l'option bat le témoin, par marché.
@@ -122,7 +122,7 @@ Probabilité d'être préférée au témoin, Obasanjo-2. Au-dessus de 0,5, l'opt
 
 [`kendallTau()`]{.func}
 
-[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba de 13 génotypes de manioc, 1 000 consommateurs au Nigeria et au Cameroun, vignette 2 de gosset<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Corrélation de Kendall de chaque caractère avec l'acceptation globale. Le goût arrive en tête sur les deux marchés.

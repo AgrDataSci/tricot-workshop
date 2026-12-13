@@ -115,7 +115,7 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin et ses collègues soutiennent que la sélection et les systèmes semenciers pour les petits producteurs devraient viser à ce que les agriculteurs cultivent des variétés créées au cours des dix dernières années. De vieilles variétés dans les champs exposent les agriculteurs au changement climatique (Atlin et al. 2017).
@@ -137,7 +137,7 @@ Atlin et ses collègues soutiennent que la sélection et les systèmes semencier
 
 ![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Carte du monde entourée de trois photos, un épi de maïs sain au champ avec une icône de recherche de ravageurs, une culture qui flétrit dans un sol sec, et un épi de maïs abîmé par les ravageurs et les moisissures"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Expérimentation en station
 
@@ -196,7 +196,7 @@ Sumberg, Okali et Reece soutiennent que la recherche formelle devrait confier au
 - Des recommandations qui tiennent dans les champs des agriculteurs
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pourquoi même la meilleure recherche en station s'applique souvent mal dans les vraies fermes. Les essais en station en blocs complets randomisés maîtrisent la variation, donc la comparaison est solide dans la station. C'est la validité interne. Mais quelques stations ne peuvent pas représenter la diversité des fermes, donc la recommandation voyage mal et a une résolution spatiale grossière, comme la carte à deux variétés du panneau a. Les essais décentralisés en milieu paysan répartissent de petits lots à l'aveugle dans de nombreuses fermes. Les différences de climat, de sol et de conduite ne sont plus du bruit. Elles deviennent des variables explicatives, ce qui renforce la validité externe et donne la carte plus fine à quatre variétés du panneau b.
@@ -206,7 +206,7 @@ Suppe, philosophe des sciences et lui-même agriculteur, expliquait en 1987 pour
 
 ![](../../assets/img/figures/02/reliability-validity-dartboards.fr.svg){.full-fig style="max-height: 540px" fig-alt="Quatre cibles. Fiabilité élevée et validité faible, fiabilité faible et validité élevée (entourée), fiabilité faible et validité faible, fiabilité élevée et validité élevée"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## La sagesse des foules {.figtext .crowd}
 
@@ -251,7 +251,7 @@ La théorie du consensus culturel donne le versant formel de cette idée. Elle m
 
 [Faible fiabilité par ferme, forte fiabilité dans l'ensemble.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Pour aller plus loin
 

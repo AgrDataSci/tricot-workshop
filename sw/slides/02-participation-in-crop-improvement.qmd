@@ -115,7 +115,7 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin na wenzake wanasema kuwa uzalishaji wa mbegu na mifumo ya mbegu kwa wakulima wadogo inapaswa kulenga wakulima kupanda aina zilizotengenezwa katika miaka kumi iliyopita. Aina za zamani mashambani huwaweka wakulima hatarini kadri hali ya hewa inavyobadilika (Atlin et al. 2017).
@@ -137,7 +137,7 @@ Atlin na wenzake wanasema kuwa uzalishaji wa mbegu na mifumo ya mbegu kwa wakuli
 
 ![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Ramani ya dunia ikizungukwa na picha tatu, gunzi la mahindi lenye afya shambani na alama ya kutafuta wadudu, zao linalonyauka katika udongo mkavu, na gunzi lililoharibiwa na wadudu na ukungu"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Majaribio kituoni
 
@@ -196,7 +196,7 @@ Sumberg, Okali na Reece wanasema utafiti rasmi unapaswa kuwapa wakulima teknoloj
 - Mapendekezo yanayofanya kazi katika mashamba ya wakulima
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, mwanafalsafa wa sayansi ambaye pia alikuwa mkulima, alieleza mwaka 1987 kwa nini hata utafiti bora wa kituoni mara nyingi haufanyi kazi katika mashamba halisi. Majaribio ya kituoni kwa vitalu kamili kinasibu hudhibiti tofauti, hivyo ulinganisho ni imara ndani ya kituo. Huo ndio uhalali wa ndani. Lakini vituo vichache haviwezi kuwakilisha aina zote za mashamba, hivyo pendekezo halisafiri vizuri na lina undani mdogo wa kijiografia, kama ramani ya aina mbili katika sehemu a. Majaribio yaliyotawanyika shambani husambaza seti ndogo zisizo na majina katika mashamba mengi. Tofauti za hali ya hewa, udongo na usimamizi si kelele tena. Zinakuwa vigezo vinavyoelezea, jambo linaloongeza uhalali wa nje na kutoa ramani ya kina ya aina nne katika sehemu b.
@@ -206,7 +206,7 @@ Suppe, mwanafalsafa wa sayansi ambaye pia alikuwa mkulima, alieleza mwaka 1987 k
 
 ![](../../assets/img/figures/02/reliability-validity-dartboards.sw.svg){.full-fig style="max-height: 540px" fig-alt="Shabaha nne. Uthabiti wa juu na uhalali mdogo, uthabiti mdogo na uhalali wa juu (imezungushiwa), uthabiti mdogo na uhalali mdogo, uthabiti wa juu na uhalali wa juu"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## Hekima ya umati {.figtext .crowd}
 
@@ -251,7 +251,7 @@ Nadharia ya makubaliano ya kitamaduni inatoa upande rasmi wa wazo hili. Inakusan
 
 [Uthabiti mdogo kwa kila shamba, uthabiti wa juu kwa jumla.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Kujifunza zaidi
 

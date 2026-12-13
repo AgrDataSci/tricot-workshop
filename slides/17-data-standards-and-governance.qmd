@@ -151,7 +151,7 @@ Sorghum tricot trials of Bioversity International in Kenya and Tanzania and of M
 
 [Everything else can be linked later, from station, lab and climate data.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 With GPS and planting dates, the trial links to climate and soil data. The previous use of the plot explains part of the variation in performance. Gender, age and decision making show whose preferences the rankings carry. Lab and station measurements are linked through the variety names and the trait identifiers, as in the cassava work by Alamu and colleagues and the station and on-farm integration by Kang and colleagues.
@@ -458,7 +458,7 @@ Rule of thumb. If a country aid agency funds the project, directly or through CG
 4. Data go to Zenodo under CC0
 5. Data are a public good, paid for by taxpayers
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
 :::
 
 [Photo: Kauê de Sousa]{.credit .left}
@@ -534,7 +534,7 @@ Count from the tricot knowledge base, peer-reviewed research articles that analy
 ![](../assets/img/figures/17/partner-logos.png){fig-alt="Logos of partner institutions and funders"}
 :::
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 The retrospective of the tricot approach has 81 authors from national programmes, CGIAR centres, universities and NGOs. The logos show the partners and funders behind the trials. The network is the value, each team gains from the others.

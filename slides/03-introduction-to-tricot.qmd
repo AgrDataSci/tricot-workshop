@@ -440,7 +440,7 @@ trials open in tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Photo: Jonathan Steinke]{.credit .left}
@@ -485,7 +485,7 @@ Scale up to the full design in the second season, once the team and the farmers 
 :::
 
 ::: {.res .paper}
-[Paper]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[The tricot approach, an agile framework]{.muted}
+[Paper]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[The tricot approach, an agile framework]{.muted}
 :::
 
 ## Thank you {.thanks background-color="#ffffff"}

@@ -46,7 +46,7 @@ title-slide-attributes:
 
 [Home and central tastings gave the same top genotype in each country.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ## Concept testing
 
@@ -70,7 +70,7 @@ title-slide-attributes:
 
 [Photo: Rutsaert et al. (2023), CIMMYT]{.credit}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
 
 ::: notes
 Eight product concepts for hybrid maize seed. Each concept stands for a change in market segment, from the resilient benchmark to production system (intercropping), end use (food and fodder, home use, green maize), end use and colour (feed), colour (provitamin A) and maturity (drought escape).

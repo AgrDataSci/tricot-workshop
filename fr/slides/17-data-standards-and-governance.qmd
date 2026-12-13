@@ -47,14 +47,14 @@ translation: draft
 5Q pose des séries de cinq questions à tous les participants d'un projet à intervalles réguliers. Lors de sa première phase à Lushoto, en Tanzanie, 870 agriculteurs ont donné leur avis en 15 minutes pour 25 cents US par agriculteur. Lean data, d'Acumen, déplace la mesure du compte rendu aux bailleurs vers la valeur pour l'entreprise et ses clients, avec des SMS, des appels vocaux et de courtes enquêtes.
 :::
 
-## Les caractères qui méritent d'être demandés en milieu paysan {.split}
+## Les caractères à demander en milieu paysan {.split}
 
 ![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Agricultrice tenant des feuilles d'amarante abîmées par des insectes"}
 
 ::: {.right}
 - Liés au profil de produit cible
 - Susceptibles de varier avec le milieu et la conduite
-- Faciles à juger pour les agriculteurs, comme ravageurs et maladies, pas une maladie précise
+- Faciles à juger, comme ravageurs et maladies, pas une maladie précise
 
 [Performance globale, rendement et valeur marchande sont toujours inclus.]{.lead}
 :::
@@ -154,7 +154,7 @@ Essais tricot de sorgho de Bioversity International au Kenya et en Tanzanie et d
 
 [Tout le reste peut être relié plus tard, à partir des données de station, de laboratoire et de climat.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Avec le GPS et les dates de semis, l'essai se relie aux données de climat et de sol. L'usage antérieur de la parcelle explique une partie de la variation de performance. Genre, âge et prise de décision montrent de qui les classements portent les préférences. Les mesures de laboratoire et de station sont reliées par les noms des variétés et les identifiants des caractères, comme dans les travaux sur le manioc d'Alamu et ses collègues et l'intégration station et ferme de Kang et ses collègues.
@@ -439,7 +439,7 @@ pour publier un jeu de données après la fin
 
 :::
 
-[Financé par une agence d'aide, directement ou via le CGIAR ? Suivez la politique du CGIAR.]{.lead}
+[Fonds d'aide ? Politique du CGIAR.]{.lead}
 
 [[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
 :::
@@ -455,13 +455,13 @@ Règle simple. Si une agence d'aide d'un pays finance le projet, directement ou 
 ![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="L'accord de l'équipe tricot"}
 
 ::: {.right}
-1. Toute personne qui contribue est créditée
-2. Les producteurs de données mènent leurs articles, l'équipe tricot aide pour l'analyse
+1. Chaque contribution est créditée
+2. Les producteurs de données mènent leurs articles, l'équipe tricot aide à l'analyse
 3. Les agriculteurs peuvent aussi être co-auteurs
-4. Les données vont sur Zenodo sous CC0
+4. Données sur Zenodo sous CC0
 5. Les données sont un bien public, payé par les contribuables
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
 :::
 
 [Photo : Kauê de Sousa]{.credit .left}
@@ -537,7 +537,7 @@ Décompte issu de la base de connaissances tricot, articles de recherche évalu�
 ![](../../assets/img/figures/17/partner-logos.png){fig-alt="Logos des institutions partenaires et des bailleurs"}
 :::
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 La rétrospective de l'approche tricot compte 81 auteurs de programmes nationaux, de centres du CGIAR, d'universités et d'ONG. Les logos montrent les partenaires et bailleurs derrière les essais. Le réseau est la valeur, chaque équipe gagne des autres.

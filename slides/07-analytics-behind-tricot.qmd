@@ -95,7 +95,7 @@ Each of the next slides answers one question with one function. The figures come
 
 [`PlackettLuce()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Log-worth with intervals. Options to the right are preferred. Overlapping intervals mean no clear difference.
@@ -107,7 +107,7 @@ Log-worth with intervals. Options to the right are preferred. Overlapping interv
 
 [`reliability()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Probability of being preferred over the check, Obasanjo-2. Above 0.5 beats the check, by market.
@@ -119,7 +119,7 @@ Probability of being preferred over the check, Obasanjo-2. Above 0.5 beats the c
 
 [`kendallTau()`]{.func}
 
-[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) JSFA <https://doi.org/10.1002/jsfa.12867>]{.cite}
+[Eba from 13 cassava genotypes, 1,000 consumers in Nigeria and Cameroon, gosset vignette 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
 
 ::: notes
 Kendall correlation of each trait with overall acceptance. Taste leads in both markets.

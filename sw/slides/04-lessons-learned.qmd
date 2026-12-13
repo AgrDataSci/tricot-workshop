@@ -34,7 +34,7 @@ Kila nukta ni shamba. Ramani inatoka tricot-data na husasishwa kila toleo.
 - Kwa pamoja wanalingana na mtaalamu wa kilimo
 :::
 
-[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
 
 ::: notes
 Honduras, maharage ya kawaida, wakulima 35 dhidi ya mtaalamu wa kilimo mwenye uzoefu. Makubaliano kati ya wakulima yalikuwa madogo, lakini upangaji uliounganishwa ulipata mpangilio wa mtaalamu kwa sifa zote nne. Uigaji unaonyesha kwamba waangalizi wengi zaidi hutenganisha aina nyingi zaidi na ile bora, kwa rangi ya bluu, na kwamba sifa ngumu kama ukinzani wa magonjwa inahitaji takriban mara nne ya waangalizi kuliko nguvu ya mmea.
@@ -64,7 +64,7 @@ Wakulima 426 wa tricot nchini India, Ethiopia na Honduras. Burudani ilihamasisha
 
 [tricot iligharimu asilimia 27 chini ya jaribio la RCBD.]{.lead}
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 Gharama za mbegu ni ndogo kwa sababu vipande vya tricot ni vidogo. Amerika ya Kati, tricot ilikuwa takriban asilimia 40 nafuu kuliko RCBD (Occelli et al. 2024).
@@ -80,7 +80,7 @@ Gharama za mbegu ni ndogo kwa sababu vipande vya tricot ni vidogo. Amerika ya Ka
 ::: {.stat}
 [Miaka 5]{.num}
 
-kutoka majaribio ya wakulima hadi kuidhinishwa, ngano ngumu
+kutoka majaribio hadi kuidhinishwa, ngano ngumu
 :::
 
 ::: {.stat}
@@ -92,15 +92,15 @@ haraka kuliko wastani wa kuidhinishwa
 ::: {.stat}
 [28%]{.num}
 
-gharama ndogo kuliko uteuzi shirikishi wa kikundi, matumizi sawa
+gharama ndogo kuliko uteuzi wa kikundi, matumizi sawa
 :::
 
 :::
 :::
 
-[Kujaribu na wakulima huharakisha matumizi ya aina.]{.lead}
+[Kujaribu na wakulima huharakisha matumizi.]{.lead}
 
-[Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+[Fadda et al. (2020) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agricultural Economics <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ::: notes
 Ethiopia, Seeds for Needs. Aina mbili za wakulima zilizochambuliwa pamoja nao mwaka 2011 na 2012 ziliidhinishwa mwaka 2017, ambayo Fadda et al. (2020) wanaiita miaka 4 haraka kuliko wastani. Kielelezo, kutoka Occelli et al. (2024), kinaonyesha jinsi tricot na uteuzi shirikishi wa kikundi vinavyoleta matumizi. Katika jaribio la nasibu na wakulima 1,978 wa maharage Amerika ya Kati, vyote vilitoa utofauti na matumizi yanayofanana, tricot kwa gharama jumla ndogo kwa asilimia 28.
@@ -174,7 +174,7 @@ uwezo wa kupona baada ya majanga
 
 [Utofauti uliongeza mavuno yanayoonekana na uwezo wa kupona.]{.lead}
 
-[Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
+[Gotor et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
 
 ::: notes
 Bihar, India, Seeds for Needs, kaya 600. Kielelezo 3 cha Gotor et al. (2021), kipimo cha utofauti cha Simpson kwa idadi ya aina mpya za mpunga na ngano ambazo kaya ilitumia. Washiriki waliongeza asilimia 5 ya utofauti wa mpunga na 11 wa ngano, na takriban asilimia 7 ya uwezo wa kupona baada ya majanga. Hakukuwa na takwimu za msingi wala ugawaji nasibu, hivyo waandishi walitumia kikadiriaji imara mara mbili.
@@ -289,7 +289,7 @@ Maharage ya kawaida nchini Nicaragua. Kielelezo 2, sehemu ya Jedwali 3 na Kielel
 
 [Upangaji hutumia kipimo kimoja, hivyo majaribio huungana kwa urahisi.]{.lead}
 
-[Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ::: notes
 Majaribio kumi na manne ya maharage ya kawaida nchini Costa Rica, El Salvador, Honduras na Nicaragua. Kushoto, Kielelezo 2, kila mshale ni ushindi kati ya aina mbili katika shamba moja, na majaribio yaliyounganishwa huunda mtandao mmoja. Kulia, Kielelezo 5a, aina tatu bora kwa kila eneo katika msimu wa Postrera. Upangaji hauhitaji ukubwa wa kipande, kipimo wala skeli moja, na sifa na metadata za kawaida hufanya majaribio yalinganishwe. Joto lilikuwa kichocheo kikuu.
@@ -325,7 +325,7 @@ wakulima
 
 [Data za shambani ziliongeza usahihi wa utabiri wa kijenomu takriban mara mbili.]{.lead}
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ::: notes
 Ethiopia. Kielelezo 2 cha de Sousa et al. (2021). a, utofauti wa kijenetiki, na aina bora kwa maeneo ya baridi na joto. b, uwezekano wa kushinda aina inayopendekezwa. c, ongezeko la mavuno linalotarajiwa katika misimu 15.
@@ -345,7 +345,7 @@ Ethiopia. Kielelezo 2 cha de Sousa et al. (2021). a, utofauti wa kijenetiki, na 
 
 [Picha: Kauê de Sousa]{.credit}
 
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+[Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
 
 ::: notes
 Tanzania, maharage ya kawaida. Kielelezo 3A cha Nabateregga et al. (2025). Hesabu za makopo za mkulima (nyekundu) na za fundi (bluu) dhidi ya mavuno yaliyopimwa na watafiti, r = 0.954 na 0.991. Hesabu za mkulima na fundi zinakubaliana kwa r = 0.96. Nchini Ghana, kopo lilikuwa njia sahihi zaidi, na kupima kwa mizani kulikuwa na makosa hata baada ya mafunzo.
@@ -377,13 +377,13 @@ Tanzania, maharage ya kawaida. Kielelezo 3A cha Nabateregga et al. (2025). Hesab
 
 [Picha: Kauê de Sousa]{.credit}
 
-[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Utendaji wa jumla, sehemu ya Jedwali 3 la Kang et al. (2025), kwa mpangilio wa makadirio. Log-worth ikilinganishwa na Kirundo. Aina zinazoshiriki herufi hazitofautiani kwa kiasi kikubwa. Upangaji wa mavuno ulibadilika na joto, na uuzikaji na mapato ya zao. Picha inaonyesha jaribio la kituoni, si jaribio la Rwanda.
 :::
 
-## Upangaji wa wakulima ni data ya uboreshaji wa kijenetiki wa mazao
+## Upangaji wa wakulima ni data ya uboreshaji
 
 ::: {.figside .dw .br}
 ![](../../assets/img/figures/04/dorado-means.png){fig-alt="Wastani halisi dhidi ya uliokadiriwa wa aina"}
@@ -411,9 +411,9 @@ urithi wa tathmini ya wakulima, ngano ngumu
 :::
 :::
 
-[Wataalamu wa uboreshaji wa mazao wanaweza kuchagua kwa upangaji, kama kwa mavuno.]{.lead}
+[Wataalamu wanaweza kuchagua kwa upangaji, kama kwa mavuno.]{.lead}
 
-[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
+[Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
 
 ::: notes
 Kielelezo 2 cha Dorado-Betancourt et al. (2026), mavuno ya mahindi yaliyoigwa. Kwa marudio 30, makadirio kutoka upangaji hufuata wastani halisi wa aina (Th, modeli ya Thurstone; PL, Plackett-Luce; mstari mweusi ni 1 kwa 1). Upangaji unahitaji takriban asilimia 30 zaidi ya marudio kuliko mavuno yaliyopimwa kwa usahihi uleule. Katika ngano ngumu, tathmini ya wakulima ilitabiri mavuno katika makundi tofauti vizuri kuliko mavuno yenyewe katika uteuzi wa kijenomu (Gesesse et al. 2023).
@@ -425,7 +425,7 @@ Kielelezo 2 cha Dorado-Betancourt et al. (2026), mavuno ya mahindi yaliyoigwa. K
 
 [Uonjaji nyumbani na wa pamoja ulitoa aina bora ileile katika kila nchi.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 Walaji 1,433 wa viazi vitamu vilivyochemshwa nchini Ghana na Uganda. Ladha iliongoza mapendeleo nchini Uganda.
@@ -437,7 +437,7 @@ Walaji 1,433 wa viazi vitamu vilivyochemshwa nchini Ghana na Uganda. Ladha ilion
 
 [PG17136-N1 inaongoza Ghana, katika uonjaji wa pamoja na nyumbani.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 Ghana, viazi vitamu vilivyochemshwa. Kielelezo 4A na B cha Moyo et al. (2021), makadirio ya Plackett-Luce kutoka uonjaji wa pamoja (A) na nyumbani (B). Uonjaji wa nyumbani una vipindi vipana zaidi, lakini aina bora ni ileile. Imechorwa upya kutoka kielelezo kilichochapishwa, kwa maandishi makubwa, thamani zimesomwa kutoka humo.
@@ -463,7 +463,7 @@ Ghana, viazi vitamu vilivyochemshwa. Kielelezo 4A na B cha Moyo et al. (2021), m
 
 [Mti unaonyesha nani anapendelea nini. Jedwali linaonyesha kwa nini.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
 Walaji 600 nchini Nigeria. Kielelezo 6 na Jedwali 6 la Alamu et al. (2023). Mapendeleo yanagawanyika kwa kabila. Katika kundi la Idoma, Igede na Yoruba, kupendwa kwa jumla kuliongezeka kwa eba inayoshikamana na gari angavu zaidi, nyekundu zaidi na isiyo njano sana. Katika kundi la Hausa, Ibo, Igbira na Tiv, uyeyukaji na wekundu tu ndivyo vilivyokuwa muhimu. Makadirio ni athari kwa mapendeleo, yenye umuhimu wa takwimu kwa asilimia 5 (*), 1 (**) na 0.1 (***). Katika majaribio ya tricot ya walaji, andaa sampuli zote kutoka shamba moja lenye aina zote, ili ulinganisho uonyeshe aina na si shamba. Kila sampuli ya chakula inakuwa chaguo.
@@ -491,7 +491,7 @@ Walaji 600 nchini Nigeria. Kielelezo 6 na Jedwali 6 la Alamu et al. (2023). Mape
 
 [Picha: Rutsaert et al. (2023), CIMMYT]{.credit}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
 
 ::: notes
 Majaribio ya dhana za bidhaa kwa video. Dhana nane za mahindi chotara ya baadaye, kila moja ikionyeshwa katika video fupi, hapa na muuza mbegu. Bidhaa ambazo bado hazipo zinaweza kujaribiwa kabla ya uzalishaji kuanza.
@@ -503,7 +503,7 @@ Majaribio ya dhana za bidhaa kwa video. Dhana nane za mahindi chotara ya baadaye
 
 [Kilimo mseto kinaongoza Kenya, kukwepa ukame Uganda.]{.lead}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X>]{.cite}
 
 ::: notes
 Kielelezo 3 cha Donovan et al. (2025). Mti wa Plackett-Luce uliogawanywa kwa nchi, jinsia na ukubwa wa shamba. Mstari wa kijivu ni kipimo cha ustahimilivu, kilichowekwa sifuri. Herufi zinaonyesha tofauti kubwa. Chakula cha mifugo na mahindi mabichi viko chini kabisa kila mahali.

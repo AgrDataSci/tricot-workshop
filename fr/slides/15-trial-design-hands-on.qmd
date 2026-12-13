@@ -108,7 +108,7 @@ La meilleure et la pire à replanter
 
 [Le choix final vient en dernier, une fois le produit préparé.]{.lead}
 
-[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862>]{.cite}
 
 ::: notes
 Manioc au Nigeria, 2023 à 2024. Les agriculteurs ont classé les plantes à 1, 3, 6, 9 et 12 mois après la plantation, puis à la récolte, pendant la transformation en gari, en eba frais et en eba après stockage. Enfin, chaque ménage a choisi laquelle de ses trois variétés replanter. Sur la plateforme, chacun de ces moments est un moment de collecte avec ses propres questions.

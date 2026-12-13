@@ -115,7 +115,7 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin y sus colegas sostienen que el mejoramiento y los sistemas de semillas para pequeños productores deberían buscar que los agricultores siembren variedades desarrolladas en los últimos diez años. Las variedades viejas en el campo dejan a los agricultores expuestos al cambio climático (Atlin et al. 2017).
@@ -137,7 +137,7 @@ Atlin y sus colegas sostienen que el mejoramiento y los sistemas de semillas par
 
 ![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Mapa del mundo rodeado de tres fotos, una mazorca de maíz sana en el campo con un ícono de búsqueda de plagas, un cultivo marchito en suelo seco y una mazorca dañada por plagas y moho"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Experimentación en estación
 
@@ -196,7 +196,7 @@ Sumberg, Okali y Reece sostienen que la investigación formal debería entregar 
 - Recomendaciones que funcionan en los campos de los agricultores
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, filósofo de la ciencia que también era agricultor, explicó en 1987 por qué incluso la mejor investigación en estación a menudo no se aplica en fincas reales. Los ensayos en estación en bloques completos al azar controlan la variación, así que la comparación es sólida dentro de la estación. Eso es validez interna. Pero unas pocas estaciones no pueden representar la variedad de fincas, así que la recomendación viaja mal y tiene una resolución espacial gruesa, como el mapa de dos variedades del panel a. Los ensayos descentralizados en finca reparten pequeños conjuntos a ciegas en muchas fincas. Las diferencias de clima, suelo y manejo ya no son ruido. Se vuelven variables explicativas, lo que eleva la validez externa y da el mapa más fino de cuatro variedades del panel b.
@@ -206,7 +206,7 @@ Suppe, filósofo de la ciencia que también era agricultor, explicó en 1987 por
 
 ![](../../assets/img/figures/02/reliability-validity-dartboards.es.svg){.full-fig style="max-height: 540px" fig-alt="Cuatro dianas. Alta confiabilidad y baja validez, baja confiabilidad y alta validez (marcada), baja confiabilidad y baja validez, alta confiabilidad y alta validez"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## La sabiduría de las multitudes {.figtext .crowd}
 
@@ -251,7 +251,7 @@ La teoría del consenso cultural da el lado formal de esta idea. Reúne las resp
 
 [Baja confiabilidad por finca, alta confiabilidad en conjunto.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Para aprender más
 

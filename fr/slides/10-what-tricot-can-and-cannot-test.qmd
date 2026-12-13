@@ -49,7 +49,7 @@ translation: draft
 
 [Les dégustations à domicile et centrales ont donné le même meilleur génotype dans chaque pays.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ## Tests de concepts
 
@@ -73,7 +73,7 @@ translation: draft
 
 [Photo : Rutsaert et al. (2023), CIMMYT]{.credit}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
 
 ::: notes
 Huit concepts de produits pour les semences de maïs hybride. Chaque concept représente un changement de segment de marché, de la référence résiliente au système de production (culture associée), à l'usage final (nourriture et fourrage, usage domestique, maïs frais), à l'usage final et la couleur (aliment du bétail), à la couleur (provitamine A) et à la maturité (esquive de la sécheresse).

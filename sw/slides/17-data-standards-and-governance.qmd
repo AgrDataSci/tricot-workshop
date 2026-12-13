@@ -154,7 +154,7 @@ Majaribio ya tricot ya mtama ya Bioversity International nchini Kenya na Tanzani
 
 [Kila kitu kingine kinaweza kuunganishwa baadaye, kutoka data za kituo, maabara na hali ya hewa.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Kwa GPS na tarehe za kupanda, jaribio huunganishwa na data za hali ya hewa na udongo. Matumizi ya awali ya kipande huelezea sehemu ya tofauti ya utendaji. Jinsia, umri na ufanyaji maamuzi huonyesha mapendeleo ya nani yamo katika upangaji. Vipimo vya maabara na kituo huunganishwa kupitia majina ya aina na vitambulisho vya sifa, kama katika kazi ya muhogo ya Alamu na wenzake na uunganishaji wa kituo na shamba wa Kang na wenzake.
@@ -439,7 +439,7 @@ kuchapisha seti ya data baada ya kukamilika
 
 :::
 
-[Unafadhiliwa na shirika la misaada, moja kwa moja au kupitia CGIAR? Fuata sera ya CGIAR.]{.lead}
+[Unafadhiliwa na shirika la misaada? Fuata sera ya CGIAR.]{.lead}
 
 [[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
 :::
@@ -461,7 +461,7 @@ Kanuni ya jumla. Ikiwa shirika la misaada la nchi linafadhili mradi, moja kwa mo
 4. Data huenda Zenodo chini ya CC0
 5. Data ni mali ya umma, inayolipiwa na walipa kodi
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
 :::
 
 [Picha: Kauê de Sousa]{.credit .left}
@@ -537,7 +537,7 @@ Hesabu kutoka hazina ya maarifa ya tricot, makala za utafiti zilizopitiwa na wat
 ![](../../assets/img/figures/17/partner-logos.png){fig-alt="Nembo za taasisi washirika na wafadhili"}
 :::
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 Mapitio ya mbinu ya tricot yana waandishi 81 kutoka mipango ya kitaifa, vituo vya CGIAR, vyuo vikuu na mashirika yasiyo ya kiserikali. Nembo zinaonyesha washirika na wafadhili wa majaribio. Mtandao ndio thamani, kila timu hunufaika na nyingine.

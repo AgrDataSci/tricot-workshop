@@ -372,7 +372,7 @@ Nguvu ya mmea ni jinsi mimea inavyokua kwa nguvu. Tabia ya ukuaji ni kama mahara
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## Mrejesho kwa wakulima, kwa takwimu {.split .wide}
+## Mrejesho, kwa takwimu {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Afisa ugani akitabasamu akizungumza na kikundi cha wakulima wanawake walioketi nje"}
 
@@ -443,7 +443,7 @@ majaribio huria katika tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Picha: Jonathan Steinke]{.credit .left}
@@ -488,7 +488,7 @@ Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
 :::
 
 ::: {.res .paper}
-[Makala (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
+[Makala (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
 :::
 
 ## Asanteni {.thanks background-color="#ffffff"}

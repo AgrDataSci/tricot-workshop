@@ -115,7 +115,7 @@ O pacote R gosset leva o nome dele. De Fisher tiramos as comparações justas, d
 :::::
 :::
 
-[Thiele et al. (2020) Int. J. Food Sci <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
 Atlin e colegas defendem que o melhoramento e os sistemas de sementes para pequenos produtores deveriam buscar que os agricultores plantem variedades desenvolvidas nos últimos dez anos. Variedades antigas no campo deixam os agricultores expostos à mudança do clima (Atlin et al. 2017).
@@ -137,7 +137,7 @@ Atlin e colegas defendem que o melhoramento e os sistemas de sementes para peque
 
 ![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Mapa do mundo cercado por três fotos, uma espiga de milho sadia no campo com um ícone de busca de pragas, uma cultura murcha em solo seco e uma espiga danificada por pragas e mofo"}
 
-[Challinor et al. (2016) Nat. Clim. Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
 
 ## Experimentação na estação
 
@@ -196,7 +196,7 @@ Sumberg, Okali e Reece defendem que a pesquisa formal entregue aos agricultores 
 - Recomendações que valem nos campos dos agricultores
 :::
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Comms. Biol <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
 
 ::: notes
 Suppe, filósofo da ciência que também era agricultor, explicou em 1987 por que mesmo a melhor pesquisa na estação muitas vezes não se aplica nas propriedades reais. Os ensaios na estação em blocos completos casualizados controlam a variação, então a comparação é sólida dentro da estação. Isso é validade interna. Mas poucas estações não representam a diversidade das propriedades, então a recomendação viaja mal e tem resolução espacial grosseira, como o mapa de duas variedades do painel a. Os ensaios descentralizados na propriedade espalham pequenos conjuntos às cegas por muitas propriedades. As diferenças de clima, solo e manejo deixam de ser ruído. Elas viram variáveis explicativas, o que eleva a validade externa e dá o mapa mais fino de quatro variedades do painel b.
@@ -206,7 +206,7 @@ Suppe, filósofo da ciência que também era agricultor, explicou em 1987 por qu
 
 ![](../../assets/img/figures/02/reliability-validity-dartboards.pt.svg){.full-fig style="max-height: 540px" fig-alt="Quatro alvos. Alta confiabilidade e baixa validade, baixa confiabilidade e alta validade (circulado), baixa confiabilidade e baixa validade, alta confiabilidade e alta validade"}
 
-[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
 
 ## A sabedoria das multidões {.figtext .crowd}
 
@@ -251,7 +251,7 @@ A teoria do consenso cultural dá o lado formal dessa ideia. Ela reúne as respo
 
 [Baixa confiabilidade por propriedade, alta confiabilidade no conjunto.]{.lead}
 
-[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
 
 ## Para aprender mais
 

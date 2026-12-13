@@ -34,7 +34,7 @@ Chaque point est une ferme. La carte vient de tricot-data et se met à jour à c
 - Ensemble, ils rejoignent l'agronome
 :::
 
-[Steinke et al. (2017) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
+[Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y>]{.cite}
 
 ::: notes
 Honduras, haricot commun, 35 agriculteurs face à un agronome expérimenté. L'accord entre agriculteurs était faible, mais les classements regroupés retrouvaient l'ordre de l'agronome pour les quatre caractères. La simulation montre que plus d'observateurs distinguent plus de variétés de la meilleure, en bleu, et qu'un caractère difficile comme la résistance aux maladies demande environ quatre fois plus d'observateurs que la vigueur.
@@ -64,7 +64,7 @@ Honduras, haricot commun, 35 agriculteurs face à un agronome expérimenté. L'a
 
 [tricot a coûté 27 % de moins que l'essai en blocs complets.]{.lead}
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
 
 ::: notes
 Les coûts de semences sont plus faibles car les parcelles tricot sont plus petites. En Amérique centrale, tricot coûtait environ 40 % de moins que les blocs complets (Occelli et al. 2024).
@@ -100,7 +100,7 @@ de coût en moins que la sélection participative en groupe, même adoption
 
 [Tester avec les agriculteurs accélère l'adoption des variétés.]{.lead}
 
-[Fadda et al. (2020) Front. Plant Sci. <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agric. Econ. <https://doi.org/10.1111/agec.12819>]{.cite}
+[Fadda et al. (2020) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2020.559515><br>Occelli et al. (2024) Agricultural Economics <https://doi.org/10.1111/agec.12819>]{.cite}
 
 ::: notes
 Éthiopie, Seeds for Needs. Deux variétés paysannes caractérisées avec les agriculteurs en 2011 et 2012 ont été homologuées en 2017, soit 4 ans plus vite que la moyenne selon Fadda et al. (2020). La figure, tirée d'Occelli et al. (2024), montre comment tricot et la sélection participative en groupe mènent à l'adoption. Dans un essai randomisé avec 1 978 producteurs de haricot en Amérique centrale, les deux ont donné une diversification et une adoption semblables, tricot pour un coût total inférieur de 28 %.
@@ -174,7 +174,7 @@ de capacité à se relever des chocs
 
 [La diversité a augmenté les rendements perçus et la capacité à se relever.]{.lead}
 
-[Gotor et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
+[Gotor et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.726725>]{.cite}
 
 ::: notes
 Bihar, Inde, Seeds for Needs, 600 ménages. Fig. 3 de Gotor et al. (2021), indice de diversité de Simpson selon le nombre de variétés introduites de riz et de blé adoptées par un ménage. Les participants ont gagné 5 % en diversité du riz et 11 % pour le blé, et environ 7 % en capacité à se relever des chocs. Sans situation de référence ni randomisation, les auteurs ont utilisé un estimateur doublement robuste.
@@ -289,7 +289,7 @@ Haricot commun au Nicaragua. Fig. 2, une partie du tableau 3 et fig. 3A de van E
 
 [Les classements partagent une même échelle, donc les essais se combinent facilement.]{.lead}
 
-[Brown et al. (2022) Crop Sci. <https://doi.org/10.1002/csc2.20817>]{.cite}
+[Brown et al. (2022) Crop Science <https://doi.org/10.1002/csc2.20817>]{.cite}
 
 ::: notes
 Quatorze essais de haricot commun au Costa Rica, au Salvador, au Honduras et au Nicaragua. À gauche, fig. 2, chaque flèche est une victoire entre deux génotypes dans la même ferme, et les essais regroupés forment un seul réseau. À droite, fig. 5a, les trois meilleurs génotypes par zone en saison Postrera. Les classements n'exigent ni taille de parcelle, ni unité, ni échelle commune, et les caractères et métadonnées standard rendent les essais comparables. La chaleur était le principal facteur.
@@ -325,7 +325,7 @@ agriculteurs
 
 [Les données en milieu paysan ont environ doublé la précision de la prédiction génomique.]{.lead}
 
-[Mancini et al. (2017) Sci. Rep. <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Commun. Biol. <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w>]{.cite}
 
 ::: notes
 Éthiopie. Fig. 2 de de Sousa et al. (2021). a, diversité génétique, avec les meilleurs génotypes pour les zones froides et chaudes. b, probabilité de battre la variété recommandée. c, gain de rendement attendu sur 15 saisons.
@@ -345,7 +345,7 @@ agriculteurs
 
 [Photo : Kauê de Sousa]{.credit}
 
-[Nabateregga et al. (2025) Eur. J. Agron. <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
+[Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730><br>Ulzen et al. (2025) agriRxiv <https://doi.org/10.31220/agriRxiv.2025.00295>]{.cite}
 
 ::: notes
 Tanzanie, haricot commun. Fig. 3A de Nabateregga et al. (2025). Comptages de boîtes de l'agriculteur (rouge) et du technicien (bleu) face au rendement pesé par les chercheurs, r = 0,954 et 0,991. Les deux comptages concordent à r = 0,96. Au Ghana, la boîte était la méthode la plus exacte, et la pesée à la balance restait sujette aux erreurs même après formation.
@@ -377,13 +377,13 @@ Tanzanie, haricot commun. Fig. 3A de Nabateregga et al. (2025). Comptages de bo�
 
 [Photo : Kauê de Sousa]{.credit}
 
-[Kang et al. (2025) Exp. Agric. <https://doi.org/10.1017/S0014479725100100>]{.cite}
+[Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
 
 ::: notes
 Performance globale, partie du tableau 3 de Kang et al. (2025), triée par estimation. Log-worth relatif à Kirundo. Les variétés qui partagent une lettre ne diffèrent pas significativement. Les classements de rendement variaient avec la température, et la commercialisation avec le revenu de la culture. La photo montre un essai en station, pas l'essai du Rwanda.
 :::
 
-## Les classements des agriculteurs sont des données de sélection
+## Les classements sont des données de sélection
 
 ::: {.figside .dw .br}
 ![](../../assets/img/figures/04/dorado-means.png){fig-alt="Moyennes génotypiques vraies et estimées"}
@@ -411,9 +411,9 @@ héritabilité de l'appréciation des agriculteurs, blé dur
 :::
 :::
 
-[Les sélectionneurs peuvent sélectionner sur les classements, comme sur le rendement.]{.lead}
+[On peut sélectionner sur les classements, comme sur le rendement.]{.lead}
 
-[Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
+[Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>Gesesse et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205774119>]{.cite}
 
 ::: notes
 Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. Avec 30 répétitions, les estimations tirées des classements suivent les vraies moyennes génotypiques (Th, modèle de Thurstone ; PL, Plackett-Luce ; la ligne noire est la diagonale 1 pour 1). Les classements demandent environ 30 % de répétitions de plus que le rendement mesuré pour la même précision. Sur le blé dur, l'appréciation des agriculteurs prédisait mieux le rendement d'un panel à l'autre que le rendement lui-même en sélection génomique (Gesesse et al. 2023).
@@ -425,7 +425,7 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. 
 
 [Les dégustations à domicile et centrales ont donné le même meilleur génotype dans chaque pays.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 1 433 consommateurs de patate douce bouillie au Ghana et en Ouganda. Le goût guidait la préférence en Ouganda.
@@ -437,7 +437,7 @@ Fig. 2 de Dorado-Betancourt et al. (2026), rendement simulé en grain de maïs. 
 
 [PG17136-N1 arrive en tête au Ghana, en dégustation centrale comme à domicile.]{.lead}
 
-[Moyo et al. (2021) Front. Sustain. Food Syst. <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
 
 ::: notes
 Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Plackett-Luce de la dégustation centrale (A) et à domicile (B). La dégustation à domicile a des intervalles plus larges, mais le meilleur génotype est le même. Figure redessinée à partir de la figure publiée, avec un texte plus grand, valeurs lues sur celle-ci.
@@ -463,7 +463,7 @@ Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Pl
 
 [L'arbre montre qui préfère quoi. Le tableau montre pourquoi.]{.lead}
 
-[Alamu et al. (2023) J. Sci. Food Agric. <https://doi.org/10.1002/jsfa.12518>]{.cite}
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518>]{.cite}
 
 ::: notes
 600 consommateurs au Nigeria. Fig. 6 et tableau 6 d'Alamu et al. (2023). Les préférences se divisent selon le groupe ethnique. Dans le groupe Idoma, Igede et Yoruba, l'appréciation globale augmentait avec un eba cohésif et un gari plus clair, plus rouge et moins jaune. Dans le groupe Hausa, Ibo, Igbira et Tiv, seules la solubilité et la rougeur comptaient. Les estimations sont des effets sur la préférence, significatifs à 5 % (*), 1 % (**) et 0,1 % (***). Dans les tests consommateurs tricot, préparez tous les échantillons à partir d'un seul champ qui contient toutes les variétés, pour que la comparaison reflète la variété et non le champ. Chaque échantillon devient une option.
@@ -491,7 +491,7 @@ Ghana, patate douce bouillie. Fig. 4A et B de Moyo et al. (2021), estimations Pl
 
 [Photo : Rutsaert et al. (2023), CIMMYT]{.credit}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
 
 ::: notes
 Tests de concepts de produits par vidéo. Huit concepts pour de futurs maïs hybrides, chacun présenté dans une courte vidéo, ici par un vendeur de semences. Des produits qui n'existent pas encore peuvent être testés avant le début de la sélection.
@@ -503,7 +503,7 @@ Tests de concepts de produits par vidéo. Huit concepts pour de futurs maïs hyb
 
 [La culture associée arrive en tête au Kenya, l'esquive de la sécheresse en Ouganda.]{.lead}
 
-[Donovan et al. (2025) Exp. Agric. <https://doi.org/10.1017/S001447972500002X>]{.cite}
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X>]{.cite}
 
 ::: notes
 Fig. 3 de Donovan et al. (2025). Arbre Plackett-Luce divisé par pays, genre et taille de l'exploitation. La ligne grise est la référence résiliente, fixée à zéro. Les lettres marquent les différences significatives. L'aliment du bétail et le maïs frais sont classés derniers partout.

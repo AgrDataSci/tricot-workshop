@@ -306,7 +306,7 @@ El vigor es la fuerza con que crecen las plantas. El hábito de crecimiento indi
 ## {.treaty aria-label="tricot y el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos"}
 
 ::: {.quote}
-"El enfoque tricot ayuda a implementar el artículo 9 del Tratado Internacional sobre los Recursos Fitogenéticos al vincular conocimientos, tecnologías y capacidades entre agricultores e investigadores."
+"El enfoque tricot ayuda a implementar el artículo 9 del Tratado Internacional al vincular conocimientos, tecnologías y capacidades entre agricultores e investigadores."
 
 [Sognigbé N'Danikou (WorldVeg)]{.who}
 :::
@@ -372,7 +372,7 @@ El vigor es la fuerza con que crecen las plantas. El hábito de crecimiento indi
 
 [Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
 
-## La retroalimentación a los agricultores, en cifras {.split .wide}
+## Retroalimentación, en cifras {.split .wide}
 
 ![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Técnico de campo sonriendo mientras habla con un grupo de agricultoras sentadas al aire libre"}
 
@@ -443,7 +443,7 @@ ensayos abiertos en tricot&#8209;data
 
 
 
-[de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theor. Appl. Genet. <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
 :::
 
 [Foto: Jonathan Steinke]{.credit .left}
@@ -488,7 +488,7 @@ Pase al diseño completo en la segunda temporada, cuando el equipo y los agricul
 :::
 
 ::: {.res .paper}
-[Artículo (EN)]{.kind} **de Sousa et al. (2024) Agron. Sustain. Dev. <https://doi.org/10.1007/s13593-023-00937-1>**<br>[El enfoque tricot, un marco ágil]{.muted}
+[Artículo (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[El enfoque tricot, un marco ágil]{.muted}
 :::
 
 ## Gracias {.thanks background-color="#ffffff"}

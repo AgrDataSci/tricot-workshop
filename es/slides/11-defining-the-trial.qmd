@@ -261,7 +261,7 @@ Una mujer y un hombre clasifican cada momento del mismo ensayo
 
 [Pregunte a quien hace el trabajo.]{.lead}
 
-[Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+[Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
 
 ::: notes
 El enfoque de grupo de tarea, de los ensayos de yuca de IITA y NRCRI en Nigeria. Las plantas las clasificó el agricultor que manejaba el ensayo, el gari y el eba la procesadora o el procesador del hogar, incluidas las personas pagadas para procesar. Después, el hogar eligió en conjunto qué variedad volver a sembrar. Las díadas, una mujer y un hombre por ensayo, comparan las clasificaciones de mujeres y hombres en las mismas parcelas, con la finca constante.
@@ -322,7 +322,7 @@ Redes de confianza generan apropiación
 
 [Vuelva a invitar a los agricultores cada temporada.]{.lead}
 
-[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Front. Sociol. <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Frontiers in Sociology <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
 
 ::: notes
 Hauser y sus colegas muestran que los agricultores que se suman a la investigación participativa asumen nuevos roles en el hogar y la comunidad, y que los extensionistas que entienden esas transiciones mantienen a los agricultores comprometidos. Los grupos de investigación de mujeres, cada uno a cargo de varias parcelas, aumentan la proporción de mujeres. Los agricultores con experiencia ayudan a los nuevos en el siguiente ciclo. Cairns et al. (2025) compararon 191 anfitriones de ensayos elegidos por extensión con una tipología de 2.040 fincas de maíz encuestadas. Los anfitriones coincidían con los tipos de finca, pero producían más maíz que el resto, cerca de 20 a 30%. Voss et al. (2023), un proyecto de maíz del CIMMYT en Kenia que pasó los ensayos en finca a tricot y a científicos sociales, alcanzó más de la mitad de mujeres como anfitrionas.

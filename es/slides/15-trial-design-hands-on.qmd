@@ -108,7 +108,7 @@ La mejor y la peor para volver a sembrar
 
 [La elección final llega al final, con el alimento ya preparado.]{.lead}
 
-[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) Int. J. Food Sci. Technol. <https://doi.org/10.1111/ijfs.14862>]{.cite}
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862>]{.cite}
 
 ::: notes
 Yuca en Nigeria, 2023 a 2024. Los agricultores clasificaron las plantas a 1, 3, 6, 9 y 12 meses después de la siembra, luego en la cosecha, durante el procesamiento a gari, como eba fresco y como eba después del almacenamiento. Por último, cada hogar eligió cuál de sus tres variedades volver a sembrar. En la plataforma, cada uno es un momento de recolección de datos con sus propias preguntas.
