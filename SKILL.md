@@ -88,12 +88,12 @@ Never start a block inside a div with a `####` heading. Pandoc turns it into a n
 
 ## Languages
 
-The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/`), Brazilian Portuguese (`pt/`) and Swahili (`sw/`), with English as the source (`decisions/03-languages.md`).
+The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/`), Brazilian Portuguese (`pt/`), Swahili (`sw/`) and Norwegian Bokmål (`nb/`), with English as the source (`decisions/03-languages.md`).
 
 - A translated file keeps the English file name and records `source`, `source-commit` and `translation` (`draft` or `reviewed`) in its front matter. Asset paths go one level deeper, `../../assets/`.
 - Use the terms in `translations/glossary.csv`. tricot, maniva and ClimMob are never translated.
 - After changing an English deck, run `python3 script/translation-status.py` and update or flag the translations that fall behind.
-- Only a person who knows the language and the context of the workshop marks a translation `reviewed`, never an AI assistant. The home page of each language carries a short note on its state. While a language is in draft, the note says so, says that the English version prevails and links to its review issue (#108 French, #109 Swahili). Once every file of a language is reviewed, the note says it was reviewed.
+- Only a person who knows the language and the context of the workshop marks a translation `reviewed`, never an AI assistant. The home page of each language carries a short note on its state. While a language is in draft, the note says so, says that the English version prevails and links to its review issue (#108 French, #109 Swahili, #111 Norwegian). Once every file of a language is reviewed, the note says it was reviewed.
 - `translations/review-report.md` lists the decisions of the last translation review and the open questions for reviewers. Read it before changing a term in the glossary.
 
 ## Index
@@ -107,7 +107,7 @@ The workshop is offered in Standard French (`fr/`), Latin American Spanish (`es/
 | [facilitate.qmd](facilitate.qmd) | Choosing sessions and running the working groups |
 | [agenda.qmd](agenda.qmd) | An example of timing and order |
 | [course.qmd](course.qmd) | Learning outcomes and literature of the full course for students, for a host that awards credits |
-| [glossary.qmd](glossary.qmd) | Key terms with short meanings and Wikipedia links, in five languages |
+| [glossary.qmd](glossary.qmd) | Key terms with short meanings and Wikipedia links, in six languages |
 | [certificates/README.md](certificates/README.md) | Making certificates of completion for the participants |
 | [guides/](guides/) | Working group guides with worksheets as PDF. Edit the `.typ` source and rebuild with `quarto typst compile` |
 | [decisions/README.md](decisions/README.md) | Reading or writing a decision record |

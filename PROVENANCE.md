@@ -37,7 +37,7 @@ This repository rebuilt, reorganised and extended that body of teaching into a c
   - a Python route alongside R, using the maniva ports,
   - hands-on work on the use cases and their decision records, and on public trials in tricot-data,
   - session 25 on the Tricot menu of R-Instat.
-- **Four languages.** French, Spanish, Portuguese and Swahili for every session, with translated figures, a glossary and a status script ([decision record 03](decisions/03-languages.md)).
+- **Five languages.** French, Spanish, Portuguese, Swahili and Norwegian Bokmål for every session, with translated figures, a glossary and a status script ([decision record 03](decisions/03-languages.md)).
 - **Support for facilitators.** Certificates of completion as an anonymous template, a photo credits register, slide patterns for reuse, and links from each session to the layers of maniva.
 
 ## Rights
