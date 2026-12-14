@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: d2357f2
+source-commit: dfd0273
 translation: draft
 ---
 
