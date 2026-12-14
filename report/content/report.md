@@ -20,7 +20,7 @@ This paper describes the open materials of the Experimental Design Workshop, wha
 
 ## What the materials hold
 
-The workshop treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, decide where tricot fits, and leave with an experimental design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
+The workshop treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, explore how tricot can address it, and leave with an experimental design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
 
 | Part | Sessions | Content |
 |---|---|---|

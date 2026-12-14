@@ -13,7 +13,7 @@
 
 Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach.
 
-Open materials for a workshop that treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, decide where tricot fits, and leave with an experimental design and a data plan.
+Open materials for a workshop that treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, explore how tricot can address it, and leave with an experimental design and a data plan.
 
 **Site and slides** [agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)
 
