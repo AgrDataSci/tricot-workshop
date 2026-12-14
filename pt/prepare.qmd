@@ -1,7 +1,7 @@
 ---
 title: "Antes da oficina"
 source: prepare.qmd
-source-commit: d26d7a4
+source-commit: de987ce
 translation: reviewed
 ---
 
