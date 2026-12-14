@@ -11,7 +11,7 @@ translation: draft
 [Picha: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza.
+Tafsiri ya awali, inapitiwa. Toleo la Kiingereza ndilo la marejeo. Nyenzo za nje zenye alama EN ziko kwa Kiingereza. [Unaweza kusaidia kuipitia](https://github.com/AgrDataSci/tricot-workshop/issues/109).
 :::
 
 Kila timu huleta mifano yake ya utafiti. Hubaini na kufafanua tatizo, huamua tricot inafaa wapi, na huondoka na mpangilio wa jaribio na mpango wa usimamizi wa data. Misingi ya tricot hujifunzwa [kabla ya warsha](prepare.qmd), ili muda wa kufanya kazi pamoja utumike kuchambua mifano hiyo.

@@ -11,7 +11,7 @@ translation: draft
 [Photos : Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par la mention EN sont en anglais.
+Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par la mention EN sont en anglais. [Vous pouvez aider à la relecture](https://github.com/AgrDataSci/tricot-workshop/issues/108).
 :::
 
 Les équipes apportent leurs propres études de cas. Elles identifient et cadrent le problème, déterminent où tricot a sa place et repartent avec un dispositif expérimental et un plan de gestion des données. Les bases de tricot s'acquièrent [avant l'atelier](prepare.qmd), pour que le temps passé ensemble soit consacré aux cas.
