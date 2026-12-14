@@ -3,7 +3,7 @@
 ## Key highlights
 
 - **One framework for ten years of teaching.** The materials organise about ten years of tricot teaching at the University of Inland Norway and Bioversity International into one workshop and one course.
-- **25 sessions, about 15 hours.** The sessions run in five parts, from the problem users report to a trial design, a data plan and the analysis of tricot data, with 303 slides and speaker notes.
+- **25 sessions, about 15 hours.** The sessions run in five parts, from the problem users report to an experimental design, a data plan and the analysis of tricot data, with 303 slides and speaker notes.
 - **Five languages.** Every session exists in English, French, Spanish, Portuguese and Swahili.
 - **Open and living.** Text, slides and code are under CC BY 4.0 on GitHub, where the materials improve after each workshop. This paper is a fixed description of them.
 - **Ready for credits.** The same sessions run as a master's or PhD course, with learning outcomes, assessment and literature.
@@ -20,7 +20,7 @@ This paper describes the open materials of the Experimental Design Workshop, wha
 
 ## What the materials hold
 
-The workshop treats product testing with users as a design process. Teams bring their own cases, test whether the reported problem is the real problem, decide where tricot fits, and leave with a trial design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
+The workshop treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, decide where tricot fits, and leave with an experimental design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
 
 | Part | Sessions | Content |
 |---|---|---|

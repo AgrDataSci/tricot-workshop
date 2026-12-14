@@ -14,7 +14,7 @@ translation: draft
 Traduction préliminaire, en cours de relecture. La version anglaise fait foi. Les ressources externes signalées par la mention EN sont en anglais.
 :::
 
-Les équipes apportent leurs propres cas, chacun centré sur une culture. Elles vérifient si le problème signalé est bien le vrai, déterminent où tricot a sa place et repartent avec un plan d'essai et un plan de gestion des données. Les bases de tricot s'acquièrent [avant l'atelier](prepare.qmd), pour que le temps passé ensemble soit consacré aux cas.
+Les équipes apportent leurs propres études de cas. Elles identifient et cadrent le problème, déterminent où tricot a sa place et repartent avec un dispositif expérimental et un plan de gestion des données. Les bases de tricot s'acquièrent [avant l'atelier](prepare.qmd), pour que le temps passé ensemble soit consacré aux cas.
 
 ::: {.phases}
 ::: {}
