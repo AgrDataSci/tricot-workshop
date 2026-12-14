@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Nenad Stojković (CC BY 2.0)"
 source: slides/20-analysis-project-setup.qmd
-source-commit: d99024f
+source-commit: d2357f2
 translation: draft
 ---
 

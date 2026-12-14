@@ -1,7 +1,7 @@
 ---
 title: "Avant l'atelier"
 source: prepare.qmd
-source-commit: d99024f
+source-commit: d2357f2
 translation: draft
 ---
 
