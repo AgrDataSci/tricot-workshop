@@ -155,7 +155,7 @@ Sakinisha R-Instat kabla ya kipindi, kwenye Windows. Tumia ufunguo wa API wa mra
 [Sauti (EN)]{.kind} **[Podikasti ya IDEMS 181, majaribio shirikishi ya uzalishaji wa tricot](https://www.idems.international/podcast/181-tricot-participatory-breeding-trials/)**<br>[Lily Clements na David Stern kuhusu kujenga menyu ya Tricot]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

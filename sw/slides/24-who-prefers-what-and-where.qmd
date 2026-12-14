@@ -328,7 +328,7 @@ Nani alime nini, na wapi
 [Makala (EN)]{.kind} **van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>**<br>[Crop variety management for climate adaptation supported by citizen science]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

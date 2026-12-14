@@ -114,7 +114,7 @@ Chaguo na sifa
 
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

@@ -547,7 +547,7 @@ Panua hadi usanifu kamili msimu wa pili, timu na wakulima wakishazoea utaratibu.
 [Makala (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[Mbinu ya tricot, mfumo unaobadilika kwa urahisi]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

@@ -170,7 +170,7 @@ Tumia "Washiriki wanapendelea aina zipi? (EN)" kama mfano wa kwanza wa matumizi.
 [Msimbo]{.kind} **[Project-oriented workflow (EN)](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/)**<br>[Jenny Bryan, kwa nini miradi ni bora kuliko setwd()]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

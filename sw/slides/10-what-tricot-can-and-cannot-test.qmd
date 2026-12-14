@@ -155,7 +155,7 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

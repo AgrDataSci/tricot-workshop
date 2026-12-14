@@ -87,7 +87,7 @@ Tumia chokoleti, kitafunio cha kienyeji au chakula cha zao. Andaa chaguo 6 hadi 
 
 [Picha: Mabel Nabateregga]{.credit}
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

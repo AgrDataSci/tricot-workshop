@@ -212,7 +212,7 @@ Maharage nchini Tanzania. Vipande vilikuwa na mistari 4 ya mimea 22, baadaye ika
 
 [Kiolezo cha mazao ya nafaka (EN) <https://hdl.handle.net/10568/182169><br>Miongozo (EN) <https://hdl.handle.net/10568/181933>]{.cite}
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

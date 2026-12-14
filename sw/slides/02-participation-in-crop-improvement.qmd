@@ -296,7 +296,7 @@ Kabla ya kipindi, jaza chupa ya kuona ndani kwa chokoleti na uzihesabu. Kati ya 
 [Kitabu (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Sura ya 1]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

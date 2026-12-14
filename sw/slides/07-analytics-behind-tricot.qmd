@@ -206,7 +206,7 @@ Bora kuliko kigezo?
 [Msimbo]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) and [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Matoleo ya Python ya gosset na PlackettLuce, kwa timu zisizotumia R]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

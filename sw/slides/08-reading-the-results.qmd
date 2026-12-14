@@ -59,7 +59,7 @@ Chaguo lipi lilishinda? Je, la jumla linafuata ladha au umbile? Vipindi vinaingi
 Kuonja kunatoa sampuli ndogo, hivyo vipindi vinaingiliana. Kipindi cha 04 kinaonyesha ushahidi wa safu ya kulia.
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

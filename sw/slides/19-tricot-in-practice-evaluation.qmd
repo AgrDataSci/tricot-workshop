@@ -121,7 +121,7 @@ Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima 
 
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 

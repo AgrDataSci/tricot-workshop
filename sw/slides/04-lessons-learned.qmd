@@ -516,7 +516,7 @@ Kielelezo 3 cha Donovan et al. (2025). Mti wa Plackett-Luce uliogawanywa kwa nch
 :::
 
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
 ![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 
