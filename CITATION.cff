@@ -37,6 +37,9 @@ authors:
 repository-code: https://github.com/AgrDataSci/tricot-workshop
 url: https://agrdatasci.github.io/tricot-workshop/
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25187816
+version: 1.0.0
+date-released: 2026-12-14
 keywords:
   - tricot
   - citizen science
