@@ -49,6 +49,7 @@ LABELS = {
     'es': dict(a='A. Degustación central', b='B. Degustación en casa', x='Log-worth'),
     'pt': dict(a='A. Degustação central', b='B. Degustação em casa', x='Log-worth'),
     'sw': dict(a='A. Uonjaji wa pamoja', b='B. Uonjaji nyumbani', x='Log ya thamani'),
+    'nb': dict(a='A. Smaking på et felles sted', b='B. Smaking hjemme', x='Log-verdi'),
 }
 
 

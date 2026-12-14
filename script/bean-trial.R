@@ -21,7 +21,7 @@
 # Run from the repository root.
 #
 # 1. Design the trial and print the cards, in the language of the session
-#    (en, fr, es, pt or sw), for N participants.
+#    (en, fr, es, pt, sw or nb), for N participants.
 #      Rscript script/bean-trial.R design 30 en
 #    Writes, in bean-trial/,
 #      packages.csv     the package of each participant, to load into ClimMob
@@ -100,7 +100,12 @@ LABELS = list(
          moment1 = "Wiki nne baada ya kupanda", moment2 = "Wakati wa mavuno",
          emergence = "Kuota, miche kati ya 10", disease = "Magonjwa kwenye majani",
          yield = "Maganda yaliyovunwa", overall = "Kitalu kwa ujumla",
-         record = "Andika unachokiona kwenye fomu, kwa vitalu A, B na C")
+         record = "Andika unachokiona kwenye fomu, kwa vitalu A, B na C"),
+  nb = c(package = "Pakke", farm = "Gård", irrigated = "med vanning", rainfed = "uten vanning",
+         moment1 = "Fire uker etter planting", moment2 = "Ved innhøsting",
+         emergence = "Spiring, frøplanter av 10", disease = "Sykdom på bladene",
+         yield = "Belger høstet", overall = "Ruta som helhet",
+         record = "Registrer det du ser i skjemaet, for rutene A, B og C")
 )
 
 # balanced packages of three varieties
