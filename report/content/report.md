@@ -57,7 +57,7 @@ The materials change after each workshop, while a record on CGSpace stays fixed.
 
 - **Repository.** <https://github.com/AgrDataSci/tricot-workshop>
 - **Website with the slides.** <https://agrdatasci.github.io/tricot-workshop/>
-- **Archived releases.** Each release on GitHub is archived on Zenodo with a DOI, listed in the repository.
+- **Archived releases.** Each release on GitHub is archived on Zenodo. The DOI <https://doi.org/10.5281/zenodo.25187816> covers every version and always resolves to the latest one.
 
 The workshop is part of maniva, an open commons for agricultural research (de Sousa et al. 2026). Its layers give the evidence, protocols, trial data and analysis workflows that the sessions point to.
 
@@ -68,6 +68,6 @@ The French, Swahili and Norwegian translations await review and will follow in a
 ## References
 
 - Chase R et al. 2026. Product testing with users in agriculture and food. Bioversity International. https://doi.org/10.5281/zenodo.20042955
-- de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J. 2026. Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. GitHub. https://github.com/AgrDataSci/tricot-workshop
+- de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J. 2026. Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.25187816
 - de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051
 - van Etten J, Beza E, Calderer L, van Duijvendijk K, Fadda C, Fantahun B, Kidane YG, van de Gevel J, Gupta A, Mengistu DK, Kiambi D, Mathur PN, Mercado L, Mittra S, Mollel MJ, Rosas JC, Steinke J, Suchini JG, Zimmerer KS. 2019. First experiences with a novel farmer citizen science approach. Crowdsourcing participatory variety selection through on-farm triadic comparisons of technologies (tricot). Experimental Agriculture 55(S1): 275–296. https://doi.org/10.1017/S0014479716000739

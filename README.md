@@ -67,7 +67,7 @@ The assistant picks the sessions that fit, drafts an agenda and points to the sl
 
 ## Cite and archive
 
-> de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+> de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. [doi:10.5281/zenodo.25187816](https://doi.org/10.5281/zenodo.25187816)
 
 Citation metadata are in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json). A GitHub release archived on Zenodo gives the materials a DOI.
 
