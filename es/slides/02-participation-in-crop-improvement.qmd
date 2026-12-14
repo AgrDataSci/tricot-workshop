@@ -98,27 +98,14 @@ El paquete R gosset lleva su nombre. De Fisher tomamos las comparaciones justas,
 
 ::::: {.right}
 - ~17 años para un 30% de adopción de nuevas variedades de sorgo
-
-:::: {.phones}
-::: {}
-![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
-
-[iPhone 3G<br>2008]{.phone-cap}
-:::
-
-::: {}
-![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
-
-[iPhone 17 Pro<br>2025]{.phone-cap}
-:::
-::::
+- Meta: variedades de menos de 10 años en los campos
 :::::
 :::
 
 [Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-Atlin y sus colegas sostienen que el mejoramiento y los sistemas de semillas para pequeños productores deberían buscar que los agricultores siembren variedades desarrolladas en los últimos diez años. Las variedades viejas en el campo dejan a los agricultores expuestos al cambio climático (Atlin et al. 2017).
+Atlin y sus colegas sostienen que el mejoramiento y los sistemas de semillas para pequeños productores deberían buscar que los agricultores siembren variedades desarrolladas en los últimos diez años. Las variedades viejas en el campo dejan a los agricultores expuestos al cambio climático (Atlin et al. 2017). Para ilustrarlo, compare con algo que el público conozca y que haya cambiado mucho en 17 años, como los teléfonos de 2008 a 2025.
 :::
 
 ## Desafío 2: la participación activa de los agricultores
