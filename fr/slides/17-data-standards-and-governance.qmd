@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 ---
 
@@ -631,10 +631,10 @@ maniva répond à partir de ses protocoles, des données d'essais ouvertes, de s
 
 ## Merci {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
-
-[Diapositives de Kauê de Sousa et Marie-Angélique Laporte]{.byline}
+![](../../assets/img/qr/site-fr.svg){.qr fig-alt="Code QR qui ouvre le site de l'atelier"}
 
 [Toutes les séances et tous les supports]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}
+
+[Citer comme de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

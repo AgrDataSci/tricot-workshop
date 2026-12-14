@@ -187,7 +187,8 @@ $dkg: #34512f; $mdg: #5f7f58; $ltg: #e6ede3; $ltg2: #cfdcca; $bur: #6b4044; $ltb
 /* thank you, with the Alliance and CGIAR logo and the link home */
 .reveal .slides section.thanks { text-align: center; }
 .reveal .slides section.thanks h2 { font-size: 2.4em; margin-top: 90px; }
-.reveal .slides section.thanks img.logo { width: 760px; margin: 10px auto 30px; }
+.reveal .slides section.thanks img.qr { width: 300px; height: 300px; margin: 10px auto 24px; }
+.reveal .slides section.thanks .citeline { display: block; margin-top: 1.4em; font-size: .62em; color: $gry; }
 .reveal .slides section.thanks .muted-line { display: block; color: $gry; font-size: .8em; }
 .reveal .slides section.thanks .home { display: block; font-size: 1.1em; font-weight: 700; }
 

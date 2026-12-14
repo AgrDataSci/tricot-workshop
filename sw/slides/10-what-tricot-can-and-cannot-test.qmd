@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 ---
 
@@ -155,12 +155,12 @@ Dhana nane za bidhaa za mbegu za mahindi chotara. Kila dhana inawakilisha mabadi
 maniva hujibu kutoka itifaki zake, data huria za majaribio, hifadhi ya maarifa na mtiririko wa uchambuzi. Ionyeshe moja kwa moja ikiwa kuna mtandao.
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
-
-[Slaidi na Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 
 [Vipindi vyote na nyaraka zote]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
+
+[Taja kama de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

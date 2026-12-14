@@ -1,6 +1,6 @@
 # Translation review, December 2026
 
-A targeted round on the French, Spanish, Portuguese and Swahili materials, after the multilingual review brief of 12 December 2026. Base: main at `11a9d39`. All translations stay `translation: draft` until a native speaker reviews them. Kauê de Sousa reviews es and pt, Rachel Chase reviews fr, and WorldVeg reviews sw.
+A targeted round on the French, Spanish, Portuguese and Swahili materials, after the multilingual review brief of 12 December 2026. Base: main at `11a9d39`. All translations stay `translation: draft` until a person who knows the language and the context reviews them. Anyone who knows the language and the context can review. Spanish and Portuguese are reviewed, French and Swahili are open calls in issues #108 and #109.
 
 **Status, 13 December 2026.** Almendra reviewed es and Kauê de Sousa reviewed pt, so both are marked `translation: reviewed`. fr and sw stay `draft` and follow in a release patch.
 
@@ -11,7 +11,7 @@ Decided by the owner before the round.
 - **Targeted, not line by line.** Approved Portuguese titles and terms, glossary fixes, the semantic fixes the brief lists for each language, landing pages, agendas, deck titles that match them, and the room guides. The decks were not revised line by line.
 - **Crop rooms become working groups by crop** in all four languages and, in a second step, in English too.
 - **Commons stays** (communs, comunes, bens comuns, rasilimali za pamoja), as the maniva concept.
-- **Kiswahili changes applied now** and listed below for WorldVeg.
+- **Kiswahili changes applied now** and listed below for the Swahili reviewers.
 
 ## Decisions and changes
 
@@ -87,7 +87,7 @@ The Frame phase is Definir, in place of Enmarcar, on the landing page, in sessio
 
 ### Kiswahili
 
-Provisional, for WorldVeg to confirm.
+Provisional, for the Swahili reviewers to confirm.
 
 - **Plant breeding.** uzalishaji wa mbegu bora, which means producing good seed, became uboreshaji wa kijenetiki wa mazao in 22 places, and breeders became wataalamu wa uboreshaji wa mazao. Noun classes stay the same, so agreement holds.
 - **Crop rooms.** Vyumba vya mazao became Vikundi vya kazi kwa zao, also ki-vi class.
@@ -109,9 +109,9 @@ Provisional, for WorldVeg to confirm.
 - The print instruction in Portuguese, Spanish and Swahili now reads press `S` for notes and `F` for full screen, then press `E` and use the browser's print option to save a PDF. French already said so.
 - The guides in `guides/*.typ`, worksheet headers included, carry the new names in all five languages and were rebuilt with `quarto typst compile`.
 
-## Open questions for native reviewers
+## Open questions for reviewers
 
-1. **Kiswahili, check.** kigezo still stands for check in about 85 places in the decks, most in sessions 11, 23, 22, 09 and 07, and vigezo in about 30. Some mean criterion or covariate, which is correct. Replacing the rest with chaguo la marejeo changes noun class (ki-vi to li-ma), so each sentence needs rewriting by a native speaker.
+1. **Kiswahili, check.** kigezo still stands for check in about 85 places in the decks, most in sessions 11, 23, 22, 09 and 07, and vigezo in about 30. Some mean criterion or covariate, which is correct. Replacing the rest with chaguo la marejeo changes noun class (ki-vi to li-ma), so each sentence needs rewriting by a Swahili speaker.
 2. **Kiswahili, ranking.** The brief suggests mpangilio wa chaguo kulingana na upendeleo. The glossary and decks use upangaji wa daraja. Changing it touches every analysis deck.
 3. **Kiswahili, statistics.** Accepted local terms for likelihood, confidence interval and reliability.
 4. **Spanish, ranking.** The glossary says clasificación, the landing page says ordenamientos. The brief warns that clasificación also means sorting into categories. Pick one term for es and apply it across the decks.
@@ -137,7 +137,7 @@ Changes from Kauê's read of the Portuguese site.
 - All languages. Citizen science now follows the Wikipedia definition, research with the participation of the general public as amateur or non-professional researchers, with the Wikipedia link in the session 03 references. The earlier caption read as a lack of training.
 - All languages. The session 13 cost table names its case, potato in Rwanda.
 - All languages. The session 04 slide "Market traits drive choice" is removed.
-- sw. The new citizen science caption needs a WorldVeg check.
+- sw. The new citizen science caption needs a check by a Swahili reviewer.
 
 ## Wikipedia term check, 12 December 2026
 
@@ -147,11 +147,11 @@ Glossary and deck terms compared with the French, Spanish, Portuguese and Swahil
 - es. Free riders are "polizones", the term Wikipedia uses for the free-rider problem.
 - Glossary. "local variety" is the local check, the farmer's own variety. Landrace stays es "criolla", pt "crioula", as the decks already have it. Finger millet added as a row.
 - Matching Wikipedia, no change. Crops (éleusine, mijo africano, ulezi, pois bambara, njugu mawe, kunde, caupí, feijão-caupi, pupunha, chontaduro, fonio). Design (plan en blocs incomplets équilibrés, delineamento em blocos casualizados, diseño de bloques incompletos, casualização, interacción genotipo-ambiente). Agronomy (culture associée, cultivo asociado, consórcio, mejoramiento genético, amélioration des plantes, banco de germoplasma, ugani). Teaching (acquis d'apprentissage, resultados de aprendizaje, resultados de aprendizagem, facilitateur, facilitador, ECTS).
-- For reviewers. fr Wikipedia titles citizen science "sciences participatives" (Rachel). sw Wikipedia writes fonio as "mfonio" (WorldVeg). Swahili statistics terms have no Wikipedia articles.
+- For reviewers. fr Wikipedia titles citizen science "sciences participatives" (French reviewers). sw Wikipedia writes fonio as "mfonio" (Swahili reviewers). Swahili statistics terms have no Wikipedia articles.
 
 ## Wikipedia follow-up, 12 December 2026
 
-- Place names. es and pt write Ruanda in the session 04 cost table. sw writes Ecuador, while Swahili Wikipedia lists the country as Ekuador. WorldVeg to choose.
+- Place names. es and pt write Ruanda in the session 04 cost table. sw writes Ecuador, while Swahili Wikipedia lists the country as Ekuador. Swahili reviewers to choose.
 - Numbers. fr, es and pt tables, big numbers and formulas now use the decimal comma. Thousands use a non-breaking space in fr and a point in es and pt. Two figures (session 11 checks analysis, session 24 climate window) have decimal-comma ticks in those languages. sw keeps the English style.
 - French typography. Spaces before ? ! : ; and guillemets already follow French usage. Spanish opening ¿ and ¡ already present.
 - pt. "classificação" for a farmer's ranking became "ranking" in session 04, session 11 and the session 11 figures.

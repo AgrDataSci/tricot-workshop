@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 70%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/13-budgeting-for-tricot-trials.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: reviewed
 ---
 
@@ -214,10 +214,10 @@ Frijol en Tanzania. Las parcelas tenían 4 surcos de 22 plantas, luego reducidos
 
 ## Gracias {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
-
-[Diapositivas de Stephen Angudubo y Grecia Benavente]{.byline}
+![](../../assets/img/qr/site-es.svg){.qr fig-alt="Código QR que abre el sitio web del taller"}
 
 [Todas las sesiones y materiales]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}
+
+[Cite como de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

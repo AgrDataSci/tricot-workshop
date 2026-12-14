@@ -43,7 +43,7 @@ GREEN = (0x3d / 255, 0x6a / 255, 0x2f / 255)
 BLACK = (0, 0, 0)
 
 # Every word on the certificate. Add a language by copying the "en" block.
-# A native speaker reviews a translation before it is used.
+# A person who knows the language reviews a translation before it is used.
 LABELS = {
     "en": {
         "heading": ["CERTIFICATE", "OF COMPLETION"],

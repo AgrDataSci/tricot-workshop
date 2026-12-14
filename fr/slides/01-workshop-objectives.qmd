@@ -2,7 +2,7 @@
 title: "Objectifs de l'atelier et démarche de conception"
 description: "Pourquoi l'atelier est une démarche de conception où tricot s'intègre, et ce que chaque équipe en retire"
 source: slides/01-workshop-objectives.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -133,10 +133,10 @@ Le canevas du cas est le fil conducteur de l'atelier. Les équipes en remplissen
 
 ## Merci {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
-
-[Diapositives de Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-fr.svg){.qr fig-alt="Code QR qui ouvre le site de l'atelier"}
 
 [Toutes les séances et tous les supports]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}
+
+[Citer comme de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

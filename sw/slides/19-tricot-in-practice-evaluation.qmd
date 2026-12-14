@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 30%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/19-tricot-in-practice-evaluation.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 ---
 
@@ -121,12 +121,12 @@ Chaguo la lazima ni la kawaida katika upimaji wa hisia, ambapo chaguo la lazima 
 
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
-
-[Slaidi na Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 
 [Vipindi vyote na nyaraka zote]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
+
+[Taja kama de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

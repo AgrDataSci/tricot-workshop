@@ -2,7 +2,7 @@
 title: "Malengo ya warsha na mchakato wa usanifu"
 description: "Kwa nini warsha ni mchakato wa usanifu ambao tricot ni sehemu yake, na kila timu inaondoka na nini"
 source: slides/01-workshop-objectives.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 title-slide-attributes:
   data-background-image: ../../assets/img/photos/tricot-collage.jpg
@@ -131,12 +131,12 @@ Turubai ya kesi ndiyo uzi unaounganisha warsha nzima. Timu hujaza sehemu moja ba
 
 [Picha: Kauê de Sousa]{.credit .left}
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
-
-[Slaidi na Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 
 [Vipindi vyote na nyaraka zote]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/sw](https://agrdatasci.github.io/tricot-workshop/sw/)]{.home}
+
+[Taja kama de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

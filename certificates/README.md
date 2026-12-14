@@ -54,7 +54,7 @@ Signature images never go in this repository. It is public, and a signature here
 
 ## Languages
 
-Every word on the certificate lives in `LABELS` in `make_certificates.py`. Add a language by copying the `en` block and translating it, using the terms in `../translations/glossary.csv`. A native speaker reviews the labels before they are used, as for the slides.
+Every word on the certificate lives in `LABELS` in `make_certificates.py`. Add a language by copying the `en` block and translating it, using the terms in `../translations/glossary.csv`. A person who knows the language reviews the labels before they are used, as for the slides.
 
 ## Instructions for AI agents
 

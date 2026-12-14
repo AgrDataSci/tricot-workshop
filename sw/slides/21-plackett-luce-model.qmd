@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: draft
 ---
 
@@ -141,12 +141,12 @@ Dhana ya tatu ndiyo inayoshindwa mara nyingi zaidi. Wanawake na wanaume, wilaya 
 [Video (EN)]{.kind} **[Mihadhara iliyorekodiwa ya kozi ya 2021](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Uchambuzi wa data za tricot, matoleo ya awali ya vifurushi]{.muted}
 :::
 
-## Asanteni {.thanks background-color="#ffffff"}
+## Asante sana {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, na CGIAR"}
-
-[Slaidi na Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-sw.svg){.qr fig-alt="Msimbo wa QR unaofungua tovuti ya warsha"}
 
 [Vipindi vyote na nyaraka zote]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
+
+[Taja kama de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

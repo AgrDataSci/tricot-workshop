@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Feria de Productores (CC BY 2.0)"
 source: slides/10-what-tricot-can-and-cannot-test.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: reviewed
 ---
 
@@ -157,10 +157,10 @@ A maniva responde a partir dos seus protocolos, dos dados abertos de ensaios, da
 
 ## Obrigado {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
-
-[Slides de Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-pt.svg){.qr fig-alt="Código QR que abre o site da oficina"}
 
 [Todas as sessões e materiais]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}
+
+[Cite como de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

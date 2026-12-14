@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 55%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 14847cf
+source-commit: dfd0273
 translation: reviewed
 ---
 
@@ -376,8 +376,10 @@ Howland et al. (2025), una evaluación independiente de 1000FARMS con 195 encues
 
 ## Gracias {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
+![](../../assets/img/qr/site-es.svg){.qr fig-alt="Código QR que abre el sitio web del taller"}
 
 [Todas las sesiones y materiales]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/es](https://agrdatasci.github.io/tricot-workshop/es/)]{.home}
+
+[Cite como de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}
