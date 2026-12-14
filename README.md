@@ -1,6 +1,7 @@
 <!-- badges: start -->
 [![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25187816.svg)](https://doi.org/10.5281/zenodo.25187816)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Publish site](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml/badge.svg)](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml)
 [![Site](https://img.shields.io/badge/site-slides%20and%20materials-34512f.svg)](https://agrdatasci.github.io/tricot-workshop/)
