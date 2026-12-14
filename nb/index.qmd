@@ -3,7 +3,7 @@ title: "Planlegging av forsøk i landbruk og mat sammen med bønder og forbruker
 subtitle: "Et kurs med tricot-metoden"
 toc: false
 source: index.qmd
-source-commit: 5d8d7c5
+source-commit: 5096e6c
 translation: draft
 ---
 
