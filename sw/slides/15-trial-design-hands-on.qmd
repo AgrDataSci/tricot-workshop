@@ -169,6 +169,22 @@ Maafisa ugani husajili wakulima kabla ya kupanda, bila mbegu mkononi. Usajili uk
 Kwa vitendo. Wawezeshaji huzunguka kati ya timu.
 :::
 
+## Jaribio ndani ya sanduku
+
+::: {.figside}
+![](../../assets/img/figures/15/bean-card.sw.svg){fig-alt="Kadi ya mavuno ya kifurushi 1, ikionyesha maganda yaliyovunwa na kitalu kizima kwa machaguo A, B na C"}
+
+- Kila mmoja anaigiza mkulima, akiwa na kifurushi cha aina tatu za maharage
+- Andika kadi zako kwenye mradi wa mafunzo, kwa simu yako
+- Data za chumba zinarudi katika vipindi 22 hadi 24
+:::
+
+[[Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Kabla ya warsha, endesha hati kwa idadi ya washiriki na lugha ya kipindi. Pakia packages.csv kwenye mradi wa mafunzo wa ClimMob wenye aina nane za maharage, swali la usajili kuhusu aina ya shamba, la umwagiliaji au la mvua, na nyakati mbili za kukusanya data, wiki nne baada ya kupanda kwa kuota na magonjwa, na wakati wa mavuno kwa maganda na utendaji wa jumla. Mpe kila mshiriki kadi mbili za kifurushi chake. Wanajibu fomu kwenye simu zao kutoka kwenye kadi, kama mkulima angefanya. Ufunguo wa majibu unakagua uingizaji wa data. Ukweli unabaki kwenye truth.csv hadi kipindi 24.
+:::
+
 ## Uliza maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}

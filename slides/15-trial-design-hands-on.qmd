@@ -166,6 +166,22 @@ Field agents register farmers before planting, with no seed in hand. Once regist
 Hands-on. Facilitators circulate between teams.
 :::
 
+## A trial in a box
+
+::: {.figside}
+![](../assets/img/figures/15/bean-card.svg){fig-alt="Harvest card of package 1, with the pods harvested and the whole plot for options A, B and C"}
+
+- Each of you plays a farmer with a package of three bean varieties
+- Record your cards in the training project, on your phone
+- The room's data come back in sessions 22 to 24
+:::
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Before the workshop, run the script with the number of participants and the language of the session. Load packages.csv into a ClimMob training project with eight bean varieties, a registration question on the farm type, irrigated or rainfed, and two data collection moments, four weeks after planting for emergence and disease, and at harvest for pods and overall performance. Give each participant the two cards of their package. They answer the forms on their phones from the cards, as farmers would. The answer key checks the data entry. The truth stays in truth.csv until session 24.
+:::
+
 ## Ask maniva {.askslide}
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}

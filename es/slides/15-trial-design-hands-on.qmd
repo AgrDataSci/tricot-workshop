@@ -169,6 +169,22 @@ Los técnicos de campo registran a los agricultores antes de la siembra, sin sem
 Práctica. Los facilitadores circulan entre los equipos.
 :::
 
+## Un ensayo en una caja
+
+::: {.figside}
+![](../../assets/img/figures/15/bean-card.es.svg){fig-alt="Tarjeta de cosecha del paquete 1, con las vainas cosechadas y la parcela completa de las opciones A, B y C"}
+
+- Cada uno hace de agricultor, con un paquete de tres variedades de frijol
+- Registre sus tarjetas en el proyecto de capacitación, en su teléfono
+- Los datos de la sala vuelven en las sesiones 22 a 24
+:::
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Antes del taller, ejecute el script con el número de participantes y el idioma de la sesión. Cargue packages.csv en un proyecto de capacitación de ClimMob con ocho variedades de frijol, una pregunta de registro sobre el tipo de finca, con riego o de secano, y dos momentos de recolección de datos, cuatro semanas después de la siembra para la emergencia y las enfermedades, y en la cosecha para las vainas y el desempeño general. Entregue a cada participante las dos tarjetas de su paquete. Responden los formularios en su teléfono a partir de las tarjetas, como lo haría un agricultor. La clave de respuestas verifica la digitación. La verdad queda en truth.csv hasta la sesión 24.
+:::
+
 ## Pregunte a maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}

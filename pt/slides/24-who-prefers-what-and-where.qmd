@@ -278,6 +278,22 @@ O caso de uso usa alfa 0,01, a escolha conservadora para conjuntos de dados acim
 O clima divide as propriedades, mas isso não prova que o clima seja a causa. O clima anda junto com os solos, o manejo e quem são os agricultores. Antes de aplicar um resultado a um local novo, verifique se o local está dentro do clima que o ensaio cobriu. O caso de uso sinaliza os locais-alvo fora da faixa observada de algum índice, ou longe das combinações observadas.
 :::
 
+## O ensaio da sala
+
+::: {.figside}
+![](../../assets/img/figures/24/bean-trial.png){fig-alt="Log-worth de oito variedades de feijão para quatro características, em propriedades irrigadas e de sequeiro, a partir de respostas simuladas de 30 participantes, ao lado do valor verdadeiro"}
+
+- Dois tipos de propriedade, irrigada e de sequeiro
+- Ajuste a árvore pelo tipo de propriedade. Ela se divide?
+- Abra truth.csv e compare
+:::
+
+[Respostas simuladas de 30 participantes · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Baixe as respostas do projeto de treinamento, renomeie as colunas como diz o cabeçalho do script e rode o script com analyse. Os pontos cheios são as estimativas a partir das respostas e os círculos vazios o valor verdadeiro. Com cerca de 30 participantes, a árvore costuma separar as propriedades irrigadas das de sequeiro. Uma sala menor pode não encontrar a divisão, o que mostra por que o número de participantes importa.
+:::
+
 ## Prática {.split}
 
 ![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Agricultores e equipe num círculo de conversa, Equador"}

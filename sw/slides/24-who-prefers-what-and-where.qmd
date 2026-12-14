@@ -278,6 +278,22 @@ Mfano wa matumizi unatumia alpha 0.01, chaguo la tahadhari kwa seti za data zeny
 Hali ya hewa inagawanya mashamba, lakini hilo halithibitishi kwamba hali ya hewa ndiyo sababu. Hali ya hewa huenda pamoja na udongo, usimamizi na wakulima ni akina nani. Kabla ya kutumia matokeo kwenye eneo jipya, hakikisha eneo hilo liko ndani ya hali ya hewa iliyofunikwa na jaribio. Mfano wa matumizi unaweka alama maeneo lengwa yaliyo nje ya kiwango kilichoonekana cha kiashiria chochote, au mbali na michanganyiko iliyoonekana.
 :::
 
+## Jaribio la chumba hiki
+
+::: {.figside}
+![](../../assets/img/figures/24/bean-trial.png){fig-alt="Log-worth ya aina nane za maharage kwa sifa nne, kwenye mashamba ya umwagiliaji na ya mvua, kutoka majibu ya kuigwa ya washiriki 30, kando ya thamani halisi"}
+
+- Aina mbili za shamba, la umwagiliaji na la mvua
+- Tengeneza mti kwa aina ya shamba. Unagawanyika?
+- Fungua truth.csv na ulinganishe
+:::
+
+[Majibu ya kuigwa ya washiriki 30 · [Hati](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Pakua majibu kutoka kwenye mradi wa mafunzo, badilisha majina ya safu kama kichwa cha hati kinavyoeleza, na endesha hati kwa analyse. Vitone vilivyojaa ni makadirio kutoka kwenye majibu na duara tupu ni thamani halisi. Kwa washiriki karibu 30 mti kwa kawaida hutenganisha mashamba ya umwagiliaji na ya mvua. Chumba kidogo kinaweza kukosa mgawanyiko huo, jambo linaloonyesha kwa nini idadi ya washiriki ni muhimu.
+:::
+
 ## Mazoezi {.split}
 
 ![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Wakulima na wafanyakazi katika duara la majadiliano, Ekwado"}

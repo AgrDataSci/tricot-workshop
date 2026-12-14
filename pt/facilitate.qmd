@@ -55,6 +55,7 @@ Imprima o [guia e a folha de trabalho dos Grupos de trabalho I](../guides/workin
 - Criar um projeto de treinamento no ClimMob para os exercícios
 - Encher um pote transparente com chocolates e contá-los, e criar um Google Form de uma pergunta para os palpites, para a sabedoria das multidões da sessão 02
 - Preparar seis potes numerados com números diferentes de chocolates e imprimir os cartões com `script/jar-tricot.R`, para o tricot dos potes da sessão 03
+- Imprimir os cartões do ensaio de feijão com `script/bean-trial.R` e carregar seus pacotes num projeto de treinamento do ClimMob, para o ensaio numa caixa das sessões 15, 16 e 22 a 24
 - Verificar se cada equipe tem um celular com ODK Collect
 - Substituir os dados de exemplo por dados do país anfitrião, onde existirem
 

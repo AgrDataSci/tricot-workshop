@@ -169,6 +169,22 @@ Os técnicos de campo cadastram os agricultores antes do plantio, sem semente em
 Prática. Os facilitadores circulam entre as equipes.
 :::
 
+## Um ensaio numa caixa
+
+::: {.figside}
+![](../../assets/img/figures/15/bean-card.pt.svg){fig-alt="Cartão de colheita do pacote 1, com as vagens colhidas e a parcela inteira das opções A, B e C"}
+
+- Cada um faz o papel de agricultor, com um pacote de três variedades de feijão
+- Registre seus cartões no projeto de treinamento, no seu celular
+- Os dados da sala voltam nas sessões 22 a 24
+:::
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Antes da oficina, rode o script com o número de participantes e o idioma da sessão. Carregue packages.csv num projeto de treinamento do ClimMob com oito variedades de feijão, uma pergunta de registro sobre o tipo de propriedade, irrigada ou de sequeiro, e dois momentos de coleta de dados, quatro semanas após o plantio para emergência e doenças, e na colheita para vagens e desempenho geral. Entregue a cada participante os dois cartões do seu pacote. Eles respondem aos formulários no celular a partir dos cartões, como um agricultor faria. O gabarito confere a digitação. A verdade fica em truth.csv até a sessão 24.
+:::
+
 ## Pergunte à maniva {.askslide}
 
 ![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
