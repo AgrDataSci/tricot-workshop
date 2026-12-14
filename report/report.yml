@@ -45,7 +45,7 @@ colophon:
   generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons of evidence, protocols, data and analysis for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the workshop repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper."
   ai_statement: ""
 
-approved: false   # until the authors review the text
+approved: true    # reviewed by the authors, 14 December 2026
 
 cover_photo:
   file: ../assets/img/photos/tricot-collage.jpg
