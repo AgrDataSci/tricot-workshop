@@ -89,11 +89,11 @@ quarto preview
 
 ## Acknowledgements
 
-These materials are developed by the Alliance of Bioversity International and CIAT and the University of Inland Norway (INN), with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
+These materials are developed by the Alliance of Bioversity International and CIAT, the University of Inland Norway (INN) and the International Institute of Tropical Agriculture (IITA), with support from the 1000FARMS project, funded by the Gates Foundation (INV-031561) and by the Kingdom of Norway through the Global Crop Diversity Trust under BOLD project WP3 and WP7 (CONT-1773).
 
 The workshop organises about ten years of Kauê de Sousa's tricot teaching into one framework. Six of those years he was employed at INN and seconded to Bioversity International. The Analyse track builds on his course [Analysis of experimental data from decentralized trials supported by citizen science](https://github.com/AgrDataSci/cb-tricot-analysis). [`PROVENANCE.md`](PROVENANCE.md) records the teaching these materials build on and the work done in this repository.
 
-<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/inn-vertical.png" alt="Universitetet i Innlandet, University of Inland Norway" height="52"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
+<img src="assets/img/logos/alliance.svg" alt="Alliance of Bioversity International and CIAT, CGIAR" height="44"> <img src="assets/img/logos/inn-vertical.png" alt="Universitetet i Innlandet, University of Inland Norway" height="52"> <img src="assets/img/logos/iita.svg" alt="International Institute of Tropical Agriculture (IITA)" height="44"> <img src="assets/img/logos/gates-foundation.png" alt="Gates Foundation" height="36"> <img src="assets/img/logos/norway.png" alt="Norway" height="28"> <img src="assets/img/logos/crop-trust.png" alt="Crop Trust" height="40">
 
 ## Licence
 
