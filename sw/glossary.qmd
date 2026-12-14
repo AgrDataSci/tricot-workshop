@@ -2,7 +2,7 @@
 title: "Istilahi muhimu"
 subtitle: "Maana fupi za istilahi zinazotumika katika vipindi, pamoja na viungo vya Wikipedia"
 source: glossary.qmd
-source-commit: de987ce
+source-commit: eba94a2
 translation: draft
 ---
 

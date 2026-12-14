@@ -2,7 +2,7 @@
 title: "Programação de exemplo"
 subtitle: "Local, de DD/MM a DD/MM AAAA, Cidade, País"
 source: agenda.qmd
-source-commit: de987ce
+source-commit: eba94a2
 translation: reviewed
 ---
 

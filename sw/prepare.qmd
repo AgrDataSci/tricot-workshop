@@ -1,7 +1,7 @@
 ---
 title: "Kabla ya warsha"
 source: prepare.qmd
-source-commit: de987ce
+source-commit: eba94a2
 translation: draft
 ---
 
