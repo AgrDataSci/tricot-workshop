@@ -176,10 +176,10 @@ La frase nombra las opciones que superan al testigo, qué tan seguro está el eq
 
 ## Gracias {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, y CGIAR"}
-
-[Diapositivas de Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-es.svg){.qr fig-alt="Código QR que abre el sitio web del taller"}
 
 [Todas las sesiones y materiales]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
+
+[Cite como de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

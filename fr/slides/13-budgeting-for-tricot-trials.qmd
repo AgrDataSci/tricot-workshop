@@ -214,10 +214,10 @@ Haricot en Tanzanie. Les parcelles comptaient 4 lignes de 22 plants, réduites e
 
 ## Merci {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
-
-[Diapositives de Stephen Angudubo et Grecia Benavente]{.byline}
+![](../../assets/img/qr/site-fr.svg){.qr fig-alt="Code QR qui ouvre le site de l'atelier"}
 
 [Toutes les séances et tous les supports]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/fr](https://agrdatasci.github.io/tricot-workshop/fr/)]{.home}
+
+[Citer comme de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

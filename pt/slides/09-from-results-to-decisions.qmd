@@ -376,8 +376,10 @@ Howland et al. (2025), uma avaliação independente do 1000FARMS com 195 respond
 
 ## Obrigado {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, e CGIAR"}
+![](../../assets/img/qr/site-pt.svg){.qr fig-alt="Código QR que abre o site da oficina"}
 
 [Todas as sessões e materiais]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop/pt](https://agrdatasci.github.io/tricot-workshop/pt/)]{.home}
+
+[Cite como de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

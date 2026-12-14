@@ -157,10 +157,10 @@ Installez R-Instat avant la séance, sous Windows. Utilisez la clé API du proje
 
 ## Merci {.thanks background-color="#ffffff"}
 
-![](../../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, et CGIAR"}
-
-[Diapositives de Kauê de Sousa]{.byline}
+![](../../assets/img/qr/site-fr.svg){.qr fig-alt="Code QR qui ouvre le site de l'atelier"}
 
 [Toutes les séances et tous les supports]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
+
+[Citer comme de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

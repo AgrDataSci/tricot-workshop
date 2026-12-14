@@ -205,10 +205,10 @@ Better than the check?
 
 ## Thank you {.thanks background-color="#ffffff"}
 
-![](../assets/img/logos/alliance-cgiar.jpg){.logo fig-alt="Alliance of Bioversity International and CIAT, and CGIAR"}
-
-[Slides by Kauê de Sousa]{.byline}
+![](../assets/img/qr/site-en.svg){.qr fig-alt="QR code that opens the workshop website"}
 
 [All sessions and materials]{.muted-line}
 
 [[agrdatasci.github.io/tricot-workshop](https://agrdatasci.github.io/tricot-workshop/)]{.home}
+
+[Cite as de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}
