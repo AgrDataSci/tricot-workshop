@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 20%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/14-digital-tools-for-tricot.qmd
-source-commit: 349589b
+source-commit: d99024f
 translation: draft
 ---
 

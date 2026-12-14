@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 55%"
   data-credit: "Foto: Kauê de Sousa"
 source: slides/09-from-results-to-decisions.qmd
-source-commit: 349589b
+source-commit: d99024f
 translation: reviewed
 ---
 
