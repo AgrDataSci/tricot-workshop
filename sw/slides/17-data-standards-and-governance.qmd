@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Neil Palmer"
 source: slides/17-data-standards-and-governance.qmd
-source-commit: dfd0273
+source-commit: d26d7a4
 translation: draft
 ---
 
