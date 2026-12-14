@@ -7,3 +7,7 @@
 .DS_Store
 
 **/*.quarto_ipynb
+
+# Working paper, render files of maniva-reports
+report/report.html
+report/output/*.zip

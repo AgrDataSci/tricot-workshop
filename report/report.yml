@@ -1,0 +1,62 @@
+# Working paper for CGSpace that describes the workshop and points to the living repository.
+# Built with the maniva-reports standard and renderer (https://github.com/AgrDataSci/maniva-reports).
+# CGSpace keeps a static file, so the paper describes the materials and names the repository as
+# their permanent home. See README.md in this folder for how to render it.
+type: working_paper
+cover_style: working_paper
+theme: cgiar
+title: "Design of agrifood experiments with farmers and consumers"
+subtitle: "Open workshop materials using the tricot approach"
+kicker: "Working Paper"
+date: "December 2026"
+language: en
+content: content/report.md
+
+authors:          # CITATION.cff of this repository, in its order
+  - {name: "Kauê de Sousa", institution: "Bioversity International; University of Inland Norway"}
+  - {name: "Rachel Chase", institution: "Bioversity International"}
+  - {name: "Stephen Angudubo", institution: "Bioversity International"}
+  - {name: "Almendra Cremaschi", institution: "Bioversity International"}
+  - {name: "Marie-Angélique Laporte", institution: "Bioversity International"}
+  - {name: "Jonathan Steinke", institution: "Bioversity International"}
+  - {name: "Béla Teeken", institution: "International Institute of Tropical Agriculture"}
+  - {name: "Jacob van Etten", institution: "Bioversity International"}
+institutions:
+  - Bioversity International
+  - University of Inland Norway
+  - International Institute of Tropical Agriculture
+contacts:         # the back cover. The address maniva already publishes
+  - {name: "Kauê de Sousa", institution: "Bioversity International", email: "k.desousa@cgiar.org"}
+
+logos:            # ids of logos/registry.json in maniva-reports, chosen by Kauê de Sousa (14 December 2026)
+  - cgiar
+  - alliance-bioversity-ciat
+  - inn-vertical
+
+highlights: []
+
+colophon:
+  title: "Design of agrifood experiments with farmers and consumers. Open workshop materials using the tricot approach"
+  citation: "de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J. 2026. Design of agrifood experiments with farmers and consumers. Open workshop materials using the tricot approach. Working Paper. Bioversity International."
+  handle: ""                # CGSpace handle, empty until issued
+  licence: "CC BY 4.0"
+  acknowledgements: "This work was funded by the Gates Foundation through 1000FARMS (INV-031561), and by the Kingdom of Norway through the Global Crop Diversity Trust in the BOLD project, work packages 3 and 7 (CONT-1773). The materials build on about ten years of tricot teaching developed at the University of Inland Norway and Bioversity International. We thank the photographers listed in the repository for the use of their photos."   # funders from .zenodo.json of this repository
+  generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons of evidence, protocols, data and analysis for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the workshop repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper."
+  ai_statement: ""
+
+approved: false   # until the authors review the text
+
+cover_photo:
+  file: ../assets/img/photos/tricot-collage.jpg
+  width_mm: 180
+  credit: "Collage of photos by Krishnasis Ghosh, Neil Palmer and Jonathan Steinke, from the photo register of the workshop repository."
+
+figure_widths: {}
+page_break_before: ["What the materials hold"]
+exclude_sections: []
+output_name: tricot-workshop-working-paper-2026
+analysis_level: none   # no analysis, the paper describes materials
+
+data:
+  source: "https://github.com/AgrDataSci/tricot-workshop"
+  trial_ids: []
