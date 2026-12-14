@@ -16,7 +16,7 @@ How the slides and site reach teams who work in French, Spanish, Portuguese or S
 - **Navbar.** The language menu is translated, but the other navbar labels stay in English on every page, because a single Quarto website has one navbar.
 - **Words stay text.** Slides keep every word as markdown or SVG text. Figures drawn by the scripts in `script/` take their labels from a `LABELS` dictionary and write `figure.<lang>.svg`. Paper figures and data plots stay in English.
 - **One glossary.** `translations/glossary.csv` fixes the key terms in all five languages. tricot, maniva and ClimMob are never translated and stay as written.
-- **Review before use.** Claude drafts the translations. A native speaker reviews each deck before it is marked `reviewed`. Until then the language home page says the translation is a draft and that the English version prevails.
+- **Review before use.** Claude drafts the translations. A person who knows the language and the context of the workshop reviews each deck before it is marked `reviewed`. Until then the language home page says the translation is a draft and that the English version prevails.
 - **Reviewers.** Anyone who knows the language and the context of the workshop can review, one session or many. Almendra Cremaschi reviewed Spanish and Kauê de Sousa Portuguese. French and Swahili are open calls, in issues #108 and #109. A reviewer sets `translation: reviewed` in the front matter of each file once it is checked.
 
 ## Alternatives

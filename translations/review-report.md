@@ -1,6 +1,6 @@
 # Translation review, December 2026
 
-A targeted round on the French, Spanish, Portuguese and Swahili materials, after the multilingual review brief of 12 December 2026. Base: main at `11a9d39`. All translations stay `translation: draft` until a native speaker reviews them. Anyone who knows the language and the context can review. Spanish and Portuguese are reviewed, French and Swahili are open calls in issues #108 and #109.
+A targeted round on the French, Spanish, Portuguese and Swahili materials, after the multilingual review brief of 12 December 2026. Base: main at `11a9d39`. All translations stay `translation: draft` until a person who knows the language and the context reviews them. Anyone who knows the language and the context can review. Spanish and Portuguese are reviewed, French and Swahili are open calls in issues #108 and #109.
 
 **Status, 13 December 2026.** Almendra reviewed es and Kauê de Sousa reviewed pt, so both are marked `translation: reviewed`. fr and sw stay `draft` and follow in a release patch.
 
@@ -109,9 +109,9 @@ Provisional, for the Swahili reviewers to confirm.
 - The print instruction in Portuguese, Spanish and Swahili now reads press `S` for notes and `F` for full screen, then press `E` and use the browser's print option to save a PDF. French already said so.
 - The guides in `guides/*.typ`, worksheet headers included, carry the new names in all five languages and were rebuilt with `quarto typst compile`.
 
-## Open questions for native reviewers
+## Open questions for reviewers
 
-1. **Kiswahili, check.** kigezo still stands for check in about 85 places in the decks, most in sessions 11, 23, 22, 09 and 07, and vigezo in about 30. Some mean criterion or covariate, which is correct. Replacing the rest with chaguo la marejeo changes noun class (ki-vi to li-ma), so each sentence needs rewriting by a native speaker.
+1. **Kiswahili, check.** kigezo still stands for check in about 85 places in the decks, most in sessions 11, 23, 22, 09 and 07, and vigezo in about 30. Some mean criterion or covariate, which is correct. Replacing the rest with chaguo la marejeo changes noun class (ki-vi to li-ma), so each sentence needs rewriting by a Swahili speaker.
 2. **Kiswahili, ranking.** The brief suggests mpangilio wa chaguo kulingana na upendeleo. The glossary and decks use upangaji wa daraja. Changing it touches every analysis deck.
 3. **Kiswahili, statistics.** Accepted local terms for likelihood, confidence interval and reliability.
 4. **Spanish, ranking.** The glossary says clasificación, the landing page says ordenamientos. The brief warns that clasificación also means sorting into categories. Pick one term for es and apply it across the decks.

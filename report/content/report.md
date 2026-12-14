@@ -38,7 +38,7 @@ Each session is a slide deck with speaker notes, 303 slides in all, and the sess
 
 ### Languages
 
-English is the source. French, Spanish, Portuguese and Swahili translations cover every session, with translated figures and a shared glossary. A script tracks which translation follows the latest English text, and only native speakers mark a translation as reviewed.
+English is the source. French, Spanish, Portuguese and Swahili translations cover every session, with translated figures and a shared glossary. A script tracks which translation follows the latest English text, and only people who know the language and the context mark a translation as reviewed.
 
 ### Photos and figures
 
@@ -63,7 +63,7 @@ The workshop is part of maniva, an open commons for agricultural research (de So
 
 ## Limitations and next steps
 
-The French and Swahili translations await review by native speakers and will follow in a release patch. The photos keep the rights of their photographers and are not covered by the licence of the text.
+The French and Swahili translations await review and will follow in a release patch. Anyone who knows the language and the context of the workshop can help, through the issues of the repository. The photos keep the rights of their photographers and are not covered by the licence of the text.
 
 ## References
 

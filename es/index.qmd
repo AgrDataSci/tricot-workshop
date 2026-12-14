@@ -11,7 +11,7 @@ translation: reviewed
 [Fotos: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
 
 ::: {.callout-note appearance="minimal"}
-Traducción revisada por hablantes nativos. La versión en inglés es la de referencia. Los recursos externos marcados EN están en inglés.
+Traducción revisada. La versión en inglés es la de referencia. Los recursos externos marcados EN están en inglés.
 :::
 
 Los equipos de investigación participantes traen sus propios estudios de caso. Identifican y definen el problema, evalúan la pertinencia del enfoque tricot para abordarlo y se van con un diseño experimental y un plan de gestión de datos. Las bases de tricot se aprenden [antes del taller](prepare.qmd), para dedicar el tiempo de trabajo conjunto a los estudios de caso.
