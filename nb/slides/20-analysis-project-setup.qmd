@@ -1,0 +1,181 @@
+---
+title: "Sette opp et analyseprosjekt"
+description: "Én mappe per analyse, R eller Python, og hvor dataene kommer fra"
+source: slides/20-analysis-project-setup.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/laptop-notebook.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Nenad Stojković (CC BY 2.0)"
+---
+
+## {background-image="../../assets/img/photos/honduras-observation-card.jpg" background-size="cover" background-position="center" .photo}
+
+[En analyse alle kan kjøre på nytt, også du selv neste sesong.]{.band .bottom}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Et prosjekt, ikke et skript {.gslide}
+
+![](../../assets/img/figures/20/project-vs-script.nb.svg){.gfig fig-alt="To paneler. Til venstre et skript med filer spredt over Skrivebord, Nedlastinger og Dokumenter og et kall til setwd(), som slutter å virke på en annen datamaskin. Til høyre én prosjektmappe med data, skript, resultater, beslutninger og en README, som virker overalt."}
+
+[Bryan J. (2017) Project-oriented workflow <https://www.tidyverse.org/blog/2017/12/workflow-vs-script/><br>FAIR template, de Sousa and Laporte <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Kjør hvert skript fra en ny økt med prosjektmappen som arbeidskatalog. I R, åpne .Rproj-filen. I Python, kjør fra roten av prosjektet. Bruk aldri setwd() eller absolutte stier.
+:::
+
+## Én struktur for hver analyse {.codeslide}
+
+```text
+my-trial-analysis/
+├── data/        rådata, aldri redigert for hånd
+├── metadata/    hva hver kolonne betyr, lisens, opphav
+├── script/      01-..., 02-..., kjøres i rekkefølge
+├── output/      tabeller og figurer, bygget på nytt av skriptene
+├── decisions/   hvorfor hvert valg i analysen ble tatt
+└── README.md    hvordan den kjøres og hvordan den siteres
+```
+
+[FAIR template, de Sousa and Laporte <https://doi.org/10.5281/zenodo.15224388>]{.cite}
+
+::: notes
+Dette er strukturen i template-repo-data-analysis i maniva. Lag et nytt repositorium fra malen på GitHub, eller kopier mappene. Mappenavnene står på engelsk, som i malen. Beslutningsnotatene holder på begrunnelsene, så en fagfelle, en kollega eller en KI-assistent kan se hvorfor et valg ble tatt.
+:::
+
+## R eller Python
+
+::: {.cards}
+
+::: {.card}
+[R]{.ch}
+
+Fasiten. gosset, PlackettLuce, ClimMobTools og climatrends.
+:::
+
+::: {.card .alt}
+[Python]{.ch}
+
+pygosset, pyPlackettLuce, pyclimatrends og pyClimMobTools, kontrollert mot R.
+:::
+
+:::
+
+[[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) · [pygosset](https://github.com/AgrDataSci/pygosset) · [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools)]{.cite}
+
+::: notes
+Teamene velger det språket de allerede bruker. Python-versjonene speiler funksjonene, argumentene og standardverdiene i R, og hvert brukstilfelle i tricot-analysis-workflows kontrollerer Python-oversettelsen mot R. KI-assistenter kan vanligvis ikke kjøre R, så de kjører Python-oversettelsen som standard.
+:::
+
+## Tre kilder til data
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Hender som holder tre frøpakker med QR-koder"}
+
+[Forsøksplattformen deres. Deres eget prosjekt, gjennom API-et]{.cap}
+
+[Foto: Neil Palmer]{.credit-small}
+:::
+::: {}
+![](../../assets/img/maps/trial-locations.jpg){.contain fig-alt="Kart over stedene med offentlige tricot-forsøk"}
+
+[tricot-data. Offentlige forsøk, CC0]{.cap}
+
+[Kart: tricot-data <https://doi.org/10.5281/zenodo.17112491>]{.credit-small}
+:::
+::: {}
+![](../../assets/img/figures/23/log-worth.svg){.contain fig-alt="Log-verdi for ni sorter og målesorten, fra de syntetiske dataene i et brukstilfelle"}
+
+[Syntetiske. Følger med hvert brukstilfelle, for å lære]{.cap}
+
+[Figur: tricot-analysis-workflows]{.credit-small}
+:::
+:::
+
+## Gjør klart {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+install.packages(c("PlackettLuce", "gosset", "ClimMobTools", "climatrends"))
+```
+
+### Python
+
+```sh
+pip install -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-python.txt
+pip install --no-deps -r https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/requirements-pygosset.txt
+```
+
+:::
+
+[[R and Python, in the tricot-analysis-workflows skill (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/SKILL.md#r-and-python)]{.cite}
+
+::: notes
+Installer før økten, over en god nettforbindelse. Python-versjonene installeres fra GitHub i to trinn, fordi pygosset krever den nyeste pyPlackettLuce. De to filene låser versjonene som besto alle sammenligningstestene. De inkluderer pyClimMobTools, for å lese ClimMob-prosjekter i Python.
+:::
+
+## Praktisk øvelse {.split}
+
+![](../../assets/img/photos/workshop-room-laptops.jpg){.half fig-alt="Deltakere ved bærbare PC-er i et kursrom"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Opprett]{.chev}
+
+Et prosjekt fra malen
+:::
+
+::: {.step}
+[Installer]{.chev}
+
+Pakker for R eller Python
+:::
+
+::: {.step}
+[Kjør]{.chev}
+
+Ett brukstilfelle på de syntetiske dataene
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Which varieties do participants prefer? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Bruk «Which varieties do participants prefer?» som det første brukstilfellet. I R, åpne .Rproj-filen til brukstilfellet og kjør script/01-analysis.R. I Python, kjør script/python/01-analysis.py fra mappen til brukstilfellet. Hvert team sjekker at output/-mappen fylles med tabellen og figuren.
+:::
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[template-repo-data-analysis](https://github.com/AgrDataSci/template-repo-data-analysis)**<br>[FAIR og prosjektorientert mal, en del av maniva]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Brukstilfeller med beslutningsnotater, i R og Python, en del av maniva]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Project-oriented workflow](https://www.tidyverse.org/blog/2017/12/workflow-vs-script/)**<br>[Jenny Bryan, hvorfor prosjekter er bedre enn setwd()]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

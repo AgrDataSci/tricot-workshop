@@ -1,0 +1,98 @@
+---
+title: "tricot i praksis I. Smaksøvelse"
+description: "En blindsmaking med tre alternativer per deltaker, fra pakker til data"
+source: slides/06-tricot-in-practice-tasting.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/colombia-chontaduro-tasting.jpg
+  data-background-size: cover
+  data-background-position: "center 68%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/tanzania-chocolate-packages.jpg" background-size="cover" background-position="center 35%" .photo}
+
+[Vi er alle deltakere. La oss teste.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+Pakker til sjokoladesmaking, Arusha, Tanzania, 2026. Én pakke per smaker, bitene kodet A, B og C.
+:::
+
+## Alle får ulike alternativer {.figonly}
+
+![](../../assets/img/figures/03/incomplete-block-farms.svg){.full-fig style="max-height: 640px" fig-alt="Ti bønder, hver med tre ruter med ulike alternativer, som T-1, T-4 og T-5, eller den lokale målesorten C"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Og de vil gi ulike resultater {.figonly}
+
+![](../../assets/img/figures/06/tricot-performance-farms.svg){.full-fig style="max-height: 640px" fig-alt="De samme ti bøndene og rutene, nå med et blidt, nøytralt eller trist ansikt på hver rute"}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Slik foregår det
+
+::: {.flow}
+
+::: {.step}
+[Pakke]{.chev}
+
+Noter koden din
+:::
+
+::: {.step}
+[Smak]{.chev}
+
+A, så B, så C
+:::
+
+::: {.step}
+[Ranger]{.chev}
+
+Best og dårligst, egenskap for egenskap
+:::
+
+::: {.step}
+[Send inn]{.chev}
+
+I appen
+:::
+
+:::
+
+::: notes
+Bruk sjokolade, en lokal snacks eller en rett laget av veksten. Forbered 6 til 8 alternativer, kodet, én pakke med tre per person.
+:::
+
+## Hva du vurderer
+
+| Del | Spørsmål |
+|---|---|
+| 1 | Pakkekode |
+| 2 | Navn på deltakeren |
+| 3 | Kjønn |
+| 4 | Hvor mye sjokolade du spiser |
+| 5 | Mørkhet |
+| 6 | Sødme |
+| 7 | Bitterhet |
+| 8 | Kakaoinnhold |
+| 9 | Helhetsinntrykk |
+
+## {background-image="../../assets/img/photos/tanzania-harvest-abc.jpg" background-size="cover" background-position="center 100%" .photo}
+
+[Resultatene kommer i neste økt.]{.band .bottom}
+
+[Foto: Mabel Nabateregga]{.credit}
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

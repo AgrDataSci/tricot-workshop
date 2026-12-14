@@ -1,0 +1,145 @@
+---
+title: "Planlegging av forsøk i landbruk og mat sammen med bønder og forbrukere"
+subtitle: "Et kurs med tricot-metoden"
+toc: false
+source: index.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+![](../assets/img/photos/tricot-collage.jpg){.hero style="height: auto" fig-alt="Collage av fem bilder, et marked sett ovenfra, bønder med amarant i Benin, en vandring i en rismark i Colombia, en bonde og en intervjuer i Tanzania, og bønder som leser resultatene sine i Honduras"}
+[Foto: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke]{.hero-credit}
+
+::: {.callout-note appearance="minimal"}
+Foreløpig oversettelse, under gjennomgang. Den engelske versjonen gjelder. Eksterne ressurser merket EN er på engelsk. [Du kan hjelpe til med gjennomgangen](https://github.com/AgrDataSci/tricot-workshop/issues/111).
+:::
+
+Teamene tar med seg sine egne caser. De identifiserer og avgrenser problemet, undersøker hvordan tricot kan løse det, og drar hjem med en forsøksplan og en dataplan. Det grunnleggende om tricot lærer man [før kurset](prepare.qmd), slik at tiden sammen går til casene.
+
+::: {.phases}
+::: {}
+**Forstå**
+Hvorfor tricot, og hva det egentlige problemet er
+:::
+::: {}
+**Avgrense**
+Fra bekreftede problemer til forskningsspørsmål
+:::
+::: {}
+**Utforme**
+Forsøksdesign, digitale verktøy, arbeidsprosedyrer og dataforvaltning
+:::
+::: {}
+**Planlegge**
+Tiltak, roller og støtte
+:::
+:::
+
+Et valgfritt **Analysere**-spor tar analytikere og studenter fra forsøksdata til resultater de kan stå for, i R eller Python.
+
+Øktene nedenfor er byggeklosser. Velg og ordne dem slik at de passer kurset deres, se [gjennomføre et kurs](facilitate.qmd) og [eksempelprogrammet](agenda.qmd).
+
+Lysbildene åpnes i nettleseren. Trykk `S` for talernotater og `F` for fullskjerm. For å lagre som PDF, trykk `E` og skriv deretter ut fra nettleseren.
+
+
+## Forstå
+
+Hvorfor tricot, hvordan det virker, og hvordan man finner det egentlige problemet.
+
+| Økt | Min | Lysbilder |
+|---|---|---|
+| **Kursets mål og utformingsprosessen**<br>[Hvorfor kurset er en utformingsprosess med tricot som en del, og hva hvert team drar hjem med.]{.muted} | 10 | [åpne](slides/01-workshop-objectives.qmd) |
+| **Medvirkning i planteforedling**<br>[Fra Fisher og Gosset til bøndenes medvirkning og desentralisert utprøving.]{.muted} | 30 | [åpne](slides/02-participation-in-crop-improvement.qmd) |
+| **Innføring i tricot-metoden**<br>[Sammenligning av tre alternativer, ufullstendige blokker, bønder som folkeforskere og rollen til digitale verktøy.]{.muted} | 30 | [åpne](slides/03-introduction-to-tricot.qmd) |
+| **Erfaringer fra tricot**<br>[Hva ti år med tricot-forsøk har vist, med eksempler fra Tanzania og andre land.]{.muted} | 40 | [åpne](slides/04-lessons-learned.qmd) |
+| **Se problemet på nytt**<br>[Tre historier der det rapporterte problemet ikke var det egentlige, og verktøy for å finne årsaken. Slutter med arbeidsgrupper I.]{.muted} | 20 | [åpne](slides/05-reframing-the-problem.qmd) |
+| **tricot i praksis I. Smaksøvelse**<br>[En blindsmaking med tre alternativer per deltaker, fra pakker til data.]{.muted} | 50 | [åpne](slides/06-tricot-in-practice-tasting.qmd) |
+
+## Avgrense
+
+Fra resultater til beslutninger, forsøkets mål og forskningsspørsmål.
+
+| Økt | Min | Lysbilder |
+|---|---|---|
+| **Analysen bak tricot-dataene**<br>[Hvordan Plackett-Luce-modellen gjør delvise rangeringer om til svar, med R-pakken gosset.]{.muted} | 15 | [åpne](slides/07-analytics-behind-tricot.qmd) |
+| **Å lese resultatene**<br>[En oppsummering og en veiledet gjennomgang av resultatrapporten fra smaksøvelsen.]{.muted} | 30 | [åpne](slides/08-reading-the-results.qmd) |
+| **Fra resultater til beslutninger**<br>[Jordnøtter i Tanzania, fra bøndenes rangeringer til beslutninger om foredling, såvaresystem og oppskalering.]{.muted} | 30 | [åpne](slides/09-from-results-to-decisions.qmd) |
+| **Hva tricot kan og ikke kan teste**<br>[Sorter, dyrkingspraksis, matprodukter og konsepter, sjekken av om tricot passer, og alternativene.]{.muted} | 30 | [åpne](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| **Å definere forsøket**<br>[Hva, for hvem, hvor. Forsøkstyper, målesorter, egenskaper, utvalgsstørrelse og hvem som deltar.]{.muted} | 25 | [åpne](slides/11-defining-the-trial.qmd) |
+| **Utforske løsningsrommet**<br>[Kartlegg alternativer i fire kategorier, velg egenskaper og skriv forskningsspørsmålet.]{.muted} | 60 | [åpne](slides/12-exploring-the-solution-space.qmd) |
+| **Budsjett for tricot-forsøk**<br>[Det som driver kostnadene i et tricot-forsøk, og budsjettmalene.]{.muted} | 30 | [åpne](slides/13-budgeting-for-tricot-trials.qmd) |
+
+## Utforme
+
+Forsøksdesign, digitale verktøy, dataforvaltning og allmenningen.
+
+| Økt | Min | Lysbilder |
+|---|---|---|
+| **Digitale verktøy for tricot-forsøk**<br>[Hva en forsøksplattform gjør gjennom forsøket, hvem gjør hva, og de tre fasene i et prosjekt.]{.muted} | 30 | [åpne](slides/14-digital-tools-for-tricot.qmd) |
+| **Forsøksdesign i praksis**<br>[Hvert team lager et utkast til sitt eget forsøksprosjekt.]{.muted} | 45 | [åpne](slides/15-trial-design-hands-on.qmd) |
+| **Avansert design og drift**<br>[Å drive et pågående forsøk, feilsøking, dokumentasjon, deling og API-et.]{.muted} | 35 | [åpne](slides/16-advanced-design-and-operations.qmd) |
+| **Datastandarder, akkurat nok data og forvaltning**<br>[Standardvariabler, å samle inn bare det som trengs, samtykke, tilbakemelding og åpne data.]{.muted} | 35 | [åpne](slides/17-data-standards-and-governance.qmd) |
+| **Allmenningen for utprøving på gården**<br>[maniva, åpne tricot-data, analyseoppskrifter, kunnskapsbasen og håndboken.]{.muted} | 45 | [åpne](slides/18-on-farm-testing-commons.qmd) |
+| **tricot i praksis II. Vurdering av planter eller matprodukter**<br>[En vurdering av flere egenskaper der teamene velger egenskapene og registrerer forholdene.]{.muted} | 60 | [åpne](slides/19-tricot-in-practice-evaluation.qmd) |
+
+## Analysere
+
+Et valgfritt spor for analytikere, dataforvaltere og studenter, som en ekstra dag eller et eget kurs. Hver økt slutter med praktisk arbeid på brukstilfellene i [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), i R eller Python, og den siste viser den samme analysen i R-Instat.
+
+| Økt | Min | Lysbilder |
+|---|---|---|
+| **Sette opp et analyseprosjekt**<br>[Én mappe per analyse, R eller Python, og hvor dataene kommer fra.]{.muted} | 30 | [åpne](slides/20-analysis-project-setup.qmd) |
+| **Plackett-Luce-modellen**<br>[Hvordan delvise rangeringer fra mange gårder settes sammen til én verdiskala.]{.muted} | 30 | [åpne](slides/21-plackett-luce-model.qmd) |
+| **Fra forsøksdata til rangeringer**<br>[Hent dataene fra et forsøksprosjekt eller fra tricot-data, lag rangeringer og sjekk dem før modelltilpasningen.]{.muted} | 45 | [åpne](slides/22-from-trial-data-to-rankings.qmd) |
+| **Hvilke alternativer, og hvilke egenskaper**<br>[Verdi sammenlignet med målesorten, hvor sikker rekkefølgen er, og egenskapene som styrer valget.]{.muted} | 45 | [åpne](slides/23-which-options-which-traits.qmd) |
+| **Hvem foretrekker hva, og hvor**<br>[Brukergrupper og klima, med likelihood ratio-tester og Plackett-Luce-trær.]{.muted} | 60 | [åpne](slides/24-who-prefers-what-and-where.qmd) |
+| **Analyse uten kode i R-Instat**<br>[Tricot-menyen i R-Instat, fra dataimport til Plackett-Luce-modeller, for team som ikke skriver kode.]{.muted} | 30 | [åpne](slides/25-analysis-in-r-instat.qmd) |
+
+## Planlegge
+
+Teamene avslutter kurset med en handlingsplan for casen sin. Hvem gjør hva, innen når, og med hvilken støtte. Denne delen har ingen lysbilder. Bruk case-lerretet fra første økt.
+
+## En åpen allmenning for landbruksforskning
+
+![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
+
+Kurset bygger på [maniva](https://agrdatasci.github.io/maniva/), den åpne allmenningen for landbruksforskning. Hvert lag svarer på et spørsmål teamene stiller under kurset.
+
+::: {.layers}
+::: {}
+**Kunnskapsbase**
+*Hva sier den publiserte kunnskapen?*
+Økt 04 og 10
+:::
+::: {}
+**Protokoller**
+*Hvordan gjennomfører jeg et forsøk?*
+Økt 11, 15 og 17
+:::
+::: {}
+**Data**
+*Hva fant forsøkene?*
+Økt 04, 16 og 18
+:::
+::: {}
+**Analyse**
+*Hvordan resonnerer vi med dataene?*
+Økt 07, 08 og 09, og Analysere-sporet
+:::
+:::
+
+Lim inn denne lenken i en KI-assistent med tilgang til nettet, og still deretter spørsmålet ditt.
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+Eller besøk [nettstedet til maniva](https://agrdatasci.github.io/maniva/).
+
+## Slik siterer du materiellet
+
+Siter den engelske utgaven. DOI-en dekker alle versjoner, så sitatet forblir gyldig når materiellet endres.
+
+```{=html}
+<div class="citebox"><p>de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. <a href="https://doi.org/10.5281/zenodo.XXXXXXX">doi:10.5281/zenodo.XXXXXXX</a></p><button type="button" class="btn-copy" data-copy="de Sousa K, Chase R, Angudubo S, Cremaschi A, Laporte M-A, Steinke J, Teeken B, van Etten J (2026). Design of agrifood experiments with farmers and consumers. A workshop using the tricot approach. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX" data-done="Kopiert">Kopier</button></div>
+```

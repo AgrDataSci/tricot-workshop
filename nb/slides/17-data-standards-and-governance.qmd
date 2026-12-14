@@ -1,0 +1,638 @@
+---
+title: "Datastandarder, akkurat nok data og forvaltning"
+description: "Standardvariabler, å samle inn bare det som trengs, samtykke, tilbakemelding og åpne data"
+source: slides/17-data-standards-and-governance.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-14.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/tanzania-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Samle inn akkurat nok data.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Færre spørsmål, mer brukt
+
+::: {.cards}
+
+::: {.card}
+[5Q]{.ch}
+
+- Fem spørsmål per runde
+- 870 bønder svarte på 15 minutter
+:::
+
+::: {.card .alt}
+[Slanke data]{.ch}
+
+- Korte telefonundersøkelser
+- Data for å skape verdi, ikke for å oppfylle krav
+:::
+
+:::
+
+[Spør bare om det som vil endre en beslutning.]{.lead}
+
+[Jarvis et al. (2015) Less is more. The 5Q approach. CIAT <https://hdl.handle.net/10568/70148><br>Dichter et al. (2016) The power of lean data. Stanford Social Innovation Review <https://ssir.org/articles/entry/the_power_of_lean_data>]{.cite}
+
+::: notes
+5Q stiller sett med fem spørsmål til alle i et prosjekt med jevne mellomrom. I den første fasen i Lushoto i Tanzania ga 870 bønder tilbakemelding på 15 minutter, til 25 amerikanske cent per bonde. Lean data, fra Acumen, flytter målingene bort fra rapportering til finansiører og mot verdi for virksomheten og kundene, med tekstmeldinger, taleanrop og korte undersøkelser.
+:::
+
+## Egenskaper som er verdt å spørre om på gården {.split}
+
+![](../../assets/img/photos/tanzania-25.jpg){.half fig-alt="Bonde som holder amarantblader med insektskader"}
+
+::: {.right}
+- Knyttet til målprofilen for produktet
+- Ventes å endre seg med miljø og driftspraksis
+- Lette for bønder å vurdere, som skadedyr og sykdommer, ikke én navngitt sykdom
+
+[Helhetsinntrykk, avling og salgbarhet er alltid med.]{.lead}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+En egenskap fortjener en plass på gården når den står i målprofilen for produktet, når den kan vise samspill mellom genotype, miljø og driftspraksis, og når bøndene kan vurdere den. Et svært spesifikt skadedyr eller en svært spesifikk sykdom er vanskelig for bønder å skille fra andre, så det gir støy. Derfor spør protokollene om skadedyr og sykdommer generelt, ikke om én navngitt sykdom. Helhetsinntrykk, avling og salgbarhet er kjerneegenskapene i alle gårdsforsøk. Forbrukertester følger det samme prinsippet, men de er vanskeligere å standardisere, fordi hver husholdning lager måltidet på sin måte.
+:::
+
+## La dataene korte ned listen
+
+::: {.flow}
+
+::: {.step}
+[Sesong 1 og 2]{.chev}
+
+Spør om kandidategenskapene
+:::
+
+::: {.step}
+[Analyser]{.chev}
+
+Kendalls tau for hver egenskap mot helhetsinntrykket
+:::
+
+::: {.step}
+[Kort ned]{.chev}
+
+Behold egenskapene som styrer helhetsinntrykket, dropp dem som bare gjentar en annen
+:::
+
+:::
+
+[Which traits drive overall preference? tricot-analysis-workflows (EN) <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference>]{.cite}
+
+::: notes
+Etter én eller to sesonger viser dataene hvilke egenskaper som styrer den samlede rangeringen. Spør om dem i de neste sesongene. Kendalls tau alene beholder egenskaper som bare gjentar en annen egenskap, som frøfarge som henger på salgbarhet i eksemplet med bønner. Arbeidsflyten bruker partielle korrelasjoner, så en egenskap blir værende bare når den tilfører noe utover de andre. En egenskap med tau nær null betyr enten ikke noe for bøndene, eller er en egenskap de ikke kan vurdere på gården. Begge deler er grunner til å flytte den til stasjonen eller droppe den, med mindre målprofilen krever den.
+:::
+
+## Bønner i Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-tanzania-bean.png){fig-alt="Sammenhengen mellom seks egenskaper og helhetsinntrykket, hver for seg og sammen med de andre egenskapene, tricot-forsøk med bønner i Tanzania"}
+:::
+
+::: {.right}
+- 579 gårder, 12 forsøk, 2021 til 2024
+- Frøfarge ser like sterk ut som salgbarhet, men gjentar den bare
+- Avling, salgbarhet og planteoverlevelse bærer helhetsvalget
+:::
+
+[Drivkrefter bak egenskapene · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>Arbeidsflyt (EN) <https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Åpne data fra tricot-forsøkene med bønner hos CIAT, TARI og One Acre Fund i Tanzania. Bare gårder som rangerte helhetsinntrykket og alle seks egenskapene, er med, så hver egenskap sammenlignes på de samme gårdene. Hver egenskap bruker sin siste rangering i sesongen, og helhetsinntrykket er rangeringen etter innhøsting. Alene er frøfarge like sterkt knyttet til helhetsvalget som salgbarhet. De to gir nesten det samme svaret, med en Kendalls tau på 0,77 mellom dem, så når salgbarhet er med i modellen, tilfører frøfarge ingenting og droppes. Modning og spiring droppes også. Planteoverlevelse blir værende når spiring, den nære partneren, er ute. Stolpene er 95 %-intervaller fra 500 bootstrap-trekninger av gårder. Resultatet gjelder dette settet med seks egenskaper, så et annet sett kan gi et annet svar. Figuren har engelske etiketter.
+:::
+
+## Sorghum i Kenya og Tanzania {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/17/trait-drivers-sorghum.png){fig-alt="Sammenhengen mellom seks egenskaper og helhetsinntrykket, hver for seg og sammen med de andre egenskapene, tricot-forsøk med sorghum i Kenya og Tanzania"}
+:::
+
+::: {.right}
+- 1719 gårder, 13 forsøk, 2018 til 2022
+- Sykdomsresistens ser nyttig ut, men gjentar bare avlingen
+- Avling, salgbarhet, smak og modning bærer helhetsvalget
+:::
+
+[Drivkrefter bak egenskapene · script/trait-drivers.R <https://github.com/AgrDataSci/tricot-workshop/blob/main/script/trait-drivers.R><br>de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+tricot-forsøk med sorghum fra Bioversity International i Kenya og Tanzania og fra Maseno University i Kenya, slått sammen. Bare gårder som rangerte helhetsinntrykket og alle seks egenskapene, er med, så hver egenskap sammenlignes på de samme gårdene. Hver egenskap bruker sin siste rangering i sesongen. Alene er sykdomsresistens klart knyttet til helhetsvalget. Bøndene rangerer den omtrent som avling, med en Kendalls tau på 0,58 mellom dem, så når avling er med i modellen, tilfører sykdomsresistens ingenting og droppes. Resistens mot skadedyr droppes også. Avling, salgbarhet, smak og modning blir værende. I begge vekstene er avling og salgbarhet kjernen. Stolpene er 95 %-intervaller fra 500 bootstrap-trekninger av gårder. Disse forsøkene blir med i de åpne tricot-dataene fra versjon v2.0.0.
+:::
+
+## Data om bonden og ruta som rekker langt
+
+::: {.cards}
+
+::: {.card}
+[Ruta]{.ch}
+
+- GPS-koordinater
+- Plantedato
+- Hva ruta ble brukt til før forsøket
+:::
+
+::: {.card .alt}
+[Bonden]{.ch}
+
+- Kjønn og alder
+- Hvem som bestemmer hva, om veksten og avlingen
+:::
+
+:::
+
+[Alt annet kan kobles på senere, fra stasjons-, laboratorie- og klimadata.]{.lead}
+
+[Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518><br>Kang et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S0014479725100100>]{.cite}
+
+::: notes
+Med GPS og plantedatoer kobles forsøket til klima- og jordsmonndata. Den tidligere bruken av ruta forklarer en del av variasjonen i resultatene. Kjønn, alder og hvem som tar beslutningene, viser hvem sine preferanser rangeringene bærer. Laboratorie- og stasjonsmålinger kobles gjennom sortsnavnene og identifikatorene for egenskapene, som i kassavaarbeidet til Alamu og kolleger og koblingen mellom stasjon og gård hos Kang og kolleger.
+:::
+
+## Protokoll for datainnsamling {.iconcards .dense}
+
+::: {.cards}
+
+::: {.card}
+[Hva den standardiserer]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/consistency.svg){fig-alt=""}
+
+[Konsistente data]{.ih} Samme oppsett og datainnsamling, ingen manglende rutestørrelse, plantedato eller GPS
+:::
+
+::: {.ico}
+![](../../assets/img/icons/protection.svg){fig-alt=""}
+
+[Personvern]{.ih} Forhåndsgodkjenning fra etisk komité og anonymisering
+:::
+:::
+
+::: {.card .alt}
+[Deler]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/core-traits.svg){fig-alt=""}
+
+[Kjerneegenskaper]{.ih} Avling, smak, stresstoleranse, helhetsinntrykk
+:::
+
+::: {.ico}
+![](../../assets/img/icons/crop-traits.svg){fig-alt=""}
+
+[Egenskaper for veksten]{.ih} Fra målprofiler for produktet, som toleranse mot striga
+:::
+
+::: {.ico}
+![](../../assets/img/icons/integration.svg){fig-alt=""}
+
+[Kobling av data]{.ih} Laboratorie- og stasjonsdata, til seleksjonsindekser
+:::
+
+::: {.ico}
+![](../../assets/img/icons/trial-design.svg){fig-alt=""}
+
+[Standarder for forsøksdesign]{.ih} Rutestørrelse og steder
+:::
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/>]{.cite}
+
+::: notes
+Konsistente data betyr samme oppsett og datainnsamling på tvers av forsøk, ingen manglende rutestørrelse, plantedatoer eller GPS, og bedre metadata. Personvern betyr forhåndsgodkjenning fra etisk komité (IRB) og anonymisering. Kjerneegenskapene er generelle for de fleste vekster (avling, smak, stresstoleranse, helhetsinntrykk). Egenskaper for den enkelte veksten kommer fra målprofilene, for eksempel toleranse mot striga eller resistens mot bladlus. Kobling av data knytter forsøket til laboratorie- og stasjonsdata for dypere analyser, som seleksjonsindekser. Standardene for forsøksdesign dekker rutestørrelse og steder.
+:::
+
+## Fra krav i foredlingen til standardiserte data
+
+::: {.flow .vertical .sop}
+
+::: {.step}
+[Egenskaper]{.chev}
+
+Hentet fra målprofilene for produkter i GloMIP
+:::
+
+::: {.step}
+[Bli enige]{.chev}
+
+Foredlingsnettverkene blir enige om hva bøndene kan vurdere på gården
+:::
+
+::: {.step}
+[Mal]{.chev}
+
+Bygget som en forsøksmal på engelsk, med begreper fra Crop Ontology
+:::
+
+::: {.step}
+[Oversett]{.chev}
+
+Fransk, portugisisk, swahili og flere, og deretter kvalitetssikret
+:::
+
+::: {.step}
+[Publiser]{.chev}
+
+ClimMob-API-et lager PDF-en til ClimMob.net/blog
+:::
+
+::: {.step}
+[Arkiver]{.chev}
+
+Zenodo tar vare på versjonene og gir referansen
+:::
+
+:::
+
+[Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Start med GloMIP, egenskapene i målprofilene for produkter. Bli enige med foredlingsnettverkene, som CGIAR Breeding for Tomorrow, om hva bøndene kan vurdere på gården. Bygg og kvalitetssikre malen på forsøksplattformen, med engelsk som grunnspråk. Crop Ontology bygger bro mellom begrepene i ClimMob og foredlingsbegrepene i Enterprise Breeding System, slik at dataene kan kobles. Oversett og kvalitetssikre. ClimMob-API-et lager PDF-en, publisert på ClimMob.net/blog. Zenodo arkiverer hver versjon og gir en formell referanse.
+:::
+
+## Protokoller publisert på Zenodo
+
+::: {.figside .wide .shot}
+![](../../assets/img/figures/17/zenodo-sop-sweetpotato.png){fig-alt="Zenodo-oppføringen for tricot-protokollen for søtpotet"}
+
+- En DOI for hver protokoll for en vekst
+- Hver forfatter kreditert etter rolle
+- Laget fra forsøksmalen
+:::
+
+[Madroba et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.20525269><br>Cremaschi et al. (2026) Zenodo <https://doi.org/10.5281/zenodo.18428279>]{.cite}
+
+::: notes
+Protokollen er ikke bare et dokument. Foredlingsnettverkene blir først enige om hva som skal måles på gården, det legges inn som en forsøksmal, variablene kobles gjennom Crop Ontology, og PDF-en lages fra malen. PDF-en er én visning av en standardisert datamodell. Forskere, datakurator, dataforvalter og redaktør står oppført med hver sin rolle.
+:::
+
+## Én sort, tre navn
+
+::: {.cards}
+
+::: {.card}
+[Dårlig praksis]{.ch}
+
+- «Jesca», «JESCA» og «Jesca 1» i ett datasett
+- Slått sammen ser analysen tre sorter
+:::
+
+::: {.card .alt}
+[Løsning]{.ch}
+
+- Én oppføring i biblioteket, offisielt navn og identifikator
+- Brukt på nytt i hvert prosjekt
+:::
+
+:::
+
+[[Modul 7. FAIR-data og metadata (EN)](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)]{.cite}
+
+## Én egenskap, mange måter å måle den på {.onto}
+
+[Variabel = egenskap + metode + skala]{.lead}
+
+| Egenskap | Metode | Skala |
+|---|---|---|
+| Form på lagerroten | Sammenlignende rangering av brukerne | Rangering av 3 |
+| Form på lagerroten | Visuell vurdering | Skala med 6 trinn |
+
+[Samme identifikator for egenskapen, så data fra gården og stasjonen passer sammen.]{.lead}
+
+[Pietragalla et al. (2024) Crop Ontology Guidelines <https://hdl.handle.net/10568/110906>]{.cite}
+
+::: notes
+Eksempel fra kassava. Crop Ontology gir hver variabel i foredlingen en unik identifikator. Forsøksplattformen og foredlingssystemene beskriver observasjonene med de samme definisjonene av egenskapene, men beholder sine egne metoder og skalaer.
+:::
+
+## Personopplysninger {.iconcards}
+
+::: {.cards}
+
+::: {.card}
+[Hva det er]{.ch}
+
+[All informasjon som kan avsløre hvem en person er]{.def}
+
+Navn, telefonnumre, e-post, GPS-koordinater
+
+::: {.ico .pie}
+![](../../assets/img/icons/pie-71.svg){fig-alt="Kakediagram, 71 % fylt"}
+
+[71 %]{.ih} av landene har lover om personvern
+:::
+
+:::
+
+::: {.card .alt}
+[Slik beskytter plattformen dem]{.ch}
+
+::: {.ico}
+![](../../assets/img/icons/pseudonymization.svg){fig-alt=""}
+
+[Pseudonymisering]{.ih} Pseudokoder erstatter ekte ID-er
+:::
+
+::: {.ico}
+![](../../assets/img/icons/masking.svg){fig-alt=""}
+
+[Maskering]{.ih} Plassholdere skjuler sensitive data
+:::
+
+::: {.ico}
+![](../../assets/img/icons/aggregation.svg){fig-alt=""}
+
+[Aggregering]{.ih} Grupperte data, som aldersgrupper
+:::
+
+::: {.ico}
+![](../../assets/img/icons/suppression.svg){fig-alt=""}
+
+[Utelatelse]{.ih} Felt som identifiserer personer, fjernes
+:::
+:::
+
+:::
+
+[Forordning (EU) 2016/679 (personvernforordningen, GDPR), art. 4 <https://eur-lex.europa.eu/eli/reg/2016/679/oj><br>CGIAR Responsible Data Guidelines <https://bigdata.cgiar.org/responsible-data-guidelines/><br>UNCTAD Global Cyberlaw Tracker, 137 av 194 land (2021) <https://unctad.org/page/data-protection-and-privacy-legislation-worldwide>]{.cite}
+
+::: notes
+Pseudonymisering erstatter ekte ID-er med pseudokoder. Maskering skjuler sensitive data med plassholdere. Aggregering bruker grupperte data, som aldersgrupper. Utelatelse fjerner felt som kan identifisere enkeltpersoner. Personvernforordningen definerer personopplysninger (art. 4 nr. 1) og pseudonymisering (art. 4 nr. 5). I Norge gjelder forordningen gjennom personopplysningsloven. UNCTAD fant 137 av 194 land med lover om personvern i 2021, og 9 % flere med lovutkast. I 2020 var andelen 96 % i Europa og 50 % i Afrika.
+:::
+
+## Bøndene bidrar med data {.split}
+
+![](../../assets/img/photos/bean-plants-evaluation.jpg){.half fig-alt="To kvinnelige bønder vurderer bønneplanter mens en ung kvinne registrerer svarene deres på en telefon"}
+
+::: {.right}
+- Informert samtykke, rett til å trekke seg
+- Velg selv om du vil stå med navn
+- Resultatene tilbake til hver bonde
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## FAIR og CARE {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="FAIR og CARE"}
+
+::: {.right}
+- **FAIR** Mulig å finne, tilgjengelig, interoperabel, gjenbrukbar
+- **CARE** Hvem som har nytte av dataene, og hvem som har myndighet over dem
+
+[Carroll et al. (2020) Data Science Journal <https://doi.org/10.5334/dsj-2020-043>]{.cite}
+:::
+
+[Foto: Bioversity International]{.credit .left}
+
+## Spørsmål for hvert prosjekt {.big-list}
+
+- Hvem skriver under på samtykket?
+- Hvem ser dataene, og når?
+- Hvordan kommer resultatene tilbake til bøndene?
+- Hvem publiserer, og hvor?
+
+[De fleste svarene står allerede i prosjektavtalen.]{.lead}
+
+::: notes
+Les avtalen før forsøket starter, og del de relevante punktene med alle partnere.
+:::
+
+## Offentlige midler, åpne data {.split}
+
+![](../../assets/img/photos/tanzania-bean-drying.jpg){.half fig-alt="Offentlige midler, åpne data"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[Åpent]{.num}
+
+som standard
+:::
+
+::: {.stat}
+[CC0 eller CC BY]{.num}
+
+lisens
+:::
+
+::: {.stat}
+[12 måneder]{.num}
+
+til å publisere et ferdig datasett
+:::
+
+:::
+
+[Bistandsfinansiert, direkte eller via CGIAR? Følg CGIARs regler.]{.lead}
+
+[[CGIAR (2021) Open and FAIR Data Assets Policy (EN)](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content)]{.cite}
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+Tommelfingerregel. Hvis et lands bistandsorgan finansierer prosjektet, direkte eller gjennom CGIAR fra en hvilken som helst giver, gjelder CGIARs retningslinjer for åpne og FAIR dataressurser. Det samme gjelder prosjekter finansiert av Crop Trust. Datasettene gjøres åpne innen 12 måneder etter at de er ferdige, eller 6 måneder etter en tilhørende publikasjon, det som kommer først. Ressurser kan bare holdes lukket under en avtale om begrenset bruk eller taushetsplikt, og metadataene publiseres likevel.
+:::
+
+## Avtalen i tricot-teamet {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Avtalen i tricot-teamet"}
+
+::: {.right}
+1. Alle som bidrar, blir kreditert
+2. De som lager dataene, leder artiklene sine, og tricot-teamet hjelper med analysen
+3. Bønder kan også være medforfattere
+4. Dataene legges på Zenodo under CC0
+5. Data er et fellesgode, betalt av skattebetalerne
+
+[Mancini et al. (2017) Scientific Reports <https://doi.org/10.1038/s41598-017-07628-4>]{.cite}
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+maniva hjelper med mengden av oppgaver, fra datakontroll til analyse. Prosjekter finansiert gjennom CGIAR eller Crop Trust binder de som gjennomfører, til disse vilkårene. Til gjengjeld blir de med i et stort nettverk og blir kreditert for det de gjorde. Bøndene vil ofte ha noe annet, som såvare eller resultater, men de kan være med som forfattere. I Mancini et al. (2017) står bondefellesskapet Melfa og Workaye blant forfatterne.
+:::
+
+## Krediteringen følger dataene
+
+::: {.figside .meta}
+```json
+"license": "CC0-1.0",
+"study": { "title": "Ghana Cowpea Tricot Trial-2021",
+           "country_name": "Ghana" },
+"data_producer": {
+  "name": "CSIR-Savanna Agricultural Research Institute (CSIR-SARI)",
+  "identifier": "https://ror.org/037mfwg75",
+  "principal_investigator": "Theophilus Tengey" },
+"contributors": [
+  { "name": "Theophilus Kwabla Tengey", "orcid": "0000-0003-2822-878X",
+    "contributorType": "ProjectLeader" },
+  { "name": "Peter Quandahor",  "contributorType": "DataCollector" },
+  { "name": "Patrick Attamah",  "contributorType": "DataCollector" },
+  { "name": "Ophelia Asirifi",  "contributorType": "DataCollector" },
+  { "name": "Agawini Jonathan", "contributorType": "DataCollector" }, ... ],
+"crop": { "name": "cowpea", "taxon": "Vigna unguiculata (L.) Walp." },
+"participants": { "total": 96, "women": 10, "men": 86 },
+"funder": [ { "funderName": "Gates Foundation",
+              "awardNumber": "INV-009649" } ]
+```
+
+- Den som har laget dataene, med sin ROR
+- Hver bidragsyter, etter rolle
+- Finansiøren og bevilgningen
+- CC0, én DOI for alle forsøkene
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Metadataene i én forsøksfil, data/cowpea/cowpea-GHA-057fab8893c4.json, forkortet. Hver av de 511 forsøksfilene har denne blokken, så den som bruker dataene, ser hvem som laget dem, hvem som samlet dem inn og hvem som betalte for dem. Feltnavnene står på engelsk, som i dataene.
+:::
+
+## Partnerne leder artiklene {.split}
+
+![](../../assets/img/photos/laos-workshop-presenter.jpg){.half fig-alt="Partnerne leder artiklene"}
+
+::: {.right}
+::: {.stats}
+::: {.stat}
+[18 av 21]{.num}
+
+forskningsartikler om tricot ledet av partnere
+:::
+::: {.stat .msg}
+De som lager dataene, publiserer sine egne brukstilfeller.
+:::
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+Tall fra kunnskapsbasen for tricot, fagfellevurderte forskningsartikler som analyserer tricot-data. Partnere betyr alle førsteforfattere andre enn Jacob van Etten og Kauê de Sousa, fra nasjonale programmer, CGIAR-sentre, universiteter og studenter. Kunnskapsbasen er kuratert, så den samlede litteraturen er større. Oversiktsartikler, programvareartikler og perspektivartikler er ikke med.
+:::
+
+## Bygget på et partnerskap mellom mange institusjoner
+
+::: {.figpair .net}
+![](../../assets/img/figures/17/tricot-retrospective-authors.png){fig-alt="Forfatterne av tilbakeblikket på tricot"}
+
+![](../../assets/img/figures/17/partner-logos.png){fig-alt="Logoer til partnerinstitusjoner og finansiører"}
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Tilbakeblikket på tricot-metoden har 81 forfattere fra nasjonale programmer, CGIAR-sentre, universiteter og frivillige organisasjoner. Logoene viser partnerne og finansiørene bak forsøkene. Nettverket er verdien, hvert team har nytte av de andre.
+:::
+
+## Ett datasett, over 200 medforfattere
+
+::: {.figside .paper}
+![](../../assets/img/figures/17/tricot-data-paper-authors.png){fig-alt="Forfatterlisten til artikkelen om tricot-data"}
+
+::: {.stats}
+
+::: {.stat}
+[200+]{.num}
+
+medforfattere
+:::
+
+::: {.stat}
+[56]{.num}
+
+institusjoner
+:::
+
+::: {.stat}
+[511]{.num}
+
+forsøk, 20 land
+:::
+
+:::
+:::
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Forfatterlisten til dataartikkelen som forberedes for Scientific Data. Alle som er kreditert av en dataprodusent, blir med, i tillegg til dem som hjalp med metodene og skjemaet. Hver utgivelse legger til data og forfattere under den samme konsept-DOI-en.
+:::
+
+## Som GBIF for biologisk mangfold
+
+::: {.figside .gbif}
+::: {}
+![](../../assets/img/figures/17/gbif-occurrence-map.png){fig-alt="Tettheten av funnregistreringer delt gjennom GBIF"}
+
+[Kart: GBIF.org]{.credit-small}
+:::
+
+- Økologer deler registreringene sine for en større sak
+- Hvert datasett beholder sin DOI, og all bruk blir sitert
+- Samlede registreringer svarer på spørsmål ingen enkeltstudie kan
+:::
+
+[tricot-data gjør det samme for gårdsforsøk. Alle vinner.]{.lead}
+
+[[GBIF, Global Biodiversity Information Facility (EN)](https://www.gbif.org)]{.cite}
+
+::: notes
+Kartet viser tettheten av funnregistreringer publisert gjennom GBIF, fra nettstedet til GBIF. Forskere publiserer registreringer gjennom GBIF og blir kreditert når andre laster dem ned og siterer dem. tricot-data fungerer på samme måte for forsøksdata, så hvert team blir kreditert og de samlede dataene gir innsikt ingen enkeltforsøk kan gi. Norge er medlem av GBIF gjennom GBIF-Norge.
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vil du ha støtte til å planlegge data og samtykke? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang.
+:::
+
+## Videre læring
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 6. Etikk og dataflyt](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view)**<br>[Samtykke, akkurat nok data, dataflyt i begge retninger]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 7. FAIR-data og metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view)**<br>[FAIR, metadata, ontologier og arbeidsprosedyrer]{.muted}
+:::
+
+::: {.res .book}
+[Bok (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Kapittel 3]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

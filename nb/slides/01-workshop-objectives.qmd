@@ -1,0 +1,142 @@
+---
+title: "Kursets mål og utformingsprosessen"
+description: "Hvorfor kurset er en utformingsprosess med tricot som en del, og hva hvert team drar hjem med"
+source: slides/01-workshop-objectives.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tricot-collage.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Krishnasis Ghosh, Neil Palmer, Jonathan Steinke"
+---
+
+## {background-image="../../assets/img/photos/cambodia-rice-transplanting.jpg" background-size="cover" background-position="center" .photo}
+
+[tricot er en metode. Casen deres er arbeidet.]{.band .bottom}
+
+[Foto: Brad Collis, DFAT (CC BY 2.0)]{.credit}
+
+## Før og under kurset
+
+::: {.cards}
+
+::: {.card}
+[Før]{.ch}
+
+- Håndboken på [learn.climmob.net](https://learn.climmob.net) (EN)
+- Ti korte videomoduler
+:::
+
+::: {.card .alt}
+[Sammen]{.ch}
+
+- Finn det egentlige problemet
+- Formuler forskningsspørsmål
+- Utform forsøket og dataplanen
+:::
+
+:::
+
+## Én utformingsprosess
+
+::: {.flow}
+
+::: {.step}
+[Forstå]{.chev}
+
+Hvorfor tricot, og hva det egentlige problemet er
+:::
+
+::: {.step}
+[Avgrense]{.chev}
+
+Fra bekreftede problemer til forskningsspørsmål
+:::
+
+::: {.step}
+[Utforme]{.chev}
+
+Forsøksdesign, digitale verktøy, protokoller for spørreskjema og dataforvaltning
+:::
+
+::: {.step}
+[Planlegge]{.chev}
+
+Tiltak, roller, tidsplan og støtte
+:::
+
+:::
+
+[Dorst (2011) Design Studies <https://doi.org/10.1016/j.destud.2011.07.006><br>Sumberg et al. (2013) Outlook on Agriculture <https://doi.org/10.5367/oa.2013.0144><br>Cooper (2019) Industrial Marketing Management <https://doi.org/10.1016/j.indmarman.2018.07.005>]{.cite}
+
+::: notes
+Hver dag flytter en case ett steg. Programmet tilpasses lengden på kurset. Dorst viser at designere først ser problemet på nytt før de løser det, og det er det dagene Forstå og Avgrense gjør. Sumberg og kolleger tar tilbakemeldingssløyfene med brukere fra produktutvikling inn i landbruksforskningen, og finner at de fleste tilbakemeldingene aldri blir brukt. Cooper gjennomgår hva som gjør at nye produkter lykkes i industrien, med en klar produktdefinisjon og kundens stemme høyt på listen.
+:::
+
+## Hva vi vil oppnå
+
+::: {.cards .three .compact}
+
+::: {.card}
+[Utforsket og bekreftet problem]{.ch}
+
+
+:::
+
+::: {.card}
+[Mulige veier videre]{.ch}
+
+
+:::
+
+::: {.card}
+[Forskningsspørsmål]{.ch}
+
+
+:::
+
+::: {.card}
+[Forsøksdesign]{.ch}
+
+
+:::
+
+::: {.card}
+[Datahåndteringsplan]{.ch}
+
+
+:::
+
+::: {.card}
+[Avtalte tiltak]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Case-lerretet er den røde tråden i kurset. Teamene fyller ut én blokk etter hver gruppeøkt.
+:::
+
+## Slik arbeider vi {.split}
+
+![](../../assets/img/photos/ecuador-workshop-01.jpg){.half fig-alt="Slik arbeider vi"}
+
+::: {.right}
+- Grupper etter case, bønder og fagfolk sammen
+- Lær ved å gjøre, med ekte data
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

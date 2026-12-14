@@ -1,0 +1,70 @@
+---
+title: "Å lese resultatene"
+description: "En oppsummering og en veiledet gjennomgang av resultatrapporten fra smaksøvelsen"
+source: slides/08-reading-the-results.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/ecuador-workshop-02.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## Å lese resultatrapporten
+
+| Del | Forteller deg |
+|---|---|
+| Deltakelse | Hvem som svarte på hva |
+| Favorisering | Hvor ofte best eller dårligst |
+| Log-verdi | Sannsynligheten for å bli foretrukket |
+| Korrelasjon mellom egenskaper | Hva som styrer helhetsvalget |
+| Mot en målesort | Hvor ofte et alternativ slår den |
+
+## Våre resultater
+
+::: {.placeholder}
+Lim inn figuren med log-verdi fra rapporten
+:::
+
+::: notes
+Hvilket alternativ vant? Følger helhetsinntrykket smak eller tekstur? Hvor overlapper intervallene?
+:::
+
+## Hva rapporten forteller oss
+
+::: {.cards}
+
+::: {.card}
+[Fra denne øvelsen]{.ch}
+
+- Preferanse, med en sannsynlighet
+- Hvilke egenskaper som styrer den
+- Forskjeller mellom grupper
+:::
+
+::: {.card .alt}
+[I et fullt forsøk, i tillegg]{.ch}
+
+- Hvor mye bedre, med bøndenes egne avlingsmål
+- Hvorfor, med rangeringer av egenskaper og laboratoriedata
+- Pålitelige resultater, med omtrent 30 gjentak per alternativ
+:::
+
+:::
+
+[Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>Alamu et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12518>]{.cite}
+
+::: notes
+Smakingen gir et lite utvalg, så intervallene overlapper. Økt 04 viser beleggene for høyre kolonne.
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

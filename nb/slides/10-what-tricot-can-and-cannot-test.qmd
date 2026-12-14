@@ -1,0 +1,166 @@
+---
+title: "Hva tricot kan og ikke kan teste"
+description: "Sorter, dyrkingspraksis, matprodukter og konsepter, sjekken av om tricot passer, og alternativene"
+source: slides/10-what-tricot-can-and-cannot-test.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/mexico-milpa.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Feria de Productores (CC BY 2.0)"
+---
+
+## Fire typer alternativer
+
+::: {.cards}
+
+::: {.card}
+[Sorter]{.ch}
+
+- Bønner, jordnøtter, amarant
+:::
+
+::: {.card}
+[Dyrkingspraksis]{.ch}
+
+- Gjødsel, planteavstand, tørking
+:::
+
+::: {.card}
+[Mat]{.ch}
+
+- Kokt søtpotet, gari, eba
+:::
+
+::: {.card}
+[Konsepter]{.ch}
+
+- Produkter som ennå ikke finnes
+:::
+
+:::
+
+[Hvis brukerne kan ta det i bruk, observere det og rangere det i løpet av én sesong, kan tricot sammenligne det.]{.lead}
+
+## Forbrukertesting, søtpotet {.gslide}
+
+![](../../assets/img/figures/04/moyo-tasting.png){.gfig fig-alt="Forbrukere smaker kokt søtpotet på et felles sted og hjemme"}
+
+[Smaking hjemme og på et felles sted ga den samme beste genotypen i hvert land.]{.lead}
+
+[Moyo et al. (2021) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2021.620363>]{.cite}
+
+## Konsepttesting
+
+::: {.figside .photo3 .tab .concept}
+![](../../assets/img/photos/maize-seed-shop.jpg){fig-alt="Såvareselger som presenterer en robust maissort i en video"}
+
+| Konsept | Hovedkrav |
+|---|---|
+| Robusthet | Tåler tørke, sykdommer og jord med lav fruktbarhet |
+| Unngå tørke | Tidlig innhøsting, lavere produksjonsrisiko |
+| Mat og fôr | Mat til husholdningen og fôr til storfe |
+| Til eget bruk | Smak, utbytte av mel, lagringsevne |
+| Grønn mais | Søt smak og store kolber til ferskvaremarkedet |
+| Husdyrfôr | Pålitelig fôr til høner, griser og andre dyr |
+| Samdyrking | Avling når radene veksler med bønner |
+| Familiens ernæring | Provitamin A til små barn |
+
+- Hver bonde ser tre videoer og rangerer dem
+- 2400 bønder i Kenya og Uganda
+:::
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit}
+
+[Donovan et al. (2025) Experimental Agriculture <https://doi.org/10.1017/S001447972500002X><br>Rutsaert et al. (2023) Market Intelligence Brief <https://hdl.handle.net/10883/22467>]{.cite}
+
+::: notes
+Åtte produktkonsepter for hybridmais. Hvert konsept står for en endring i markedssegment, fra robusthet som referanse til dyrkingssystem (samdyrking), sluttbruk (mat og fôr, til eget bruk, grønn mais), sluttbruk og farge (fôr), farge (provitamin A) og modningstid (unngå tørke).
+:::
+
+## Sjekken av om tricot passer {.numbered-list}
+
+1. Brukerne kan ta i bruk alternativene selv
+2. De bedømmer forskjellen i løpet av én sesong eller én bruk
+3. Minst tre alternativer som er verdt å sammenligne
+4. Svaret avhenger av miljø eller bruker
+5. En rangering gir grunnlag for en reell beslutning
+
+## Der tricot kommer til kort {.split}
+
+![](../../assets/img/photos/central-america-banana-agroforest.jpg){.half fig-alt="Der tricot kommer til kort"}
+
+::: {.right}
+- Dyrkingspraksis, vanskeligere enn sorter
+- Effekter som tar år
+- For få gjentak
+
+[Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Tilbake til de tre historiene
+
+| Case | Kategori | Alternativ | Passer |
+|---|---|---|---|
+| Korakan | Etter innhøsting | Tørking på presenning | Ja |
+| Fonio | Driftspraksis | Trær som levegg | Ikke alene, tar år |
+| Ferskenpalme | Driftspraksis | Fruktbarhet og plantetetthet | Delvis |
+
+## Når det ikke er tricot
+
+::: {.cards}
+
+::: {.card}
+[Forsøk på stasjonen]{.ch}
+
+- Presise målinger
+:::
+
+::: {.card}
+[Langvarige forsøk på gården]{.ch}
+
+- Trær, jord, vekstskifte
+:::
+
+::: {.card}
+[Spørreundersøkelser]{.ch}
+
+- Hvem som har problemet
+:::
+
+::: {.card}
+[Konsepttester]{.ch}
+
+- Produkter som ennå ikke er laget
+:::
+
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Usikker på om tricot passer spørsmålet ditt? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang. Assistenten svarer på norsk hvis dere skriver på norsk.
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

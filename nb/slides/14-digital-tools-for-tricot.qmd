@@ -1,0 +1,123 @@
+---
+title: "Digitale verktøy for tricot-forsøk"
+description: "Hva en forsøksplattform gjør gjennom forsøket, hvem gjør hva, og de tre fasene i et prosjekt"
+source: slides/14-digital-tools-for-tricot.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/training-petunias-climmob.jpg
+  data-background-size: cover
+  data-background-position: "center 20%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## En plattform for tricot
+
+::: {.cards}
+
+::: {.card}
+[tricot]{.ch}
+
+Metoden for desentralisert utprøving på gården
+:::
+
+::: {.card}
+[ClimMob]{.ch}
+
+Gratis programvare på nettet for å utforme, gjennomføre og analysere et tricot-forsøk
+:::
+
+:::
+
+[van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+## Tre faser, seksten trinn
+
+::: {.flow}
+
+::: {.step}
+[Før]{.chev}
+
+Prosjekt, feltmedarbeidere, alternativer<br>Registrering, randomisering, pakker
+:::
+
+::: {.step}
+[Under]{.chev}
+
+Tidspunkter for datainnsamling<br>Oppfølging
+:::
+
+::: {.step}
+[Etter]{.chev}
+
+Dokumentasjon, rapport<br>Tilbakemelding, deling
+:::
+
+:::
+
+## Hvem gjør hva {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmer-tablet.jpg){fig-alt="Hvem gjør hva"}
+
+[Foto: Manon Koningstein (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- De som gjennomfører, utformer og kontrollerer
+- Feltmedarbeiderne registrerer og samler inn
+- Bøndene dyrker, rangerer og får resultater
+:::
+
+## Datainnsamling
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Verdenskart med linjer fra ClimMob til grupper av bønder i Mellom-Amerika, Vest-Afrika, Øst-Afrika og Sør-Asia"}
+
+- ODK-appen (Android og iOS)
+- Data samlet inn på papir og sendt inn via Enketo eller en Excel-mal
+- QR-kode som bonden selv bruker (testet i Norge)
+:::
+
+## Vanlige feil {.big-list}
+
+- Færre enn 30 tester per alternativ
+- Pakker etter jordarbeidingen
+- Lange registreringsskjemaer
+- Navn på alternativer skrevet inn for hånd
+- Ingen plantedato eller plassering
+- Såvare delt ut før registreringen er stengt
+
+## Før neste økt
+
+::: {.cards}
+
+::: {.card}
+[Konto]{.ch}
+
+climmob.net
+:::
+
+::: {.card}
+[Telefon]{.ch}
+
+ODK Collect
+:::
+
+::: {.card}
+[Casen deres]{.ch}
+
+Alternativer og egenskaper
+:::
+
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

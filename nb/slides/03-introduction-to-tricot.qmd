@@ -1,0 +1,566 @@
+---
+title: "Innføring i tricot-metoden"
+description: "Sammenligning av tre alternativer, ufullstendige blokker, bønder som folkeforskere og rollen til digitale verktøy"
+source: slides/03-introduction-to-tricot.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/abc-collage.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Rashmi Yadav, Abolore Bello, Kauê de Sousa, Jonathan Steinke, Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/benin-26.jpg" background-size="cover" background-position="center" .photo}
+
+[Mange små forsøk, ett stort bilde.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Det beste fra eksisterende tilnærminger
+
+::: {.trio .four}
+::: {}
+![](../../assets/img/photos/citizen-science-kinglet.jpg){fig-alt="Fuglekonge på en kvist, fra et kurs i folkeforskning"}
+
+[Bilde: Cornell Lab Bird Academy]{.credit-small}
+
+[Folkeforskning]{.cap}
+
+Forskning der allmennheten deltar, som amatører eller ikke-profesjonelle forskere
+:::
+::: {}
+![](../../assets/img/photos/dairy-norwegian-red.jpg){fig-alt="Ku av rasen NRF på beite over en fjord"}
+
+[Bilde: Geno, Norsk Rødt Fe]{.credit-small}
+
+[Utprøving på gården]{.cap}
+
+Kukontrollen bøndene fører for egen drift, gir data til avlen på melkekyr
+:::
+::: {}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="Kvinne som bruker et nettbrett i felt"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+
+[Digitalt landbruk]{.cap}
+
+Digitale verktøy for utforming, datainnsamling og analyse
+:::
+::: {}
+![](../../assets/img/photos/ethiopia-wheat-farmers.jpg){fig-alt="Bønder som vurderer hvete i et felt i Etiopia"}
+
+[Foto: Yosef G Kidane]{.credit-small}
+
+[Forskning med medvirkning]{.cap}
+
+Bønder som aktive deltakere i forskningen
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten (2011) IDS Bulletin <https://doi.org/10.1111/j.1759-5436.2011.00240.x><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Steinke et al. (2022) Agricultural Systems <https://doi.org/10.1016/j.agsy.2021.103313><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8><br>[Citizen science, Wikipedia (EN)](https://en.wikipedia.org/wiki/Citizen_science)]{.cite}
+
+::: notes
+Ideen går tilbake til van Etten (2011), som foreslo å crowdsource planteforedlingen via mobiltelefoner, inspirert av folkeforskning på nettet, slik at mange bønder vurderer og deler såvare. Melkekyr var blant de første og mest vellykkede brukerne av genomisk seleksjon. Noe av suksessen kom fra kukontrollen, som bøndene fører for sin egen drift, og som gir avlsarbeidet data fra et bredt spekter av miljøer. I planteforedlingen betaler programmet for all fenotypingen, noe som begrenser hvor mange målmiljøer seleksjonen kan representere. tricot fungerer som kukontrollen. Bøndene vurderer for sin egen nytte, og dataene går inn i foredlingen (de Sousa et al. 2021). Digitale verktøy virker når de utformes sammen med brukerne, slik Steinke og kolleger viser fra praksis i landbruksforskning for utvikling (Steinke et al. 2022). Forskning med medvirkning bygger på flere tiår med deltakende sortsutvelgelse og planteforedling. Witcombe og kolleger beskrev metodene og effekten på biologisk mangfold (Witcombe et al. 1996), Sthapit og kolleger brukte dem på ris i Nepal (Sthapit et al. 1996), og Ceccarelli og Grando flyttet seleksjonen ut på gårdene, med viktige beslutninger tatt av bønder og foredlere sammen (Ceccarelli and Grando 2007).
+:::
+
+## En brukervurdering, som markedsundersøkelser
+
+::: {.cards}
+
+::: {.card}
+[Få data, rik kontekst]{.ch}
+
+- En strømmetjeneste ber deg aldri vurdere hele katalogen
+- Noen få vurderinger, koblet med brukerdata og kontekst
+- Verdien ligger i de sammenkoblede dataene
+:::
+
+::: {.card}
+[Signifikans er ingen beslutning]{.ch}
+
+- p < 0,05 er en konvensjon
+- Rapporter effekter og usikkerheten i dem
+:::
+
+::: {.card .alt}
+[Bruken er testen]{.ch}
+
+- Gamle sorter blir værende på jordene
+- Sikt mot sorter bøndene tar i bruk
+:::
+
+:::
+
+[Koren et al. (2009) Computer, on the Netflix Prize <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+tricot er en brukervurdering, nærmere markedsundersøkelser enn et forsøk på stasjonen. Anbefalingssystemene til strømmetjenester lærer av noen få vurderinger per person, aldri av at alle vurderer alt. Verdien kommer fra sammenkoblingen, der vurderingene kobles med hva folk ser, hvem de er og når (Koren et al. 2009). tricot virker på samme måte, med tre alternativer per gård. Verdien ligger i de sammenkoblede dataene. I tricot kobles rangeringene med klimadata, sosioøkonomiske data og foredlingsdata. Plackett-Luce-trær deler bøndene etter klima eller kjennetegn ved husholdningen, og pladmm() modellerer verdien av alternativene ut fra egenskapene eller genomiske data. Samlet ga 12 409 ruter drevet av bønder sortsanbefalinger som skilte seg fra tidligere anbefalinger (van Etten et al. 2019). Grundighet er fortsatt viktig, men i designet, utvalget og ærligheten om usikkerheten, ikke i én enkelt terskel. Mer enn 800 forskere skrev under på en oppfordring om å slutte å bruke statistisk signifikans som en skarp grense (Amrhein et al. 2019). Testen som teller, er om sortene tas i bruk. Bønder i utviklingsland dyrker ofte gamle sorter, og foredling og såvaresystemer bør sikte mot sorter utviklet de siste ti årene (Atlin et al. 2017).
+:::
+
+
+## Arbeidsflyten i tricot {.figonly background-color="white"}
+
+![](../../assets/img/figures/03/tricot-workflow.nb.svg){.full-fig fig-alt="Arbeidsflyten i tricot fra utforming til tilbakemelding"}
+
+::: notes
+Utform forsøket på en digital plattform, legg inn alternativene, og la plattformen fordele tre alternativer til hver gård på en balansert måte. Blinde pakker går til registrerte bønder, som dyrker forsøket og rangerer alternativene. Plattformen kobler rangeringene med andre data, og resultatene går tilbake til hver bonde, som får vite hvilket alternativ som var A, B og C.
+:::
+
+## Ufullstendig blokkforsøk
+
+[Ingen gård tester alle sortene, som i et alfa-gitter på stasjonen]{.lead style="margin-top: 0; margin-bottom: .4em"}
+
+::: {.figpair .ibd}
+```
+    var_a   var_b   var_c
+1:  Tech-1  Tech-4  Tech-5
+2:   Check  Tech-2  Tech-3
+3:  Tech-2   Check  Tech-4
+4:  Tech-3  Tech-5  Tech-1
+5:  Tech-5  Tech-1   Check
+6:  Tech-4  Tech-3  Tech-2
+7:  Tech-1  Tech-2  Tech-5
+8:   Check  Tech-3  Tech-4
+9:  Tech-3   Check  Tech-1
+10: Tech-4  Tech-5  Tech-2
+```
+
+::: {}
+![](../../assets/img/figures/03/incomplete-block-farms.svg){fig-alt="Ti bønder, hver med tre ruter i ulike nyanser av grønt"}
+
+[Hvilken sort ga mest avling?<br>Hvilken sort ga minst avling?]{.ibd-q}
+:::
+:::
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739><br>Patterson and Williams (1976) Biometrika <https://doi.org/10.1093/biomet/63.1.83>]{.cite}
+
+::: notes
+Ingen gård tester alle sortene, og det er selve designet, ikke en mangel. Forsøk på stasjonen med mange ledd bruker den samme ideen. I et alfa-gitter inneholder hver ufullstendige blokk bare noen av leddene, og designet knytter dem sammen slik at alle ledd sammenlignes på én skala (Patterson and Williams 1976). I tricot er gården blokken. Å teste alle sortene på alle gårder er ikke praktisk med mange sorter, og det er heller ikke målet. Presisjonen kommer fra antall gårder og fra hvor godt alternativene er knyttet sammen, noe økt 04 viser med antall observatører som trengs for å skille sortene fra hverandre. Check i tabellen er målesorten.
+:::
+
+## Tre alternativer, best og dårligst {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/india-abc.jpg){fig-alt="Tre alternativer, best og dårligst"}
+
+[Foto: Rashmi Yadav (ICAR)]{.credit-small}
+:::
+
+::: {.right}
+- Hver bonde får 3 alternativer, kodet A, B og C
+- Rangerer best og dårligst for hver egenskap
+- Helhetsinntrykk, og hvorfor
+:::
+
+## Seks krukker, tre til hver av dere
+
+::: {.cards}
+
+::: {.card}
+[Kortet ditt]{.ch}
+
+- Tre krukker, kodet A, B og C
+- Sett ring rundt krukka med flest og krukka med færrest sjokolader
+:::
+
+::: {.card .alt}
+[Gruppen]{.ch}
+
+- Ingen ser alle seks krukkene
+- Sammen rangerer kortene alle seks
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seks nummererte krukker, 1 til 6, hver med et ulikt antall sjokolader" style="height: 330px; display: block; margin: 0.6em auto 0"}
+
+[[Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-tricot.R)]{.cite}
+
+::: notes
+Forbered seks gjennomsiktige krukker eller kopper, nummerert 1 til 6, hver med et ulikt antall av den samme sjokoladen, for eksempel 30, 45, 60, 75, 90 og 120. Tett like antall gjør det vanskeligere og resultatet mer overbevisende. Skriv ut ett kort per deltaker med skriptet, på språket for økten. Hvert kort viser tre krukker kodet A, B og C, slik en bonde får tre sorter. Deltakerne ser bare på sine tre krukker, setter ring rundt flest og færrest, og leverer kortet. En medfasilitator legger inn bokstavene i CSV-filen mens økten pågår. Avsløringen kommer før lysbildet om pilotforsøk.
+:::
+
+## Hvorfor vi tvinger fram et valg
+
+::: {.cards}
+
+::: {.card}
+[Like alternativer]{.ch}
+
+- Bonden velger likevel ett
+- Tilfeldige valg utjevnes på tvers av gårder
+:::
+
+::: {.card .alt}
+[Uavgjort]{.ch}
+
+- Vanskelig å modellere og å tolke
+- Folk sier de foretrekker ett, selv mellom like prøver
+:::
+
+:::
+
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
+
+::: notes
+Tvunget valg er vanlig i sensorisk testing, der tvunget valg mellom to alternativer er et vanlig format. Når alternativene virkelig er like gode, er bondens valg nær et myntkast. Over mange gårder utjevnes disse valgene, og modellen gir lik verdi med brede intervaller, som er det ærlige svaret. Oppdag dette i dataene, ikke i felt. Tegn på det er ingen forskjell mellom alternativene i en variansanalyse av en målt egenskap som avling, en naborute som var bedre enn alle tre, eller rangeringer som oppfører seg som støy, med lav enighet mellom bøndene og brede intervaller. Et uavgjort-alternativ gjør dataene vanskeligere å modellere og tolke, og forbrukerstudier viser at mange oppgir en preferanse selv mellom identiske prøver (Christensen et al. 2014). Så be bonden velge.
+:::
+
+## Balanser alternativene, ikke målesorten
+
+::: {.figside}
+![](../../assets/img/figures/03/balanced-network.nb.svg){fig-alt="To nettverk av alternativer sammenlignet på samme gård. Til venstre, ni alternativer på tre gårder hver, med målesorten blant dem. Til høyre, en målesort på alle ni gårder og de andre alternativene på to eller tre"}
+
+- Alle alternativer testes like mye
+- Alle gårder (ufullstendige blokker) inngår i ett nettverk (forsøk)
+- Målesorten bygget inn i designet
+:::
+
+[[Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/balanced-network.py) · [Hvordan pakkene fordeles, randomize() (EN)](https://agrdatasci.github.io/ClimMobTools/reference/randomize.html)<br>Dumville et al. (2006) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2005.08.003><br>Peckham et al. (2015) Contemporary Clinical Trials <https://doi.org/10.1016/j.cct.2015.05.017>]{.cite}
+
+::: notes
+Som i en fotballserie tester ingen gård alle alternativene, men alle resultatene samles i én tabell. Hver linje er et par alternativer på samme gård. Til venstre er hvert alternativ rangert på tre gårder, så modellen sammenligner dem på like vilkår. Til høyre er en målesort på alle gårder rangert ni ganger og de andre alternativene to eller tre ganger, så målesorten dominerer nettverket og estimatet for den kan ikke sammenlignes med de andre. Ta med målesorten som ett alternativ blant de andre, eller som en fjerde rute utenfor de tre. Ideen kommer fra kliniske studier med ulik fordeling. Flere pasienter får den nye behandlingen enn placebo eller standardbehandlingen, fordi studien finnes for å lære om den nye behandlingen. Gjennomganger av slike studier nevner det å få erfaring med den nye behandlingen blant grunnene til dette valget (Dumville et al. 2006; Peckham et al. 2015). Pakkene fordeles med funksjonen randomize() i R-pakken ClimMobTools, som lager et balansert ufullstendig blokkforsøk.
+:::
+
+## Den lokale sorten som målestokk {.localcheck}
+
+::: {.figside}
+![](../../assets/img/figures/03/tricot-local-check.svg){fig-alt="To forskere og seks bønder. Hver bonde tester tre sorter og en fjerde rute med sin egen lokale sort, vist i en egen farge på hver gård"}
+
+- Er A bedre eller dårligere enn den lokale?
+- Er B bedre eller dårligere enn den lokale?
+- Er C bedre eller dårligere enn den lokale?
+:::
+
+```
+        variety_a       variety_b   variety_c best worst  var_a  var_b  var_c
+1     BRT 103-182      SJC 730-79 PM2 Don Rey    C     A  Worse  Worse Better
+2       INTA Rojo INTA Centro Sur INTA Sequia    B     A  Worse Better Better
+3    INTA Ferroso  INTA Matagalpa BRT 103-182    A     C Better  Worse  Worse
+4 INTA Centro Sur       INTA Rojo  ALS 0532-6    B     C Better Better Better
+5     INTA Sequia     PM2 Don Rey  SJC 730-79    B     C Better Better Better
+6      ALS 0532-6  INTA Matagalpa   INTA Rojo    A     C Better Better Better
+```
+
+[Registrer navnet på den lokale sorten!]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+::: notes
+Better og Worse i tabellen betyr bedre og dårligere enn den lokale sorten.
+:::
+
+## {background-image="../../assets/img/photos/nigeria-cassava-abc.jpg" background-size="cover" background-position="center 22%" .photo}
+
+[Bøndene steller, observerer og rangerer. Hele sesongen (kassava, Nigeria)]{.band .bottom}
+
+[Foto: Abolore Bello]{.credit}
+
+## {background-image="../../assets/img/photos/benin-33.jpg" background-size="cover" background-position="center 40%" .photo}
+
+[Bøndene steller, observerer og rangerer. Hele sesongen (jutemalve, Benin)]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/benin-36.jpg" background-size="cover" background-position="center" .photo aria-label="Tre frøpakker med QR-koder"}
+
+[Foto: Neil Palmer]{.credit}
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo aria-label="Frøposer A, B og C med et observasjonskort"}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Oppsett av forsøket
+
+::: {.figside}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bønneåker med tre små tricot-ruter merket A, B og C side om side, ved siden av bondens hovedfelt"}
+[Foto: Jonathan Steinke]{.credit-small}
+
+- Side om side
+- Samme dag
+- Små, slik at de kan sammenlignes
+- Samme stell som hovedfeltet (helst)
+:::
+
+## Bøndene velger ruta {.split}
+
+![](../../assets/img/photos/laos-plot-setup-slope.jpg){.half fig-alt="Bønder som legger ut tricot-rutene A, B og C i en skogkledd skråning i Laos"}
+
+::: {.right}
+
+::: {.card}
+[Ikke alltid den beste jorda]{.ch}
+
+- Grunn jord, skygge, lav fruktbarhet
+:::
+
+::: {.card .alt}
+[Det er hele poenget]{.ch}
+
+- Forsøket møter bondens virkelige risiko
+- Registrer ruta, ikke flytt den
+:::
+:::
+
+[Foto: Ammaly Phengvilaysouk]{.credit .left}
+
+[Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Joshi et al. (1997) Experimental Agriculture <https://doi.org/10.1017/S0014479797003049><br>Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174>]{.cite}
+
+::: notes
+Planteforedlere regner noen ganger et forsøk som mislykket når bonden plantet det på dårlig jord eller stelte det annerledes. I Nepal så Sthapit og kolleger at bøndene testet nytt rismateriale i de mest utsatte delene av jordene sine, som flekker med grunn jord eller skygge. Bønder unngår risiko, og de setter ikke en sort de ikke kjenner på den beste jorda si. Joshi og kolleger fant også at bønder med matoverskudd, som kunne ta større risiko, var mer interessert i å teste nye sorter. Dette er den virkeligheten utprøving på gården skal fange opp. En sort som vinner på ruta og med det stellet bonden har valgt, er en sort bonden sannsynligvis vil dyrke. Registrer forholdene på ruta, som jord, helling, plassering og stell, slik at de kan forklare resultatene, i stedet for å be bøndene flytte forsøket. En gjennomgang av 172 publiserte gårdsforsøk i Afrika fant at 53 % ikke beskrev forhistorien til feltet i det hele tatt, og at bare 15 % oppga forrige vekst (Kool et al. 2020). Å registrere det koster lite og gjør resultatene lettere å tolke.
+:::
+
+## Bøndene gjør enkle observasjoner for ulike kriterier {.figonly}
+
+![](../../assets/img/figures/03/observation-card.nb.svg){.full-fig style="max-height: 640px" fig-alt="Utfylt observasjonskort, trinn 1 etter 30 dager, pakke FR-35. Bonden satte ring rundt C for best vekstkraft, A for dårligst vekstkraft, B for best vekstform og C for dårligst vekstform"}
+
+::: notes
+Vekstkraft er hvor kraftig plantene vokser. Vekstform er om bønna klatrer eller blir en busk, og den har ikke én beste form. Bønder som dyrker bønner i milpa, med mais som støtte, foretrekker klatrende typer, mens andre foretrekker busktyper. Hver bonde markerer best og dårligst ut fra sin egen bruk, og det er derfor preferansene kan dele seg etter brukergruppe (økt 24).
+:::
+
+## Datainnsamling
+
+::: {.figside}
+![](../../assets/img/figures/03/climmob-data-collection.png){fig-alt="Verdenskart med linjer fra ClimMob til grupper av bønder i Mellom-Amerika, Vest-Afrika, Øst-Afrika og Sør-Asia"}
+
+- ODK Collect på [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android), [FormShare](https://apps.apple.com/app/id6790811013) på iPhone
+- Data samlet inn på papir og sendt inn via Enketo eller en Excel-mal
+- QR-kode som bonden selv bruker (testet i Norge)
+:::
+
+## {background-image="../../assets/img/photos/benin-31.jpg" background-size="cover" background-position="center 30%" .photo}
+
+[Med medvirkning, fra forsøksdesign til vurdering]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## {.treaty aria-label="tricot og artikkel 9 i plantetraktaten"}
+
+::: {.quote}
+«tricot-metoden bidrar til å gjennomføre artikkel 9 i plantetraktaten ved å knytte sammen kunnskap, teknologi og kapasitet hos bønder og forskere.»
+
+[Sognigbé N'Danikou (WorldVeg)]{.who}
+:::
+
+![](../../assets/img/logos/plant-treaty.png){.treaty-logo fig-alt="Den internasjonale traktaten om plantegenetiske ressurser for mat og landbruk"}
+
+::: {.treaty-photos}
+::: {}
+![](../../assets/img/photos/tanzania-31.jpg){fig-alt="Mann med armene i kors mellom frysere med frø i en genbank"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/benin-32.jpg){fig-alt="Fire smilende bønder med bunter av amarantblader i en tricot-rute"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+:::
+
+::: notes
+Sitatet er oversatt fra engelsk. Artikkel 9 i plantetraktaten handler om bøndenes rettigheter.
+:::
+
+## Utforming {.stage}
+
+[Bønder og forskere i Cotacachi, Ecuador, viser hvilke vekster og egenskaper de vil vurdere på gården]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/ecuador-workshop-01.jpg){fig-alt="Kursgruppe som sitter i en sirkel, Ecuador"}
+[Foto: Kauê de Sousa]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/ecuador-workshop-04.jpg){fig-alt="Bønder og ansatte i en samtalesirkel, Ecuador"}
+[Foto: Kauê de Sousa]{.credit-small}
+:::
+:::
+
+## Gjennomføring {.stage}
+
+[Bønder i Benin og Tanzania gjennomfører og vurderer sine egne små forsøk]{.lead}
+
+::: {.duo}
+::: {}
+![](../../assets/img/photos/benin-33.jpg){fig-alt="To kvinner som luker ruter med jutemalve, Benin"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {}
+![](../../assets/img/photos/tanzania-05.jpg){fig-alt="Kvinne som viser amarantplanter til en forsker med notatbok, Tanzania"}
+[Foto: Neil Palmer]{.credit-small}
+:::
+:::
+
+## Vurdering {.stage}
+
+[Bønder og forskere i Honduras diskuterer resultatene og prioriteringene for de neste vekstsesongene]{.lead}
+
+::: {.solo}
+![](../../assets/img/photos/honduras-feedback-meeting.jpg){fig-alt="Bønder som sitter rundt et bord med bønneprøver og leser resultatene fra forsøket på et møte i Honduras"}
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+## Forsøksrapport til bøndene {.figonly}
+
+![](../../assets/img/figures/03/farmer-report.png){.full-fig style="max-height: 640px" fig-alt="Deltakerbevis og en forsøksrapport på én side til en bonde, med bondens rangering, rangeringen i lokalsamfunnet, rangeringer for egenskapene og anbefalinger"}
+
+[Schumann et al. (2024) <https://hdl.handle.net/10568/169094>]{.cite}
+
+## Tilbakemelding til bøndene, i tall {.split .wide}
+
+![](../../assets/img/photos/benin-31.jpg){.half style="object-position: 30% center" fig-alt="Smilende feltmedarbeider som snakker med en gruppe kvinnelige bønder som sitter utendørs"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[77 %]{.num}
+
+av 44 bønder syntes tilbakemeldingsarket var nyttig
+:::
+
+::: {.stat}
+[70]{.num}
+
+netto anbefalingsverdi blant bøndene
+:::
+
+::: {.stat}
+[~1 av 2]{.num}
+
+ikoner for egenskaper beskrevet som tiltenkt
+:::
+
+:::
+
+[Müller et al. (2025) Presentation <https://hdl.handle.net/10568/179807><br>Schumann et al. (2024) Presentation <https://hdl.handle.net/10568/169094>]{.cite}
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+::: notes
+Bøndene setter pris på resultatene. Test utformingen før dere trykker. Nigeria, kassava, et nytt tilbakemeldingsark og diplom testet med 44 bønder i 10 lokalsamfunn. 34 av 44 ga nytten 4 eller 5 av 5 (lysbildene i kilden oppgir omtrent 70 %). I en test med 12 bønder stemte 47 til 50 % av de frie beskrivelsene av ikonene med den tiltenkte egenskapen. Schumann et al. (2024) fant at tilbakemeldingen bryter sammen lenge før tilbakemeldingsmøtet.
+:::
+
+## tricot i tall {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="tricot i tall"}
+
+::: {.right}
+::: {.stats}
+
+::: {.stat}
+[150k]{.num}
+
+ruter testet med bønder
+:::
+
+::: {.stat}
+[27 %]{.num}
+
+lavere kostnad per enhet enn RCBD, Rwanda
+:::
+
+::: {.stat}
+[~30]{.num}
+
+gjentak per alternativ er nok
+:::
+
+::: {.stat}
+[511]{.num}
+
+forsøk åpne i tricot&#8209;data
+:::
+
+:::
+
+
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>Dorado-Betancourt et al. (2026) Theoretical and Applied Genetics <https://doi.org/10.1007/s00122-026-05319-1><br>de Sousa et al. (2025) tricot-data. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+::: notes
+Antall ruter på tidspunktet for de Sousa et al. (2024). Omtrent 30 gjentak per alternativ gir pålitelige gjennomsnitt. De 27 % sammenligner kostnaden per tilsvarende forsøksenhet i én enkelt case i Rwanda, så se på det som et eksempel og ikke som en regel. Gjentakene kommer fra simuleringer og fire datasett. Antall forsøk på det tidspunktet dette ble skrevet.
+:::
+
+## Tilbake til krukkene
+
+::: {.cards}
+
+::: {.card}
+[Gruppens rangering]{.ch}
+
+- Fra tre krukker per kort
+- Kjør skriptet, vis figuren
+:::
+
+::: {.card .alt}
+[Åpne krukkene]{.ch}
+
+- Tell dem foran rommet
+- Krukker med nesten likt antall kan bytte plass, som sorter som ligner hverandre
+:::
+
+:::
+
+![](../../assets/img/figures/03/six-jars.svg){fig-alt="Seks nummererte krukker, 1 til 6, hver med et ulikt antall sjokolader" style="height: 250px; display: block; margin: 0.4em auto 0.4em"}
+
+[Et ufullstendig blokkforsøk. Ingen bonde trenger å teste alle sortene.]{.lead}
+
+::: notes
+Kjør først skriptet uten antallene og vis gruppens rangering. Åpne så krukkene, tell dem foran rommet og kjør skriptet igjen med antallene. Vanligvis er rekkefølgen riktig, eller bare to krukker med nesten likt antall bytter plass. Ingen så alle seks krukkene, men kortene rangerte dem likevel, og det er det ufullstendige blokkforsøket fra det tidligere lysbildet. Dette svarer på bekymringen om at bøndene ikke tester alle sortene. Modellen bak figuren er Plackett-Luce-modellen fra økt 07 og 21.
+:::
+
+## Første gang? Start med et pilotforsøk {.split}
+
+![](../../assets/img/photos/training-pots-row-phones.jpg){.half fig-alt="Kursdeltakere som vurderer en rad med potteplanter på telefonene sine"}
+
+::: {.right}
+- Omtrent 50 bønder, selv med 10 til 15 sorter
+- Pilotåret tester metoden og logistikken
+
+::: {.askmaniva}
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vil du ha støtte til å lage forsøksdesignet ditt? Spør maniva.]{.ask}
+
+```{=html}
+<div class="copylink sm"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+Skaler opp til hele designet i den andre sesongen, når teamet og bøndene kjenner rutinene. Lim inn lenken i en KI-assistent med tilgang til nettet og beskriv forsøket ditt. Den svarer ut fra protokollene, dataene og analyseoppskriftene i maniva.
+:::
+
+## Videre læring
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 3. tricot-metoden](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view)**<br>[Sammenligning av tre alternativer, ufullstendige blokker og ClimMob]{.muted}
+:::
+
+::: {.res .book}
+[Bok (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Kapittel 1 til 7]{.muted}
+:::
+
+::: {.res .paper}
+[Artikkel (EN)]{.kind} **de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>**<br>[tricot-metoden, et smidig rammeverk]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

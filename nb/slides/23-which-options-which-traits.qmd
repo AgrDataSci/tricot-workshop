@@ -1,0 +1,183 @@
+---
+title: "Hvilke alternativer, og hvilke egenskaper"
+description: "Verdi sammenlignet med målesorten, hvor sikker rekkefølgen er, og hvilke egenskaper som styrer helhetsinntrykket"
+source: slides/23-which-options-which-traits.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nigeria-cassava-abc.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Abolore Bello"
+---
+
+## {background-image="../../assets/img/photos/honduras-feedback-meeting.jpg" background-size="cover" background-position="center" .photo}
+
+[Hvilket alternativ foretrekker folk, og hvorfor?]{.band .bottom}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Hvilke alternativer foretrekker deltakerne? {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/23/log-worth.svg){fig-alt="Log-verdi for ni sorter i blågrønt og målesorten i oransje på null, med 95 %-intervaller. Fire sorter ligger over målesorten og fem under."}
+:::
+
+::: {.right}
+- Null er målesorten
+- Til høyre for null, foretrukket framfor målesorten
+- Stolper som overlapper, ingen klar forskjell
+:::
+
+[Syntetiske data · [R-skript](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/01-analysis.R) · [Python-oversettelse](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-varieties-do-participants-prefer/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Log-verdi i forhold til målesorten, med 95 %-intervaller fra kvasi-standardfeil. Dette er de syntetiske dataene i brukstilfellet, så hvert team får den samme figuren når det kjører skriptet. Så bytter teamet inn sine egne data. Figuren har engelske etiketter.
+:::
+
+## Tre tall for hvert alternativ
+
+::: {.cards}
+
+::: {.card}
+[Slå målesorten]{.ch}
+
+Sannsynligheten for å bli foretrukket framfor målesorten
+:::
+
+::: {.card .alt}
+[Først]{.ch}
+
+Hvor ofte det rangeres først når gårdene trekkes på nytt
+:::
+
+::: {.card}
+[Topp tre]{.ch}
+
+Hvor ofte det holder seg blant de tre beste
+:::
+
+:::
+
+[[Which varieties do participants prefer? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[gosset::reliability() (EN)](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Brukstilfellet skriver alle tre til output/variety-preference.csv. Å slå målesorten er det et sortsgodkjenningsutvalg spør om først. Bootstrap-sannsynlighetene viser hvor stabil rekkefølgen er. Et alternativ som er først i bare halvparten av trekningene, er ingen klar vinner, uansett punktestimatet.
+:::
+
+## Hvilke egenskaper styrer valget? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/23/trait-drivers.svg){fig-alt="To paneler for fire egenskaper. Til venstre Kendalls tau med helhetsinntrykket. Til høyre partiell korrelasjon. Avling og smak er høye i begge. Farge har en liten tau som faller til null i panelet med partiell korrelasjon. Tørke er nær null i begge. Alle punktene i blågrønt med 95 %-intervaller."}
+:::
+
+::: {.right}
+- Avling og smak ligger først
+- Farge forsvinner når de er med
+:::
+
+[Syntetiske data · [R-skript](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/01-analysis.R) · [Python-oversettelse](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/which-traits-drive-preference/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Kendalls tau sammenligner rangeringen for hver egenskap med helhetsrangeringen til den samme bonden. En egenskap kan se viktig ut bare fordi den henger sammen med en annen. Den partielle korrelasjonen tar hensyn til de andre egenskapene. Her har farge en liten kobling til helhetsinntrykket som forsvinner når avling og smak er med i modellen.
+:::
+
+## Akkurat nok data {.split}
+
+![](../../assets/img/photos/honduras-farmer-plots.jpg){.half fig-alt="Bonde som holder et observasjonskort mellom bønnerutene A, B og C"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Sesong 1]{.chev}
+
+Ranger alle kandidategenskapene
+:::
+
+::: {.step}
+[Kendall]{.chev}
+
+Finn egenskapene som styrer helhetsinntrykket
+:::
+
+::: {.step}
+[Sesong 2]{.chev}
+
+Behold dem, pluss helhetsinntrykket
+:::
+
+:::
+:::
+
+[Foto: Jonathan Steinke]{.credit .left}
+
+[[Trait associations decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/trait-associations.md)<br>Økt 17, datastandarder og akkurat nok data]{.cite}
+
+::: notes
+Etter én eller to sesonger viser korrelasjonen med helhetsinntrykket hvilke egenskaper som styrer preferansen. Behold dem og kjerneegenskapene, helhetsinntrykk, salgbarhet og avling, og dropp resten. Færre spørsmål gir bedre svar. Se økt 17.
+:::
+
+## Praktisk øvelse {.split}
+
+![](../../assets/img/photos/workshop-team-laptops.jpg){.half fig-alt="Et team rundt bærbare PC-er som arbeider med et forsøksprosjekt"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Kjør]{.chev}
+
+Begge brukstilfellene på de syntetiske dataene
+:::
+
+::: {.step}
+[Bytt]{.chev}
+
+Smaksdataene deres eller et offentlig forsøk
+:::
+
+::: {.step}
+[Skriv]{.chev}
+
+Én setning til en planteforedler
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Which varieties do participants prefer? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)<br>[Which traits drive preference? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)]{.cite}
+
+::: notes
+Setningen nevner alternativene som slår målesorten, hvor sikkert teamet er, og egenskapene bak valget. For eksempel hvilke alternativer en foredler bør teste igjen neste sesong, og for hvilke egenskaper.
+:::
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Brukstilfelle og beslutningsnotat om rangering, i R og Python]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Which traits drive preference?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-traits-drive-preference)**<br>[Brukstilfelle og beslutningsnotat om sammenhenger mellom egenskaper, i R og Python]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Consumer testing of gari and eba](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[gosset-vignett 2, reliability og Kendalls tau med ekte data]{.muted}
+:::
+
+::: {.res .paper}
+[Artikkel (EN)]{.kind} **[Analyzing ranking and rating data from participatory on-farm trials](https://knowledgecenter.cimmyt.org/bib/5626)**<br>[Coe (2002) i Bellon og Reeves (red.), CIMMYT]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

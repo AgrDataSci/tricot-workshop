@@ -1,0 +1,64 @@
+---
+title: "Gjennomføre et kurs"
+source: facilitate.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+![](../assets/img/photos/ecuador-workshop-01.jpg){.hero fig-alt="En kursgruppe i en sirkel, Ecuador"}
+[Foto: Kauê de Sousa]{.hero-credit}
+
+## Prinsipper
+
+- **Casen er arbeidet.** tricot er ett av verktøyene. Teamene arbeider med sin egen vekst og sitt eget problem.
+- **Det grunnleggende før, casene sammen.** Deltakerne lærer det grunnleggende om tricot [før kurset](prepare.qmd).
+- **Bønder i rommet.** Gruppeøktene blander bønder og fagfolk, etter case og land. Bøndene snakker først.
+- **Mindre tekst, mer gjøring.** Hver økt er kort og slutter med en oppgave til gruppene.
+
+## Tilpass programmet
+
+| Lengde | Behold |
+|---|---|
+| En halv dag | 01, 03, 05 og én arbeidsgruppe |
+| To dager | Forstå og Avgrense, med én økt om digitale verktøy |
+| Fire dager | Alle øktene på tre dager, og en halv dag der prosjektteamene planlegger |
+| Analysekurs | Økt 20 til 25 på én dag etter det første forsøket, og en valgfri andre dag om teamets eget forsøk |
+| Fullt kurs for studenter | Én uke med design og analyse, og en valgfri andre uke med et prosjekt om et forsøk fra tricot-data |
+
+[Eksempelprogrammet](agenda.qmd) viser firedagersversjonen, analysekurset og det fulle kurset for studenter.
+
+## Analysere-sporet
+
+Materiellet er laget for to grupper.
+
+- **Fagfolk midt i karrieren**, som team fra nasjonale landbruksforskningssystemer. To uavhengige kurs, design først og analyse senere. Hold analysekurset, med tittelen Datadrevet landbruksforsøk, når teamet har data fra sitt første forsøk. Folk lærer analysen best på et forsøk de har gjennomført selv.
+- **Studenter med én eller to uker til å lære.** Ett fullt kurs, design først og analyse etterpå, på forsøk fra [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). En andre uke legger til et prosjekt, fra forskningsspørsmålet til en skriftlig analyse. Vertsinstitusjonen legger til studiepoeng og vurdering. [Kursbeskrivelsen](course.qmd) gir læringsutbyttet.
+
+Analysen er for dem som skal analysere dataene, ikke for hele rommet på et designkurs. Økt 07 gir alle kortversjonen. Be om bærbare PC-er med R eller Python installert før den første analyseøkten, se økt 20.
+
+## Gruppeøkter
+
+Teamene arbeider i arbeidsgrupper, gruppert etter case og land. Hver gruppe fyller ut en blokk i case-lerretet fra økt 01.
+
+| Gruppe | Spørsmål | Resultat |
+|---|---|---|
+| I | Er det rapporterte problemet det egentlige problemet? | Bekreftet problem, belegg som må samles inn |
+| II | Hvilke alternativer kan løse det, og hva spør vi om? | Løsningsrom, forskningsspørsmål |
+| Planlegging | Hva gjør vi videre? | Forsøksdesign, dataplan, tiltak |
+
+Skriv ut [veiledningen og arbeidsarket for arbeidsgrupper I](../guides/working-groups-I.nb.pdf) og [for arbeidsgrupper II](../guides/working-groups-II.nb.pdf) (PDF, tre sider hver, med et utfylt eksempel), ett eksemplar av hvert arbeidsark per gruppe.
+
+## Forbered deg som fasilitator
+
+- Samle inn casebeskrivelsene én uke før
+- Forbered 6 til 8 kodede alternativer til smaksøvelsen
+- Opprett et ClimMob-opplæringsprosjekt til øvelsene
+- Fyll en gjennomsiktig krukke med sjokolader og tell dem, og lag et Google-skjema med ett spørsmål for gjetningene, til folkets visdom i økt 02
+- Forbered seks nummererte krukker med ulikt antall sjokolader og skriv ut kortene med `script/jar-tricot.R`, til krukke-tricot i økt 03
+- Skriv ut kortene til bønneforsøket med `script/bean-trial.R` og last inn pakkene i et ClimMob-opplæringsprosjekt, til forsøket i en eske i økt 15, 16 og 22 til 24
+- Sjekk at hvert team har en telefon med ODK Collect
+- Bytt ut eksempeldataene med data fra vertslandet, der slike finnes
+
+## Rediger lysbildene
+
+Lysbildene er Quarto-filer i [`slides/`](https://github.com/AgrDataSci/tricot-workshop/tree/main/slides). Den norske versjonen ligger i `nb/slides/`. Lag en fork av repositoriet, rediger markdown-filene og push. GitHub Actions publiserer nettstedet. Talernotater skrives i `::: notes`-blokker. Krediter hvert bilde på lysbildet som viser det, se [bildekreditter](https://github.com/AgrDataSci/tricot-workshop/blob/main/assets/img/photos/CREDITS.md).

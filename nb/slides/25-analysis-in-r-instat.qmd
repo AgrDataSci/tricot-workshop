@@ -1,0 +1,166 @@
+---
+title: "Analyse uten kode i R-Instat"
+description: "Tricot-menyen i R-Instat, et gratis grensesnitt til R, for team som ikke skriver kode"
+source: slides/25-analysis-in-r-instat.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/norway-ley-field.jpg
+  data-background-size: cover
+  data-background-position: "center 60%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/training-petunias-team.jpg" background-size="cover" background-position="center 45%" .photo}
+
+[De samme modellene, fra menyer i stedet for kode.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## Hva R-Instat er
+
+::: {.cards}
+
+::: {.card}
+[Gratis]{.ch}
+
+Statistikkprogramvare med åpen kildekode, laget for brukere i Afrika og ellers i verden
+:::
+
+::: {.card .alt}
+[Menyer over R]{.ch}
+
+Hver dialogboks kjører R, med R innebygd
+:::
+
+::: {.card}
+[Windows]{.ch}
+
+Mac og Linux gjennom en virtuell Windows-maskin
+:::
+
+:::
+
+[[R-Instat](https://r-instat.org/), IDEMS International and partners · [Analysis in R-Instat (EN)](https://learn.climmob.net/analysis/r-instat), håndboken, Clements, Stern og Chase]{.cite}
+
+::: notes
+R-Instat er et grensesnitt til R, utviklet sammen med IDEMS International. Det stammer fra det opprinnelige Instat fra University of Reading. Støtte for Linux og et nettgrensesnitt står på planen, så sjekk nedlastingssiden for gjeldende versjon og plattformer.
+:::
+
+## Tricot-menyen {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/25/rinstat-tricot-menu.svg){fig-alt="Tricot-menyen i R-Instat med punktene Import from ClimMob, Examine Data, Tidy Data, Transform and Define as Tricot, Define as Tricot, Describe with Traits and Correlations, og Model (Plackett-Luce) med No Covariates, Tree, Model (One Covariate) og Model (General). Linjer knytter punktene til R-funksjonene de kjører, ClimMobTools getDataCM, gosset kendallTau, PlackettLuce, pltree og pladmm."}
+:::
+
+::: {.right}
+- Importer rett fra ClimMob
+- Definer dataene som tricot én gang
+- Beskriv, og modeller så
+:::
+
+[Menyetiketter og R-funksjoner fra kildekoden til R-Instat, IDEMSInternational/R-Instat, des. 2026 · [Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session25-figures-svg.py)]{.cite}
+
+::: notes
+Hver dialogboks skriver R-kode som kaller de samme pakkene som resten av sporet. Import from ClimMob kjører getDataCM fra ClimMobTools med API-nøkkelen din. Correlations kjører kendallTau fra gosset. Modelldialogene kjører PlackettLuce, pltree og pladmm for forklaringsvariabler på verdien. Menyene i R-Instat er på engelsk, så figuren beholder de engelske navnene.
+:::
+
+## Hver meny, én økt i sporet
+
+| R-Instat | R-funksjon | Økt |
+|---|---|---|
+| Import from ClimMob... | `ClimMobTools::getDataCM()` | 22 |
+| Describe, Correlations... | `gosset::kendallTau()` | 23 |
+| Model, No Covariates... | `PlackettLuce()` | 21 og 23 |
+| Model, Tree... | `PlackettLuce::pltree()` | 24 |
+| Model, One Covariate or General... | `PlackettLuce::pladmm()` | 24 |
+
+::: notes
+Team som ikke koder, kan følge økt 21 til 24 i R-Instat og få de samme modellene. Resonnementet er det samme. Sjekk målesorten, spørsmålet om helhetsinntrykk, nettverket og gruppestørrelsene før dere leser et resultat.
+:::
+
+## Menyer eller kode?
+
+::: {.cards}
+
+::: {.card}
+[R-Instat]{.ch}
+
+Team som ikke koder, på Windows, som lærer analysen steg for steg
+:::
+
+::: {.card .alt}
+[R eller Python]{.ch}
+
+Reproduserbare prosjekter, brukstilfellene i maniva, KI-assistenter
+:::
+
+:::
+
+::: notes
+De to veiene møtes. R-Instat fører en logg over R-kommandoene hver dialogboks kjører, så et team kan lagre skriptet og gå over til R senere. Brukstilfellene i tricot-analysis-workflows legger så til kontrollene og beslutningsnotatene.
+:::
+
+## Praktisk øvelse {.split}
+
+![](../../assets/img/photos/workshop-pair-laptop.jpg){.half fig-alt="To deltakere som arbeider sammen ved en bærbar PC"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Importer]{.chev}
+
+Smaksprosjektet
+:::
+
+::: {.step}
+[Definer]{.chev}
+
+Dataene som tricot
+:::
+
+::: {.step}
+[Sammenlign]{.chev}
+
+No Covariates mot økt 23
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Nedlasting av R-Instat (EN)](https://r-instat.org/) · [R-Instat eCampus (EN)](https://ecampus.r-instat.org/)]{.cite}
+
+::: notes
+Installer R-Instat før økten, på Windows. Bruk API-nøkkelen til ClimMob-opplæringsprosjektet fra økt 22. Teamene sammenligner verdien fra dialogboksen No Covariates med log-verdien de fikk i økt 23. Rekkefølgen på alternativene bør stemme.
+:::
+
+## Videre læring
+
+::: {.res .book}
+[Bok (EN)]{.kind} **[Analysis in R-Instat](https://learn.climmob.net/analysis/r-instat)**<br>[Kapittel i håndboken, Clements, Stern og Chase]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[R-Instat eCampus](https://ecampus.r-instat.org/)**<br>[Dokumentasjon og kurs, blant annet et tricot-kurs]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[1000FARMS webinar 13, Lily Clements](https://community.1000farms.net/t/1000farms-video-of-webinar-13-lily-clements/370/3)**<br>[R-Instat for tricot-data]{.muted}
+:::
+
+::: {.res .video}
+[Lyd (EN)]{.kind} **[IDEMS podcast 181, tricot participatory breeding trials](https://www.idems.international/podcast/181-tricot-participatory-breeding-trials/)**<br>[Lily Clements og David Stern om hvordan Tricot-menyen ble laget]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

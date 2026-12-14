@@ -1,0 +1,223 @@
+---
+title: "Budsjett for tricot-forsøk"
+description: "Det som driver kostnadene i et tricot-forsøk, og budsjettmalene"
+source: slides/13-budgeting-for-tricot-trials.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/bean-seed-bags-pickup.jpg
+  data-background-size: cover
+  data-background-position: "center 70%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## Hvorfor kostnadsberegning er viktig {.split}
+
+![](../../assets/img/photos/tanzania-18.jpg){.half fig-alt="Hvorfor kostnadsberegning er viktig"}
+
+::: {.right}
+- Realistiske budsjetter og finansiering
+- Kostnadsdrivere og effektivitet, uten å miste datakvalitet
+- Rettferdig kostnadsdeling mellom forskning, rådgivning og såvaresystemer
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+## Kostnadsberegning støtter oppskalering
+
+::: {.flow}
+
+::: {.step}
+[Planlegg]{.chev}
+
+Standard planlegging og budsjetter
+:::
+
+::: {.step}
+[Forhandle]{.chev}
+
+Delte kostnader mellom partnerne
+:::
+
+::: {.step}
+[Rapporter]{.chev}
+
+Ansvar for kostnadene
+:::
+
+::: {.step}
+[Skaler]{.chev}
+
+tricot i flere foredlingsprogrammer
+:::
+
+:::
+
+::: notes
+Det finnes planer om å skalere tricot opp i de fleste foredlingsprogrammene. Kostnadsberegningen er det som gjør det troverdig.
+:::
+
+## Budsjettmaler
+
+| Ressurs | Lenke |
+|---|---|
+| Mal for kornvekster (EN) | <https://hdl.handle.net/10568/182169> |
+| Mal for rot- og knollvekster og bananer (EN) | <https://hdl.handle.net/10568/182170> |
+| Retningslinjer (EN) | <https://hdl.handle.net/10568/181933> |
+
+## Tretten ark, ett budsjett for forsøket
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Innledning]{.ch}
+
+
+:::
+
+::: {.card}
+[Forsøkets omfang]{.ch}
+
+
+:::
+
+::: {.card}
+[Såvarebehov]{.ch}
+
+
+:::
+
+::: {.card}
+[Oppformering av såvare]{.ch}
+
+
+:::
+
+::: {.card}
+[Enhetspriser]{.ch}
+
+
+:::
+
+::: {.card}
+[Materialkostnader]{.ch}
+
+
+:::
+
+::: {.card}
+[Arbeidstid]{.ch}
+
+
+:::
+
+::: {.card}
+[Lønnskostnader]{.ch}
+
+
+:::
+
+::: {.card}
+[Reiseutgifter]{.ch}
+
+
+:::
+
+::: {.card}
+[Transportkostnader]{.ch}
+
+
+:::
+
+::: {.card}
+[Kommunikasjon]{.ch}
+
+
+:::
+
+::: {.card}
+[Oversikt]{.ch}
+
+
+:::
+
+::: {.card}
+[Følsomhet og scenarier]{.ch}
+
+
+:::
+
+:::
+
+::: notes
+Gå gjennom malen ark for ark. Oversikten summerer kostnadene, og det siste arket tester scenarier. Malene er på engelsk, så arkene har engelske navn.
+:::
+
+## Såvare per sort
+
+::: {.callout}
+**Såvare per sort** = forsøk × 3 ÷ sorter × såvare per rute, pluss en margin
+:::
+
+| Trinn | Eksempel |
+|---|---|
+| Forsøk | 200 |
+| Ruter, tre per forsøk | 600 |
+| Ruter per sort, 8 sorter | 75 |
+| Såvare per rute, 4 rader med 22 | 88 |
+| Såvare per sort | 6600, bestill 7000 |
+
+[[ClimMob trial dimensions (EN)](https://climmob.net/blog/wiki/trial-dimensions/)<br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Bønner i Tanzania. Rutene hadde 4 rader med 22 planter, senere kuttet til 4 rader med 16 for å passe til såvaren som fantes. Arket Seed required i budsjettmalen gjør denne beregningen for hver sort.
+:::
+
+## De viktigste kostnadsdriverne, potet i Rwanda
+
+| Post | Kostnad for forsøket (USD) | Andel | Per bonde (USD) |
+|---|---|---|---|
+| Diett | 5752 | 36,8 % | 52,29 |
+| Materiell | 4474 | 28,6 % | 40,67 |
+| Feltarbeid | 2236 | 14,3 % | 20,33 |
+| Drivstoff og vedlikehold | 1445 | 9,2 % | 13,13 |
+| Kommunikasjon | 973 | 6,2 % | 8,84 |
+| Reisegodtgjørelse | 764 | 4,9 % | 6,95 |
+| Totalt | 15 644 |  | 142,22 |
+
+[Potet i Rwanda, 110 bønder <https://hdl.handle.net/10568/182411>]{.cite}
+
+## Praktisk øvelse
+
+::: {.cards}
+
+::: {.card}
+[Oppgave]{.ch}
+
+- Lag to grupper
+- Fyll ut malen for kornvekster
+- Lønninger fra institusjonen deres, priser fra det lokale markedet
+:::
+
+::: {.card .alt}
+[Forutsetninger]{.ch}
+
+- 110 bønder, 10 sorter
+- 84 planteenheter per sort per rute
+- 2 besøk fra forskningen og 4 fra rådgivningen
+- 21 arbeidsdager i måneden, 8 timer om dagen
+:::
+
+:::
+
+[Mal for kornvekster (EN) <https://hdl.handle.net/10568/182169><br>Retningslinjer (EN) <https://hdl.handle.net/10568/181933>]{.cite}
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

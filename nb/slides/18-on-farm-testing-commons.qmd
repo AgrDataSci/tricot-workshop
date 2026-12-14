@@ -1,0 +1,204 @@
+---
+title: "Allmenningen for utprøving på gården"
+description: "maniva, åpne tricot-data, analyseoppskrifter, kunnskapsbasen og håndboken"
+source: slides/18-on-farm-testing-commons.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nepal-rice-seedbank.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## Dataene ligger ikke på ett sted
+
+::: {.cards .four}
+
+::: {.card}
+[Forsøk og foredling]{.ch}
+
+ClimMob, Enterprise Breeding System, BreedBase
+:::
+
+::: {.card .alt}
+[Genbanker og husholdninger]{.ch}
+
+Genesys, RHoMIS
+:::
+
+::: {.card}
+[Arkiver]{.ch}
+
+Dataverse, Zenodo, DSpace, CKAN
+:::
+
+::: {.card .alt}
+[Uten nett]{.ch}
+
+Papirskjemaer, bærbare og stasjonære PC-er
+:::
+
+:::
+
+[Hvert system har en del av beleggene. Ingen har alle.]{.lead}
+
+## maniva. En åpen allmenning for landbruksforskning
+
+::: {.layers}
+::: {}
+[Kunnskapsbase]{.lh}
+
+*Hva sier den publiserte kunnskapen?*
+:::
+::: {}
+[Protokoller]{.lh}
+
+*Hvordan gjennomfører jeg et forsøk?*
+:::
+::: {}
+[Data]{.lh}
+
+*Hva fant forsøkene?*
+:::
+::: {}
+[Analyse]{.lh}
+
+*Hvordan resonnerer vi med dataene?*
+:::
+:::
+
+[Lim inn dette i en KI-assistent med tilgang til nettet, og still deretter spørsmålet ditt.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+::: notes
+Vis nettstedet agrdatasci.github.io/maniva direkte hvis dere har nettilgang. Nettstedet er på engelsk, men assistenten kan svare på norsk.
+:::
+
+## tricot-data
+
+::: {.stats}
+
+::: {.stat}
+[511]{.num}
+
+forsøk
+:::
+
+::: {.stat}
+[84 636]{.num}
+
+steder
+:::
+
+::: {.stat}
+[41]{.num}
+
+vekster
+:::
+
+::: {.stat}
+[20]{.num}
+
+land
+:::
+
+:::
+
+[Åpent under CC0, én permanent DOI.]{.lead}
+
+[doi:10.5281/zenodo.17112491 <https://doi.org/10.5281/zenodo.17112491>, tall på det tidspunktet dette ble skrevet]{.cite}
+
+## {background-image="../../assets/img/maps/trial-locations.jpg" background-size="auto 82%" background-position="center 28%" background-color="white" aria-label="Kart over steder med tricot-forsøk etter gruppe av vekster"}
+
+
+[de Sousa et al. (2025) Global multi-crop agricultural trial data supported by citizen science. Zenodo <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+## Håndboken
+
+::: {.stats}
+
+::: {.stat}
+[13]{.num}
+
+kapitler
+:::
+
+::: {.stat}
+[10]{.num}
+
+trinn
+:::
+
+:::
+
+Kalkulatorer og arbeidsprosedyrer på [learn.climmob.net](https://learn.climmob.net) (EN)
+
+## Prøv med casen deres
+
+::: {.cards}
+
+::: {.card}
+[Design]{.ch}
+
+Hvor mange gårder for 10 sorghumalternativer?
+:::
+
+::: {.card}
+[Kunnskap]{.ch}
+
+Hva vet vi om segmentene for amarant?
+:::
+
+::: {.card}
+[Data]{.ch}
+
+Hvilke forsøk med bambarajordnøtt er åpne?
+:::
+
+:::
+
+[Kontroller hvert svar mot kilden.]{.lead}
+
+## Slik blir forsøkene deres med
+
+::: {.flow}
+
+::: {.step}
+[Arbeidsprosedyre]{.chev}
+
+Standardegenskaper
+:::
+
+::: {.step}
+[Plattform]{.chev}
+
+Utform og samle inn
+:::
+
+::: {.step}
+[Dokumenter]{.chev}
+
+Åtte skjemaer
+:::
+
+::: {.step}
+[Publiser]{.chev}
+
+tricot-data
+:::
+
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

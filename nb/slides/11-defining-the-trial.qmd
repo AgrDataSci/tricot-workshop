@@ -1,0 +1,379 @@
+---
+title: "Å definere forsøket"
+description: "Hva, for hvem, hvor. Forsøkstyper, målesorter, egenskaper, utvalgsstørrelse og hvem som deltar"
+source: slides/11-defining-the-trial.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/nepal-rice-panicle.jpg
+  data-background-size: cover
+  data-background-position: "center 45%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/benin-09.jpg" background-size="cover" background-position="center" .photo}
+
+[Hva tester vi, for hvem, og hvor?]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Fire typer forsøk
+
+:::: {.columns}
+
+::: {.column width="58%"}
+| Type | Alternativer | Målesorter | Regel |
+|---|---|---|---|
+| Før foredling, genbank | Fra 25 | 3 lokale sorter | 30 tester per alternativ |
+| Sent i foredlingen, godkjenning | 8 til 14 | 30 % | To sesonger, behold halvparten |
+| Såvaresystem, utbredelse | 5 til 10 | 30 % | 30 tester per alternativ |
+| Forbruker, produkt | Opptil 8 | Et produkt fra markedet | 50 tester per alternativ |
+:::
+
+::: {.column width="42%"}
+![](../../assets/img/figures/11/check-embedded.nb.svg){fig-alt="Nettverk av ni alternativer, hvert på tre gårder. Tre av dem er målesorter, vist i oransje"}
+:::
+
+::::
+
+[[Modul 5. Å definere forsøkets mål (EN)](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)<br>Chase et al. (2026) Product testing with users in agriculture and food <https://doi.org/10.5281/zenodo.20042955>]{.cite}
+
+## Målprofil for produktet
+
+:::: {.tpp}
+
+::: {.cards}
+
+::: {.card}
+[Nødvendig]{.ch}
+
+- Terskelegenskaper, minst like gode som referansen
+- Forbedringsegenskaper, bedre enn referansen
+:::
+
+::: {.card .alt}
+[Fint å ha]{.ch}
+
+- Gir merverdi
+- Et konkurransefortrinn, ikke et krav
+:::
+
+:::
+
+::: {}
+| Krav | ID | Type | Egenskap |
+|:--|:--|:--|:--|
+| [Nødvendig: beholde]{.req .m} | TR-00275 | Biotisk, skadedyr | Skade fra tusenbein |
+| [Nødvendig: forbedre]{.req .i} | TR-00274 | Fysiologisk | Overlevelsesindeks |
+| [Nødvendig: beholde]{.req .m} | TR-00273 | Fenologisk | Modning |
+| [Nødvendig: beholde]{.req .m} | TR-00271 | Biotisk, skadedyr | Reaksjon på søtpotetsnutebille |
+| [Nødvendig: beholde]{.req .m} | TR-00270 | Biotisk, sykdom | Virussymptomer |
+| [Fint å ha]{.req .n} | TR-00268 | Morfologisk | Plantens vekstform |
+| [Nødvendig: beholde]{.req .m} | TR-00267 | Agronomisk | Rankenes vekstkraft |
+| [Nødvendig: forbedre]{.req .i} | TR-00266 | Agronomisk | Total bladavling |
+| [Nødvendig: beholde]{.req .m} | TR-00264 | Kvalitet, utseende | Hovedform på lagerrøttene |
+| [Nødvendig: beholde]{.req .m} | TR-00263 | Kvalitet, utseende | Størrelse på lagerrøttene |
+| [Nødvendig: beholde]{.req .m} | TR-00262 | Morfologisk | Antall lagerrøtter per høstet plante |
+| [Nødvendig: forbedre]{.req .i} | TR-00261 | Agronomisk | Total avling av lagerrøtter |
+
+[Søtpotet, Øst- og Sør-Afrika. 12 av 23 egenskaper. TPP00118, CIP, GloMIP]{.src}
+:::
+
+::::
+
+[Referansen er markedslederen i segmentet. Den går inn i forsøket som målesort.]{.lead}
+
+## To typer målesorter {.gslide}
+
+![](../../assets/img/figures/11/checks-two-kinds.nb.svg){.gfig fig-alt="Tre gårder. Hver rangerer tre alternativer, der ett av dem noen ganger er den innebygde målesorten, og sammenligner dem med sin egen sort i en fjerde rute"}
+
+[En målesort er målestokken. Innebygde målesorter svarer på «bedre enn det markedet tilbyr?». Den lokale målesorten svarer på «bedre enn det jeg dyrker?».]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types (EN)](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles (EN)](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+En målesort er en sort vi allerede kjenner, brukt som målestokk for de nye alternativene. tricot bruker to typer. Innebygde målesorter er en del av settet med alternativer. Bonden vet ikke hvilken rute som har målesorten, og rangerer den sammen med de to andre, så hver gård gir belegg for hvordan de nye alternativene står seg mot den samme målesorten. Den lokale målesorten er bondens egen sort, plantet som en fjerde rute ved siden av de tre. Den er forskjellig fra gård til gård, så den rangeres ikke sammen med A, B og C. I stedet sier bonden for hvert alternativ om det var bedre eller dårligere enn den lokale sorten. Håndboken ber om at den lokale sorten ikke behandles som et fjerde alternativ D i rangeringen.
+:::
+
+## Å velge de innebygde målesortene
+
+::: {.figside}
+![](../../assets/img/figures/11/checks-choosing.nb.svg){fig-alt="Ti alternativer i et rutenett. Sju nye alternativer i blågrønt, og en markedssort, en populær landsort og en sort godkjent i 2022 i oransje"}
+
+- Fra referansene i målprofilen, når en slik profil finnes
+- Alltid en markedssort og en populær landsort
+- Og den siste godkjente sorten, hvis det finnes en
+:::
+
+[Omtrent 30 % av alternativene er målesorter. De går inn i designet som alle andre alternativer.]{.lead}
+
+[[Chase et al. (2026) Trial documentation, entry types (EN)](https://learn.climmob.net/design/trial_documentation)<br>[Chase et al. (2026) Target product profiles (EN)](https://learn.climmob.net/design/product-management)]{.cite}
+
+::: notes
+Start med målprofilen for produktet. Referansene i den er sortene et nytt produkt må måle seg med eller slå, så de er de naturlige målesortene. Uansett case, ta med minst tre typer. En markedssort, den ledende kommersielle sorten i segmentet, viser om et nytt alternativ kan konkurrere der såvaren selges. En populær landsort viser om det slår det bøndene tar vare på og stoler på. Sorten som ble godkjent de siste årene, når det finnes en, viser framgangen siden forrige godkjenning, den genetiske framgangen. Registrer typen ledd for hver målesort, for eksempel kommersiell sort, bondesort eller historisk sort, slik at analysen vet hvilken som er hvilken.
+:::
+
+## Den lokale sorten som målestokk {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-bean-abc.jpg){fig-alt="Bønneåker i Honduras med rutene A, B og C merket ved siden av bondens hovedfelt"}
+
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
+- Er A bedre eller dårligere enn den lokale?
+- Er B bedre eller dårligere enn den lokale?
+- Er C bedre eller dårligere enn den lokale?
+:::
+
+[Registrer navnet på den lokale sorten.]{.lead}
+
+[de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1><br>van Etten et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000739>]{.cite}
+
+## Hvordan analysen bruker målesortene {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.nb.svg){.gfig fig-alt="Én gård av 300 vist foran. Hver gård gir én rangering av tre og tre par med den lokale sorten, og alle gårdene inngår i én modell. Resultatet viser log-verdien til hvert alternativ og til den lokale sorten, med målesorten satt til null"}
+
+[Begge typer målesorter inngår i én modell. Den lokale sorten er ett ledd til, så hvert alternativ sammenlignes både med målesorten og med det bøndene dyrker.]{.lead}
+
+[[PlackettLuce-vignetten, eksemplet med bønner (EN)](https://hturner.github.io/PlackettLuce/articles/Overview.html)<br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3><br>[gosset::rank_tricot(), additional.rank (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)]{.cite}
+
+::: notes
+Dette følger eksemplet med bønner i vignetten til PlackettLuce av Heather Turner. Hver bonde gir én rangering av tre, fra best til dårligst, og tre sammenligninger med den lokale sorten. Hver sammenligning blir en rangering av to, alternativet mot et ledd kalt Local, og alle fire rangeringene inngår i det samme rangeringsobjektet. Local estimeres da som enhver sort, på samme verdiskala som alternativene og de innebygde målesortene, og kan settes som referanse. For å modellere effekten av miljøet med et Plackett-Luce-tre, grupper de fire rangeringene etter bonde, slik at treet deler bønder og ikke enkeltsammenligninger. gosset::rank_tricot() gjør denne forberedelsen gjennom argumentet additional.rank, og gosset::reliability() gir deretter sannsynligheten for at et alternativ foretrekkes framfor målesorten eller framfor Local, der 0,5 betyr likt. Fordi Local er en annen sort på hver gård, står den for det bøndene dyrker nå, ikke for én navngitt sort. I eksemplet rangeres B høyest, Local ligger over markedssorten, og C faller under begge. Figuren viser log-verdi med målesorten satt til null. Alternativer til høyre for linjen foretrekkes framfor målesorten, og stolpene viser usikkerheten.
+:::
+
+## Velg miljøene
+
+::: {.figside .env}
+![](../../assets/img/figures/11/environments.nb.svg){fig-alt="En målregion i tre soner, lavland, mellomland og høyland, med to steder per sone og 12 gårder på hvert, knyttet sammen med den korteste ruten"}
+
+- Dekk sonene der produktet skal dyrkes
+- Flere steder per sone, 10 til 20 gårder på hvert
+- Like mange gårder på hvert sted
+:::
+
+[Flere miljøer, flere gårder. Vei dekningen mot reiseveien.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations (EN)](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Fra siden om forsøksstørrelse i håndboken, av Joost van Heerwaarden og Marie-Angélique Laporte. Estimater for ett område blir upålitelige med færre enn 10 til 20 gårder, så planlegg minst så mange per sted hvis dere vil sammenligne steder. Med like mange gårder på hvert sted holder designet seg balansert innenfor hvert sted, så hvert par av alternativer sammenlignes omtrent like ofte overalt. Velg flere steder innenfor hver sone heller enn ett, og vei dekningen mot reisekostnaden. I eksemplet deres trenger 20 alternativer på 7 steder 467 gårder, omtrent 67 per sted. Hvis alternativene ventes å reagere ulikt på miljøene, øker antall bønder tilsvarende.
+:::
+
+## Samme regel på tvers av agroøkologier {.gslide}
+
+![](../../assets/img/figures/11/agroecologies.nb.svg){.gfig fig-alt="To agroøkologier side om side, den halvtørre Central-sonen og den halvfuktige Lake-sonen, hver med tre steder med 12 gårder"}
+
+[Alle to agroøkologier fungerer på samme måte. Like mange gårder på hvert sted.]{.lead}
+
+[[van Heerwaarden and Laporte (2026) Trial size, locations (EN)](https://learn.climmob.net/design/trial_size)]{.cite}
+
+::: notes
+Noen deltakere synes eksemplet med høyde over havet er abstrakt. Bruk to agroøkologier de kjenner, som den halvtørre Central-sonen og den halvfuktige Lake-sonen i Tanzania. For et norsk eller svensk publikum kan to kornområder som Østlandet og Trøndelag tjene samme formål. Hver sone får flere steder, spredt over sonen, med like mange gårder på hvert. Designet holder seg balansert innenfor hver sone, så resultatene beskriver hver sone for seg og kan sammenlignes mellom sonene. Hvis alternativene ventes å reagere ulikt i de to sonene, planlegg 10 til 20 gårder per sted og flere gårder totalt.
+:::
+
+## Hvem som deltar {.split}
+
+![](../../assets/img/photos/india-women-farmers.jpg){.half fig-alt="Hvem som deltar"}
+
+::: {.right}
+- Planlegg utvalget, ikke trekk det tilfeldig
+- Dekk gårdstyper, kjønn og miljøer
+- Fordel så alternativene tilfeldig
+:::
+
+[Foto: Asian Development Bank (CC BY 2.0)]{.credit .left}
+
+[Berre et al. (2016) Experimental Agriculture <https://doi.org/10.1017/S0014479716000727>]{.cite}
+
+::: notes
+Berre og kolleger sammenlignet en enkel ekspertnøkkel, basert på antall husdyrenheter og dyrket areal, med en statistisk typologi av 273 gårder i det sørlige Etiopia. Ekspertnøkkelen tok minutter å bruke i felt, og den statistiske tilnærmingen fanget opp mer av mangfoldet blant gårdene. Begge kan vise hvilke gårdstyper utvalget må dekke.
+:::
+
+## Velg ut etter rolle, ikke etter merkelapp
+
+::: {.cards .two}
+
+::: {.card}
+[Ramme]{.ch}
+
+Lokalsamfunn der veksten er mye dyrket
+:::
+
+::: {.card}
+[Roller]{.ch}
+
+Dyrking, foredling, salg, på tvers av aldersgrupper
+:::
+
+::: {.card}
+[Andeler]{.ch}
+
+Sosiale grupper omtrent slik de finnes i lokalsamfunnet
+:::
+
+::: {.card}
+[Frafall]{.ch}
+
+Erstatt med noen fra samme gruppe og rolle
+:::
+
+:::
+
+[[Chase et al. (2026) Sampling of participants and plots (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Eksempel fra kassava i Nigeria. Ti deltakere per lokalsamfunn, under en kontaktbonde som deltakerne valgte selv. Start én til to måneder før plantematerialet deles ut.
+:::
+
+## Hver oppgave sin egen vurderer
+
+::: {.cards .two}
+
+::: {.card}
+[Felt]{.ch}
+
+Bonden som steller ruta, rangerer plantene
+:::
+
+::: {.card}
+[Foredling]{.ch}
+
+Den som foredler, rangerer maten, også når vedkommende er betalt for arbeidet
+:::
+
+::: {.card}
+[Endelig valg]{.ch}
+
+Husholdningen bestemmer sammen hvilken sort som skal plantes igjen
+:::
+
+::: {.card}
+[Par]{.ch}
+
+En kvinne og en mann rangerer hvert tidspunkt i det samme forsøket
+:::
+
+:::
+
+[Spør den som gjør arbeidet.]{.lead}
+
+[Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862><br>Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+Tilnærmingen med oppgavegrupper, fra kassavaforsøkene til IITA og NRCRI i Nigeria. Plantene ble rangert av bonden som stelte forsøket, gari og eba av den som foredlet i bondens husholdning, også personer som fikk betalt for å foredle. Husholdningen valgte så sammen hvilken sort som skulle plantes igjen. Par, én kvinne og én mann per forsøk, sammenligner rangeringene til kvinner og menn på de samme rutene, med gården holdt konstant.
+:::
+
+## Kontaktbonden {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/lead-farmer-training.jpg){fig-alt="Kontaktbønder på opplæring"}
+
+[Foto: Béla Teeken (IITA)]{.credit-small}
+:::
+
+::: {.right}
+- Valgt av de ti deltakerne, ikke av prosjektet
+- Lært opp sammen med andre kontaktbønder før planting
+- Egenskapene diskutert og oversatt til det lokale språket
+- Leder hver husholdning gjennom et hefte med spørsmål
+:::
+
+[Bygg på lokale institusjoner.]{.lead}
+
+[Teeken and de Sousa (2025) tricot training, Cotonou]{.cite}
+
+::: notes
+I Nigeria hadde hvert lokalsamfunn ti tricot-bønder som til sammen hadde alle sortene i den ufullstendige blokken. De valgte én kontaktbonde de stolte på, for lederskap og anseelse i lokalsamfunnet. Kontaktbøndene ble lært opp i grupper, ble enige om hvordan hver egenskap skulle sies på det lokale språket, og hjalp hver husholdning med å rangere planter og mat sammen med den som gjorde oppgaven. Et hefte ga ett spørsmål om best og ett om dårligst per egenskap, med en rute for ikke observert.
+:::
+
+## Hvor dere finner deltakere
+
+::: {.cards}
+
+::: {.card}
+[Feltmedarbeidere]{.ch}
+
+Rekrutterer i sine egne lokalsamfunn
+:::
+
+::: {.card}
+[Plakater]{.ch}
+
+Butikker, grendehus
+:::
+
+::: {.card}
+[Grupper]{.ch}
+
+Utvalg, samvirker, med én vertsgård
+:::
+
+::: {.card}
+[Rådgivning]{.ch}
+
+Nettverk folk stoler på, gir eierskap
+:::
+
+:::
+
+[Inviter bøndene tilbake hver sesong.]{.lead}
+
+[[Chase et al. (2026) Recruitment (EN)](https://learn.climmob.net/recruitment/recruitment-intro)<br>Hauser et al. (2016) Journal of Rural Studies <https://doi.org/10.1016/j.jrurstud.2016.07.007><br>Cairns et al. (2025) Plants People Planet <https://doi.org/10.1002/ppp3.70070><br>Voss et al. (2023) Frontiers in Sociology <https://doi.org/10.3389/fsoc.2023.1254595>]{.cite}
+
+::: notes
+Hauser og kolleger viser at bønder som deltar i forskning med medvirkning, får nye roller i husholdningen og lokalsamfunnet, og at rådgivere som forstår disse rolleskiftene, holder bøndene engasjert. Forskningsgrupper for kvinner, hver med ansvar for flere ruter, øker andelen kvinner. Erfarne bønder hjelper nykommere i neste runde. Cairns et al. (2025) sammenlignet 191 forsøksverter valgt av rådgivningstjenesten med en typologi av 2040 kartlagte maisgårder. Vertene passet med gårdstypene, men produserte mer mais enn resten, omtrent 20 til 30 %. Voss et al. (2023), et maisprosjekt hos CIMMYT i Kenya som flyttet gårdsforsøkene over til tricot og samfunnsvitere, nådde mer enn halvparten kvinner som verter. I Norge og Sverige kan forsøksringer og landbruksrådgivningen spille samme rolle.
+:::
+
+## Velg ut i forhold til segmentet {.gslide}
+
+![](../../assets/img/figures/11/sampling-segment.nb.svg){.gfig fig-alt="Et markedssegment på 20 bønder med 14 kvinner og 6 menn. Ti velges ut, 7 kvinner og 3 menn, slik at andelen kvinner holdes på 70 % som i segmentet"}
+
+[Balanser kvinner og menn som i markedssegmentet, ikke 50-50.]{.lead}
+
+[[Chase et al. (2026) Sampling (EN)](https://learn.climmob.net/design/sampling-plots)]{.cite}
+
+::: notes
+Dette er et stratifisert utvalg. Finn først ut hvem som utgjør markedssegmentet, for eksempel fra en spørreundersøkelse eller produktprofilen. Hvis 70 % av dem som dyrker og foredler veksten for dette segmentet er kvinner, bør omtrent 70 % av forsøksbøndene være kvinner. En fast 50-50-fordeling overrepresenterer én gruppe og underrepresenterer den andre, så resultatene beskriver en befolkning som ikke finnes. Bruk den samme logikken for andre grupper som betyr noe, som alder eller oppgave, og registrer gruppen til hver bonde slik at analysen kan sammenligne dem.
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vil du ha støtte til å velge målesorter, steder og deltakere? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang.
+:::
+
+## Videre læring
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 4. Variasjon i deltakende planteforedling](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view)**<br>[G×E×M, målmiljøer og gårdstyper]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 5. Å definere forsøkets mål](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view)**<br>[Produktprofiler, forsøkstyper og utvalgsstørrelse]{.muted}
+:::
+
+::: {.res .book}
+[Bok (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Kapittel 2 og 3, med kalkulatorene]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

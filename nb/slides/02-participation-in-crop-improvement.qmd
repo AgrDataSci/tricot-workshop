@@ -1,0 +1,294 @@
+---
+title: "Medvirkning i planteforedling"
+description: "Fra Fisher og Gosset til bøndenes medvirkning og desentralisert utprøving"
+source: slides/02-participation-in-crop-improvement.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/participation-collage.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/benin-23.jpg" background-size="cover" background-position="center" .photo}
+
+[Bønder har alltid gjort forsøk]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Hva bønder gjør i forskningen
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/maize-farmer.jpg){fig-alt="Gjør forsøk hver for seg"}
+
+[Gjør forsøk hver for seg]{.cap}
+
+[Foto: Anne Wangalachi (CIMMYT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Vurderer sammen"}
+
+[Vurderer sammen]{.cap}
+
+[Foto: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/farmer-weeding.jpg){fig-alt="Steller gjennom sesongen"}
+
+[Steller gjennom sesongen]{.cap}
+
+[Foto: Miguel Mamon]{.credit-small}
+:::
+:::
+
+## To røtter til forsøksplanlegging
+
+::: {.cards}
+
+::: {.card}
+[Ronald Fisher, Rothamsted]{.ch}
+
+- Randomiser sortene innenfor blokker
+- Kontrollerer variasjon i feltet (G×E)
+- Fleksibelt for mange sorter og egenskaper
+- Vanskelig å gjennomføre på gården
+:::
+
+::: {.card .alt}
+[William Gosset, Guinness]{.ch}
+
+- Parvise striper (ABBA) for å kontrollere trender i feltet
+- Enkel utforming og raskt å legge ut
+- God presisjon med færre ruter
+- Færre sorter
+:::
+
+:::
+
+::: {.card-figs}
+![](../../assets/img/figures/02/rcbd.svg){fig-alt="Fullstendig randomisert blokkforsøk, tre blokker med fire ruter der behandlingene A, B, C og D ligger i ulik tilfeldig rekkefølge i hver blokk"}
+
+![](../../assets/img/figures/02/gosset-abba.svg){fig-alt="Gossets ABBA-utforming, åtte striper i rekkefølgen A B B A A B B A"}
+:::
+
+[Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+::: notes
+R-pakken gosset er oppkalt etter ham. Fra Fisher tar vi rettferdige sammenligninger, fra Gosset oppmerksomheten på brukerne og mange gårder.
+:::
+
+## Landbruksforsøk {.split}
+
+![](../../assets/img/photos/norway-potato-trial.jpg){.half fig-alt="Landbruksforsøk"}
+
+::: {.right}
+- Kunnskap som forbedrer praksis i landbruket
+- Produkter som en ny sort eller en ny driftsmåte
+- Bønder og forbrukere er brukerne
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Utfordring 1: utskifting av sorter
+
+::: {.figside}
+![](../../assets/img/figures/02/variety-age-adoption.svg){fig-alt="Spredningsdiagram over gjennomsnittlig alder på sorter i år mot andel moderne sorter i prosent, for vekster i Afrika sør for Sahara. Potet ligger nær 35 prosent med sorter som er omtrent 19 år gamle"}
+
+::::: {.right}
+- ~17 år før nye sorghumsorter dyrkes på 30 % av arealet
+- Mål: sorter yngre enn 10 år på bøndenes jorder
+:::::
+:::
+
+[Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+Atlin og kolleger mener at planteforedling og såvaresystemer for småbønder bør sikte mot at bøndene dyrker sorter som er utviklet de siste ti årene. Gamle sorter på bøndenes jorder gjør dem sårbare når klimaet endrer seg (Atlin et al. 2017). For å få fram poenget, sammenlign med noe publikum kjenner som har endret seg mye på 17 år, for eksempel mobiltelefoner fra 2008 til 2025.
+:::
+
+## Utfordring 2: bøndenes aktive medvirkning
+
+::: {.figside}
+![](../../assets/img/figures/02/participation-by-gender.svg){fig-alt="Linjediagram over hvor ofte kvinner og menn deltok i hvert trinn i dyrkingen på tre forsøkssteder med medvirkning i det vestlige Kenya. Deltakelsen holder seg under 100 fra planlegging til innhøsting og hopper til rundt 300 på feltdagen"}
+
+- Bønder deltar ikke i alle trinn i dyrkingen
+- Vurdering som øyeblikksbilder
+- Praktiske problemer
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Misiko (2013) Agricultural Systems <https://doi.org/10.1016/j.agsy.2013.04.004>]{.cite}
+
+## Utfordring 3: tilpasning til klimaendringer {.figonly}
+
+![](../../assets/img/figures/02/climate-change-maize.jpg){.full-fig fig-alt="Verdenskart omgitt av tre bilder: en frisk maiskolbe i felt med et ikon for skadedyrsøk, en vekst som visner i tørr jord, og en maiskolbe skadet av skadedyr og mugg"}
+
+[Challinor et al. (2016) Nature Climate Change <https://doi.org/10.1038/nclimate3061><br>Deutsch et al. (2018) Science <https://doi.org/10.1126/science.aat3466>]{.cite}
+
+## Forsøk på forsøksstasjonen
+
+::: {.figside}
+![](../../assets/img/figures/02/conventional-trial.svg){fig-alt="En forsker med skriveplate over to blokker med 16 ruter hver, et sentralisert forsøk på stasjonen"}
+
+- Få steder, drevet av forskere
+- Blokker og gjentak på ett felt
+- Høy indre validitet
+- G×E som en forstyrrende faktor
+- Presist, men langt fra bøndenes forhold
+:::
+
+[Fisher and Mackenzie (1923) Journal of Agricultural Science <https://doi.org/10.1017/S0021859600003592><br>Parolini (2015) Journal of the History of Biology <https://doi.org/10.1007/s10739-014-9394-z>]{.cite}
+
+## Forskning med medvirkning, fra bonde tilbake til bonde
+
+::: {.figside}
+![](../../assets/img/figures/02/farmer-back-to-farmer.png){fig-alt="Syklusen fra bonde tilbake til bonde. 1 Diagnose av bøndenes problem, 2 forskning av et tverrfaglig team for å løse det, 3 testing og tilpasning på forsøksstasjonen, 4 bøndenes vurdering, som fører til at løsningen godtas eller forkastes, og til en løsning bedre tilpasset bøndenes problem"}
+
+- Det tok 60 år å formalisere medvirkning i planteforedlingen
+- Et nytt opplegg for potet tok bøndene med i alle trinn
+- Bøndenes syn på avling er et annet enn foredlernes
+
+:::
+
+[Rhoades and Booth (1982) Agricultural Administration <https://doi.org/10.1016/0309-586X(82)90056-5><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526><br>Sthapit et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700003823><br>Ceccarelli and Grando (2007) Euphytica <https://doi.org/10.1007/s10681-006-9336-8>]{.cite}
+
+::: notes
+Deltakende sortsutvelgelse og deltakende planteforedling ble formalisert på 1990-tallet. Witcombe og kolleger beskrev de to tilnærmingene. Deltakende sortsutvelgelse er den raskeste og billigste måten å finne sorter bøndene foretrekker når egnede sorter finnes, og deltakende planteforedling trengs når de ikke finnes (Witcombe et al. 1996). Sthapit og kolleger brukte dem på ris i Nepal (Sthapit et al. 1996). Ceccarelli og Grando flyttet selve foredlingen ut på gårdene, med testing og utvelgelse på gården og viktige beslutninger tatt av bøndene og foredleren sammen (Ceccarelli and Grando 2007).
+:::
+
+## Desentralisert utprøving på gården
+
+::: {.figside}
+![](../../assets/img/figures/02/tricot-trial.svg){fig-alt="To forskere og seks bønder. Hver bonde tester tre av seks sorter på sin egen gård"}
+
+- Mor- og baby-forsøk, svært brukerrettet planteforedling
+- Enkle forsøk
+- Observasjoner gjennom hele vekstsesongen
+:::
+
+[Atlin et al. (2001) Euphytica <https://doi.org/10.1023/A:1017557307800><br>Snapp (2002) Quantifying farmer evaluation of technologies. The mother and baby trial design <https://hdl.handle.net/10568/76948><br>Witcombe et al. (2005) Experimental Agriculture <https://doi.org/10.1017/S0014479705002656><br>Sumberg et al. (2003) Agricultural Systems <https://doi.org/10.1016/S0308-521X(02)00153-1>]{.cite}
+
+::: notes
+Sumberg, Okali og Reece mener at den formelle forskningen bør gi delvis ferdige teknologier til bøndene så tidlig som mulig, og la bøndene gjøre dem ferdige på sine egne gårder. Hva slags teknologi det er, avgjør når og hvordan bøndene deltar. Atlin, Cooper og Bjørnstad brukte seleksjonsteori for å sammenligne formell og deltakende planteforedling, som svar på kritikken om at formelle programmer valgte for bred heller enn lokal tilpasning.
+:::
+
+## Indre og ytre validitet
+
+::: {.figside}
+![](../../assets/img/figures/02/desousa-2021-fig1.png){fig-alt="Forsøk på stasjoner (a) gir et grovt anbefalingskart for to sorter. Desentraliserte forsøk på gårder (b), kombinert med genomikk, klima og driftspraksis, gir et detaljert kart for fire sorter"}
+
+- Stasjonene kontrollerer støyen. Høy indre validitet, lav ytre validitet
+- På gårdene forklarer klima og driftspraksis resultatene
+- Anbefalinger som holder på bøndenes jorder
+:::
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>de Sousa et al. (2021) Communications Biology <https://doi.org/10.1038/s42003-021-02463-w><br>Suppe (1987) Agriculture and Human Values <https://doi.org/10.1007/BF01530497>]{.cite}
+
+::: notes
+Suppe, en vitenskapsfilosof som også drev gård, forklarte i 1987 hvorfor selv den beste forskningen på forsøksstasjoner ofte ikke lar seg bruke på virkelige gårder. Forsøk på stasjoner i fullstendig randomiserte blokker kontrollerer variasjonen, så sammenligningen holder innenfor stasjonen. Det er indre validitet. Men en håndfull stasjoner kan ikke representere bredden av gårder, så anbefalingen lar seg dårlig overføre og har grov romlig oppløsning, som i kartet med to sorter i panel a. Desentraliserte forsøk på gårder sprer små, blindede sett over mange gårder. Forskjeller i klima, jord og driftspraksis er ikke lenger støy. De blir forklaringsvariabler, noe som øker den ytre validiteten og gir det mer detaljerte kartet med fire sorter i panel b.
+:::
+
+## Vekt på ytre validitet {.figonly}
+
+![](../../assets/img/figures/02/reliability-validity-dartboards.nb.svg){.full-fig style="max-height: 540px" fig-alt="Fire blinker. Høy reliabilitet og lav validitet, lav reliabilitet og høy validitet (ringet inn), lav reliabilitet og lav validitet, høy reliabilitet og høy validitet"}
+
+[van Etten et al. (2023) PNAS <https://doi.org/10.1073/pnas.2205771120><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Nabateregga et al. (2025) European Journal of Agronomy <https://doi.org/10.1016/j.eja.2025.127730>]{.cite}
+
+## Folkets visdom {.figtext .crowd}
+
+::: {.fig}
+![](../../assets/img/figures/02/ox.png){fig-alt="Kobberstikk av en okse sett fra siden, vendt mot høyre"}
+:::
+
+::: {.right}
+![](../../assets/img/figures/02/wisdom-of-crowds-curve.svg){fig-alt="Klokkekurve over de gjettede vektene, fra omtrent 1050 til 1350 pund. En stiplet linje markerer gjennomsnittet av gjetningene og en heltrukket linje den faktiske vekten. De to linjene ligger nesten oppå hverandre"}
+
+:::: {.stats}
+
+::: {.stat}
+[1197]{.num}
+
+gjennomsnitt av 800 gjetninger
+:::
+
+::: {.stat}
+[1198]{.num}
+
+oksens faktiske vekt
+:::
+
+::::
+:::
+
+[Galton (1907) Vox populi. Nature 75, 450-451<br>Surowiecki (2005) The Wisdom of Crowds. Doubleday<br>Weller (2007) Field Methods <https://doi.org/10.1177/1525822X07303502>]{.cite}
+
+::: notes
+Teorien om kulturell konsensus gir den formelle siden av denne ideen. Den samler svarene fra mange personer, anslår hvor kompetent hver av dem er, og finner det felles svaret uten å kjenne det på forhånd. tricot gjør det samme med mange delvise rangeringer. Vektene er i pund, slik Galton oppga dem.
+:::
+
+## Hvor mange sjokolader er det i krukka? {.split}
+
+![](../../assets/img/photos/chocolate-jar.png){.half fig-alt="En glasskrukke med klipslokk, halvfull av sjokoladeegg i folie" style="object-fit: contain; left: 0; top: 50px; width: 800px; height: 800px"}
+
+::: {.right}
+
+::: {.card}
+[Gjett alene]{.ch}
+
+- Se på krukka, ingen prat
+- Send inn ett tall i skjemaet
+:::
+
+::: {.card .alt}
+[Gruppen spiller også]{.ch}
+
+- Vi tar gjennomsnittet av alle gjetningene
+- Slår gjennomsnittet de fleste av dere, deler rommet krukka
+:::
+
+:::
+
+[Foto: Kauê de Sousa]{.credit .left style="color: rgba(75,90,78,.6)"}
+
+[[Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/jar-wisdom-of-crowds.R)]{.cite}
+
+::: notes
+Fyll en gjennomsiktig krukke med sjokolader før økten og tell dem. Mellom 40 og 150 fungerer godt. Lag et Google-skjema med ett kortsvarspørsmål, hvor mange sjokolader er det i krukka, med svarvalidering satt til tall. Slå av sammendraget av svarene, slik at ingen ser de andre gjetningene. Skriv ut QR-koden til skjemaet og legg den ved krukka. Rett etter Galtons okse sender dere krukka rundt i rommet. Hver person sender inn én gjetning, alene og uten å snakke. Uten nettilgang, bruk papirlapper og skriv gjetningene inn i en CSV-fil med én kolonne kalt guess. Før lysbildet om videre læring, last ned svarene som CSV, kjør skriptet med antallet i krukka, vis figuren og åpne krukka. Rommet deler krukka når gjennomsnittet slår de fleste gjetningene, så leken handler om gruppen og ikke om én vinner.
+:::
+
+## Hver tilnærming svarer på et annet spørsmål
+
+| Tilnærming | Hvor | Hvem bestemmer | Styrke | Begrensning |
+|---|---|---|---|---|
+| På stasjonen (RCBD) | Få stasjoner | Forskere | Indre validitet | Lav ytre validitet |
+| Fra bonde til bonde, PVS | Få steder | Bønder ved et besøk | Bønder med i utformingen | Et øyeblikksbilde av sesongen |
+| Desentralisert (MTB, tricot) | Mange gårder | Bønder hele sesongen | Virkelige forhold | Mange små ruter med mye støy |
+
+[Lav reliabilitet per gård, høy reliabilitet samlet.]{.lead}
+
+[Kool et al. (2020) Experimental Agriculture <https://doi.org/10.1017/S0014479720000174><br>Steinke et al. (2017) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-017-0441-y><br>Witcombe et al. (1996) Experimental Agriculture <https://doi.org/10.1017/S0014479700001526>]{.cite}
+
+## Videre læring
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 1. Landbruksforsøk](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view)**<br>[Variasjon, validitet, gjentak og randomisering]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Modul 2. Medvirkning i planteforedling](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view)**<br>[Bøndenes egne forsøk, PVS, mor- og baby-forsøk]{.muted}
+:::
+
+::: {.res .book}
+[Bok (EN)]{.kind} **[Chase et al. (2026) Product testing with users in agriculture and food](https://learn.climmob.net)**<br>[Kapittel 1]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}
