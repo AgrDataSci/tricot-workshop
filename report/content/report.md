@@ -3,7 +3,7 @@
 ## Key highlights
 
 - **One framework for ten years of teaching.** The materials organise about ten years of tricot teaching at the University of Inland Norway and Bioversity International into one workshop and one course.
-- **25 sessions, about 15 hours.** The sessions run in five parts, from the problem users report to an experimental design, a data plan and the analysis of tricot data, with 303 slides and speaker notes.
+- **25 sessions, about 15 hours.** The sessions run in five parts, from the problem users report to an experimental design, a data plan and the analysis of tricot data, with 305 slides and speaker notes.
 - **Six languages.** Every session exists in English, French, Spanish, Portuguese, Swahili and Norwegian Bokmål.
 - **Open and living.** Text, slides and code are under CC BY 4.0 on GitHub, where the materials improve after each workshop. This paper is a fixed description of them.
 - **Ready for credits.** The same sessions run as a master's or PhD course, with learning outcomes, assessment and literature.
@@ -34,15 +34,15 @@ The workshop treats product testing with users as a design process. Teams bring 
 
 ### Sessions and support
 
-Each session is a slide deck with speaker notes, 303 slides in all, and the sessions add up to about 15 hours. Beside the slides, the materials hold a self-study guide for before the workshop, a facilitation guide, an example agenda, a course description, worksheets and guides for the two working group sessions, a glossary and a template for certificates of completion. Live exercises run in the room, such as a tasting, a guessing game with a jar of chocolates and a small tricot trial with six jars, with the scripts that analyse what participants answer.
+Each session is a slide deck with speaker notes, 305 slides in all, and the sessions add up to about 15 hours. Beside the slides, the materials hold a self-study guide for before the workshop, a facilitation guide, an example agenda, a course description, worksheets and guides for the two working group sessions, a glossary and a template for certificates of completion. Live exercises run in the room, such as a tasting, a guessing game with a jar of chocolates, a small tricot trial with six jars and a simulated bean trial that participants record on a trial platform and analyse later in the workshop, with the scripts that analyse what participants answer.
 
 ### Languages
 
-English is the source. French, Spanish, Portuguese, Swahili and Norwegian Bokmål translations cover every session, with translated figures and a shared glossary. A script tracks which translation follows the latest English text, and only people who know the language and the context mark a translation as reviewed.
+English is the source. French, Spanish, Portuguese, Swahili and Norwegian Bokmål translations cover every session, with translated figures and a shared glossary. The Norwegian version serves farmers, extension officers and students in Norway and Sweden. A script tracks which translation follows the latest English text, and only people who know the language and the context mark a translation as reviewed.
 
 ### Photos and figures
 
-The 192 photos show farmers, trials and workshops in Africa, Asia, Latin America and Europe. Each carries its credit on the slide that shows it and in a photo register. The repository keeps 19 scripts that draw the figures and the exercise materials and check the translations, so every figure can be redrawn or translated.
+The 192 photos show farmers, trials and workshops in Africa, Asia, Latin America and Europe. Each carries its credit on the slide that shows it and in a photo register. The repository keeps 21 scripts that draw the figures and the exercise materials and check the translations, so every figure can be redrawn or translated.
 
 ## How to use the materials
 
