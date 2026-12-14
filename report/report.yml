@@ -28,10 +28,11 @@ institutions:
 contacts:         # the back cover. The address maniva already publishes
   - {name: "Kauê de Sousa", institution: "Bioversity International", email: "k.desousa@cgiar.org"}
 
-logos:            # ids of logos/registry.json in maniva-reports, chosen by Kauê de Sousa (14 December 2026)
+logos:            # ids of logos/registry.json in maniva-reports, chosen by Kauê de Sousa (14 December 2026), IITA added the same day
   - cgiar
   - alliance-bioversity-ciat
   - inn-vertical
+  - iita
 
 highlights: []
 
