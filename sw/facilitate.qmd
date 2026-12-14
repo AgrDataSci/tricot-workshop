@@ -1,7 +1,7 @@
 ---
 title: "Kuendesha warsha"
 source: facilitate.qmd
-source-commit: dfd0273
+source-commit: d1662cf
 translation: draft
 ---
 
@@ -55,6 +55,7 @@ Chapisha [mwongozo na karatasi ya kazi ya Vikundi vya kazi I](../guides/working-
 - Tengeneza mradi wa mafunzo wa ClimMob kwa mazoezi
 - Jaza chupa ya kuona ndani kwa chokoleti na uzihesabu, na utengeneze Google Form yenye swali moja kwa makisio, kwa hekima ya umati katika kipindi 02
 - Andaa chupa sita zenye namba na idadi tofauti za chokoleti na uchapishe kadi kwa `script/jar-tricot.R`, kwa tricot ya chupa katika kipindi 03
+- Chapisha kadi za jaribio la maharage kwa `script/bean-trial.R` na upakie vifurushi vyake kwenye mradi wa mafunzo wa ClimMob, kwa jaribio ndani ya sanduku la vipindi 15, 16 na 22 hadi 24
 - Hakikisha kila timu ina simu yenye ODK Collect
 - Badilisha data za mfano kwa data za nchi mwenyeji, pale zilipo
 

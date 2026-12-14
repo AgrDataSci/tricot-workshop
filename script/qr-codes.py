@@ -1,6 +1,6 @@
 """Draw the QR codes of the thank-you slide, one per language, each to the home page of that language.
 
-assets/img/qr/site-en.svg, site-fr.svg, site-es.svg, site-pt.svg, site-sw.svg
+assets/img/qr/site-en.svg, site-fr.svg, site-es.svg, site-pt.svg, site-sw.svg, site-nb.svg
 
 Run from the repository root after the site moves to another address:
     python3 script/qr-codes.py
@@ -12,7 +12,7 @@ import qrcode
 import qrcode.image.svg
 
 SITE = "https://agrdatasci.github.io/tricot-workshop/"
-LANGS = {"en": "", "fr": "fr/", "es": "es/", "pt": "pt/", "sw": "sw/"}
+LANGS = {"en": "", "fr": "fr/", "es": "es/", "pt": "pt/", "sw": "sw/", "nb": "nb/"}
 INK = "#34512f"  # dark green of the slides, dark enough to scan
 
 os.makedirs("assets/img/qr", exist_ok=True)

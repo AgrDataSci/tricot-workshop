@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/07-analytics-behind-tricot.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: draft
 ---
 
@@ -18,7 +18,7 @@ translation: draft
 ::: {.card}
 [Data chache, muktadha mwingi]{.ch}
 
-- Netflix haikuombi kutathmini filamu zake zote
+- Huduma ya filamu mtandaoni haikuombi kutathmini filamu zake zote
 - Tathmini chache, pamoja na data na muktadha wa mtumiaji
 - Thamani iko kwenye data zilizounganishwa
 :::
@@ -39,10 +39,10 @@ translation: draft
 
 :::
 
-[Koren et al. (2009) Computer <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+[Koren et al. (2009) Computer, on the Netflix Prize <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio la kituoni. Mifumo ya mapendekezo, kama ule wa Netflix Prize, hujifunza kutoka tathmini chache kwa kila mtu, si kwa kila mtu kutathmini kila kitu. Thamani yake inatokana na kuunganisha data, yaani tathmini pamoja na kile watu wanachotazama, wao ni nani na lini (Koren et al. 2009). tricot hufanya kazi vivyo hivyo, kwa chaguo tatu kwa kila shamba. Thamani iko kwenye data zilizounganishwa. Katika tricot, upangaji huunganishwa na data za hali ya hewa, za kijamii na kiuchumi, na za uzalishaji wa mbegu. Miti ya Plackett-Luce hugawa wakulima kwa hali ya hewa au sifa za kaya, na pladmm() huunda modeli ya thamani ya chaguo kutokana na sifa zake au data za kijenomu. Kwa pamoja, vishamba 12,409 vilivyosimamiwa na wakulima vilitoa mapendekezo ya aina tofauti na yale ya awali (van Etten et al. 2019). Umakini bado ni muhimu, lakini katika usanifu, sampuli na uaminifu kuhusu kutokuwa na uhakika, si katika kizingiti kimoja. Wanasayansi zaidi ya 800 walitia saini wito wa kuacha umuhimu wa kitakwimu kama mstari wa kugawa (Amrhein et al. 2019). Kipimo kinachohesabika ni upokeaji. Katika nchi zinazoendelea wakulima mara nyingi hulima aina za zamani, na uzalishaji wa mbegu na mifumo ya mbegu inapaswa kulenga aina zilizotengenezwa katika miaka kumi iliyopita (Atlin et al. 2017).
+tricot ni tathmini ya watumiaji, karibu zaidi na utafiti wa soko kuliko jaribio la kituoni. Mifumo ya mapendekezo ya huduma za filamu mtandaoni hujifunza kutoka tathmini chache kwa kila mtu, si kwa kila mtu kutathmini kila kitu. Thamani yake inatokana na kuunganisha data, yaani tathmini pamoja na kile watu wanachotazama, wao ni nani na lini (Koren et al. 2009). tricot hufanya kazi vivyo hivyo, kwa chaguo tatu kwa kila shamba. Thamani iko kwenye data zilizounganishwa. Katika tricot, upangaji huunganishwa na data za hali ya hewa, za kijamii na kiuchumi, na za uzalishaji wa mbegu. Miti ya Plackett-Luce hugawa wakulima kwa hali ya hewa au sifa za kaya, na pladmm() huunda modeli ya thamani ya chaguo kutokana na sifa zake au data za kijenomu. Kwa pamoja, vishamba 12,409 vilivyosimamiwa na wakulima vilitoa mapendekezo ya aina tofauti na yale ya awali (van Etten et al. 2019). Umakini bado ni muhimu, lakini katika usanifu, sampuli na uaminifu kuhusu kutokuwa na uhakika, si katika kizingiti kimoja. Wanasayansi zaidi ya 800 walitia saini wito wa kuacha umuhimu wa kitakwimu kama mstari wa kugawa (Amrhein et al. 2019). Kipimo kinachohesabika ni upokeaji. Katika nchi zinazoendelea wakulima mara nyingi hulima aina za zamani, na uzalishaji wa mbegu na mifumo ya mbegu inapaswa kulenga aina zilizotengenezwa katika miaka kumi iliyopita (Atlin et al. 2017).
 :::
 
 

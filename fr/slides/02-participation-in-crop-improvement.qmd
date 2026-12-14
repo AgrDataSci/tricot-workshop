@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photos : Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: draft
 ---
 
@@ -98,27 +98,14 @@ Le package R gosset porte son nom. De Fisher nous retenons les comparaisons équ
 
 ::::: {.right}
 - ~17 ans pour 30 % d'adoption des nouvelles variétés de sorgho
-
-:::: {.phones}
-::: {}
-![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
-
-[iPhone 3G<br>2008]{.phone-cap}
-:::
-
-::: {}
-![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
-
-[iPhone 17 Pro<br>2025]{.phone-cap}
-:::
-::::
+- Objectif : des variétés de moins de 10 ans dans les champs
 :::::
 :::
 
 [Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-Atlin et ses collègues soutiennent que la sélection et les systèmes semenciers pour les petits producteurs devraient viser à ce que les agriculteurs cultivent des variétés créées au cours des dix dernières années. De vieilles variétés dans les champs exposent les agriculteurs au changement climatique (Atlin et al. 2017).
+Atlin et ses collègues soutiennent que la sélection et les systèmes semenciers pour les petits producteurs devraient viser à ce que les agriculteurs cultivent des variétés créées au cours des dix dernières années. De vieilles variétés dans les champs exposent les agriculteurs au changement climatique (Atlin et al. 2017). Pour illustrer, comparez avec un objet que le public connaît et qui a beaucoup changé en 17 ans, comme les téléphones de 2008 à 2025.
 :::
 
 ## Défi 2 : la participation active des agriculteurs

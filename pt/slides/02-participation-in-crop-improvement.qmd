@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Fotos: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: reviewed
 ---
 
@@ -98,27 +98,14 @@ O pacote R gosset leva o nome dele. De Fisher tiramos as comparações justas, d
 
 ::::: {.right}
 - ~17 anos para 30% de adoção de novas variedades de sorgo
-
-:::: {.phones}
-::: {}
-![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
-
-[iPhone 3G<br>2008]{.phone-cap}
-:::
-
-::: {}
-![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
-
-[iPhone 17 Pro<br>2025]{.phone-cap}
-:::
-::::
+- Meta: variedades com menos de 10 anos no campo
 :::::
 :::
 
 [Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-Atlin e colegas defendem que o melhoramento e os sistemas de sementes para pequenos produtores deveriam buscar que os agricultores plantem variedades desenvolvidas nos últimos dez anos. Variedades antigas no campo deixam os agricultores expostos à mudança do clima (Atlin et al. 2017).
+Atlin e colegas defendem que o melhoramento e os sistemas de sementes para pequenos produtores deveriam buscar que os agricultores plantem variedades desenvolvidas nos últimos dez anos. Variedades antigas no campo deixam os agricultores expostos à mudança do clima (Atlin et al. 2017). Para ilustrar, compare com algo que o público conheça e que mudou muito em 17 anos, como os celulares de 2008 a 2025.
 :::
 
 ## Desafio 2: a participação ativa dos agricultores

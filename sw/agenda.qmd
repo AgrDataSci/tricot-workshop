@@ -2,7 +2,7 @@
 title: "Ratiba ya mfano"
 subtitle: "Mahali, kuanzia DD/MM hadi DD/MM YYYY, Mji, Nchi"
 source: agenda.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: draft
 ---
 

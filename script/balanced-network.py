@@ -43,6 +43,9 @@ LABELS = {
     'sw': {'option': 'Chaguo linalojaribiwa', 'embedded': 'Vigezo ndani ya usanifu', 'embedded_sub': 'Chaguo 9, vigezo 3 kati yake, kila chaguo katika mashamba 3',
            'check': 'Kigezo', 'balanced': 'Uwiano sawa', 'balanced_sub': 'Mashamba 9, kigezo na kila chaguo katika 3',
            'every': 'Kigezo katika kila shamba', 'every_sub': 'Kigezo katika mashamba 9, chaguo nyingine katika 2 au 3'},
+    'nb': {'option': 'Testet alternativ', 'embedded': 'Målesorter bygget inn i designet', 'embedded_sub': '9 alternativer, 3 av dem målesorter, hvert alternativ på 3 gårder',
+           'check': 'Målesort', 'balanced': 'Balansert', 'balanced_sub': '9 gårder, målesorten og hvert alternativ på 3',
+           'every': 'Målesort på hver gård', 'every_sub': 'Målesorten på 9 gårder, de andre alternativene på 2 eller 3'},
 }
 
 opts = list('ABCDEFGHI')

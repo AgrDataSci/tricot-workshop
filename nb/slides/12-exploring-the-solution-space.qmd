@@ -1,0 +1,186 @@
+---
+title: "Utforske løsningsrommet"
+description: "Kartlegg alternativer i fire kategorier, velg egenskaper og skriv forskningsspørsmålet, i arbeidsgrupper II"
+source: slides/12-exploring-the-solution-space.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/laos-workshop-web.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/ecuador-workshop-02.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Kartlegg alternativene sammen.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## Fire kategorier for ett problem
+
+::: {.cards .two}
+
+::: {.card}
+[Sorter]{.ch}
+
+Foredling, såvare
+:::
+
+::: {.card}
+[Driftspraksis]{.ch}
+
+Planteavstand, fruktbarhet, trær
+:::
+
+::: {.card}
+[Etter innhøsting]{.ch}
+
+Tørking, lagring, matlaging
+:::
+
+::: {.card}
+[Marked]{.ch}
+
+Kjøpere, priser, såvaresystemer
+:::
+
+:::
+
+[Meynard et al. (2012) Farming Systems Research into the 21st Century <https://doi.org/10.1007/978-94-007-4503-2_18><br>Ronner et al. (2019) Agricultural Systems <https://doi.org/10.1016/j.agsy.2019.05.003>]{.cite}
+
+::: notes
+Meynard og kolleger gjennomgår hvordan man kan utforme driftssystemer sammen med bønder, enten fra bunnen av eller steg for steg. Ronner og kolleger utformet en kurv av alternativer for klatrebønner sammen med bønder i Uganda over tre runder med demonstrasjon, vurdering og ny utforming. Bøndenes vurderinger fulgte ikke alltid avlingen, fordi bøndene vurderte etter flere kriterier.
+:::
+
+## Oppgaven (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Formuler problemet på nytt
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Kartlegg og ranger alternativene
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Egenskaper bøndene kan vurdere
+:::
+
+::: {.step}
+[15 min]{.chev}
+
+Forskningsspørsmål
+:::
+
+:::
+
+[[Gruppeveiledning og arbeidsark (PDF)](../../guides/working-groups-II.nb.pdf)]{.lead}
+
+## Egenskaper og G×E
+
+::: {.cards}
+
+::: {.card}
+[Endrer seg ofte]{.ch}
+
+- Tørke og varme
+- Sykdommer
+- Modning
+- Avling
+:::
+
+::: {.card .alt}
+[Ofte stabile]{.ch}
+
+- Farge
+- Frøstørrelse
+- Smak
+- Salgbarhet
+:::
+
+:::
+
+## Ikke foredle for alle segmenter
+
+::: {.cards}
+
+::: {.card}
+[Kartlegg]{.ch}
+
+Bønder, foredlere, handelsfolk og forbrukere av veksten
+:::
+
+::: {.card}
+[Velg]{.ch}
+
+Segmentene som betyr mest for effekten
+:::
+
+::: {.card}
+[Følg med]{.ch}
+
+Egenskapene andre segmenter ikke kan miste
+:::
+
+:::
+
+[Ett foredlingsprogram kan ikke tjene alle segmenter.]{.lead}
+
+[McGuire et al. (2024) Agricultural Systems <https://doi.org/10.1016/j.agsy.2024.103866>]{.cite}
+
+::: notes
+GenderUp, fra McGuire, Leeuwis, Rietveld og Teeken, hjelper team med å finne kjønnsforskjeller og andre sosiale forskjeller blant brukerne av en innovasjon og forutse utilsiktede følger for hver gruppe. I kassava kan en høytytende og sykdomsresistent sort passe markedet, mens kvinner som lager gari, også trenger at roten er lett å skrelle, gir en lys masse og et høyt utbytte av gari. Kartlegg brukerne, velg segmentene programmet skal tjene, og behold de kritiske egenskapene til de andre som terskler.
+:::
+
+## Utkast til produktprofil
+
+| Egenskap | Nødvendig eller fint å ha | Referanse | Mål |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
+::: {.callout}
+**Forskningsspørsmål** hvilke alternativer foretrekker [brukere] for [egenskaper] i [soner]?
+:::
+
+[Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275><br>Orr et al. (2021) G+ customer profile tool <https://hdl.handle.net/10568/113190><br>Ashby and Polar (2021) G+ product profile query tool <https://hdl.handle.net/10568/113191>]{.cite}
+
+::: notes
+Ragot, Bonierbale og Weltzien beskriver veien fra etterspørsel i markedet til produktprofiler, prioriteringer i foredlingen og beslutninger i foredlingen. G+-verktøyene fra CGIAR Gender and Breeding Initiative hjelper team med først å beskrive kundesegmentet, og så sjekke hver egenskap i profilen for effekten på kvinner og menn.
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vil du ha støtte til å skrive forskningsspørsmålet? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang.
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

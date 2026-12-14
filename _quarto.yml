@@ -20,6 +20,8 @@ project:
     - pt/slides/*.qmd
     - sw/*.qmd
     - sw/slides/*.qmd
+    - nb/*.qmd
+    - nb/slides/*.qmd
 
 website:
   title: "Experimental Design Workshop"

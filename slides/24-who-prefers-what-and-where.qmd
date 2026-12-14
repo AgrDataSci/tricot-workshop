@@ -275,6 +275,22 @@ The use case runs alpha 0.01, the conservative choice for data sets above about 
 Climate splits the farms, but it does not prove that climate is the cause. Climate goes with soils, management and who the farmers are. Before applying a result to a new site, check that the site falls within the climate the trial covered. The use case flags target sites outside the observed range of any index, or far from the combinations observed.
 :::
 
+## The room's own trial
+
+::: {.figside}
+![](../assets/img/figures/24/bean-trial.png){fig-alt="Log-worth of eight bean varieties for four traits, on irrigated and rainfed farms, from simulated answers of 30 participants, next to the true worth"}
+
+- Two kinds of farm, irrigated and rainfed
+- Fit the tree on the farm type. Does it split?
+- Open truth.csv and compare
+:::
+
+[Simulated answers of 30 participants · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Download the answers from the training project, rename the columns as the script header says, and run the script with analyse. The filled dots are the estimates from the answers and the open circles the true worth. With about 30 participants the tree usually splits irrigated from rainfed farms. A smaller room may not find the split, which shows why the number of participants matters.
+:::
+
 ## Hands-on {.split}
 
 ![](../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Farmers and staff in a discussion circle, Ecuador"}

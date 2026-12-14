@@ -1,0 +1,389 @@
+---
+title: "Fra resultater til beslutninger"
+description: "Jordnøtter i Tanzania, fra bøndenes rangeringer til beslutninger om foredling, såvaresystem og oppskalering"
+source: slides/09-from-results-to-decisions.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/groundnut-varieties-pots.jpg
+  data-background-size: cover
+  data-background-position: "center 55%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/bean-seed-lot-selection.jpg" background-size="cover" background-position="center 55%" .photo}
+
+[Fra rangeringer til anbefalinger, for foredling, såvaresystemer og oppskalering.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## Én kjede, fra etterspørsel i markedet til godkjente sorter
+
+::: {.flow}
+
+::: {.step}
+[Marked]{.chev}
+
+Undersøkelser blant handelsfolk og bønder, 2023
+:::
+
+::: {.step}
+[Profiler]{.chev}
+
+GloMIP tidlig brun, middels rød, middels brun
+:::
+
+::: {.step}
+[Testing]{.chev}
+
+tricot, 1186 bønder, fem sesonger
+:::
+
+::: {.step}
+[Beslutninger]{.chev}
+
+TARIKA 1 og 2 godkjent, såvare per sone
+:::
+
+:::
+
+[Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773><br>Daudi et al. (2026) Food and Energy Security <https://doi.org/10.1002/fes3.70228><br>Ragot et al. (2018) From market demand to breeding decisions. GBI Working Paper 2 <https://hdl.handle.net/10568/91275>]{.cite}
+
+::: notes
+Tan er en lys brun frøfarge, her kalt brun.
+:::
+
+## Fem sjekker mellom en rangering og en beslutning {.numbered-list}
+
+1. **Design.** Hvilke ledd, hvilken målesort, hvor mange bønder?
+2. **Slå målesorten.** Foretrekker bøndene den framfor sorten de dyrker?
+3. **Drivkrefter.** Hvilke egenskaper flytter helhetsvalget?
+4. **Holder det.** Samme rangering på tvers av sesonger og soner?
+5. **Profilporten.** Oppfyller den produktprofilen?
+
+[Egesi et al. (2024) Frontiers in Sustainable Food Systems <https://doi.org/10.3389/fsufs.2024.1322562>]{.cite}
+
+::: notes
+De fem sjekkene virker som beslutningsportene Egesi og kolleger beskriver for foredlingsprogrammer for kassava i Afrika sør for Sahara. Ved hver port går en kandidat videre, går tilbake eller stopper, og belegget for avgjørelsen skrives ned.
+:::
+
+## TARIs forsøk med jordnøtter, fem sesonger {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/map-zones.svg){fig-alt="Kart over Tanzania med agroøkologiske soner og bøndene som rangerte helhetsinntrykket i hver sesong, 2021 til 2024-25"}
+:::
+
+::: {.right}
+
+::: {.stats}
+
+::: {.stat}
+[1186]{.num}
+
+bønder rangerte helhetsinntrykket
+:::
+
+::: {.stat}
+[56]{.num}
+
+genotyper, Mnanje 2009 som målesort
+:::
+
+::: {.stat}
+[16]{.num}
+
+regioner i sonene TARI bruker
+:::
+
+::: {.stat}
+[4]{.num}
+
+soner med 100 eller flere bønder
+:::
+
+:::
+
+
+:::
+
+[[Kart](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/other-language/map_groundnut_tanzania.py)<br>Data fra TARI (Happy Daudi og Joachim Madeni) i tricot-data, CC0, <https://doi.org/10.5281/zenodo.17112491>]{.cite}
+
+::: notes
+Central (Dodoma, Tabora), Southern highlands (Songwe, Katavi, Iringa), Southern (Mtwara, Ruvuma, Lindi) og Western (Kigoma, Shinyanga, Simiyu). Bønder som rangerte helhetsinntrykket per sesong: 2021 (137), 2021-22 (153), 2022-23 (350), 2023-24 (306), 2024-25 (240). Åtte har ingen publiserte koordinater, så 1178 punkter vises. Bare 2024-25 registrerer regionen. Tidligere steder får regionen til det nærmeste stedet med registrert region. Lake (74 bønder) og Eastern (17) er for små til å analyseres alene. Regioner utenfor TARIs tabell får sin vanlige sone på kartet. Andre publiserte sonekart grupperer noen regioner annerledes, for eksempel Tabora i Western. Sonenavnene står på engelsk, slik TARI bruker dem, også i figurene.
+:::
+
+## Fire nye sorter er med i forsøkene
+
+::: {.cards}
+
+::: {.card}
+[Naliendele 2016]{.ch}
+
+Toleranse mot skadedyr og sykdommer. Testet fra 2022-23.
+:::
+
+::: {.card}
+[Tanzanut 2016]{.ch}
+
+Produktkvalitet. Testet fra 2022-23.
+:::
+
+::: {.card}
+[TARIKA 1 og 2]{.ch}
+
+Toleranse mot rust og avling, brune frø, 110 til 115 dager. Testet i 2021 og 2024-25.
+:::
+
+:::
+
+[Hvor, og for hvilke egenskaper, rangerer bøndene hver av dem høyest?]{.lead}
+
+## Helhetsinntrykk mot Mnanje 2009 {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/reliability-pooled.svg){fig-alt="Sannsynligheten for at bøndene foretrekker hvert ledd framfor Mnanje 2009, fem sesonger"}
+:::
+
+::: {.right}
+**TARIKA 2** foretrekkes framfor Mnanje 2009 i 62 % av tilfellene (58 bønder).
+
+**Naliendele 2016** 58 % (128 bønder).
+
+**Tanzanut 2016** og **TARIKA 1** er like gode samlet. Styrkene deres viser seg per egenskap og per sone.
+:::
+
+[Trinn 2 · gosset::reliability(), ledd rangert av 50 eller flere bønder, blått klart over, rødt klart under (1 SE)<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figur](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
+
+::: notes
+Mnanje 2009 er en krevende målesort. Mange linjer i foredlingen rangeres under den, som ventet før godkjenning. R-skriptet er fasiten, og Python-oversettelsen er kontrollert mot det. Figurene er tegnet fra den kontrollerte Python-oversettelsen, som stemmer med R innenfor 1e-8, standardfeilene medregnet.
+:::
+
+## Bøndene velger etter farge, marked og frøstørrelse {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/kendall-tau.svg){fig-alt="Kendalls tau mellom hver egenskap og helhetsinntrykket"}
+:::
+
+::: {.right}
+**Frøfarge** (0,69), **salgbarhet** (0,66) og **frøstørrelse** (0,62) ligger først.
+
+**Avling** følger etter (0,45).
+
+**Sykdomsresistens** (0,13) flytter knapt helhetsvalget.
+:::
+
+[Trinn 3 · gosset::kendallTau() med helhetsinntrykket, 492 til 1135 bønder per egenskap<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figur](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
+
+::: notes
+Belgavling, oljeinnhold og avling av ris (plantetopper) følger etter avlingen. Vekstkraft (0,12) flytter heller knapt helhetsvalget. Daudi et al. (2026) <https://doi.org/10.1002/fes3.70228> og markedsrapporten, Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773>, fant det samme.
+:::
+
+## Hver sort har sin sone {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/09/zones.svg){fig-alt="Sannsynligheten for å bli foretrukket framfor Mnanje 2009 per sone for de fire nye sortene"}
+:::
+
+::: {.right}
+**Central** Alle fire nye sorter slår Mnanje 2009, TARIKA 2 med 0,88, TARIKA 1 med 0,72.
+
+**Southern highlands** Naliendele 2016 ligger først (0,66).
+
+**Southern** Mnanje 2009 er fortsatt sorten å slå.
+:::
+
+[Trinn 4 · Plackett-Luce per sone, fem sesonger<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figur](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
+
+::: notes
+Bønder per sone: Southern highlands 340, Central 318, Southern 283, Western 146. Western-sonen har for få bønder per sort til å trekke en konklusjon. Et Plackett-Luce-tre på sesong og sone finner ennå ingen signifikant deling, så les sonene som et spor som må bekreftes.
+:::
+
+## TARIKA 1 (ICGV-SM 16592)
+
+| Egenskap | Foretrukket framfor Mnanje 2009 | Bønder |
+|---|---|---|
+| Modning | 0,64 | 82 |
+| Sykdomsresistens | 0,60 | 88 |
+| Kornavling | 0,56 | 82 |
+| Helhetsinntrykk | 0,49 | 85 |
+| Frøstørrelse | 0,39 | 80 |
+
+[Central-sonen 0,72 samlet. Sykdomsresistens ligger først i vest (0,88) og sør (0,67).]{.lead}
+
+[Sannsynligheten for å bli foretrukket framfor Mnanje 2009. Standardfeil 0,04 til 0,05 samlet]{.cite}
+
+## TARIKA 2 (ICGV-SM 16593)
+
+| Egenskap | Foretrukket framfor Mnanje 2009 | Bønder |
+|---|---|---|
+| Helhetsinntrykk | 0,62 | 58 |
+| Salgbarhet | 0,62 | 59 |
+| Sykdomsresistens | 0,61 | 74 |
+| Frøfarge | 0,55 | 59 |
+| Frøstørrelse | 0,41 | 59 |
+
+[Central-sonen 0,88 samlet, på farge (0,79) og salgbarhet (0,74).]{.lead}
+
+[Sannsynligheten for å bli foretrukket framfor Mnanje 2009. Standardfeil 0,04 til 0,05 samlet]{.cite}
+
+## Markedsinformasjonen peker samme vei
+
+|  | Segment | Andel av handelen | Hovedområde | Prioriteringer |
+|---|---|---|---|---|
+| ![](../../assets/img/photos/groundnut-kernels-small-tan.jpg){.thumb fig-alt="Små brune frø"} | Små til middels brune | over 45 % | Lake og Central | olje til peanøttsmør |
+| ![](../../assets/img/photos/groundnut-kernels-large-tan.jpg){.thumb fig-alt="Store brune frø"} | Store brune | over 20 % | Southern highlands | stor størrelse |
+| ![](../../assets/img/photos/groundnut-kernels-large-red.jpg){.thumb fig-alt="Store røde frø"} | Store røde | under 20 % | | størrelse, smak |
+
+[TARIKA 1 og 2 er små brune. Bøndene foretrekker dem mest i Central, der det største segmentet hører hjemme.]{.lead}
+
+[Rutsaert et al. (2023) Market Intelligence Insights for Groundnut Breeding and Seed Systems in Tanzania. CIMMYT <https://hdl.handle.net/10883/22773><br>Ojwang et al. (2023) Frontiers in Plant Science <https://doi.org/10.3389/fpls.2023.1105079><br>Bilder fra den samme rapporten]{.cite}
+
+::: notes
+Segmentene kommer fra 300 handelsfolk og 1100 bønder. Små til middels brune modner tidlig, store brune er middels tidlige. I Southern highlands, der store brune dominerer, rangeres de småfrøede TARIKA-sortene lavere samlet, slik segmentene forutsier. Over 70 % av bøndene lar planterestene ligge igjen som dekke, så avlingen av ris viser sannsynligvis plantenes biomasse mer enn et marked for fôr.
+:::
+
+## Profilen og bøndenes prioriteringer er ulike
+
+| Egenskap | Profil | Vekt i profilen | Bøndenes vekt |
+|---|---|---|---|
+| Avling og belgavling | Må forbedres | 0,16 | 0,22 |
+| Sykdomsresistens | Må forbedres | 0,16 | 0,03 |
+| Frøfarge | Må beholdes | 0,11 | 0,18 |
+| Frøstørrelse | Må beholdes | 0,11 | 0,16 |
+| Ris, olje, vekstkraft | Fint å ha | 0,16 | 0,22 |
+
+[GloMIP-profilene TPP00413, TPP00414, TPP00420 · bøndenes vekter fra Kendalls tau, hvert sett summerer til 1]{.cite}
+
+## Alle ledd viser avveininger mot profilen {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/09/index.svg){fig-alt="Seleksjonsindeks med profilens vekter og bøndenes vekter for hvert ledd"}
+:::
+
+::: {.right}
+**Siling** Et ledd flagges når bøndene rangerer det klart under målesorten på en egenskap profilen krever.
+
+**Frøstørrelse** er den vanligste avveiningen.
+
+**Naliendele 2016** ligger først blant de godkjente sortene på bøndenes indeks (0,53).
+:::
+
+[Trinn 5 · TPP00420 vist, de tre profilene gir samme siling. En siling med tricot, ikke et kriterium for godkjenning<br>[R](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/02-groundnut-tanzania.R) · [Python](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/does-this-variety-fit-the-product-profile/script/python/02-groundnut-tanzania.py) · [figur](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session09-figures-svg.py)]{.cite}
+
+::: notes
+Færre enn 50 bønder på en egenskap betyr ingen konklusjon. De fleste leddene har mindre frø enn Mnanje 2009. Det eneste flagget på Naliendele 2016 er senere modning enn bøndene foretrekker. TARIKA 2 foretrekkes samlet til tross for mindre frø.
+:::
+
+## Fra beleggene til tre beslutninger
+
+::: {.cards}
+
+::: {.card}
+[Foredling]{.ch}
+
+- Behold frøstørrelse og farge i seleksjonen
+- Spør om salgbarhet hører hjemme i profilen
+:::
+
+::: {.card}
+[Såvaresystemer]{.ch}
+
+- Naliendele 2016 og TARIKA 2 har bredest støtte
+- Tilpass såvaren til sonene som rangerer den høyest
+:::
+
+::: {.card}
+[Oppskalering]{.ch}
+
+- Central-sonen først for TARIKA 1 og 2
+- Flere bønder per sone neste sesong
+:::
+
+:::
+
+[Beslutningene følger av rangeringer, ikke av data om bruk eller marked]{.cite}
+
+## Den samme kjeden tjener genbanker og såvaresystemer
+
+::: {.trio}
+::: {}
+![](../../assets/img/photos/groundnut-tricot-plots.jpg){fig-alt="tricot-ruter med jordnøtter og nummererte merkelapper"}
+
+[Genbanker. Bønder siler innsamlinger]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-agro-dealer.jpg){fig-alt="Forhandler av innsatsvarer som viser fram såvare" style="object-position: center 75%;"}
+
+[Såvaresystemer. Hvilken sort som skal oppformeres hvor]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+::: {}
+![](../../assets/img/photos/groundnut-processor.jpg){fig-alt="Kvinne som foredler jordnøtter, ved siden av maskinen sin" style="object-position: 75% 30%;"}
+
+[Rådgivning. Budskapet for hver sone]{.cap}
+
+[Foto: Rutsaert et al. (2023), CIMMYT]{.credit-small}
+:::
+:::
+
+[Tall om tilgang til såvare fra Rutsaert et al. (2023) <https://hdl.handle.net/10883/22773><br>McGuire and Sperling (2016) Food Security <https://doi.org/10.1007/s12571-015-0528-8>]{.cite}
+
+::: notes
+Genbanker. Bøndene siler mange innsamlinger, hver rangert minst 10 ganger, og den beste fjerdedelen går til foredlerne, som med durumhvete i Etiopia (400 innsamlinger på stasjonen, deretter 100 på gårdene), bambarajordnøtt i Tanzania og fonio i Benin. Såvaresystemer. Ni av ti jordnøttbønder ville kjøpt såvare om den var tilgjengelig, men 61 % får den fra naboer og 31 % fra lokale markeder. I seks land og 40 vekster fant McGuire og Sperling at bøndene får 90,2 % av såvaren sin fra uformelle systemer, halvparten av den fra lokale markeder. Rådgivning. Rangeringene av egenskaper gir budskapet for hver sone, som sykdomsresistens for TARIKA 1 eller salgbarhet for TARIKA 2. Del resultatene med bøndene som gjennomførte forsøkene.
+:::
+
+## Fra beslutninger til bruk, i tall
+
+::: {.numbers}
+:::
+
+::: {.stats}
+::: {.stat}
+[64 %]{.num}
+
+av foredlingsprogrammene brukte tricot-data i beslutninger
+:::
+::: {.stat}
+[42 %]{.num}
+
+har tricot-protokoller i offisielle retningslinjer for foredling
+:::
+::: {.stat}
+[9 av 10]{.num}
+
+jordnøttbønder ville kjøpt såvare om den fantes, Tanzania
+:::
+:::
+
+[Belegg som når fram til beslutninger, og et marked for såvaren.]{.lead}
+
+[Howland et al. (2025) Report <https://hdl.handle.net/10568/181675><br>Rutsaert et al. (2023) CIMMYT <https://hdl.handle.net/10883/22773>]{.cite}
+
+::: notes
+Howland et al. (2025), en uavhengig evaluering av 1000FARMS med 195 svar på spørreundersøkelsen og 21 intervjuer i Etiopia, Ghana, Haiti og Uganda. 64 % er 91 av de 143 som svarte på det spørsmålet. 42 % er 82 av 195, og ytterligere 19 % vurderer det. Rutsaert et al. (2023), 485 jordnøttbønder i Dodoma og Shinyanga. De fleste får såvare fra naboer (61 %) og lokale markeder (31 %).
+:::
+
+## Bidragsytere {.credits}
+
+|  |  |
+|---|---|
+| Forfattere | Kauê de Sousa (Bioversity International), Happy Daudi (CIMMYT) |
+| Forsøk | TARIs jordnøttprogram, Naliendele (Happy Daudi, Joachim Madeni), bønder i 16 regioner |
+| Prosjekter | 1000FARMS og AVISA, videreført under Dryland Crops Program |
+| Data | tricot-data, CC0, doi.org/10.5281/zenodo.17112491 |
+| Profiler | GloMIP TPP00413, TPP00414, TPP00420, foredlingsteamet for jordnøtter i Øst- og Sør-Afrika |
+| Analyse | maniva, tricot-analysis-workflows, gosset og PlackettLuce, med Python-versjonene pygosset og pyPlackettLuce |
+| Sorter | TARIKA 1 = ICGV-SM 16592, TARIKA 2 = ICGV-SM 16593, fra ICRISATs genmateriale |
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

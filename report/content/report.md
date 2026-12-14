@@ -4,7 +4,7 @@
 
 - **One framework for ten years of teaching.** The materials organise about ten years of tricot teaching at the University of Inland Norway and Bioversity International into one workshop and one course.
 - **25 sessions, about 15 hours.** The sessions run in five parts, from the problem users report to an experimental design, a data plan and the analysis of tricot data, with 303 slides and speaker notes.
-- **Five languages.** Every session exists in English, French, Spanish, Portuguese and Swahili.
+- **Six languages.** Every session exists in English, French, Spanish, Portuguese, Swahili and Norwegian Bokmål.
 - **Open and living.** Text, slides and code are under CC BY 4.0 on GitHub, where the materials improve after each workshop. This paper is a fixed description of them.
 - **Ready for credits.** The same sessions run as a master's or PhD course, with learning outcomes, assessment and literature.
 
@@ -20,7 +20,7 @@ This paper describes the open materials of the Experimental Design Workshop, wha
 
 ## What the materials hold
 
-The workshop treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, decide where tricot fits, and leave with an experimental design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
+The workshop treats product testing with users as a design process. Teams bring their own case studies. They identify and frame the problem, explore how tricot can address it, and leave with an experimental design and a data plan. An optional track takes analysts and students from trial data to results they can defend, in R or Python.
 
 | Part | Sessions | Content |
 |---|---|---|
@@ -38,7 +38,7 @@ Each session is a slide deck with speaker notes, 303 slides in all, and the sess
 
 ### Languages
 
-English is the source. French, Spanish, Portuguese and Swahili translations cover every session, with translated figures and a shared glossary. A script tracks which translation follows the latest English text, and only people who know the language and the context mark a translation as reviewed.
+English is the source. French, Spanish, Portuguese, Swahili and Norwegian Bokmål translations cover every session, with translated figures and a shared glossary. A script tracks which translation follows the latest English text, and only people who know the language and the context mark a translation as reviewed.
 
 ### Photos and figures
 
@@ -63,7 +63,7 @@ The workshop is part of maniva, an open commons for agricultural research (de So
 
 ## Limitations and next steps
 
-The French and Swahili translations await review and will follow in a release patch. Anyone who knows the language and the context of the workshop can help, through the issues of the repository. The photos keep the rights of their photographers and are not covered by the licence of the text.
+The French, Swahili and Norwegian translations await review and will follow in a release patch. Anyone who knows the language and the context of the workshop can help, through the issues of the repository. The photos keep the rights of their photographers and are not covered by the licence of the text.
 
 ## References
 

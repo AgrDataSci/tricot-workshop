@@ -12,7 +12,7 @@ A file is "behind" when its source changed after source-commit.
 """
 import glob, re, subprocess
 
-LANGS = ['fr', 'es', 'pt', 'sw']
+LANGS = ['fr', 'es', 'pt', 'sw', 'nb']
 SOURCES = ['index.qmd'] + sorted(glob.glob('slides/[0-9]*.qmd'))
 
 

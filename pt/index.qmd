@@ -3,7 +3,7 @@ title: "Planejamento de experimentos agroalimentares com agricultores e consumid
 subtitle: "Uma oficina com a abordagem tricot"
 toc: false
 source: index.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: reviewed
 ---
 
@@ -14,7 +14,7 @@ translation: reviewed
 Tradução revisada. A versão em inglês é a referência. Os recursos externos marcados EN estão em inglês.
 :::
 
-Cada equipe traz seus próprios estudos de caso. Os participantes identificam e enquadram o problema, avaliam se o tricot é adequado e saem com um delineamento experimental e um plano de gestão de dados. O básico do tricot é aprendido [antes da oficina](prepare.qmd), para que o tempo de trabalho em conjunto seja dedicado aos estudos de caso.
+Cada equipe traz seus próprios estudos de caso. Os participantes identificam e enquadram o problema, exploram como o tricot pode abordá-lo e saem com um delineamento experimental e um plano de gestão de dados. O básico do tricot é aprendido [antes da oficina](prepare.qmd), para que o tempo de trabalho em conjunto seja dedicado aos estudos de caso.
 
 ::: {.phases}
 ::: {}

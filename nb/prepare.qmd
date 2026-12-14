@@ -1,0 +1,54 @@
+---
+title: "Før kurset"
+source: prepare.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+![](../assets/img/photos/benin-08.jpg){.hero fig-alt="Bønder i Benin"}
+[Foto: Neil Palmer]{.hero-credit}
+
+For å få mest mulig ut av kurset leser deltakerne håndboken og ser nettkurset på forhånd. I rommet forklarer vi begrepene og erfaringene, og bruker mesteparten av tiden på å utforme forsøket til hvert team.
+
+## Håndboken
+
+[Product testing with users in agriculture and food](https://learn.climmob.net) (EN) (Chase et al. 2026, [doi:10.5281/zenodo.20042955](https://doi.org/10.5281/zenodo.20042955)). Tretten kapitler følger de ti trinnene i et tricot-forsøk, med kalkulatorer for utvalgsstørrelse og såkornmengde, arbeidsprosedyrer for ulike vekster og budsjettmaler.
+
+## Nettkurset
+
+Sju korte moduler, på engelsk. Alle videoene ligger i [kursmappen](https://drive.google.com/drive/folders/1iNra6RALIpywZtV1mM4y_1Cd32cnSaoD) (EN).
+
+| Modul | Hva den dekker | Før økt |
+|---|---|---|
+| [Oversikt over kurset](https://drive.google.com/file/d/1fi_0SJmFnB-asTLZuWEL8d8pJdbU-ans/view) | Hvordan kurset er organisert | 01 |
+| [1. Landbruksforsøk](https://drive.google.com/file/d/1k0otcosuO5Vf1nAlpBAGYDp7mUKeIqPW/view) | Variasjon, validitet, gjentak og randomisering | 02 |
+| [2. Medvirkning i planteforedling](https://drive.google.com/file/d/1QM-CnZ3pzEYVlcUdtpz4tBFPa8_q1sQ5/view) | Bøndenes egne forsøk, deltakende sortsutvelgelse (PVS), mor- og baby-forsøk | 02 |
+| [3. tricot-metoden](https://drive.google.com/file/d/1sxV5kqv8j4tBtLXdtPnJpc17sJnLugyW/view) | Sammenligning av tre alternativer, ufullstendige blokker, ClimMob | 03 |
+| [4. Variasjon i deltakende planteforedling](https://drive.google.com/file/d/19xNVITKoELQB_YE61WzbItqjKT1TkG2L/view) | G×E×M, målmiljøer, gårdstyper | 11 |
+| [5. Å definere forsøkets mål](https://drive.google.com/file/d/1aC9d231NCru_s58AlWh-wIon5jTiTere/view) | Produktprofiler, forsøkstyper, utvalgsstørrelse | 11 |
+| [6. Etikk og dataflyt](https://drive.google.com/file/d/1-31ZipAEfi1UlM8_bHRQcEpfeUTDBhJP/view) | Samtykke, akkurat nok data, tilbakemelding til bøndene | 17 |
+| [7. FAIR-data og metadata](https://drive.google.com/file/d/1_sEuxNtDA8ha8nyRLdvGM_WJ8tVoNsg0/view) | Metadata, ontologier, arbeidsprosedyrer | 17 |
+
+## Casen deres
+
+Hvert team, per vekst og land, tar med en beskrivelse på én side.
+
+- Vekst og målområde
+- Målbrukere
+- Problemet slik bønder eller partnere har beskrevet det
+- Hva som er prøvd
+- Eksisterende data og partnere
+
+## Verktøyene deres
+
+- En konto på [climmob.net](https://climmob.net)
+- En telefon til datainnsamling, med ODK Collect på [Android](https://play.google.com/store/apps/details?id=org.odk.collect.android) eller [FormShare](https://apps.apple.com/app/id6790811013) på iPhone, eller en nettleser
+- En bærbar PC til de praktiske øktene
+
+## Programmet
+
+[Eksempelprogrammet](agenda.qmd) går gjennom alle øktene over fire dager. Tilpass det til sted, datoer og ansvarlige.
+
+## Sentrale begreper
+
+Korte forklaringer av begrepene som brukes i øktene, fra planteforedling til statistikk, finner du under [sentrale begreper](glossary.qmd), med lenker til Wikipedia.

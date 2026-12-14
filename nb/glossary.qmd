@@ -1,0 +1,57 @@
+---
+title: "Sentrale begreper"
+subtitle: "Korte forklaringer av begreper som brukes i øktene, med lenker til Wikipedia"
+source: glossary.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+Korte forklaringer av begreper som brukes i øktene, skrevet for dette kurset. Hver rad lenker til Wikipedia for mer. Lenkene går til den norske artikkelen der en slik finnes, ellers til den engelske, merket (EN). Forklaringene er skrevet med egne ord. Wikipedia-tekst er lisensiert under CC BY-SA, så den kopieres ikke inn i dette CC BY-materiellet.
+
+For tricot, ClimMob og maniva, se [ordlisten til maniva](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) (EN).
+
+## Forskning og medvirkning
+
+| Begrep | Betydning | Wikipedia |
+|---|---|---|
+| **folkeforskning** | Forskning der allmennheten deltar, som amatører eller ikke-profesjonelle forskere. På engelsk citizen science. | [Wikipedia](<https://en.wikipedia.org/wiki/Citizen_science>) (EN) |
+| **deltakende planteforedling** | Planteforedling der bønder er med på beslutningene og i forskningen på flere trinn. | [Wikipedia](<https://en.wikipedia.org/wiki/Plant_breeding#Participatory_plant_breeding>) (EN) |
+| **gratispassasjerproblemet** | Folk har nytte av en felles ressurs uten å bidra til den, så ressursen blir for liten. | [Wikipedia](<https://no.wikipedia.org/wiki/Gratispassasjerproblemet>) |
+
+## Planteforedling og agronomi
+
+| Begrep | Betydning | Wikipedia |
+|---|---|---|
+| **planteforedling** | Å endre den genetiske sammensetningen til en vekst slik at den møter folks behov, mest ved å velge ut og krysse planter. | [Wikipedia](<https://no.wikipedia.org/wiki/Planteforedling>) |
+| **landsort** | En tradisjonell sort, tilpasset lokale forhold, som bønder og ikke formelle foredlingsprogrammer har valgt ut og tatt vare på. | [Wikipedia](<https://no.wikipedia.org/wiki/Sort>) |
+| **genbank** | Et anlegg som bevarer det genetiske mangfoldet i kulturplanter og deres ville slektninger, ofte som frø lagret ved lav temperatur. I Norden er det NordGen. | [Wikipedia](<https://no.wikipedia.org/wiki/Nordgen>) · [Seed bank](<https://en.wikipedia.org/wiki/Seed_bank>) (EN) |
+| **samdyrking** | Å dyrke to eller flere vekster på samme areal samtidig. På engelsk intercropping. | [Wikipedia](<https://en.wikipedia.org/wiki/Intercropping>) (EN) |
+| **samspill mellom genotype og miljø (G×E)** | Sorter reagerer ulikt på miljøet, så rangeringen deres kan endre seg fra ett miljø til et annet. | [Wikipedia](<https://en.wikipedia.org/wiki/Gene%E2%80%93environment_interaction>) (EN) |
+
+## Forsøksdesign og statistikk
+
+| Begrep | Betydning | Wikipedia |
+|---|---|---|
+| **forsøksplanlegging** | Å planlegge en studie slik at effekten av det som endres kan måles rettferdig, gjennom randomisering, gjentak og blokkinndeling. | [Wikipedia](<https://en.wikipedia.org/wiki/Design_of_experiments>) (EN) · [Glossary of experimental design](<https://en.wikipedia.org/wiki/Glossary_of_experimental_design>) (EN) |
+| **blokkinndeling** | Å samle like forsøksenheter i blokker, slik at alternativene sammenlignes innenfor hver blokk. I tricot er hver gård en blokk. | [Wikipedia](<https://en.wikipedia.org/wiki/Blocking_%28statistics%29>) (EN) |
+| **balansert ufullstendig blokkforsøk** | Hver blokk inneholder bare noen av alternativene, og hvert par av alternativer forekommer sammen like ofte. | [Wikipedia](<https://en.wikipedia.org/wiki/Block_design>) (EN) |
+| **randomisering** | Å fordele alternativene på ruter eller gårder ved loddtrekning, slik at skjulte forskjeller ikke favoriserer noe alternativ. | [Wikipedia](<https://no.wikipedia.org/wiki/Randomisert_kontrollert_studie>) · [Random assignment](<https://en.wikipedia.org/wiki/Random_assignment>) (EN) |
+| **Bradley–Terry- og Plackett–Luce-modeller** | Modeller som gir hvert alternativ en verdi og forutsier sjansen for at det slår de andre. Bradley–Terry håndterer par, Plackett–Luce håndterer rangeringer av tre eller flere. | [Wikipedia](<https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model>) (EN) · [Pairwise comparison](<https://en.wikipedia.org/wiki/Pairwise_comparison_%28psychology%29>) (EN) |
+
+## Undervisning
+
+| Begrep | Betydning | Wikipedia |
+|---|---|---|
+| **læringsutbytte** | Det en student vet, forstår og kan gjøre ved slutten av et emne. | [Wikipedia](<https://en.wikipedia.org/wiki/Outcome-based_education>) (EN) |
+| **studiepoeng (ECTS)** | Det europeiske systemet for studiepoeng. Et helt studieår er 60 studiepoeng, omtrent 1500 til 1800 timer arbeid for studenten. | [Wikipedia](<https://no.wikipedia.org/wiki/Studiepoeng>) · [ECTS](<https://no.wikipedia.org/wiki/Det_europeiske_system_for_merittoverf%C3%B8ring_og_-akkumulering>) |
+| **fasilitator** | En som leder arbeidet i en gruppe slik at alle deltar og gruppen når målene sine. | [Wikipedia](<https://en.wikipedia.org/wiki/Facilitator>) (EN) |
+
+## Vekster i eksemplene
+
+| Vekst | Vitenskapelig navn | Wikipedia |
+|---|---|---|
+| **korakan (fingerhirse)** | *Eleusine coracana* | [Wikipedia](<https://no.wikipedia.org/wiki/Hirse>) |
+| **bambarajordnøtt** | *Vigna subterranea* | [Wikipedia](<https://en.wikipedia.org/wiki/Vigna_subterranea>) (EN) |
+| **fonio** | *Digitaria exilis* | [Wikipedia](<https://en.wikipedia.org/wiki/Fonio>) (EN) |
+| **vignabønne (cowpea)** | *Vigna unguiculata* | [Wikipedia](<https://en.wikipedia.org/wiki/Cowpea>) (EN) |
+| **ferskenpalme** | *Bactris gasipaes* | [Wikipedia](<https://en.wikipedia.org/wiki/Bactris_gasipaes>) (EN) |

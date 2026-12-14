@@ -1,0 +1,276 @@
+---
+title: "Se problemet på nytt"
+description: "Tre historier der det rapporterte problemet ikke var det egentlige, og verktøy for å finne årsaken"
+source: slides/05-reframing-the-problem.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/tanzania-07.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/brazil-eggplant.jpg" background-size="cover" background-position="center" .photo}
+
+[«Arbeider vi med det riktige problemet?»]{.band .center}
+
+[Foto: José Cruz, Agência Brasil (CC BY 3.0 BR)]{.credit}
+
+::: notes
+Den første risikoen Erika Hall nevner i Just Enough Research (2013). Be rommet om ett eksempel.
+:::
+
+## Historie 1. Korakan, Uganda {.split}
+
+![](../../assets/img/photos/uganda-finger-millet.jpg){.half fig-alt="Historie 1. Korakan, Uganda"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Rapportert]{.chev}
+
+Kornet faller av. Bøndene ber om kompakte aks.
+:::
+
+::: {.step}
+[Funnet]{.chev}
+
+Akset tørkes på bar jord.
+:::
+
+::: {.step}
+[Kategori]{.chev}
+
+Etter innhøsting. En presenning til tørking, ikke et foredlingsprogram.
+:::
+
+:::
+:::
+
+[Foto: Pete Lewis, DFID (CC BY 2.0)]{.credit .left}
+
+::: notes
+Ønsket om egenskapen var ekte. Årsaken lå etter innhøstingen. Bildet viser en bonde som høster korakan, også kalt fingerhirse, i det nordlige Uganda.
+:::
+
+## Historie 2. Fonio, Nigeria og Benin {.split}
+
+![](../../assets/img/photos/mali-fonio-harvest.jpg){.half fig-alt="Fonio høstet og stablet i felt, Mali"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Rapportert]{.chev}
+
+Plantene legger seg. Bøndene ber om motstandsdyktig materiale.
+:::
+
+::: {.step}
+[Funnet]{.chev}
+
+Sterk vind.
+:::
+
+::: {.step}
+[Kategori]{.chev}
+
+Driftspraksis. Trær som levegg, med andre fordeler i tillegg.
+:::
+
+:::
+:::
+
+[Foto: Toujours Passages (CC BY 2.0)]{.credit .left}
+
+::: notes
+Svaret fra foredlingen er ikke galt, bare ikke det billigste alternativet. Bildet gir sammenhengen og viser ikke veksten i historien.
+:::
+
+## Historie 3. Ferskenpalme, Colombia {.split}
+
+![](../../assets/img/photos/brazil-peach-palm-market.jpg){.half fig-alt="Historie 3. Ferskenpalme, Colombia"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Rapportert]{.chev}
+
+Skadedyr og sykdommer.
+:::
+
+::: {.step}
+[Funnet]{.chev}
+
+Underernærte planter på skrinn jord, tett planting.
+:::
+
+::: {.step}
+[Kategori]{.chev}
+
+Driftspraksis. Jordas fruktbarhet og planteavstand.
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+::: notes
+Biologiske plantevernmidler behandler symptomet. Bildet viser frukt av ferskenpalme på et marked i Belém i Brasil.
+:::
+
+## Utfordre det rapporterte problemet {.split}
+
+![](../../assets/img/photos/india-pearl-millet.jpg){.half fig-alt="Utfordre det rapporterte problemet"}
+
+::: {.right}
+- Hvem sitt problem er det?
+- Når og hvor skjer det?
+- Hvor mye går tapt?
+- Hva har bøndene prøvd?
+:::
+
+[Foto: J'ram DJ (CC BY 2.0)]{.credit .left}
+
+[van Asten et al. (2009) Experimental Agriculture <https://doi.org/10.1017/S0014479708006984>]{.cite}
+
+::: notes
+I designforskning kalles dette trinnet reframing, å se problemet på nytt (Wedell-Wedellsborg 2017, Harvard Business Review). Bøndene svarer først, fagfolkene etterpå. van Asten og kolleger viser tre grunner til at bøndenes og forskernes observasjoner er forskjellige. Ingen av sidene ser hele systemet, de bruker ulike referanserammer, og måten vi spør på, kan få bøndene til å gi det svaret de tror gir en fordel.
+:::
+
+## Spør hvorfor, fem ganger
+
+| Hvorfor | Svar |
+|---|---|
+| Hvorfor mister bøndene korn? | Kornet faller av før det kommer på lager |
+| Hvorfor faller det av? | Det drysser av akset mens det tørker |
+| Hvorfor går det tapt? | Akset tørkes på jorda |
+| Hvorfor på jorda? | Ingen presenning for hånden |
+| Hvorfor ikke? | Ingen har testet tørkemetoder sammen med bøndene |
+
+[Eksempel bygget på historien om korakan]{.cite}
+
+## Tegn problemtreet
+
+::: {.tree}
+::: {.row}
+[Lavere inntekt]{.leaf} [Mindre mat]{.leaf} [Færre som dyrker]{.leaf}
+:::
+
+[▲ virkninger]{.muted}
+
+[Problemet slik bøndene beskriver det]{.trunk}
+
+[▲ årsaker]{.muted}
+
+::: {.row}
+[Genetikk]{.root} [Driftspraksis]{.root} [Etter innhøsting]{.root} [Marked]{.root}
+:::
+:::
+
+## Et verb dere kan bli ferdige med
+
+::: {.cards}
+
+::: {.card}
+[Bruk]{.ch}
+
+- beskrive
+- vurdere
+- identifisere
+- sammenligne
+:::
+
+::: {.card .alt}
+[Unngå]{.ch}
+
+- forstå
+- utforske
+- forbedre
+:::
+
+:::
+
+[Hall (2013) Just Enough Research]{.cite}
+
+## Metoden former problemet dere finner
+
+::: {.cards}
+
+::: {.card}
+[Hvem leder prosessen]{.ch}
+
+- Bøndene eller forskerne
+:::
+
+::: {.card .alt}
+[Hvem sitt syn teller]{.ch}
+
+- Bøndenes eller forskernes
+:::
+
+:::
+
+[Fokusgrupper, spørreundersøkelser og feltdata pekte på ulike begrensninger på de samme stedene. Velg metoden med vilje, og bruk mer enn én.]{.lead}
+
+[Kraaijvanger et al. (2015) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-014-0254-1>]{.cite}
+
+::: notes
+Kraaijvanger og kolleger gikk gjennom 16 studier som identifiserte begrensninger for avlingene, og sorterte metodene etter hvem som styrer prosessen og hvem sitt syn som kommer fram. Deretter sammenlignet de fokusgrupper, individuelle spørreundersøkelser og feltdata på fire steder i Tigray i Etiopia. Metodene var ikke enige om begrensningene. Spørreundersøkelser og feltdata ga også like rangeringer på de fire stedene, så de skjulte forskjeller mellom stedene. Rådet deres er å begrunne valget av metode før man starter. I arbeidsgruppene, spør hvordan hver forklaring ble funnet.
+:::
+
+## {background-image="../../assets/img/photos/ecuador-workshop-04.jpg" background-size="cover" background-position="center 60%" .photo}
+
+[Bøndene snakker først.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+Arbeidsgruppe i Ecuador. Del inn etter case og land, bønder og fagfolk sammen.
+:::
+
+## Arbeidsgrupper I (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Beskriv det rapporterte problemet
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Bøndene forklarer når, hvor, hvordan
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Tre alternative forklaringer
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Hvilke belegg skiller dem fra hverandre
+:::
+
+:::
+
+[[Gruppeveiledning og arbeidsark (PDF)](../../guides/working-groups-I.nb.pdf)]{.lead}
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

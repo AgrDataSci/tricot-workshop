@@ -1,0 +1,94 @@
+---
+title: "Emnebeskrivelse"
+subtitle: "Planlegging av forsøk i landbruk og mat sammen med bønder og forbrukere, som et fullt kurs for studenter"
+source: course.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+Kursøktene gjennomføres som ett emne, design først og analyse etterpå, over én eller to uker. Emnet egner seg for studiepoeng i et master- eller ph.d.-program. Vertsinstitusjonen fastsetter studiepoeng, vurdering og datoer. [Eksempelprogrammet](agenda.qmd) viser begge ukene.
+
+## Oversikt
+
+Innovasjon i landbruket krever produkter som er testet under virkelige forhold, med det mangfoldet av brukere, miljøer og praksiser som avgjør om de tas i bruk. Forsøk på forsøksstasjoner fanger ikke opp mye av dette mangfoldet. Desentraliserte forsøk tester sorter, matprodukter og dyrkingspraksis direkte med brukerne, og digitale verktøy gjør det nå mulig å gjennomføre dem i stor skala.
+
+Emnet følger veien til et forsøk med brukere. Studentene tar utgangspunkt i en case, definerer problemet og brukerne, avgrenser produktet og markedssegmentet, og utformer et forsøk med tricot-metoden. Deretter analyserer de tricot-data med rangeringsbaserte modeller og gjør resultatene om til beslutninger for planteforedling, såvaresystemer og matprodukter.
+
+## Innhold
+
+| Del | Økter | Innhold |
+|---|---|---|
+| Forstå | 01 til 06 | Medvirkning i planteforedling, tricot-metoden, erfaringer, å se problemet på nytt, en smaksøvelse |
+| Avgrense | 07 til 13 | Resultater og beslutninger, hva tricot kan teste, forsøkets mål, forskningsspørsmål, budsjetter |
+| Velge og utforme | 14 til 19 | Forsøksdesign på en digital plattform, datastandarder og forvaltning, FAIR-data, allmenningen for utprøving på gården, en vurderingsøvelse |
+| Analysere | 20 til 25 | En prosjektorientert arbeidsflyt, Plackett-Luce-modellen, rangeringer fra forsøksdata, alternativer og egenskaper, brukergrupper, klima og sammenslåtte forsøk, R-Instat |
+| Prosjekt, valgfritt | Uke 2 | Et forsøk fra tricot-data, fra forskningsspørsmålet til en skriftlig analyse og presentasjonen av den |
+
+En vertsinstitusjon kan også tilby emnet som to emner med studiepoeng, Produkttesting med brukere for økt 01 til 19, og Datadrevet landbruksforsøk for økt 20 til 25 og prosjektet.
+
+## Læringsutbytte
+
+### Kunnskap
+
+Studenten
+
+- forstår deltakende og desentraliserte forsøk, og hvordan testing med brukere passer inn i etterspørselsdrevet planteforedling og en utformingsprosess
+- forstår tricot-metoden, designet som ufullstendige blokker og bruken sammen med bønder og forbrukere
+- forstår variasjon i landbrukssystemer, inkludert målmiljøer, brukergrupper og samspill mellom genotype, miljø og driftspraksis
+- forstår hvordan forsøkets mål, produktprofiler og markedssegmenter former et forsøk
+- kjenner etiske prinsipper og FAIR-prinsippene for data fra deltakere
+- kjenner rangeringsbaserte modeller for tricot-data og hvordan de understøtter beslutninger
+
+### Ferdigheter
+
+Studenten kan
+
+- utforme et desentralisert forsøk for et definert mål, og sette det opp på en forsøksplattform
+- velge alternativene, målesortene og deltakerne i et forsøk
+- forvalte forsøksdata i tråd med etiske prinsipper og FAIR-prinsippene
+- analysere tricot-data i R eller Python med en prosjektorientert arbeidsflyt, fra rangeringer til Plackett-Luce-modeller og trær
+- koble forsøksdata til klima og til data om gårder og husholdninger, og si hvor resultatene kan anbefales
+- tolke resultater for beslutninger om sorter og produkter
+
+### Generell kompetanse
+
+Studenten kan
+
+- forklare resultatene av et forsøk for planteforedlere, partnere og deltakere
+- reflektere over deltakernes rettigheter og rolle som folkeforskere
+
+## Undervisnings- og arbeidsformer
+
+Korte forelesninger, arbeidsgrupper der teamene arbeider med sine egne caser, praktiske øvelser på testede brukstilfeller fra [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows) (EN), og i uke 2 et prosjekt om et offentlig forsøk fra [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN).
+
+## Forkunnskaper og programvare
+
+Grunnleggende statistikk. Til analysen R eller Python på en bærbar PC, eller R-Instat for en vei uten kode. Forsøksplattformen, ClimMob, kjører i en nettleser. Datainnsamlingen bruker ODK Collect på Android og FormShare på iPhone.
+
+## Vurdering
+
+Vertsinstitusjonen fastsetter den. Den skriftlige analysen og presentasjonen av prosjektet i uke 2 egner seg.
+
+## Litteratur
+
+Litteraturen er på engelsk.
+
+### Obligatorisk
+
+- Chase R et al. (2026) Product testing with users in agriculture and food. Bioversity International. <https://learn.climmob.net>
+- de Sousa K et al. (2024) The tricot approach. An agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. <https://doi.org/10.1007/s13593-023-00937-1>
+- van Etten J et al. (2019) Crop variety management for climate adaptation supported by citizen science. PNAS 116(10), 4194–4199. <https://doi.org/10.1073/pnas.1813720116>
+- Turner HL et al. (2020) Modelling rankings in R. The PlackettLuce package. Computational Statistics 35, 1027–1057. <https://doi.org/10.1007/s00180-020-00959-3>
+
+### Anbefalt
+
+- van Etten J et al. (2019) First experiences with a novel farmer citizen science approach. Experimental Agriculture 55(S1), 275–296. <https://doi.org/10.1017/S0014479716000739>
+- Coe R (2002) Analyzing ranking and rating data from participatory on-farm trials. In Bellon MR, Reeves J (eds) Quantitative analysis of data from participatory methods in plant breeding. CIMMYT, 44–65. <https://knowledgecenter.cimmyt.org/bib/5626>
+- de Sousa K et al. (2021) Data-driven decentralized breeding increases prediction accuracy in a challenging crop production environment. Communications Biology 4, 944. <https://doi.org/10.1038/s42003-021-02463-w>
+- Brown D et al. (2022) Rank-based data synthesis of common bean on-farm trials across four Central American countries. Crop Science 62(6), 2246–2266. <https://doi.org/10.1002/csc2.20817>
+- de Sousa K et al. (2023) gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation. SoftwareX 22, 101402. <https://doi.org/10.1016/j.softx.2023.101402>
+- de Sousa K et al. (2023) Climate variability indices for ecological and crop models in R. The climatrends package. Journal of Open Source Software 8(85), 4405. <https://doi.org/10.21105/joss.04405>
+
+## Bakgrunn
+
+Emnet bygger på to emnebeskrivelser som først ble skrevet i 2021, én om produkttesting med brukere og én om datadrevet landbruksforsøk. Begge beskriver emner som egner seg for studiepoeng. Se [`PROVENANCE.md`](https://github.com/AgrDataSci/tricot-workshop/blob/main/PROVENANCE.md) (EN).

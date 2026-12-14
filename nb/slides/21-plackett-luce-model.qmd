@@ -1,0 +1,152 @@
+---
+title: "Plackett-Luce-modellen"
+description: "Hvordan delvise rangeringer fra mange gårder settes sammen til én verdiskala"
+source: slides/21-plackett-luce-model.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
+  data-background-size: cover
+  data-background-position: "center 40%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/benin-35.jpg" background-size="cover" background-position="center" .photo}
+
+[Best og dårligst av tre. Det er allerede en full rangering.]{.band .bottom}
+
+[Foto: Neil Palmer]{.credit}
+
+## Ett svar, én rangering {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/03/observation-card.nb.svg){fig-alt="Observasjonskort for pakke FR-35. Best vekstkraft C, dårligst A. Best vekstform B, dårligst C."}
+:::
+
+::: {.right}
+- Best vekstkraft er C, dårligst er A
+- Så ligger B i midten
+- $C \succ B \succ A$, en full rangering av tre
+:::
+
+[Observasjonskort fra økt 03<br>de Sousa et al. (2024) Agronomy for Sustainable Development <https://doi.org/10.1007/s13593-023-00937-1>]{.cite}
+
+::: notes
+Med tre alternativer fastsetter best og dårligst den i midten. Så hvert tricot-svar er en fullstendig rangering av de tre alternativene bonden fikk. Gården er en ufullstendig blokk, fordi den så tre alternativer av mange.
+:::
+
+## Fra par til rangeringer {.gslide}
+
+![](../../assets/img/figures/21/pairs-vs-rankings.nb.svg){.gfig fig-alt="To paneler. Til venstre deler Bradley-Terry ett svar, C over B over A, i tre separate par, og koblingen mellom dem går tapt. Til høyre beholder Plackett-Luce rangeringen hel, som et valg av C blant tre alternativer, og deretter B blant de to som er igjen."}
+
+[Bradley and Terry (1952) Biometrika <https://doi.org/10.2307/2334029><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+::: notes
+Bradley-Terry er spesialtilfellet av Plackett-Luce for par. Å dele en rangering av tre i tre par behandler dem som uavhengige svar, og det er de ikke. Plackett-Luce beholder rangeringen hel.
+:::
+
+## En rangering er en rekke valg {.big-list}
+
+[$$P(C \succ B \succ A) = \frac{p_C}{p_A + p_B + p_C} \times \frac{p_B}{p_A + p_B}$$]{.eq}
+
+- Først velges C blant alle tre
+- Så velges B blant de to som er igjen
+- $p$ er verdien til hvert alternativ
+
+[Plackett (1975) Applied Statistics <https://doi.org/10.2307/2346567><br>Turner et al. (2020) Computational Statistics <https://doi.org/10.1007/s00180-020-00959-3>]{.cite}
+
+## Et regneeksempel {.big-list}
+
+[$$p_C = 0{,}5 \quad p_B = 0{,}3 \quad p_A = 0{,}2$$]{.eq}
+
+[$$P(C \succ B \succ A) = \frac{0{,}5}{1{,}0} \times \frac{0{,}3}{0{,}5} = 0{,}30$$]{.eq}
+
+- Modellen finner de verdiene som gjør de observerte rangeringene mest sannsynlige
+
+::: notes
+Spør rommet om sannsynligheten for den omvendte rangeringen, A over B over C. Den er 0,2 ganger 0,3 delt på 0,8, omtrent 0,08. Alternativer med høy verdi kommer oftere først, men alle rekkefølger kan skje. Derfor avgjør aldri én gård, mens mange gårder sammen gjør det.
+:::
+
+## Verdi og log-verdi {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/21/worth.svg){fig-alt="To paneler for seks alternativer i et simulert forsøk. Til venstre verdi som stolper som summerer til én, Option 1 høyest. Til høyre log-verdi med 95 %-intervaller, målesorten i oransje på null, tre alternativer i blågrønt over den og to under."}
+:::
+
+::: {.right}
+- Verdien summerer til én
+- Log-verdi setter målesorten på null
+- Over null slår målesorten
+:::
+
+[Simulert forsøk, 300 deltakere, seks alternativer · [Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/session21-figures-svg.py)<br>[Ranking decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · [gosset::reliability() (EN)](https://agrdatasci.github.io/gosset/reference/reliability.html)]{.cite}
+
+::: notes
+Rapporter log-verdi i forhold til målesorten med kvasi-standardfeil, slik at hvert alternativ kan sammenlignes med alle andre, ikke bare med referansen. Sannsynligheten for at alternativ i foretrekkes framfor målesorten er verdien til i delt på summen av begge verdiene. Figuren har engelske etiketter.
+:::
+
+## Hver gård er en ufullstendig blokk {.figtext}
+
+::: {.fig}
+![](../../assets/img/figures/21/incomplete-blocks.nb.svg){fig-alt="Rutenett med åtte gårder og seks alternativer, A til F. Hver gård har tre alternativer fylt ut, hvert alternativ går til fire gårder, og hvert par av alternativer deler minst én gård."}
+:::
+
+::: {.right}
+- En gård tester tre alternativer av mange
+- Hvert par møtes på en gård
+- Designet balanserer hvem som møter hvem
+:::
+
+[Illustrasjon · [Forsøksdesign, økt 15](15-trial-design-hands-on.qmd) · [Design checks in the ranking decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Et klassisk design har alle alternativene i hver blokk. Med ti eller flere alternativer får ikke det plass på én gård, så tricot gir hver gård en ufullstendig blokk på tre. Hvert alternativ går til like mange gårder, og hvert par av alternativer møtes på omtrent like mange gårder, så hver sammenligning har omtrent samme presisjon. Neste lysbilde viser nettverket disse blokkene bygger. Økt 15 viser hvordan plattformen randomiserer pakkene.
+:::
+
+## Alle rangeringene inngår i ett nettverk {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Nettverk av amarantsorter, med en linje for hvert par som møttes på samme gård"}
+
+[Amarantsorter, tre tricot-forsøk slått sammen, så nettverket er ikke balansert]{.cite}
+
+::: notes
+Hver linje er et par alternativer som møttes på samme gård. Modellen trenger at nettverket henger sammen, slik at hvert alternativ kan sammenlignes med alle andre gjennom en kjede av gårder. Randomiseringen bygger et sammenhengende og balansert nettverk for ett forsøk. Når forsøk slås sammen, kan balansen brytes, som her.
+:::
+
+## Hva modellen forutsetter {.gslide}
+
+![](../../assets/img/figures/21/assumptions.nb.svg){.gfig fig-alt="Tre paneler. Uavhengige, tre deltakere med hver sine tre alternativer. Intet tredje alternativ, A over B har de samme oddsene enten det tredje alternativet er C eller D. Én skala, en gruppe mennesker og én linje der alternativene A, B og C ligger."}
+
+[[Assumptions, in the ranking decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md) · Luce (1959) Individual choice behavior, Wiley]{.cite}
+
+::: notes
+Den tredje forutsetningen er den som oftest ikke holder. Kvinner og menn, distrikter og klima kan foretrekke ulike alternativer. Økt 24 løser opp denne forutsetningen med grupper og Plackett-Luce-trær.
+:::
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[PlackettLuce, R-pakke](https://hturner.github.io/PlackettLuce/)**<br>[Turner, van Etten, Firth og Kosmidis, med eksemplet med bønner]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Modellen på tricot-data, med målesorter, i R og Python, en del av maniva]{.muted}
+:::
+
+::: {.res .paper}
+[Artikkel (EN)]{.kind} **[Modelling rankings in R. The PlackettLuce package](https://doi.org/10.1007/s00180-020-00959-3)**<br>[Turner et al. (2020) Computational Statistics]{.muted}
+:::
+
+::: {.res .video}
+[Video (EN)]{.kind} **[Opptak av forelesningene fra kurset i 2021](https://www.youtube.com/playlist?list=PLpT37wNlyZlS2QL67Qn-eLI8oETBr5sKm)**<br>[Analyse av tricot-data, eldre versjoner av pakkene]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

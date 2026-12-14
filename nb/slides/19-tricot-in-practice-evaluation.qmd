@@ -1,0 +1,132 @@
+---
+title: "tricot i praksis II. Vurdering av planter eller matprodukter"
+description: "En vurdering av flere egenskaper der teamene velger egenskapene og registrerer forholdene"
+source: slides/19-tricot-in-practice-evaluation.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/norway-barley-height.jpg
+  data-background-size: cover
+  data-background-position: "center 30%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/laos-trait-scoring.jpg" background-size="cover" background-position="center 40%" .photo}
+
+[Denne gangen velger dere egenskapene.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+En øvingsrunde med tre potter, A, B og C, vurdert på telefonen.
+:::
+
+## Bøndene gjør enkle observasjoner for ulike kriterier {.figonly}
+
+![](../../assets/img/figures/03/observation-card-blank.nb.svg){.full-fig style="max-height: 640px" fig-alt="Tomt observasjonskort, trinn 1 etter 30 dager, med et pakkenummer, en dato og fire spørsmål, best og dårligst vekstkraft og best og dårligst vekstform, som besvares ved å sette ring rundt A, B eller C"}
+
+## Et utfylt kort {.figonly}
+
+![](../../assets/img/figures/03/observation-card.nb.svg){.full-fig style="max-height: 640px" fig-alt="Utfylt observasjonskort, trinn 1 etter 30 dager, pakke FR-35. Bonden satte ring rundt C for best vekstkraft, A for dårligst vekstkraft, B for best vekstform og C for dårligst vekstform"}
+
+::: notes
+Vekstkraft er hvor kraftig plantene vokser. Vekstform er om bønna klatrer eller blir en busk, og den har ikke én beste form. Bønder som dyrker bønner i milpa, med mais som støtte, foretrekker klatrende typer, mens andre foretrekker busktyper. Hver bonde markerer best og dårligst ut fra sin egen bruk, og det er derfor preferansene kan dele seg etter brukergruppe (økt 24).
+:::
+
+## Slik foregår det (60 min)
+
+::: {.flow}
+
+::: {.step}
+[10 min]{.chev}
+
+Bli enige om egenskapene
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Vurder, egenskap for egenskap
+:::
+
+::: {.step}
+[10 min]{.chev}
+
+Send inn med forholdene
+:::
+
+::: {.step}
+[20 min]{.chev}
+
+Diskuter
+:::
+
+:::
+
+## Regler for en god vurdering {.split}
+
+![](../../assets/img/photos/malawi-groundnut-evaluation.jpg){.half fig-alt="Kursdeltakere vurderer jordnøttplanter i potter og registrerer på telefonene sine, Malawi"}
+
+::: {.right}
+- Én egenskap om gangen
+- Best og dårligst, ikke uavgjort
+- Helhetsinntrykket til slutt, og så hvorfor
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+## Hvorfor vi tvinger fram et valg
+
+::: {.cards}
+
+::: {.card}
+[Like alternativer]{.ch}
+
+- Bonden velger likevel ett
+- Tilfeldige valg utjevnes på tvers av gårder
+:::
+
+::: {.card .alt}
+[Uavgjort]{.ch}
+
+- Vanskelig å modellere og å tolke
+- Folk sier de foretrekker ett, selv mellom like prøver
+:::
+
+:::
+
+[Christensen et al. (2014) Food Quality and Preference <https://doi.org/10.1016/j.foodqual.2013.06.005>]{.cite}
+
+::: notes
+Tvunget valg er vanlig i sensorisk testing, der tvunget valg mellom to alternativer er et vanlig format. Når alternativene virkelig er like gode, er bondens valg nær et myntkast. Over mange gårder utjevnes disse valgene, og modellen gir lik verdi med brede intervaller, som er det ærlige svaret. Oppdag dette i dataene, ikke i felt. Tegn på det er ingen forskjell mellom alternativene i en variansanalyse av en målt egenskap som avling, en naborute som var bedre enn alle tre, eller rangeringer som oppfører seg som støy, med lav enighet mellom bøndene og brede intervaller. Et uavgjort-alternativ gjør dataene vanskeligere å modellere og tolke, og forbrukerstudier viser at mange oppgir en preferanse selv mellom identiske prøver (Christensen et al. 2014). Så be bonden velge.
+:::
+
+## Valget av egenskaper former det vi lærer
+
+::: {.cards}
+
+::: {.card}
+[Spør om en egenskap]{.ch}
+
+- Lær om den styrer valget
+- Anbefal per sone
+:::
+
+::: {.card .alt}
+[Ikke spør]{.ch}
+
+- Kan ikke si hvorfor den vant
+- Foredlerne får ingen retning
+:::
+
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

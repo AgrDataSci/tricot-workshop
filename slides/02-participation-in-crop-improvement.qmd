@@ -95,27 +95,14 @@ The gosset R package is named after him. From Fisher we take fair comparisons, f
 
 ::::: {.right}
 - ~17 years for 30% adoption of new sorghum varieties
-
-:::: {.phones}
-::: {}
-![](../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
-
-[iPhone 3G<br>2008]{.phone-cap}
-:::
-
-::: {}
-![](../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
-
-[iPhone 17 Pro<br>2025]{.phone-cap}
-:::
-::::
+- Goal: varieties younger than 10 years in farmers' fields
 :::::
 :::
 
 [Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-Atlin and colleagues argue that breeding and seed systems for smallholders should aim for farmers to grow varieties developed in the last ten years. Old varieties in farmers' fields put them at risk as the climate changes (Atlin et al. 2017).
+Atlin and colleagues argue that breeding and seed systems for smallholders should aim for farmers to grow varieties developed in the last ten years. Old varieties in farmers' fields put them at risk as the climate changes (Atlin et al. 2017). To make the point out loud, compare it with something the audience knows that changed a lot in 17 years, such as phones from 2008 to 2025.
 :::
 
 ## Challenge 2: farmers' active participation

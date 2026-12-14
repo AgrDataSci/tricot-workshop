@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Picha: Kauê de Sousa, Jonathan Steinke, Neil Palmer"
 source: slides/02-participation-in-crop-improvement.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: draft
 ---
 
@@ -98,27 +98,14 @@ Kifurushi cha R gosset kimepewa jina lake. Kutoka kwa Fisher tunachukua ulingani
 
 ::::: {.right}
 - ~Miaka 17 kufikia asilimia 30 ya matumizi ya aina mpya za mtama
-
-:::: {.phones}
-::: {}
-![](../../assets/img/figures/02/iphone-3g.png){fig-alt="iPhone 3G"}
-
-[iPhone 3G<br>2008]{.phone-cap}
-:::
-
-::: {}
-![](../../assets/img/figures/02/iphone-17-pro.jpg){fig-alt="iPhone 17 Pro"}
-
-[iPhone 17 Pro<br>2025]{.phone-cap}
-:::
-::::
+- Lengo: aina zenye umri chini ya miaka 10 mashambani
 :::::
 :::
 
 [Thiele et al. (2020) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14684><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
 
 ::: notes
-Atlin na wenzake wanasema kuwa uzalishaji wa mbegu na mifumo ya mbegu kwa wakulima wadogo inapaswa kulenga wakulima kupanda aina zilizotengenezwa katika miaka kumi iliyopita. Aina za zamani mashambani huwaweka wakulima hatarini kadri hali ya hewa inavyobadilika (Atlin et al. 2017).
+Atlin na wenzake wanasema kuwa uzalishaji wa mbegu na mifumo ya mbegu kwa wakulima wadogo inapaswa kulenga wakulima kupanda aina zilizotengenezwa katika miaka kumi iliyopita. Aina za zamani mashambani huwaweka wakulima hatarini kadri hali ya hewa inavyobadilika (Atlin et al. 2017). Ili kufafanua, linganisha na kitu ambacho hadhira inakijua na kilichobadilika sana ndani ya miaka 17, kama simu kutoka 2008 hadi 2025.
 :::
 
 ## Changamoto 2: ushiriki hai wa wakulima

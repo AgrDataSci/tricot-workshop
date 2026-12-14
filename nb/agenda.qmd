@@ -1,0 +1,135 @@
+---
+title: "Eksempelprogram"
+subtitle: "Sted, fra DD.MM til DD.MM ÅÅÅÅ, By, Land"
+source: agenda.qmd
+source-commit: 5d8d7c5
+translation: draft
+---
+
+Tre programmer bruker de samme øktene. Velg ett i tabellen, og åpne fanen nedenfor. Se på hvert program som en veiledning for tid og rekkefølge, ikke som et fast program. Bytt ut plassholderne med sted, datoer og ansvarlige, og se [gjennomføre et kurs](facilitate.qmd) for å tilpasse det.
+
+| Program | For | Lengde | Økter | Når |
+|---|---|---|---|---|
+| Designkurs | Prosjektteam og fagfolk | 4 dager | 01 til 19 | Før forsøket |
+| Analysekurs | Analytikere og dataforvaltere | 1 eller 2 dager | 20 til 25 | Etter det første forsøket |
+| Fullt kurs | Studenter | 1 eller 2 uker | 01 til 25, og et prosjekt | Når som helst |
+
+::: {.panel-tabset}
+
+## Designkurs
+
+::: {.day-head}
+### Dag 1. Forstå
+:::
+
+| Tid | Økt | Ansvarlig | Lysbilder |
+|---|---|---|---|
+| 09:15 | Åpning og velkomst | Vertsinstitusjon | |
+| 10:05 | Oversikt over prosjektet | Prosjektleder | |
+| 10:20 | Kursets mål og utformingsprosessen | Kursleder | [åpne](slides/01-workshop-objectives.qmd) |
+| 10:30 | Medvirkning i planteforedling | Kursfasilitator | [åpne](slides/02-participation-in-crop-improvement.qmd) |
+| 11:20 | Innføring i tricot-metoden | Kursfasilitator | [åpne](slides/03-introduction-to-tricot.qmd) |
+| 11:50 | Erfaringer fra tricot i vertslandet og andre land | Kursfasilitator | [åpne](slides/04-lessons-learned.qmd) |
+| 13:30 | Se problemet på nytt, og arbeidsgrupper I | Kursfasilitator, gruppefasilitatorer | [åpne](slides/05-reframing-the-problem.qmd) |
+| 15:10 | tricot i praksis I. Sjokoladesmaking | Kursfasilitator | [åpne](slides/06-tricot-in-practice-tasting.qmd) |
+| 16:00 | Avslutning | | |
+
+::: {.day-head}
+### Dag 2. Avgrense
+:::
+
+| Tid | Økt | Ansvarlig | Lysbilder |
+|---|---|---|---|
+| 09:00 | Analysen bak tricot-dataene | Kursfasilitator | [åpne](slides/07-analytics-behind-tricot.qmd) |
+| 09:15 | Oppsummering og resultatene fra sjokoladesmakingen | Kursfasilitator | [åpne](slides/08-reading-the-results.qmd) |
+| 09:45 | Fra resultater til beslutninger | Kursfasilitator | [åpne](slides/09-from-results-to-decisions.qmd) |
+| 10:35 | Hva tricot kan og ikke kan teste | Kursfasilitator | [åpne](slides/10-what-tricot-can-and-cannot-test.qmd) |
+| 11:05 | Å definere forsøket | Kursfasilitator | [åpne](slides/11-defining-the-trial.qmd) |
+| 11:30 | Utforske løsningsrommet | Kursfasilitator | [åpne](slides/12-exploring-the-solution-space.qmd) |
+| 13:30 | Budsjett for tricot-forsøk | Kursfasilitator | [åpne](slides/13-budgeting-for-tricot-trials.qmd) |
+| 14:00 | Erfaringer fra tricot i vertslandet | Vertsinstitusjon | |
+| 15:00 | Besøk i genbank eller felt | Vertsinstitusjon | |
+| 16:00 | Avslutning | | |
+
+::: {.day-head}
+### Dag 3. Velge og utforme
+:::
+
+| Tid | Økt | Ansvarlig | Lysbilder |
+|---|---|---|---|
+| 09:00 | Digitale verktøy for tricot-forsøk | Kursfasilitator | [åpne](slides/14-digital-tools-for-tricot.qmd) |
+| 09:30 | Forsøksdesign i praksis | Kursfasilitator | [åpne](slides/15-trial-design-hands-on.qmd) |
+| 10:35 | Avansert design og drift | Kursfasilitator | [åpne](slides/16-advanced-design-and-operations.qmd) |
+| 11:10 | Datastandarder, akkurat nok data og forvaltning | Kursfasilitator, prosjektledere | [åpne](slides/17-data-standards-and-governance.qmd) |
+| 11:45 | Allmenningen for utprøving på gården | Kursfasilitator | [åpne](slides/18-on-farm-testing-commons.qmd) |
+| 13:30 | tricot i praksis II. Vurdering av planter eller matprodukter | Kursfasilitator | [åpne](slides/19-tricot-in-practice-evaluation.qmd) |
+| 14:50 | Andre caser (integrasjonsverktøy) fra vertslandet | Vertsinstitusjon | |
+| 15:30 | Kursbevis | Vertsinstitusjon | |
+| 16:00 | Avslutning | | |
+
+::: {.day-head}
+### Dag 4. Internt prosjektmøte
+:::
+
+Prosjektplanlegging og evaluering av kurset, bare for prosjektteamene.
+
+## Analysekurs
+
+**Datadrevet landbruksforsøk.** Hold det når teamet har data fra sitt første forsøk. Én dag dekker økt 20 til 25. En andre dag, valgfri, lar hvert team analysere sitt eget forsøk sammen med fasilitatorene og legge fram resultatene.
+
+::: {.day-head}
+### Dag 1. Analysere
+:::
+
+| Tid | Økt | Ansvarlig | Lysbilder |
+|---|---|---|---|
+| 09:00 | Sette opp et analyseprosjekt | Kursfasilitator | [åpne](slides/20-analysis-project-setup.qmd) |
+| 09:45 | Plackett-Luce-modellen | Kursfasilitator | [åpne](slides/21-plackett-luce-model.qmd) |
+| 10:45 | Fra forsøksdata til rangeringer | Kursfasilitator | [åpne](slides/22-from-trial-data-to-rankings.qmd) |
+| 13:30 | Hvilke alternativer, og hvilke egenskaper | Kursfasilitator | [åpne](slides/23-which-options-which-traits.qmd) |
+| 14:30 | Hvem foretrekker hva, og hvor | Kursfasilitator | [åpne](slides/24-who-prefers-what-and-where.qmd) |
+| 15:40 | Analyse uten kode i R-Instat | Kursfasilitator | [åpne](slides/25-analysis-in-r-instat.qmd) |
+| 16:15 | Avslutning | | |
+
+::: {.day-head}
+### Dag 2, valgfri. Deres eget forsøk
+:::
+
+| Tid | Økt | Ansvarlig | Lysbilder |
+|---|---|---|---|
+| 09:00 | Teamene analyserer sitt eget forsøk sammen med fasilitatorene | Teamene, Kursfasilitator | |
+| 13:30 | Teamene fullfører analysen og forbereder resultatene | Teamene | |
+| 15:00 | Hvert team legger fram resultatene sine | Teamene | |
+| 16:00 | Avslutning |  | |
+
+## Fullt kurs
+
+Først design og deretter analyse, i ett kurs. Studentene har ikke eget forsøk, så analysen bruker forsøk fra [tricot-data](https://github.com/AgrDataSci/tricot-data) (EN). Vertsinstitusjonen legger til studiepoeng og vurdering, og [kursbeskrivelsen](course.qmd) gir læringsutbyttet.
+
+::: {.day-head}
+### Uke 1. Design og analyse
+:::
+
+| Dag | Tema | Økter |
+|---|----------|----------|
+| 1 | Forstå | 01 til 06 |
+| 2 | Avgrense | 07 til 13 |
+| 3 | Velge og utforme | 14 til 19 |
+| 4 | Analysere I | 20 til 22 |
+| 5 | Analysere II | 23 til 25 |
+
+Uke 1 følger timeplanene i de to andre fanene, med analysen fordelt over to dager i et roligere tempo.
+
+::: {.day-head}
+### Uke 2, valgfri. Et prosjekt
+:::
+
+| Dag | Arbeid |
+|---|-----------------|
+| 1 | Velg et forsøk fra tricot-data, alene eller i par, og formuler forskningsspørsmålet |
+| 2 | Lag rangeringene og tilpass modellen |
+| 3 | Sammenlign alternativer og egenskaper, og test deretter grupper og klima |
+| 4 | Skriv analysen |
+| 5 | Presentasjoner og avslutning |
+
+:::

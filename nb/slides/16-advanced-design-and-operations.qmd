@@ -1,0 +1,165 @@
+---
+title: "Avansert design og drift"
+description: "Å drive et pågående forsøk, feilsøking, dokumentasjon, deling og API-et"
+source: slides/16-advanced-design-and-operations.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/laos-plot-setup-slope.jpg
+  data-background-size: cover
+  data-background-position: "center 55%"
+  data-credit: "Foto: Ammaly Phengvilaysouk"
+---
+
+## Feilsøking
+
+| Problem | Løsning |
+|---|---|
+| Skjema avbrutt i ODK | Tapt for godt. Lagre, aldri avbryt |
+| Bonden lastet opp to ganger | Løs det før dere stenger |
+| QR-kode som ikke kan leses | Skriv inn koden i Enketo |
+| Alternativer endret etter utformingen | Balanser på nytt og bekreft igjen |
+
+## Følg med på dataene {.split}
+
+![](../../assets/img/photos/woman-records-bean-field.jpg){.half fig-alt="Følg med på dataene"}
+
+::: {.right}
+- Innsendinger per tidspunkt og feltmedarbeider
+- Følg opp mens bøndene husker
+- GPS og plantedato på plass
+:::
+
+[Foto: Bioversity International]{.credit .left}
+
+[Wiggins et al. (2011) IEEE e-Science Workshops <https://doi.org/10.1109/eScienceW.2011.27>]{.cite}
+
+::: notes
+En undersøkelse av folkeforskningsprosjekter av Wiggins og kolleger fant at de fleste kombinerer flere kontroller av datakvaliteten, som opplæring, gjennomgang fra eksperter og automatisk validering, heller enn å stole på én.
+:::
+
+## Dokumenter forsøket
+
+::: {.cards .four .compact}
+
+::: {.card}
+[Bidragsytere]{.ch}
+
+
+:::
+
+::: {.card}
+[Finansiering]{.ch}
+
+
+:::
+
+::: {.card}
+[Design]{.ch}
+
+
+:::
+
+::: {.card}
+[Genotyper]{.ch}
+
+
+:::
+
+::: {.card}
+[Rekruttering]{.ch}
+
+
+:::
+
+::: {.card}
+[Kompetansebygging]{.ch}
+
+
+:::
+
+::: {.card}
+[Datainnsamling]{.ch}
+
+
+:::
+
+::: {.card}
+[Formidling av resultater]{.ch}
+
+
+:::
+
+:::
+
+[Uten dokumentasjon kan dataene ikke brukes på nytt.]{.lead}
+
+## Programvarepakkene {.suite}
+
+| Pakke | Hva den gjør | Lenker |
+|---|---|---|
+| [ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) | API-klient for ClimMob-plattformen | [GitHub](https://github.com/AgrDataSci/ClimMobTools) · [CRAN](https://CRAN.R-project.org/package=ClimMobTools) |
+| [gosset](https://github.com/AgrDataSci/gosset) | Analyse av forsøksdata, fra sammenstilling av data til modellvalg og visualisering | [GitHub](https://github.com/AgrDataSci/gosset) · [CRAN](https://CRAN.R-project.org/package=gosset) |
+| [climatrends](https://github.com/AgrDataSci/climatrends) | Klimaindekser for trender, økologi og vekstmodellering | [GitHub](https://github.com/AgrDataSci/climatrends) · [CRAN](https://CRAN.R-project.org/package=climatrends) |
+| [chirps](https://github.com/AgrDataSci/chirps) | Daglig nedbør og temperatur fra CHIRPS og CHIRTS | [GitHub](https://github.com/AgrDataSci/chirps) · [CRAN](https://CRAN.R-project.org/package=chirps) |
+| [PlackettLuce](https://github.com/hturner/PlackettLuce) | Plackett-Luce-modellen for rangeringer | [GitHub](https://github.com/hturner/PlackettLuce) · [CRAN](https://CRAN.R-project.org/package=PlackettLuce) |
+
+[Team uten R bruker Python-versjonene [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), [pygosset](https://github.com/AgrDataSci/pygosset), [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) og [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools).]{.lead}
+
+[Quirós et al. (2024) Computers and Electronics in Agriculture <https://doi.org/10.1016/j.compag.2023.108539>]{.cite}
+
+## Fungerte runden?
+
+::: {.cards .two}
+
+::: {.card}
+[Gjennomføring]{.ch}
+
+Bønder som svarte på alle tidspunktene
+:::
+
+::: {.card}
+[Kjønn]{.ch}
+
+Andelene stemmer med hvem som dyrker veksten
+:::
+
+::: {.card}
+[Tilbake igjen]{.ch}
+
+Bønder som blir med i neste runde
+:::
+
+::: {.card}
+[Beholder]{.ch}
+
+Bønder som beholder et alternativ
+:::
+
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Står du fast i et pågående forsøk? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang.
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

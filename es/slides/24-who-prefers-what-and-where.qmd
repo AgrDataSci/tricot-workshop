@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Foto: Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: dfd0273
+source-commit: d1662cf
 translation: reviewed
 ---
 
@@ -276,6 +276,22 @@ El caso de uso usa alfa 0,01, la elección conservadora para conjuntos de datos 
 
 ::: notes
 El clima divide las fincas, pero eso no prueba que el clima sea la causa. El clima va junto con los suelos, el manejo y quiénes son las personas que cultivan. Antes de aplicar un resultado a un sitio nuevo, verifique que el sitio esté dentro del clima que cubrió el ensayo. El caso de uso señala los sitios objetivo fuera del rango observado de algún índice, o lejos de las combinaciones observadas.
+:::
+
+## El ensayo de la sala
+
+::: {.figside}
+![](../../assets/img/figures/24/bean-trial.png){fig-alt="Log-worth de ocho variedades de frijol para cuatro características, en fincas con riego y de secano, a partir de respuestas simuladas de 30 participantes, junto al valor verdadero"}
+
+- Dos tipos de finca, con riego y de secano
+- Ajuste el árbol con el tipo de finca. ¿Se divide?
+- Abra truth.csv y compare
+:::
+
+[Respuestas simuladas de 30 participantes · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Descargue las respuestas del proyecto de capacitación, cambie el nombre de las columnas como indica el encabezado del script y ejecute el script con analyse. Los puntos llenos son las estimaciones a partir de las respuestas y los círculos vacíos el valor verdadero. Con unos 30 participantes el árbol suele separar las fincas con riego de las de secano. Una sala más pequeña puede no encontrar la división, lo que muestra por qué importa el número de participantes.
 :::
 
 ## Práctica {.split}

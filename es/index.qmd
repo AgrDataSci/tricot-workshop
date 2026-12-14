@@ -3,7 +3,7 @@ title: "Diseño de experimentos agroalimentarios con agricultores y consumidores
 subtitle: "Un taller con el enfoque tricot"
 toc: false
 source: index.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: reviewed
 ---
 
@@ -14,7 +14,7 @@ translation: reviewed
 Traducción revisada. La versión en inglés es la de referencia. Los recursos externos marcados EN están en inglés.
 :::
 
-Los equipos de investigación participantes traen sus propios estudios de caso. Identifican y definen el problema, evalúan la pertinencia del enfoque tricot para abordarlo y se van con un diseño experimental y un plan de gestión de datos. Las bases de tricot se aprenden [antes del taller](prepare.qmd), para dedicar el tiempo de trabajo conjunto a los estudios de caso.
+Los equipos de investigación participantes traen sus propios estudios de caso. Identifican y definen el problema, exploran cómo el enfoque tricot puede abordarlo y se van con un diseño experimental y un plan de gestión de datos. Las bases de tricot se aprenden [antes del taller](prepare.qmd), para dedicar el tiempo de trabajo conjunto a los estudios de caso.
 
 ::: {.phases}
 ::: {}

@@ -1,0 +1,355 @@
+---
+title: "Hvem foretrekker hva, og hvor"
+description: "Brukergrupper og klima som forklaringsvariabler, med likelihood ratio-tester og Plackett-Luce-trær"
+source: slides/24-who-prefers-what-and-where.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/vegetable-market-above.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Krishnasis Ghosh"
+---
+
+## {background-image="../../assets/img/photos/brazil-market-cara.jpg" background-size="cover" background-position="center 55%" .photo}
+
+[Én rangering passer sjelden for alle bønder og alle steder.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## To innganger {.split}
+
+![](../../assets/img/photos/tanzania-03.jpg){.half fig-alt="Kvinne som viser amarantruter til tre besøkende"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Grupper]{.chev}
+
+Kvinner og menn, distrikter. Del opp og sammenlign
+:::
+
+::: {.step}
+[Gårdsdata]{.chev}
+
+Klima, jord, hvordan folk driver. Et tre finner delingen
+:::
+
+:::
+:::
+
+[Foto: Neil Palmer]{.credit .left}
+
+[[Socioeconomic heterogeneity and climate decision records (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/decisions)]{.cite}
+
+## Rangerer kvinner og menn ulikt? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("breadwheat", package = "gosset")
+
+R = rank_tricot(breadwheat,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("overall_best", "overall_worst"),
+                validate.rankings = TRUE)
+
+G = group(R, seq_len(nrow(R)))
+
+likelihood_ratio(G, split = breadwheat$gender)
+```
+
+### Python
+
+```python
+import numpy as np
+import pyplackettluce as pl
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+R = pg.rank_tricot(breadwheat,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["overall_best", "overall_worst"],
+                   validate_rankings=True)
+
+G = pl.group(R, np.arange(1, len(R) + 1))
+
+pg.likelihood_ratio(G, split=breadwheat["gender"])
+```
+
+:::
+
+[Brødhvete i Vaishali, India, rabi-sesongen 2014, 493 bønder. Eksempeldata i gosset og pygosset]{.cite}
+
+::: notes
+Dataene følger med gosset og pygosset, én rad per bonde med de tre sortene, best og dårligst for hver egenskap, og bondens kjønn, alder, distrikt og landsby. Testen sammenligner én modell per gruppe med én modell for alle. Hver gruppe trenger minst 20 gyldige svar for egenskapen, regelen i den vanlige resultatrapporten. Rapporter størrelsen på hver gruppe, også dem som er utelatt. Her deltok 55 kvinner og 438 menn, så les resultatet med størrelsen på den minste gruppen i tankene. Deltakerne velges ut i forhold til hvem som dyrker veksten, så kvinner og menn trenger ikke være halvparten hver.
+:::
+
+## En gruppe, eller et sted? {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/farmers-maize-group.jpg){fig-alt="Gruppe bønder som diskuterer i en tørr maisåker"}
+
+[Foto: Stephanie Malyon (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Krysstabuler gruppen med sted eller distrikt
+- Flagg en Cramérs V over 0,3
+- Sammenlign gruppene innenfor hvert sted
+:::
+
+[[Do user groups prefer different varieties? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Når kvinner hovedsakelig ble rekruttert i noen distrikter, kan en forskjell mellom kvinner og menn være en forskjell mellom distrikter. Sjekk dette før dere rapporterer en kjønnsforskjell.
+:::
+
+## Er gruppen et sted? {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("gosset")
+data("breadwheat", package = "gosset")
+
+tab = table(breadwheat$gender, breadwheat$village)
+chi = chisq.test(tab, correct = FALSE)$statistic
+V = sqrt(chi / (sum(tab) * (min(dim(tab)) - 1)))
+V
+```
+
+### Python
+
+```python
+import numpy as np
+import pandas as pd
+from scipy import stats
+import pygosset as pg
+breadwheat = pg.datasets.breadwheat()
+
+tab = pd.crosstab(breadwheat["gender"], breadwheat["village"])
+chi = stats.chi2_contingency(tab, correction=False)[0]
+V = np.sqrt(chi / (tab.to_numpy().sum() * (min(tab.shape) - 1)))
+V
+```
+
+:::
+
+[Eksempeldata med brødhvete i gosset og pygosset, 380 bønder med registrert landsby. V = 0,13 · `confounding_check()` i [Do user groups prefer different varieties? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)]{.cite}
+
+::: notes
+Cramérs V går fra 0, når kvinner og menn er spredt likt over landsbyene, til 1, når hver landsby bare har kvinner eller bare menn. Brukstilfellet flagger en V over 0,3. Her er V 0,13 for de 380 bøndene med registrert landsby, og kvinner deltok i 12 av de 14 landsbyene, så kjønnstesten på de forrige lysbildene er ikke hovedsakelig en forskjell mellom landsbyer. Mange landsbyer er små, så les V som en beskrivelse, ikke som en test, og vent en advarsel om små forventede antall i R. Når V er høy, sammenlign kvinner og menn innenfor hver landsby eller hvert sted, med `stratified_heterogeneity()` i brukstilfellet.
+:::
+
+## Brukertyper fra gårdsdata {.split}
+
+![](../../assets/img/photos/brazil-market-cassava.jpg){.half fig-alt="Kassavaselgere under taket på et stort marked, Brasil"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Klyngeanalyse]{.chev}
+
+Data om gård og husholdning, uten rangeringene
+:::
+
+::: {.step}
+[Velg]{.chev}
+
+To til fem typer, ingen under 10 %
+:::
+
+::: {.step}
+[Test]{.chev}
+
+Rangerer typene ulikt?
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Do user groups prefer different varieties?, route B (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties) · [Socioeconomic heterogeneity decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/socioeconomic-heterogeneity.md)]{.cite}
+
+::: notes
+Kjønn er én variabel, og et grovt mål på brukerne et foredlingsprogram retter seg mot. Når forsøket har data om gård og husholdning, som gårdsstørrelse, andel av avlingen som selges, eller avstand til marked, lag først brukertyper fra disse dataene, og test så om typene rangerer alternativene ulikt. Typene lages uten rangeringene, så testen er ikke sirkulær, og typene kan kjennes igjen i felt. Brukstilfellet lager klynger med VarSelLCM, som erklærer en variabel irrelevant når den ikke former typene. Avstandsbaserte klyngeanalyser på blandede data kan la én ja/nei-variabel, som kjønnet til husholdningens overhode, ta over inndelingen. Typer som ikke skiller seg i preferanse, trenger ingen egen anbefaling.
+:::
+
+## Der det er varmt, vinner andre alternativer {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-tree.svg){fig-alt="Plackett-Luce-tre med to paneler. Til venstre ruter der den varmeste dagen holdt seg til og med 35 °C, der målesorten i oransje ligger først og alle sortene i blågrønt ligger under den. Til høyre ruter der den varmeste dagen gikk over 35 °C, der sortene 01 og 02 ligger over målesorten."}
+:::
+
+::: {.right}
+- Treet deler gårdene etter den varmeste dagen
+- Sortene 01 og 02 vinner bare i varmen
+:::
+
+[Syntetiske data · [R-skript](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/01-analysis.R) · [Python-oversettelse](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Treet tester hver klimaindeks og deler gårdene der rangeringen endrer seg mest. På disse syntetiske dataene deler det på den varmeste dagen mellom planting og blomstring. Én rangering for alle gårdene ville ha skjult de to sortene som gjør det godt på varme steder. Figuren har engelske etiketter.
+:::
+
+## Klima etter vekstens egen kalender {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/climate-window.nb.svg){fig-alt="Daglig maksimumstemperatur for én rute i grått, fra ti dager før planting til nitti dager etter. Et skyggelagt vindu går fra planting til blomstring ved 900 døgngrader, 60 dager. En svart prikk markerer den varmeste dagen i vinduet, maxDT."}
+:::
+
+::: {.right}
+- Vinduet går fra planting til blomstring
+- Lengden kommer fra døgngrader
+- Indeksene beregnes innenfor det
+:::
+
+[de Sousa et al. (2023) climatrends, JOSS <https://doi.org/10.21105/joss.04405><br>[climatrends](https://github.com/AgrDataSci/climatrends) · [pyclimatrends](https://github.com/AgrDataSci/pyclimatrends) · [environment-data](https://github.com/AgrDataSci/environment-data)]{.cite}
+
+::: notes
+Vinduet går fra planting til målstadiet, anslått med døgngrader. Basistemperaturen og døgngradene til blomstring må komme fra en dokumentert kilde for veksten og sortene. Arbeidsflyten stopper hvis de mangler, fordi et gjettet vindu kan skape eller skjule en effekt. Daglig nedbør og temperatur kommer fra en dokumentert kilde, som CHIRPS og CHIRTS gjennom environment-data i maniva, eller NASA POWER gjennom climatrends. Registrer kilden og nedlastingsdatoen.
+:::
+
+## Hvor kan vi anbefale? {.figtext .wide}
+
+::: {.fig}
+![](../../assets/img/figures/24/extrapolation.svg){fig-alt="Spredningsdiagram over forsøksruter etter den varmeste dagen og nedbøren i vinduet, inne i en stiplet boks som viser spennet i forsøket. To målsteder, typisk og varmt, ligger inne i boksen i blågrønt. To, varmere og våtere, ligger utenfor og er flagget i oransje."}
+:::
+
+::: {.right}
+- Hver indeks innenfor spennet forsøket så
+- Også kombinasjonen sett før, etter Mahalanobis-avstand
+- Utenfor en av dem, ingen anbefaling
+:::
+
+[Syntetiske data · [How does climate shape performance? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance) · [Python-oversettelse](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/use-cases/how-does-climate-shape-performance/script/python/01-analysis.py)]{.cite}
+
+::: notes
+Et tre lært på forsøksgårdene forutsier godt bare der forholdene ligner på disse gårdene. Brukstilfellet flagger et målsted når en indeks faller utenfor det observerte spennet, eller når Mahalanobis-avstanden passerer 99 %-grensen i kjikvadratfordelingen. Den andre kontrollen fanger opp kombinasjoner forsøket aldri så, som varmt og vått, selv når hver indeks alene er innenfor spennet. Rapporter flaggede steder, og planlegg neste forsøk der i stedet for å anbefale.
+:::
+
+## Valg som endrer svaret
+
+::: {.cards}
+
+::: {.card}
+[Alfa]{.ch}
+
+0,05 eller 0,10 i praksis. 0,01 for svært store datasett.
+:::
+
+::: {.card .alt}
+[Nodestørrelse]{.ch}
+
+Minst 100 rangeringer i hver gruppe treet lager.
+:::
+
+::: {.card}
+[Vindu]{.ch}
+
+Tilpass på nytt med 30 og 90 dager. Holder delingen?
+:::
+
+:::
+
+[[Climate and environment decision record (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/climate-environment.md)<br>Amrhein, Greenland and McShane (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9>]{.cite}
+
+::: notes
+Brukstilfellet bruker alfa 0,01, det forsiktige valget for datasett med mer enn omtrent 5000 deltakere eller en krevende fagfellevurdering. I landbruket kan kostnaden ved å ikke gjøre noe veie tyngre enn en p-verdi like over 0,05, så les p-verdien som et belegg, ikke som et ja eller nei. Rapporter hvordan delingen endrer seg med vinduet.
+:::
+
+## {background-image="../../assets/img/photos/norway-spring-farm.jpg" background-size="cover" background-position="center 45%" .photo}
+
+[En deling er ingen årsak. Klima følger med jord, driftspraksis og mennesker.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+::: notes
+Klimaet deler gårdene, men det beviser ikke at klimaet er årsaken. Klima henger sammen med jord, driftspraksis og hvem bøndene er. Før et resultat brukes på et nytt sted, sjekk at stedet ligger innenfor klimaet forsøket dekket. Brukstilfellet flagger målsteder utenfor det observerte spennet for en indeks, eller langt fra kombinasjonene som er observert.
+:::
+
+## Rommets eget forsøk
+
+::: {.figside}
+![](../../assets/img/figures/24/bean-trial.png){fig-alt="Log-verdi for åtte bønnesorter for fire egenskaper, på gårder med og uten vanning, fra simulerte svar fra 30 deltakere, ved siden av den sanne verdien"}
+
+- To typer gårder, med og uten vanning
+- Tilpass treet på gårdstypen. Deler det seg?
+- Åpne truth.csv og sammenlign
+:::
+
+[Simulerte svar fra 30 deltakere · [Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Last ned svarene fra opplæringsprosjektet, gi kolonnene nye navn slik toppen av skriptet beskriver, og kjør skriptet med analyse. De fylte prikkene er estimatene fra svarene og de åpne sirklene den sanne verdien. Med omtrent 30 deltakere deler treet vanligvis gårdene med vanning fra gårdene uten. Et mindre rom finner kanskje ikke delingen, noe som viser hvorfor antallet deltakere betyr noe. Figuren har engelske etiketter.
+:::
+
+## Praktisk øvelse {.split}
+
+![](../../assets/img/photos/ecuador-workshop-04.jpg){.half fig-alt="Bønder og ansatte i en samtalesirkel, Ecuador"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Grupper]{.chev}
+
+Deling på kjønn, deretter brukertyper
+:::
+
+::: {.step}
+[Tre]{.chev}
+
+Klimabrukstilfellet på de syntetiske dataene
+:::
+
+::: {.step}
+[Forklar]{.chev}
+
+Hvem bør dyrke hva, og hvor
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Do user groups prefer different varieties? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)<br>[How does climate shape performance? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)]{.cite}
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Do user groups prefer different varieties?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/do-user-groups-prefer-different-varieties)**<br>[Forhåndsdefinerte grupper og brukertyper, i R og Python]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[How does climate shape performance?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/how-does-climate-shape-performance)**<br>[Klimavinduer, Plackett-Luce-trær og ekstrapolering, i R og Python]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Trait prioritization and crop performance](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[gosset-vignett 1, et Plackett-Luce-tre på bønner i Nicaragua]{.muted}
+:::
+
+::: {.res .paper}
+[Artikkel (EN)]{.kind} **van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>**<br>[Crop variety management for climate adaptation supported by citizen science]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

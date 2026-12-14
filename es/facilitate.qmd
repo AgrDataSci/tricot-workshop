@@ -1,7 +1,7 @@
 ---
 title: "Organizar un taller"
 source: facilitate.qmd
-source-commit: dfd0273
+source-commit: d1662cf
 translation: reviewed
 ---
 
@@ -55,6 +55,7 @@ Imprima la [guía y hoja de trabajo de Grupos de trabajo I](../guides/working-gr
 - Crear un proyecto de capacitación en ClimMob para los ejercicios
 - Llenar un frasco transparente con chocolates y contarlos, y crear un Google Form de una pregunta para las estimaciones, para la sabiduría de las multitudes de la sesión 02
 - Preparar seis frascos numerados con números distintos de chocolates e imprimir las tarjetas con `script/jar-tricot.R`, para el tricot de los frascos de la sesión 03
+- Imprimir las tarjetas del ensayo de frijol con `script/bean-trial.R` y cargar sus paquetes en un proyecto de capacitación de ClimMob, para el ensayo en una caja de las sesiones 15, 16 y 22 a 24
 - Verificar que cada equipo tenga un teléfono con ODK Collect
 - Reemplazar los datos de ejemplo con datos del país anfitrión, donde existan
 

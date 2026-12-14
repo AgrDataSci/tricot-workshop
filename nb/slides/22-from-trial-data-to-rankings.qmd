@@ -1,0 +1,298 @@
+---
+title: "Fra forsøksdata til rangeringer"
+description: "Hent dataene fra et forsøksprosjekt eller fra tricot-data, gjør best og dårligst om til rangeringer, og sjekk dem før modelltilpasningen"
+source: slides/22-from-trial-data-to-rankings.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/benin-36.jpg
+  data-background-size: cover
+  data-background-position: "center"
+  data-credit: "Foto: Neil Palmer"
+---
+
+## {background-image="../../assets/img/photos/honduras-seed-packages.jpg" background-size="cover" background-position="center" .photo}
+
+[Hver pakke er en gård, og hver gård er et lite forsøk.]{.band .bottom}
+
+[Foto: Jonathan Steinke]{.credit}
+
+## Slik kommer svarene inn
+
+| package | item_A | item_B | item_C | overall_pos | overall_neg |
+|---|---|---|---|---|---|
+| 1 | Variety 03 | Check | Variety 07 | C | A |
+| 2 | Variety 01 | Variety 05 | Variety 02 | A | B |
+| 3 | Check | Variety 04 | Variety 06 | Tie | B |
+
+[[Input data, in the ranking use case (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer#input-data)]{.cite}
+
+::: notes
+Én rad per deltaker, tre alternativer og bokstaven for best og dårligst for hver egenskap. Rad 3 har uavgjort, så den gir ingen rangering for denne egenskapen. Navnene her er laget for lysbildet. I data fra ClimMob har kolonnene spørsmålskodene i prosjektet deres. Kolonnenavnene står på engelsk, som i dataene.
+:::
+
+## Hent ditt eget prosjekt {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("ClimMobTools")
+
+# demonøkkel med lesetilgang til det offentlige prosjektet breadwheat
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+getProjectsCM(key = key, server = "climmob3")
+
+dat = getDataCM(key = key, project = "breadwheat",
+                userowner = "gosset", server = "climmob3")
+```
+
+### Python
+
+```python
+import pyclimmobtools as cm
+
+# demonøkkel med lesetilgang til det offentlige prosjektet breadwheat
+key = "d39a3c66-5822-4930-a9d4-50e7da041e77"
+
+cm.getProjectsCM(key, server="climmob3")
+
+dat = cm.getDataCM(key, project="breadwheat",
+                   userowner="gosset", server="climmob3")
+```
+
+:::
+
+[[ClimMobTools](https://github.com/AgrDataSci/ClimMobTools) · [pyClimMobTools](https://github.com/AgrDataSci/pyClimMobTools) · API-nøkkel fra ClimMob-kontoen din]{.cite}
+
+::: notes
+Hold din egen nøkkel utenfor skriptene, for eksempel i en miljøvariabel som leses med Sys.getenv("CLIMMOB_KEY") i R eller os.environ["CLIMMOB_KEY"] i Python. pyClimMobTools speiler ClimMobTools 1.9.0, så funksjonene, argumentene og resultatene er de samme i begge språkene.
+:::
+
+## Eller start fra et offentlig forsøk {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("jsonlite")
+library("gosset")
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = read.csv(paste0(base, "datasets.csv"))
+dat = fromJSON(paste0(base, idx$path[idx$trial_id == "88f82a3f073e"]))
+
+plots = dat$plot_data
+ov = plots[plots$value_type == "rank" &
+           plots$trait == "overall_performance" &
+           plots$collection_moment == "Post-harvest 2", ]
+
+R = rank_tricot2(ov, id = "site_id", items = "genotype_name", input = "value")
+```
+
+### Python
+
+```python
+import json, urllib.request
+import pandas as pd
+from pygosset import rank_tricot2
+
+base = "https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/"
+idx = pd.read_csv(base + "datasets.csv")
+path = idx.loc[idx["trial_id"] == "88f82a3f073e", "path"].iloc[0]
+dat = json.load(urllib.request.urlopen(base + path))
+
+plots = pd.DataFrame(dat["plot_data"])
+ov = plots[(plots["value_type"] == "rank")
+           & (plots["trait"] == "overall_performance")
+           & (plots["collection_moment"] == "Post-harvest 2")]
+
+R = rank_tricot2(ov, id="site_id", items="genotype_name", input="value")
+```
+
+:::
+
+[Potet i Nigeria, CIP, 300 bønder. tricot-data, CC0 <https://doi.org/10.5281/zenodo.17112491><br>[Loading a trial, in the tricot-data skill (EN)](https://github.com/AgrDataSci/tricot-data/blob/main/SKILL.md)]{.cite}
+
+::: notes
+datasets.csv lister alle offentlige forsøk med vekst, land, dataprodusent og egenskapene som ble rangert. Hver forsøksfil har data om stedene og data om rutene i langt format, én rad per rute, egenskap og tidspunkt for datainnsamling, så rank_tricot2() lager rangeringene. Dette forsøket spurte om helhetsinntrykket to ganger, ved Vegetative 2 og ved Post-harvest 2. Etter beslutningsnotatet om rangering bruker koden det siste. I Python-versjonen gir dette 297 gyldige rangeringer.
+:::
+
+## Fra best og dårligst til en rangering {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+R = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                validate.rankings = TRUE)
+
+mod = PlackettLuce(R)
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+R = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   validate_rankings=True)
+
+mod = pl.PlackettLuce(R)
+```
+
+:::
+
+[Bønner i Nicaragua, van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+validate.rankings setter radene med uavgjort, manglende verdier eller andre bokstaver enn A, B og C til null. Radene blir værende, så rangeringene beholder koblingen til kjennetegnene ved hver gård. Tell hvor mange som ble satt til side, og rapporter det.
+:::
+
+## Bondens egen sort blir med i rangeringen {.gslide}
+
+![](../../assets/img/figures/11/checks-analysis.nb.svg){.gfig fig-alt="Tre trinn. Hva bonden sier, best B og dårligst målesorten, med A og B bedre enn hennes egen sort. Hva ClimMob bygger, én rangering per gård og tre par med Local. Alle gårdene sammen, én modell med log-verdi for hvert alternativ, Local i lilla og målesorten i oransje."}
+
+[Fra økt 11, tall til illustrasjon]{.cite}
+
+::: notes
+Hver bonde sier også om hvert alternativ er bedre eller dårligere enn sorten hun dyrker. ClimMob legger til disse svarene som tre ekstra par per gård, med Local som ett ledd til, og én modell plasserer så bondens egen sort på samme skala som alternativene og målesorten.
+:::
+
+## Legg til sammenligningen med den lokale sorten {.codeslide}
+
+::: {.panel-tabset}
+
+### R
+
+```r
+library("PlackettLuce")
+library("gosset")
+data("beans", package = "PlackettLuce")
+
+G = rank_tricot(beans,
+                items = c("variety_a", "variety_b", "variety_c"),
+                input = c("best", "worst"),
+                group = TRUE,
+                additional.rank = beans[c("var_a", "var_b", "var_c")])
+```
+
+### Python
+
+```python
+import pyplackettluce as pl
+import pygosset as pg
+beans = pl.datasets.beans()
+
+G = pg.rank_tricot(beans,
+                   items=["variety_a", "variety_b", "variety_c"],
+                   input=["best", "worst"],
+                   group=True,
+                   additional_rank=beans[["var_a", "var_b", "var_c"]])
+```
+
+:::
+
+[[gosset::rank_tricot(), additional.rank (EN)](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)<br>Økt 11, den lokale sorten som målestokk]{.cite}
+
+::: notes
+Hver bonde sa også om hvert alternativ var bedre eller dårligere enn sorten de dyrker. Disse svarene kommer inn som tre ekstra par per gård, med Local som ett ledd til. group = TRUE holder alle rangeringene fra én gård sammen, noe trærne i økt 24 trenger.
+:::
+
+## Sjekk før dere tilpasser modellen {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/honduras-observation-card.jpg){fig-alt="Hånd som fyller ut et spansk observasjonskort, nærbilde"}
+
+[Foto: Jonathan Steinke]{.credit-small}
+:::
+
+::: {.right}
+- Tell radene som er satt til side for uavgjort eller manglende verdier
+- Bruk det siste spørsmålet om helhetsinntrykk
+- Sjekk at alle alternativene henger sammen med de andre
+:::
+
+[[Ranking decision record, tricot-analysis-workflows (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/blob/main/decisions/ranking.md)]{.cite}
+
+::: notes
+Et ClimMob-prosjekt kan bare ha ett spørsmål med koden overall. Senere spørsmål om helhetsinntrykk har koder som generalappreciation eller generalpreference. Bruk det siste spørsmålet om helhetsinntrykk som samlet preferanse, og si hvilket dere brukte. Bruk grownext bare når det ikke finnes noe spørsmål om helhetsinntrykk.
+:::
+
+## Praktisk øvelse {.split}
+
+![](../../assets/img/photos/tanzania-chocolate-packages.jpg){.half fig-alt="Pakker til sjokoladesmaking med QR-merker, bitene kodet A, B og C, Arusha"}
+
+::: {.right}
+::: {.flow .vertical}
+
+::: {.step}
+[Hent]{.chev}
+
+Smaksdataene fra økt 06
+:::
+
+::: {.step}
+[Ranger]{.chev}
+
+Helhetsinntrykket, deretter hver egenskap
+:::
+
+::: {.step}
+[Rapporter]{.chev}
+
+Gyldige rader og deltakere per alternativ
+:::
+
+:::
+:::
+
+[Foto: Kauê de Sousa]{.credit .left}
+
+[[Which varieties do participants prefer? (EN)](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)]{.cite}
+
+::: notes
+Fasilitatoren deler en API-nøkkel med lesetilgang til ClimMob-opplæringsprosjektet fra smaksøvelsen. Team uten nettilgang bruker et forsøk med sin vekst fra tricot-data.
+:::
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Which varieties do participants prefer?](https://github.com/AgrDataSci/tricot-analysis-workflows/tree/main/use-cases/which-varieties-do-participants-prefer)**<br>[Brukstilfelle med målesorter, i R og Python, en del av maniva]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[tricot-data](https://github.com/AgrDataSci/tricot-data)**<br>[Offentlige tricot-forsøk og hvordan de lastes inn, en del av maniva]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[rank_tricot()](https://agrdatasci.github.io/gosset/reference/rank_tricot.html)**<br>[Referansen til gosset, med sammenligningen med den lokale sorten]{.muted}
+:::
+
+::: {.res .paper}
+[Artikkel (EN)]{.kind} **[gosset. An R package for analysis and synthesis of ranking data in agricultural experimentation](https://doi.org/10.1016/j.softx.2023.101402)**<br>[de Sousa et al. (2023) SoftwareX]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

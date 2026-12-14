@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center 40%"
   data-credit: "Picha: Kauê de Sousa"
 source: slides/21-plackett-luce-model.qmd
-source-commit: dfd0273
+source-commit: eba94a2
 translation: draft
 ---
 

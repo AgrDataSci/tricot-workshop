@@ -182,7 +182,8 @@ LABELS = {
     'pt': {'y': 'Temperatura máxima\ndiária (°C)', 'x': 'Dias após o plantio', 'plant': 'Plantio',
            'flower': 'Floração\n900 graus-dia', 'hot': 'Dia mais quente, maxDT', 'window': 'Janela', 'days': 'd'},
     'sw': {'y': 'Joto la juu la\nkila siku (°C)', 'x': 'Siku baada ya kupanda', 'plant': 'Kupanda',
-           'flower': 'Kutoa maua\nsiku-nyuzi 900', 'hot': 'Siku yenye joto zaidi, maxDT', 'window': 'Kipindi', 'days': 'siku'},
+           'flower': 'Kutoa maua\nsiku-nyuzi 900', 'hot': 'Siku yenye joto zaidi, maxDT', 'window': 'Kipindi', 'days': 'siku'},    'nb': {'y': 'Daglig maksimums-\ntemperatur (°C)', 'x': 'Dager etter planting', 'plant': 'Planting',
+           'flower': 'Blomstring\n900 døgngrader', 'hot': 'Varmeste dag, maxDT', 'window': 'Vindu', 'days': 'd'},
 }
 tmax = pd.read_csv(os.path.join(uc(name), 'data/synthetic-tmax.csv.gz'))
 idx = pd.read_csv(os.path.join(uc(name), 'output/climate-indices.csv'))
@@ -245,7 +246,11 @@ PROJECT = {
            'files': ['Desktop/uchambuzi_v3.R', 'Downloads/data_mwisho2.csv', 'Documents/grafu.png'],
            'setwd': 'setwd("C:/Users/mimi/...")', 'breaks': 'Inashindwa kwenye kompyuta nyingine',
            'folder': 'uchambuzi-wa-jaribio/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
-           'runs': 'Inafanya kazi popote'},
+           'runs': 'Inafanya kazi popote'},    'nb': {'script': 'Skript', 'project': 'Prosjekt',
+           'files': ['Skrivebord/analyse_v3.R', 'Nedlastinger/data_endelig2.csv', 'Dokumenter/figur.png'],
+           'setwd': 'setwd("C:/Users/meg/...")', 'breaks': 'Virker ikke på en annen datamaskin',
+           'folder': 'min-forsoksanalyse/', 'sub': ['data/', 'script/', 'output/', 'decisions/', 'README.md'],
+           'runs': 'Virker overalt'},
 }
 GREEN, GREY2, LIGHT = '#34512f', '#4b5a4e', '#e6ede3'
 

@@ -7,7 +7,7 @@ title-slide-attributes:
   data-background-position: "center"
   data-credit: "Photo : Krishnasis Ghosh"
 source: slides/24-who-prefers-what-and-where.qmd
-source-commit: dfd0273
+source-commit: d1662cf
 translation: draft
 ---
 
@@ -276,6 +276,22 @@ Le cas d'usage utilise alpha 0,01, le choix prudent pour des jeux de données de
 
 ::: notes
 Le climat sépare les exploitations, mais cela ne prouve pas que le climat soit la cause. Le climat va avec les sols, la conduite et le profil des agriculteurs. Avant d'appliquer un résultat à un nouveau site, vérifiez que le site entre dans le climat couvert par l'essai. Le cas d'usage signale les sites cibles hors de la plage observée d'un indice, ou loin des combinaisons observées.
+:::
+
+## L'essai de la salle
+
+::: {.figside}
+![](../../assets/img/figures/24/bean-trial.png){fig-alt="Log-worth de huit variétés de haricot pour quatre caractères, dans les exploitations irriguées et pluviales, à partir des réponses simulées de 30 participants, à côté de la vraie valeur"}
+
+- Deux types d'exploitation, irriguée et pluviale
+- Ajustez l'arbre sur le type d'exploitation. Se divise-t-il ?
+- Ouvrez truth.csv et comparez
+:::
+
+[Réponses simulées de 30 participants · [Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Téléchargez les réponses du projet de formation, renommez les colonnes comme l'indique l'en-tête du script, et lancez le script avec analyse. Les points pleins sont les estimations tirées des réponses et les cercles vides la vraie valeur. Avec environ 30 participants, l'arbre sépare en général les exploitations irriguées des pluviales. Une salle plus petite peut ne pas trouver la division, ce qui montre l'importance du nombre de participants.
 :::
 
 ## Pratique {.split}

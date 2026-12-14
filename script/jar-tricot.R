@@ -11,7 +11,7 @@
 # Run from the repository root.
 #
 # 1. Print the cards, one per participant, in the language of the session
-#    (en, fr, es, pt or sw). Writes jar-tricot-cards.csv and jar-tricot-cards.pdf.
+#    (en, fr, es, pt, sw or nb). Writes jar-tricot-cards.csv and jar-tricot-cards.pdf.
 #      Rscript script/jar-tricot.R cards 30 en
 #
 # 2. Collect the cards and add two columns to jar-tricot-cards.csv, most and
@@ -44,7 +44,9 @@ LABELS = list(
   pt = c(card = "Cartão", jar = "Pote", most = "Mais chocolates",
          fewest = "Menos chocolates", circle = "Circule uma letra em cada linha"),
   sw = c(card = "Kadi", jar = "Chupa", most = "Chokoleti nyingi zaidi",
-         fewest = "Chokoleti chache zaidi", circle = "Zungushia herufi moja kwa kila mstari")
+         fewest = "Chokoleti chache zaidi", circle = "Zungushia herufi moja kwa kila mstari"),
+  nb = c(card = "Kort", jar = "Krukke", most = "Flest sjokolader",
+         fewest = "Færrest sjokolader", circle = "Sett ring rundt én bokstav på hver linje")
 )
 
 njars = 6

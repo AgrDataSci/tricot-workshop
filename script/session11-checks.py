@@ -9,7 +9,7 @@
 
 Run from the repository root:
     python3 script/session11-checks.py
-Writes assets/img/figures/11/<name>.svg and <name>.<lang>.svg for fr, es, pt and sw.
+Writes assets/img/figures/11/<name>.svg and <name>.<lang>.svg for fr, es, pt, sw and nb.
 """
 from xml.sax.saxutils import escape
 
@@ -62,6 +62,14 @@ T = {
             best='Bora', worst='Mbaya', mine='kuliko yangu', bt='bora', wo='mbaya',
             ranking='Upangaji', pairs='Jozi na Local', p1='Uwezekano wa kushinda kigezo', p2='Bora kuliko aina yake',
             illus='Namba za mfano'),
+ 'nb': dict(dec=',', agro=(('Central-sonen', 'Halvtørr'), ('Lake-sonen', 'Halvfuktig')), loc='Sted', farm1='Gård', zones=('Lavland', 'Middels høyde', 'Høyland'), route='Korteste rute mellom stedene', nfarms='{n} gårder', seg='Markedssegment', seg_sub='70 % kvinner', samp='Utvalg', samp_sub='70 % kvinner, som i segmentet', women='Kvinner', men='Menn', of='av', tot1='300 gårder × 4 rangeringer', tot2='= 1 200 rangeringer, én modell', plus3='+ 3 par med Local', c3b='Alle gårdene sammen', k4='4 rangeringer per bonde, én modell', worth='Log-verdi, målesort = 0', farm='Gård', check='Målesort', own='Egen sort', ranked='Rangert fra best til dårligst', better='Bedre eller dårligere?',
+            k_new='Nytt alternativ', k_check='Innebygd målesort', k_own='Lokal målesort, bondens egen sort',
+            pool='Ti alternativer, tre av dem målesorter', market='Markedssort', landrace='Populær landsort', release='Godkjent 2022',
+            new='Ny', from_tpp='Målesortene kommer fra referansene i TPP',
+            c1='Hva bonden sier', c2='Hva ClimMob bygger', c3='Hva du leser',
+            best='Best', worst='Dårligst', mine='enn min', bt='bedre', wo='dårligere',
+            ranking='Rangering', pairs='Par med Local', p1='Sjanse for å slå målesorten', p2='Bedre enn egen sort',
+            illus='Tall til illustrasjon'),
 }
 
 
@@ -350,4 +358,4 @@ for lang, L in T.items():
     for name, fn in (('checks-two-kinds', two_kinds), ('checks-choosing', choosing), ('checks-analysis', analysis),
                      ('sampling-segment', sampling), ('environments', environments), ('agroecologies', agroecologies)):
         open(f'{OUT}/{name}{sfx}.svg', 'w').write(fn(L))
-print('wrote checks-two-kinds, checks-choosing, checks-analysis, sampling-segment, environments and agroecologies in five languages')
+print('wrote checks-two-kinds, checks-choosing, checks-analysis, sampling-segment, environments and agroecologies in six languages')

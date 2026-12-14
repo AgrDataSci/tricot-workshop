@@ -1,23 +1,23 @@
 # How do we offer the workshop in other languages?
 
 **Status:** proposed
-**Sessions:** all, `fr/`, `es/`, `pt/`, `sw/`
+**Sessions:** all, `fr/`, `es/`, `pt/`, `sw/`, `nb/`
 **Tried in:** not yet
 
 ## Question
 
-How the slides and site reach teams who work in French, Spanish, Portuguese or Swahili, without the translations drifting away from the English materials.
+How the slides and site reach teams who work in French, Spanish, Portuguese, Swahili or Norwegian, without the translations drifting away from the English materials.
 
 ## Choice and why
 
-- **Four languages.** Standard French (France), Latin American Spanish, Brazilian Portuguese and Swahili, decided 8 Dec 2026.
-- **One folder per language.** `fr/`, `es/`, `pt/` and `sw/` mirror the English site, with the same file names. Each folder sets `lang`, so Quarto switches its own interface text. A language menu sits in the navbar. No extra tool is needed, so forks still render with `quarto preview`.
+- **Five languages.** Standard French (France), Latin American Spanish, Brazilian Portuguese and Swahili, decided 8 Dec 2026. Norwegian Bokmål followed on 14 Dec 2026, at the request of the INNOFORAGE team, for farmers and extension officers in Norway and Sweden who prefer to work in Norwegian. Its terms follow Norwegian Wikipedia and Norwegian variety trials, such as *målesort* for a check.
+- **One folder per language.** `fr/`, `es/`, `pt/`, `sw/` and `nb/` mirror the English site, with the same file names. Each folder sets `lang`, so Quarto switches its own interface text. A language menu sits in the navbar. No extra tool is needed, so forks still render with `quarto preview`.
 - **English stays the source.** Every translated file names its English source and the commit it came from (`source`, `source-commit`) and its state (`translation: draft` or `reviewed`). `script/translation-status.py` lists translations that are missing or behind.
 - **Navbar.** The language menu is translated, but the other navbar labels stay in English on every page, because a single Quarto website has one navbar.
 - **Words stay text.** Slides keep every word as markdown or SVG text. Figures drawn by the scripts in `script/` take their labels from a `LABELS` dictionary and write `figure.<lang>.svg`. Paper figures and data plots stay in English.
-- **One glossary.** `translations/glossary.csv` fixes the key terms in all five languages. tricot, maniva and ClimMob are never translated and stay as written.
+- **One glossary.** `translations/glossary.csv` fixes the key terms in all six languages. tricot, maniva and ClimMob are never translated and stay as written.
 - **Review before use.** Claude drafts the translations. A person who knows the language and the context of the workshop reviews each deck before it is marked `reviewed`. Until then the language home page says the translation is a draft and that the English version prevails.
-- **Reviewers.** Anyone who knows the language and the context of the workshop can review, one session or many. Almendra Cremaschi reviewed Spanish and Kauê de Sousa Portuguese. French and Swahili are open calls, in issues #108 and #109. A reviewer sets `translation: reviewed` in the front matter of each file once it is checked.
+- **Reviewers.** Anyone who knows the language and the context of the workshop can review, one session or many. Almendra Cremaschi reviewed Spanish and Kauê de Sousa Portuguese. French, Swahili and Norwegian are open calls, in issues #108, #109 and #111. A reviewer sets `translation: reviewed` in the front matter of each file once it is checked.
 
 ## Alternatives
 

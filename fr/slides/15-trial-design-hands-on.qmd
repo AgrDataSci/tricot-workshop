@@ -9,7 +9,7 @@ title-slide-attributes:
   data-background-position: "center 65%"
   data-credit: "Photo : Kauê de Sousa"
 source: slides/15-trial-design-hands-on.qmd
-source-commit: dfd0273
+source-commit: d1662cf
 translation: draft
 ---
 
@@ -167,6 +167,22 @@ Les agents de terrain inscrivent les agriculteurs avant le semis, sans semences.
 
 ::: notes
 Pratique. Les facilitateurs circulent entre les équipes.
+:::
+
+## Un essai en boîte
+
+::: {.figside}
+![](../../assets/img/figures/15/bean-card.fr.svg){fig-alt="Carte de récolte du paquet 1, avec les gousses récoltées et la parcelle entière pour les options A, B et C"}
+
+- Chacun joue un agriculteur, avec un paquet de trois variétés de haricot
+- Saisissez vos cartes dans le projet de formation, sur votre téléphone
+- Les données de la salle reviennent aux séances 22 à 24
+:::
+
+[[Script](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Avant l'atelier, lancez le script avec le nombre de participants et la langue de la séance. Chargez packages.csv dans un projet de formation ClimMob avec huit variétés de haricot, une question d'enregistrement sur le type d'exploitation, irriguée ou pluviale, et deux moments de collecte, quatre semaines après le semis pour la levée et les maladies, et à la récolte pour les gousses et la performance globale. Donnez à chaque participant les deux cartes de son paquet. Il répond aux formulaires sur son téléphone à partir des cartes, comme un agriculteur. Le corrigé vérifie la saisie. La vérité reste dans truth.csv jusqu'à la séance 24.
 :::
 
 ## Demandez à maniva {.askslide}

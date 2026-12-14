@@ -93,6 +93,17 @@ LABELS = {
         'iia': 'Hakuna chaguo la tatu', 'iia_t': 'A dhidi ya B, bila kujali la tatu',
         'same': 'nafasi sawa',
         'scale': 'Kipimo kimoja', 'scale_t': 'Thamani moja kwa kila chaguo kwa wote',
+    },    'nb': {
+        'farms': 'Gårder', 'options': 'Alternativer', 'block': 'Hver gård, en blokk med 3 av 6 alternativer',
+        'bt': 'Bradley-Terry', 'pl': 'Plackett-Luce',
+        'answer': 'Ett svar', 'pairs': 'Tre separate par',
+        'lost': 'Koblingen mellom parene går tapt',
+        'first': 'Først, blant tre', 'then': 'Så, blant to',
+        'kept': 'Én rangering, hel',
+        'indep': 'Uavhengighet', 'indep_t': 'Ett svar per deltaker',
+        'iia': 'Intet tredje alternativ', 'iia_t': 'A mot B, uansett det tredje',
+        'same': 'samme odds',
+        'scale': 'Én skala', 'scale_t': 'Én verdi per alternativ for alle',
     },
 }
 

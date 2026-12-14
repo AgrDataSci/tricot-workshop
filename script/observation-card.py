@@ -39,6 +39,9 @@ LABELS = {
     'sw': {'step': 'Hatua ya 1', 'when': 'Baada ya siku 30', 'package': 'Namba ya kifurushi', 'date': 'Tarehe',
            'best_leaf': ['Nguvu bora', 'ya mmea'], 'worst_leaf': ['Nguvu duni', 'ya mmea'],
            'best_wind': ['Tabia bora', 'ya ukuaji'], 'worst_wind': ['Tabia duni', 'ya ukuaji'], 'example_date': '10/11/2018'},
+    'nb': {'step': 'Trinn 1', 'when': 'Etter 30 dager', 'package': 'Pakkenummer', 'date': 'Dato',
+           'best_leaf': ['Best', 'vekstkraft'], 'worst_leaf': ['Dårligst', 'vekstkraft'],
+           'best_wind': ['Best', 'vekstform'], 'worst_wind': ['Dårligst', 'vekstform'], 'example_date': '10.11.2018'},
 }
 
 # filled-in example: package FR-35, C best and A worst for vigor,

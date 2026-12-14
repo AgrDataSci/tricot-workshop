@@ -1,0 +1,217 @@
+---
+title: "Analysen bak tricot-dataene"
+description: "Hvordan Plackett-Luce-modellen gjør delvise rangeringer om til svar, med R-pakken gosset"
+source: slides/07-analytics-behind-tricot.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/rstudio-tricot-code.jpg
+  data-background-size: cover
+  data-background-position: "center 40%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## En brukervurdering, som markedsundersøkelser
+
+::: {.cards}
+
+::: {.card}
+[Få data, rik kontekst]{.ch}
+
+- En strømmetjeneste ber deg aldri vurdere hele katalogen
+- Noen få vurderinger, koblet med brukerdata og kontekst
+- Verdien ligger i de sammenkoblede dataene
+:::
+
+::: {.card}
+[Signifikans er ingen beslutning]{.ch}
+
+- p < 0,05 er en konvensjon
+- Rapporter effekter og usikkerheten i dem
+:::
+
+::: {.card .alt}
+[Bruken er testen]{.ch}
+
+- Gamle sorter blir værende på jordene
+- Sikt mot sorter bøndene tar i bruk
+:::
+
+:::
+
+[Koren et al. (2009) Computer, on the Netflix Prize <https://doi.org/10.1109/MC.2009.263><br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116><br>Amrhein et al. (2019) Nature <https://doi.org/10.1038/d41586-019-00857-9><br>Atlin et al. (2017) Global Food Security <https://doi.org/10.1016/j.gfs.2017.01.008>]{.cite}
+
+::: notes
+tricot er en brukervurdering, nærmere markedsundersøkelser enn et forsøk på stasjonen. Anbefalingssystemene til strømmetjenester lærer av noen få vurderinger per person, aldri av at alle vurderer alt. Verdien kommer fra sammenkoblingen, der vurderingene kobles med hva folk ser, hvem de er og når (Koren et al. 2009). tricot virker på samme måte, med tre alternativer per gård. Verdien ligger i de sammenkoblede dataene. I tricot kobles rangeringene med klimadata, sosioøkonomiske data og foredlingsdata. Plackett-Luce-trær deler bøndene etter klima eller kjennetegn ved husholdningen, og pladmm() modellerer verdien av alternativene ut fra egenskapene eller genomiske data. Samlet ga 12 409 ruter drevet av bønder sortsanbefalinger som skilte seg fra tidligere anbefalinger (van Etten et al. 2019). Grundighet er fortsatt viktig, men i designet, utvalget og ærligheten om usikkerheten, ikke i én enkelt terskel. Mer enn 800 forskere skrev under på en oppfordring om å slutte å bruke statistisk signifikans som en skarp grense (Amrhein et al. 2019). Testen som teller, er om sortene tas i bruk. Bønder i utviklingsland dyrker ofte gamle sorter, og foredling og såvaresystemer bør sikte mot sorter utviklet de siste ti årene (Atlin et al. 2017).
+:::
+
+
+## Fra delvise rangeringer til én skala {.split}
+
+![](../../assets/img/photos/tanzania-harvest-abc.jpg){.half fig-alt="Fra delvise rangeringer til én skala"}
+
+::: {.right}
+- Hver gård rangerer tre alternativer
+- Plackett-Luce-modellen setter sammen alle rangeringene
+- Verdien er sjansen for at et alternativ blir foretrukket
+:::
+
+[Foto: Mabel Nabateregga]{.credit .left}
+
+## Plackett-Luce-modellen {.big-list}
+
+[$$P(i \succ j) = \frac{p_i}{p_i + p_j}$$]{.eq}
+
+- $p_i$ er verdien til alternativ $i$, et positivt tall
+- $i \succ j$ leses som at alternativ $i$ foretrekkes framfor alternativ $j$
+
+## Alle rangeringene inngår i ett nettverk {.gslide}
+
+![](../../assets/img/figures/07/trial-network.png){.gfig fig-alt="Alle rangeringene inngår i ett nettverk"}
+
+[Amarantsorter, tre tricot-forsøk slått sammen, så nettverket er ikke balansert<br>[PlackettLuce::connectivity() (EN)](https://hturner.github.io/PlackettLuce/reference/connectivity.html)]{.cite}
+
+::: notes
+Hver linje er et par sorter som møttes på samme gård. Plackett-Luce trenger at dette nettverket henger sammen. Fordi tre forsøk er slått sammen her, møtes noen sorter ofte og andre sjelden. Sjekk dette før analysen med PlackettLuce::connectivity(), som sier om alle alternativene ligger i ett nettverk eller i separate klynger.
+:::
+
+## Ett spørsmål, én funksjon
+
+| Spørsmål | gosset |
+|---|---|
+| Hvilke alternativer foretrekker folk? | `PlackettLuce()`, `plot()` |
+| Bedre enn målesorten? | `reliability()` |
+| Hvilke egenskaper styrer valget? | `kendallTau()` |
+| Hvem foretrekker hva? | `pltree()` |
+| Samme vinner for alle egenskaper? | `worth_map()` |
+| Stemmer helhetsinntrykket med avlingen? | `compare()` |
+
+[[gosset, R-pakke (EN)](https://agrdatasci.github.io/gosset/) · [pygosset, Python-versjon (EN)](https://github.com/AgrDataSci/pygosset)]{.cite}
+
+::: notes
+Hvert av de neste lysbildene svarer på ett spørsmål med én funksjon. Figurene kommer fra de to vignettene til gosset, med ekte tricot-data, og har engelske etiketter. Deltakere som arbeider i Python, bruker de samme funksjonsnavnene i pygosset og pyPlackettLuce, Python-versjonene i maniva.
+:::
+
+## Hvilke alternativer foretrekker folk? {.gslide}
+
+![](../../assets/img/gosset/plfit-1.png){.gfig fig-alt="Hvilke alternativer foretrekker folk?"}
+
+[`PlackettLuce()`]{.func}
+
+[Eba fra 13 kassavagenotyper, 1000 forbrukere i Nigeria og Kamerun, gosset-vignett 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Log-verdi med intervaller. Alternativene til høyre foretrekkes. Intervaller som overlapper, betyr ingen klar forskjell.
+:::
+
+## Bedre enn målesorten? {.gslide}
+
+![](../../assets/img/gosset/reliability-1.png){.gfig fig-alt="Bedre enn målesorten?"}
+
+[`reliability()`]{.func}
+
+[Eba fra 13 kassavagenotyper, 1000 forbrukere i Nigeria og Kamerun, gosset-vignett 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Sannsynligheten for å bli foretrukket framfor målesorten, Obasanjo-2. Over 0,5 slår målesorten, per marked.
+:::
+
+## Hvilke egenskaper styrer valget? {.gslide}
+
+![](../../assets/img/gosset/kendall-1.png){.gfig fig-alt="Hvilke egenskaper styrer valget?"}
+
+[`kendallTau()`]{.func}
+
+[Eba fra 13 kassavagenotyper, 1000 forbrukere i Nigeria og Kamerun, gosset-vignett 2<br>Olaosebikan et al. (2023) Journal of the Science of Food and Agriculture <https://doi.org/10.1002/jsfa.12867>]{.cite}
+
+::: notes
+Kendalls korrelasjon mellom hver egenskap og den samlede aksepten. Smak ligger først i begge markedene.
+:::
+
+## Hvem foretrekker hva? {.gslide}
+
+![](../../assets/img/gosset/node_info2-1.png){.gfig fig-alt="Hvem foretrekker hva?"}
+
+[`pltree()`]{.func}
+
+[Bønner, 10 sorter, fem sesonger i Nicaragua, gosset-vignett 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Et Plackett-Luce-tre deler gårdene etter nedbøren de første 45 dagene. Rangeringen endrer seg mellom de to gruppene.
+:::
+
+## Samme vinner for alle egenskaper? {.gslide}
+
+![](../../assets/img/gosset/worthmap-1.png){.gfig fig-alt="Samme vinner for alle egenskaper?"}
+
+[`worth_map()`]{.func}
+
+[Bønner, 10 sorter, fem sesonger i Nicaragua, gosset-vignett 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Verdien til hver sort for hver egenskap. Se etter sorter som er sterke på helhetsinntrykk og på de egenskapene bøndene legger mest vekt på.
+:::
+
+## Stemmer helhetsinntrykket med avlingen? {.gslide}
+
+![](../../assets/img/gosset/compare-1.png){.gfig fig-alt="Stemmer helhetsinntrykket med avlingen?"}
+
+[`compare()`]{.func}
+
+[Bønner, 10 sorter, fem sesonger i Nicaragua, gosset-vignett 1<br>van Etten et al. (2019) PNAS <https://doi.org/10.1073/pnas.1813720116>]{.cite}
+
+::: notes
+Samsvar mellom helhetsinntrykk og avling. Punkter langt fra null er sorter bøndene verdsetter for mer enn avlingen.
+:::
+
+## Les det i tre trinn
+
+::: {.flow}
+
+::: {.step}
+[Ranger]{.chev}
+
+Hvilke alternativer ligger øverst?
+:::
+
+::: {.step}
+[Overlapp]{.chev}
+
+Overlapper intervallene?
+:::
+
+::: {.step}
+[Sjekk]{.chev}
+
+Bedre enn målesorten?
+:::
+
+:::
+
+## Videre læring
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Trait prioritization and crop performance](https://agrdatasci.github.io/gosset/articles/vignette-1-trait-prioritization-and-crop-performance.html)**<br>[gosset-vignett 1, bønner i Nicaragua]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[Consumer testing of gari and eba](https://agrdatasci.github.io/gosset/articles/vignette-2-gari-eba-consumer-testing.html)**<br>[gosset-vignett 2, kassava i Nigeria og Kamerun]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows)**<br>[Brukstilfeller med beslutningsnotater, i R og Python, en del av maniva]{.muted}
+:::
+
+::: {.res .code}
+[Kode (EN)]{.kind} **[pygosset](https://github.com/AgrDataSci/pygosset) og [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce)**<br>[Python-versjoner av gosset og PlackettLuce, for team uten R]{.muted}
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}

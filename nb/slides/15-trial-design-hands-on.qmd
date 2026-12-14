@@ -1,0 +1,210 @@
+---
+title: "Forsøksdesign i praksis"
+description: "Hvert team lager et utkast til sitt eget forsøksprosjekt"
+source: slides/15-trial-design-hands-on.qmd
+source-commit: 5d8d7c5
+translation: draft
+title-slide-attributes:
+  data-background-image: ../../assets/img/photos/workshop-laptops-icraf.jpg
+  data-background-size: cover
+  data-background-position: "center 65%"
+  data-credit: "Foto: Kauê de Sousa"
+---
+
+## {background-image="../../assets/img/photos/workshop-team-laptops.jpg" background-size="cover" background-position="center 45%" .photo}
+
+[Hvert team drar hjem med et utkast til prosjekt.]{.band .bottom}
+
+[Foto: Kauê de Sousa]{.credit}
+
+## 1. Opprett prosjektet {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/smart-phone.jpg){fig-alt="1. Opprett prosjektet"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Gi det navn etter vekst, sted, år
+- Opplæringsprosjekt, på gården, mal fra arbeidsprosedyren
+:::
+
+::: notes
+Praktisk arbeid. Fasilitatorene går rundt mellom teamene.
+:::
+
+## 2. Legg inn alternativene {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/bean-diversity.jpg){fig-alt="2. Legg inn alternativene"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Fra teknologibiblioteket
+- Offisielt navn og identifikator
+:::
+
+::: notes
+Praktisk arbeid. Fasilitatorene går rundt mellom teamene.
+:::
+
+## 3. Bygg opp tidspunktene {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/cassava-farmer.jpg){fig-alt="3. Bygg opp tidspunktene"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Start fra arbeidsprosedyren
+- Plantedato og plassering først
+:::
+
+::: notes
+Praktisk arbeid. Fasilitatorene går rundt mellom teamene.
+:::
+
+## Tidspunktene følger veksten fra åker til tallerken
+
+::: {.flow}
+
+::: {.step}
+[1 til 12 måneder]{.chev}
+
+Spiring, vekstkraft, ugras, skadedyr, tidlige røtter
+:::
+
+::: {.step}
+[Innhøsting]{.chev}
+
+Avling, rotstørrelse, råte, tørrstoff
+:::
+
+::: {.step}
+[Gari]{.chev}
+
+Skrelling, farge på massen, vannavgivelse, utbytte av gari
+:::
+
+::: {.step}
+[Eba]{.chev}
+
+Svelling, formbarhet, strekk, smak
+:::
+
+::: {.step}
+[Planting igjen]{.chev}
+
+Best og dårligst å plante igjen
+:::
+
+:::
+
+[Det endelige valget kommer sist, etter at maten er laget.]{.lead}
+
+[IITA and NRCRI (2025) tricot results feedback handbook, Nigeria <https://learn.climmob.net/pdfs/all_6states_handbook.pdf><br>Teeken et al. (2021) International Journal of Food Science and Technology <https://doi.org/10.1111/ijfs.14862>]{.cite}
+
+::: notes
+Kassava i Nigeria, 2023 til 2024. Bøndene rangerte plantene 1, 3, 6, 9 og 12 måneder etter planting, deretter ved innhøsting, under foredlingen til gari, som fersk eba og som eba etter lagring. Til slutt valgte hver husholdning hvilken av sine tre sorter den ville plante igjen. På plattformen er hvert av disse ett tidspunkt for datainnsamling med egne spørsmål.
+:::
+
+## 4. Legg inn feltmedarbeidere {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/extension-worker.jpg){fig-alt="4. Legg inn feltmedarbeidere"}
+
+[Foto: Georgina Smith (CIAT)]{.credit-small}
+:::
+
+::: {.right}
+- Lær dem opp før registreringen
+- Én medarbeider for 10 til 25 bønder
+:::
+
+::: notes
+Praktisk arbeid. Fasilitatorene går rundt mellom teamene.
+:::
+
+## Forhåndsregistrer, lever så såvaren {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-36.jpg){fig-alt="Tre frøpakker med QR-koder"}
+
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Registrer bøndene først, uten såvare
+- Steng registreringen og bygg opp forsøket
+- Pakk bare til bønder som har registrert seg
+- Lever såvaren som første tidspunkt
+:::
+
+[Ingen pakker går til spille på bønder som faller fra.]{.lead}
+
+::: notes
+Feltmedarbeiderne registrerer bøndene før planting, uten såvare i hånden. Når registreringen er stengt, bygges forsøket opp på plattformen for bøndene som meldte seg på, og pakkene randomiseres og pakkes til dem. Utlevering av såvaren blir da det første tidspunktet for datainnsamling, som også registrerer hvem som fikk hvilken pakke og når.
+:::
+
+## 5. Randomiser og pakk {.inset}
+
+::: {.pic}
+![](../../assets/img/photos/benin-11.jpg){fig-alt="5. Randomiser og pakk"}
+
+[Foto: Neil Palmer]{.credit-small}
+:::
+
+::: {.right}
+- Gjør alternativene ferdige først
+- Sjekk merkelappene mot listen
+:::
+
+::: notes
+Praktisk arbeid. Fasilitatorene går rundt mellom teamene.
+:::
+
+## Et forsøk i en eske
+
+::: {.figside}
+![](../../assets/img/figures/15/bean-card.nb.svg){fig-alt="Innhøstingskort for pakke 1, med belgene som er høstet og hele ruta for alternativene A, B og C"}
+
+- Hver av dere spiller en bonde med en pakke med tre bønnesorter
+- Registrer kortene i opplæringsprosjektet, på telefonen
+- Dataene fra rommet kommer tilbake i økt 22 til 24
+:::
+
+[[Skript](https://github.com/AgrDataSci/tricot-workshop/blob/main/script/bean-trial.R)]{.cite}
+
+::: notes
+Før kurset, kjør skriptet med antall deltakere og språket for økten, nb for norsk. Last inn packages.csv i et ClimMob-opplæringsprosjekt med åtte bønnesorter, et registreringsspørsmål om gårdstype, vanning eller ikke, og to tidspunkter for datainnsamling, fire uker etter planting for spiring og sykdom, og ved innhøsting for belger og helhetsinntrykk. Gi hver deltaker de to kortene til pakken sin. De svarer på skjemaene på telefonen ut fra kortene, slik bønder ville gjort. Fasiten kontrollerer dataregistreringen. Sannheten blir liggende i truth.csv fram til økt 24.
+:::
+
+## Spør maniva {.askslide}
+
+![](../../assets/img/maniva/maniva-logo-horizontal.svg){.mlogo fig-alt="maniva"}
+
+[Vil du ha støtte til å sette opp forsøksprosjektet ditt? Spør maniva.]{.lead}
+
+```{=html}
+<div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
+```
+
+[Lim inn lenken i en KI-assistent med tilgang til nettet, og beskriv forsøket ditt.]{.paste}
+
+::: notes
+maniva svarer ut fra protokollene, de åpne forsøksdataene, kunnskapsbasen og analyseoppskriftene. Vis det direkte hvis dere har nettilgang.
+:::
+
+## Takk {.thanks background-color="#ffffff"}
+
+![](../../assets/img/qr/site-nb.svg){.qr fig-alt="QR-kode som åpner nettstedet til kurset"}
+
+[Alle økter og alt materiell]{.muted-line}
+
+[[agrdatasci.github.io/tricot-workshop/nb](https://agrdatasci.github.io/tricot-workshop/nb/)]{.home}
+
+[Siter som de Sousa et al. (2026) Design of agrifood experiments with farmers and consumers]{.citeline}
