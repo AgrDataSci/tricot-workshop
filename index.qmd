@@ -96,7 +96,7 @@ Teams close the workshop with an action plan for their case. Who does what, by w
 
 ![](assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-The workshop draws on [maniva](https://agrdatasci.github.io/maniva/), the open commons for agricultural research. Each layer answers a question teams ask during the workshop.
+The workshop draws on [maniva](https://maniva.cgiar.org/), the open commons for agricultural research. Each layer answers a question teams ask during the workshop.
 
 ::: {.layers}
 ::: {}
@@ -127,7 +127,7 @@ Paste this into any AI assistant with web access, then ask your question.
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva">Copy</button></div>
 ```
 
-Or visit the [maniva website](https://agrdatasci.github.io/maniva/).
+Or visit the [maniva website](https://maniva.cgiar.org/).
 
 ## Cite these materials
 

@@ -103,7 +103,7 @@ Teamene avslutter kurset med en handlingsplan for casen sin. Hvem gjør hva, inn
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-Kurset bygger på [maniva](https://agrdatasci.github.io/maniva/), den åpne allmenningen for landbruksforskning. Hvert lag svarer på et spørsmål teamene stiller under kurset.
+Kurset bygger på [maniva](https://maniva.cgiar.org/), den åpne allmenningen for landbruksforskning. Hvert lag svarer på et spørsmål teamene stiller under kurset.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Lim inn denne lenken i en KI-assistent med tilgang til nettet, og still deretter
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Kopiert">Kopier</button></div>
 ```
 
-Eller besøk [nettstedet til maniva](https://agrdatasci.github.io/maniva/).
+Eller besøk [nettstedet til maniva](https://maniva.cgiar.org/).
 
 ## Slik siterer du materiellet
 

@@ -75,7 +75,7 @@ Fomu za karatasi, kompyuta mpakato na za mezani
 ```
 
 ::: notes
-Onyesha tovuti agrdatasci.github.io/maniva moja kwa moja ikiwa kuna mtandao.
+Onyesha tovuti maniva.cgiar.org moja kwa moja ikiwa kuna mtandao.
 :::
 
 ## tricot-data

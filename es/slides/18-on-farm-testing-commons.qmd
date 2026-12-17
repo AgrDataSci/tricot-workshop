@@ -75,7 +75,7 @@ Formularios en papel, portátiles y computadores de escritorio
 ```
 
 ::: notes
-Muestre el sitio agrdatasci.github.io/maniva en vivo si hay conexión.
+Muestre el sitio maniva.cgiar.org en vivo si hay conexión.
 :::
 
 ## tricot-data

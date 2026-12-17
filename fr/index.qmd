@@ -103,7 +103,7 @@ Les équipes concluent l'atelier en élaborant un plan d'action pour leur cas : 
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-L'atelier s'appuie sur [maniva](https://agrdatasci.github.io/maniva/), les communs ouverts de la recherche agricole. Chacun de ses volets répond à une question que les équipes se posent pendant l'atelier.
+L'atelier s'appuie sur [maniva](https://maniva.cgiar.org/), les communs ouverts de la recherche agricole. Chacun de ses volets répond à une question que les équipes se posent pendant l'atelier.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Collez cette adresse dans un assistant d'IA ayant accès au web, puis posez votr
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copié">Copier</button></div>
 ```
 
-Ou consultez le [site de maniva](https://agrdatasci.github.io/maniva/).
+Ou consultez le [site de maniva](https://maniva.cgiar.org/).
 
 ## Citer ces supports
 

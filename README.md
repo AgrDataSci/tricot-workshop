@@ -5,7 +5,7 @@
 [![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![Publish site](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml/badge.svg)](https://github.com/AgrDataSci/tricot-workshop/actions/workflows/publish.yml)
 [![Site](https://img.shields.io/badge/site-slides%20and%20materials-34512f.svg)](https://agrdatasci.github.io/tricot-workshop/)
-[![Part of maniva](https://img.shields.io/badge/part%20of-maniva-6b4044.svg)](https://agrdatasci.github.io/maniva/)
+[![Part of maniva](https://img.shields.io/badge/part%20of-maniva-6b4044.svg)](https://maniva.cgiar.org/)
 <!-- badges: end -->
 
 <img src="assets/img/maniva/maniva-logo-horizontal.svg" alt="maniva" height="48">
@@ -102,4 +102,4 @@ Text and slides are under [CC BY 4.0](LICENSE). The maniva logo is CC BY 4.0, ri
 
 ## An open commons for agricultural research
 
-This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. It sits in the protocols layer, and the maniva skill sends workshop and training questions here. The sessions draw on every layer, and analysis sessions link each figure to its R script and, where one exists, the Python translation checked against R. Colours and logo come from the [maniva site](https://agrdatasci.github.io/maniva/). Data colours in figures are colour-blind safe, ColorBrewer Dark2 by role (options teal, checks orange, local variety purple) and Okabe-Ito for four or more categories, as set out in `SKILL.md`. Slides use Inter. The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.
+This repository belongs to [maniva](https://github.com/AgrDataSci/maniva), the AgrDataSci open commons for agricultural research, and follows its design. It sits in the protocols layer, and the maniva skill sends workshop and training questions here. The sessions draw on every layer, and analysis sessions link each figure to its R script and, where one exists, the Python translation checked against R. Colours and logo come from the [maniva site](https://maniva.cgiar.org/). Data colours in figures are colour-blind safe, ColorBrewer Dark2 by role (options teal, checks orange, local variety purple) and Okabe-Ito for four or more categories, as set out in `SKILL.md`. Slides use Inter. The map of trial sites comes from tricot-data and should be refreshed with each data release. The handbook, [Product testing with users in agriculture and food](https://learn.climmob.net), holds the background for every session.

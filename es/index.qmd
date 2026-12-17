@@ -103,7 +103,7 @@ Los equipos cierran el taller con un plan de acción para su caso. Quién hace q
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-El taller se apoya en [maniva](https://agrdatasci.github.io/maniva/), los comunes abiertos para la investigación agrícola. Cada capa responde a una pregunta que los equipos se hacen durante el taller.
+El taller se apoya en [maniva](https://maniva.cgiar.org/), los comunes abiertos para la investigación agrícola. Cada capa responde a una pregunta que los equipos se hacen durante el taller.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Pegue esto en cualquier asistente de IA con acceso a la web y luego haga su preg
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
 ```
 
-O visite el [sitio de maniva](https://agrdatasci.github.io/maniva/).
+O visite el [sitio de maniva](https://maniva.cgiar.org/).
 
 ## Cómo citar estos materiales
 
