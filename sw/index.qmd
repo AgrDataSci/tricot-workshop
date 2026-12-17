@@ -103,7 +103,7 @@ Timu humaliza warsha kwa mpango wa utekelezaji wa utafiti wao. Nani anafanya nin
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-Warsha inategemea [maniva](https://agrdatasci.github.io/maniva/), rasilimali za pamoja huria kwa utafiti wa kilimo. Kila tabaka linajibu swali ambalo timu huuliza wakati wa warsha.
+Warsha inategemea [maniva](https://maniva.cgiar.org/), rasilimali za pamoja huria kwa utafiti wa kilimo. Kila tabaka linajibu swali ambalo timu huuliza wakati wa warsha.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Bandika kiungo hiki kwenye msaidizi wowote wa AI mwenye ufikiaji wa intaneti, ki
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Imenakiliwa">Nakili</button></div>
 ```
 
-Au tembelea [tovuti ya maniva](https://agrdatasci.github.io/maniva/).
+Au tembelea [tovuti ya maniva](https://maniva.cgiar.org/).
 
 ## Jinsi ya kunukuu nyenzo hizi
 

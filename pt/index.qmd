@@ -103,7 +103,7 @@ As equipes encerram a oficina com um plano de ação para o seu caso. Quem faz o
 
 ![](../assets/img/maniva/maniva-logo-horizontal.svg){fig-alt="maniva" width=220px}
 
-A oficina se apoia na [maniva](https://agrdatasci.github.io/maniva/), os bens comuns abertos para a pesquisa agrícola. Cada camada responde a uma pergunta que as equipes fazem durante a oficina.
+A oficina se apoia na [maniva](https://maniva.cgiar.org/), os bens comuns abertos para a pesquisa agrícola. Cada camada responde a uma pergunta que as equipes fazem durante a oficina.
 
 ::: {.layers}
 ::: {}
@@ -134,7 +134,7 @@ Cole isto em qualquer assistente de IA com acesso à web e depois faça a sua pe
 <div class="copylink"><code>https://github.com/AgrDataSci/maniva</code><button type="button" class="btn-copy" data-copy="https://github.com/AgrDataSci/maniva" data-done="Copiado">Copiar</button></div>
 ```
 
-Ou visite o [site da maniva](https://agrdatasci.github.io/maniva/).
+Ou visite o [site da maniva](https://maniva.cgiar.org/).
 
 ## Como citar estes materiais
 

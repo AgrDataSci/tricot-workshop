@@ -41,12 +41,12 @@ website:
       - href: facilitate.qmd
         text: Run a workshop
     right:
-      - href: https://agrdatasci.github.io/maniva/
+      - href: https://maniva.cgiar.org/
         text: maniva
       - icon: github
         href: https://github.com/AgrDataSci/tricot-workshop
   page-footer:
-    center: "Part of [maniva](https://agrdatasci.github.io/maniva/)"
+    center: "Part of [maniva](https://maniva.cgiar.org/)"
 
 format:
   html:

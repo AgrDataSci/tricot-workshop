@@ -72,7 +72,7 @@ Paper forms, laptops and desktops
 ```
 
 ::: notes
-Show the site agrdatasci.github.io/maniva live if there is a connection.
+Show the site maniva.cgiar.org live if there is a connection.
 :::
 
 ## tricot-data

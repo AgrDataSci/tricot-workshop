@@ -75,7 +75,7 @@ Papirskjemaer, bærbare og stasjonære PC-er
 ```
 
 ::: notes
-Vis nettstedet agrdatasci.github.io/maniva direkte hvis dere har nettilgang. Nettstedet er på engelsk, men assistenten kan svare på norsk.
+Vis nettstedet maniva.cgiar.org direkte hvis dere har nettilgang. Nettstedet er på engelsk, men assistenten kan svare på norsk.
 :::
 
 ## tricot-data
